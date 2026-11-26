@@ -68,8 +68,8 @@
     },
     {
       "path": ".gitignore",
-      "bytes": 1300,
-      "sha256": "c186eb51e804add6a59c145447c9a3c76d4040e8b17ae05d4f04be916e0fad0e"
+      "bytes": 1382,
+      "sha256": "e749e2fb12e25e385ba9dba59fe451903ce616c953d4a5b0114bf200e565012f"
     },
     {
       "path": "AGENTS.md",
@@ -9145,6 +9145,11 @@
       "path": "量化笔记.md",
       "bytes": 32718,
       "sha256": "16f783c05fbaf9e68e6cba42a6b815fea78ead1ffe7fc5e28697a4202a0a53fd"
+    },
+    {
+      "path": ".aris/UPSTREAM-LICENSE",
+      "bytes": 1067,
+      "sha256": "e30cf5dd5f49b4f9b656590e23d782b4756c924a9f0ff0162b3e7b5d87006bf5"
     }
   ]
 }

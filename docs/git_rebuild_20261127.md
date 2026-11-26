@@ -9,3 +9,5 @@ The selected source-file SHA-256 manifest is [source_files.json](evidence/git_re
 Large datasets, model checkpoints, generated arrays, virtual environments and runtime archives retain their existing local paths. Their scientific identities are recorded in the original experiment manifests and selection locks. A clone requires those artifacts at the documented paths for inference and replay.
 
 The complete previous Git directory is retained outside the project under C:/Users/14815/Projects/.git-rebuild-20261127/backups/. This preserves old object recovery and local metadata.
+
+Generated ARIS caches and audit-summary directories are ignored. Existing tracked research evidence remains versioned. The source manifest includes the final ignore rules and retained upstream license.

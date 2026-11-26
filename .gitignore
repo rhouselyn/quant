@@ -81,3 +81,7 @@ dist/
 /local-industry*/
 /research-summary/archives/
 *.bundle
+
+# Local ARIS caches and generated audit summaries
+/.aris/
+/research-summary/
