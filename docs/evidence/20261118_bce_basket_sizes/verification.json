@@ -1,0 +1,19 @@
+{
+  "status": "complete",
+  "new_heads_trained": 30,
+  "reused_heads": 6,
+  "metric_rows": 48,
+  "weekly_rows": 14160,
+  "test_weeks": 295,
+  "common_training_weeks": 426,
+  "common_validation_weeks": 120,
+  "original_training_weeks": 473,
+  "original_validation_weeks": 123,
+  "pool_forward_and_gradients_original_equal": true,
+  "pool_parameter_counts_equal": true,
+  "all_shapes_equivalent_to_original_head_repeated_leg_means": true,
+  "original_473_baseline_weekly_returns_reproduced": true,
+  "extended_input_supervision_identical": true,
+  "leg_accounting_verified": true,
+  "labels_not_used_to_filter_test_dates": true
+}

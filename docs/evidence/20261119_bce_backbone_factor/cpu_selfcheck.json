@@ -1,0 +1,26 @@
+{
+  "status": "passed",
+  "data_fixed_except_registered_labels": true,
+  "explicit_week_lists": true,
+  "validation_labels_fixed": true,
+  "initializations": [
+    {
+      "seed": 42,
+      "initial_state_sha256": "9bbe0baf60d341d285a05fc4cfd9c6452190f60f71dbe29d397a288bdb3f5f78",
+      "four_arms_identical": true
+    },
+    {
+      "seed": 43,
+      "initial_state_sha256": "9e68893d8de731111806f67f48dd993282a0dd713c0d00bc8b14c3f7fcb4f65e",
+      "four_arms_identical": true
+    },
+    {
+      "seed": 44,
+      "initial_state_sha256": "9a56132e12fc8a77203c0a9bdd542cf97a54c7df9ff7112ead85194cafef6ab0",
+      "four_arms_identical": true
+    }
+  ],
+  "actual_temporal_score_backward_finite": true,
+  "full_580_forward_matches_selected_path": true,
+  "cpu_loss": 1.4141321182250977
+}

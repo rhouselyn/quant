@@ -1,0 +1,12 @@
+{
+  "status": "complete",
+  "new_heads": 6,
+  "reused_heads": 12,
+  "total_heads": 18,
+  "training_rows_including_reuse": 1800,
+  "new_gradient_steps": 600,
+  "metric_rows": 24,
+  "weekly_rows": 7080,
+  "selection_sha256": "d80e62b9f94c466c49111ea8b238510bae5fe480c7853184e349dcdad85ec732",
+  "metrics_sha256": "ae893da1ff7daf2e6d30108c8d34cd0692f532b8460e025bbf73e5881775d0dd"
+}

@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "registered_identity_files": 72,
+  "input_hashes": 149,
+  "source_hashes": 1,
+  "parent_source_drift": 0,
+  "independent_stock_replay_policies": 20,
+  "independent_stock_replay_rows": 5900,
+  "metric_rows": 20,
+  "registered_reference_rows": 590,
+  "registered_signal_unchanged": true,
+  "training": false,
+  "limitations": "already-read historical transfer; width48 user-chosen from prior test, not original validation winner; no deployment or independent future"
+}

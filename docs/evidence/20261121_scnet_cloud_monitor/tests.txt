@@ -1,0 +1,6 @@
+{"job_id": "sample", "phase": "cleaned", "staged_files_remaining": 0}
+....
+----------------------------------------------------------------------
+Ran 4 tests in 0.068s
+
+OK

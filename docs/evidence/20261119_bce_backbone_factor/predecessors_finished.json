@@ -1,0 +1,18 @@
+{
+  "p4_muon_seeds_v1": {
+    "status": "complete",
+    "pid": 50620,
+    "updated_at": "2026-11-19T10:00:01.719152+00:00"
+  },
+  "backbone_short_ranknet_v1": {
+    "status": "complete",
+    "updated_at": "2026-11-19T19:46:49.820484+08:00",
+    "pid": 35308
+  },
+  "anchor_linear_seeds_v1": {
+    "status": "failed",
+    "pid": 46636,
+    "updated_at": "2026-11-19T11:45:27.653133+00:00",
+    "error": "AssertionError('DataFrame are different\\n\\nDataFrame shape mismatch\\n[left]:  (83924, 2)\\n[right]: (84503, 2)')"
+  }
+}

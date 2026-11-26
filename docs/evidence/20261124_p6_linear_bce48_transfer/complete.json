@@ -1,0 +1,13 @@
+{
+  "status": "complete",
+  "new_training": false,
+  "signals": 5,
+  "metrics": 20,
+  "weekly_rows": 5900,
+  "yearly_rows": 120,
+  "matched_reference_rows": 590,
+  "signal_lock_sha256": "de17cca3f9ab847ae75f158f3a3b123d36109443fcb75ccec83fd931f4322e8f",
+  "metric_sha256": "cf65909de0b461f72de2b1af5e5b760f9f8673916e644c19f17302aee05e9feb",
+  "registered_baseline_untouched": true,
+  "elapsed_seconds": 41.05114919994958
+}

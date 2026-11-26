@@ -98,19 +98,33 @@ function drawLongOnly(d) {
   panel.hidden = !q;
   if (!q) return;
   document.getElementById('longOnlyTitle').textContent = `Top-${q.top_n} 纯多头 · 样本外表现`;
+  const l20 = d.long20 || {};
+  const excessT = Number.isFinite(l20.excess_t) ? l20.excess_t : q.excess_t;
+  const hitRate = Number.isFinite(l20.hit_rate) ? l20.hit_rate : q.hit_rate;
   const cards = [
-    ['净累计收益', pct(q.net.total_return)], ['净 Sharpe', num(q.net.sharpe)],
-    ['最大回撤', pct(q.net.max_drawdown)], ['等权基准净收益', pct(q.benchmark.total_return)],
-    ['相对基准收益', pct(q.relative_return)], ['平均买卖总换手', pct(q.mean_turnover)]
+    ['净累计收益', pct(q.net.total_return)],
+    ['多头平均超额 (bps/周)', num(1e4*q.excess_mean,1)],
+    ['超额 t 值', num(excessT,2)],
+    ['多头周胜率', pct(hitRate)],
+    ['多头净 Sharpe', num(q.net.sharpe)],
+    ['多头最大回撤', pct(q.net.max_drawdown)],
+    ['平均换手', pct(q.mean_turnover)],
+    ['相对基准累计', pct(q.relative_return)],
+    ['等权基准净收益', pct(q.benchmark.total_return)]
   ];
   document.getElementById('longCards').innerHTML = cards.map(([k,v]) => `<div class="card"><div class="label">${k}</div><div class="value">${v}</div></div>`).join('');
-  document.getElementById('longAssumptions').textContent = `每周等权持有 ${q.top_n} 支；周收盘到下周收盘的研究回测，尚未模拟下一开盘成交及涨跌停限制。单边综合成本 ${q.cost_bps} bps × 买卖总换手，含首次建仓、不含期末清仓；缺失持仓收益按 0 估值并计数：${q.missing_held_returns} 笔。`;
+  const execNote = q.execution === 'monday_open'
+    ? '周五收盘出信号、下周一开盘买入、下下周开盘卖出（open-to-open）；买入侧要求开盘价可得且未涨停跳空，卖出侧遇跌停或缺开盘价回退当周收盘；基准为同口径可投资域等权。'
+    : '周收盘到下周收盘的近似回测，尚未模拟下一开盘成交及涨跌停限制。';
+  document.getElementById('longAssumptions').textContent = `每周等权持有 ${q.top_n} 支；${execNote}单边综合成本 ${q.cost_bps} bps × 买卖总换手，含首次建仓、不含期末清仓；缺失持仓收益按 0 估值并计数：${q.missing_held_returns} 笔。`;
   const a = d.long_only_curve || [], x = a.map(r=>r.date);
   Plotly.react('longEquityPlot', [
     {x,y:a.map(r=>r.long_net_equity),name:`Top-${q.top_n} 净值`,line:{color:'#43d19e',width:2.5}},
     {x,y:a.map(r=>r.benchmark_net_equity),name:'同股票池等权基准（含成本）',line:{color:'#9fb0c5',width:2}}
   ], layout({yaxis:{title:'净值',gridcolor:'#22344d'},legend:{orientation:'h',y:1.12}}),plotConfig);
   Plotly.react('longExcessPlot', [{x,y:a.map(r=>r.long_relative_equity),name:'策略净值 / 基准净值',line:{color:'#72b7ff',width:2}}],layout({yaxis:{title:'相对净值（1 为基准）',gridcolor:'#22344d'}}),plotConfig);
+  const ex20 = a.map(r=>r.long_net_return-r.benchmark_net_return);
+  Plotly.react('long20ExcessPlot', [{x,y:ex20,type:'bar',name:'Top-20 每周超额',marker:{color:ex20.map(e=>e>=0?'#43d19e':'#ff7882')}}],layout({yaxis:{title:'超额收益',tickformat:'.1%',gridcolor:'#22344d'},xaxis:{gridcolor:'#22344d'},hovermode:'x'}),plotConfig);
   document.getElementById('selectionMeta').textContent = `选模规则：验证集 Top-${q.top_n} 纯多头净 Sharpe 最大；相等时取较早轮次。最佳 epoch：${m.best_epoch}，验证净 Sharpe：${num(m.selection_value)}。下表只使用验证集，以上曲线只使用样本外测试区间。`;
   if(m.evaluation_only){document.getElementById('selectionMeta').textContent+=' 本页仅改变测试候选池；下表及选模值仍是原500股验证口径，没有用150股重新选epoch。';}
   if(m.selection_metric==='manual_latest_epoch') {

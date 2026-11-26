@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "input_hashes": 73,
+  "source_hashes": 2,
+  "head_checks": 108,
+  "gradient_records": 21600,
+  "validation_ensemble_curves": 36,
+  "budget_prefix_checks": 54,
+  "baseline_heads_exact": 6,
+  "selected_ensembles": 2,
+  "metric_rows": 16,
+  "weekly_rows": 4720,
+  "limitations": "3 sample sizes/3 widths/2 budgets pilot; no power law or economic return scaling established; no independent stock-level second replay."
+}

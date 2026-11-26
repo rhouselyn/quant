@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "inventory_as_of": "2026-11-19T16:17:02+08:00",
-  "queue_as_of": "2026-11-19T16:34:36+08:00",
+  "queue_as_of": "2026-11-24T01:35:15.718322+08:00",
   "groups": [
     {
       "id": "baselines",
@@ -41,6 +41,204 @@
     }
   ],
   "nodes": [
+    {
+      "id": "bce-state-channel",
+      "name": "固定新P6标签的旧/新向量与市场预测状态BCE",
+      "group": "bce-representation",
+      "kind": "experiment",
+      "status": "complete",
+      "status_as_of": "2026-11-24T01:35:15.718322+08:00",
+      "notes": {
+        "控制": "同新名单/标签443/123/295、seed42–44、0/5%、100步f10与两档费用，三组18头；new_z六头复现父批。",
+        "进度": "18头/1800步、9状态导出、4720周与32指标独立验收passed，批次已退出且无残留锁。",
+        "结果": "new_state_fixed5 10bp年化35.99%/MDD54.49%；new_state_fixed5 30bp年化10.21%/MDD60.32%；new_z_fixed5 10bp年化20.83%/MDD53.21%；new_z_fixed5 30bp年化-1.99%/MDD59.70%；old_z_fixed5 10bp年化11.77%/MDD49.34%；old_z_fixed5 30bp年化-9.45%/MDD69.35%",
+        "验收": "18头1800步、9状态导出完整forward、父new_z六头及4720周通过；已读历史，无部署。",
+        "判决": "补状态收益点估计升但回撤升，AUC.505且删前三贡献周增量转负；旧z按新目标重训未保留原优势，不替换baseline。",
+        "未验证": "唯一因果归因、严格嵌套OOF、其它冻结预算与未来独立周。"
+      },
+      "sources": [
+        {
+          "kind": "protocol",
+          "path": "docs/research_20261124_bce_state_channel_protocol.md"
+        },
+        {
+          "kind": "manifest",
+          "path": "outputs/bce_state_channel_v1/input_manifest.json"
+        },
+        {
+          "kind": "state",
+          "path": "outputs/bce_state_channel_v1/state.json"
+        },
+        {
+          "kind": "report",
+          "path": "docs/research_20261124_bce_state_channel_results.md"
+        },
+        {
+          "kind": "metrics",
+          "path": "outputs/bce_state_channel_v1/metrics.csv"
+        },
+        {
+          "kind": "lock",
+          "path": "outputs/bce_state_channel_v1/validation_lock.json"
+        },
+        {
+          "kind": "report",
+          "path": "docs/research_20261124_bce_state_channel_review.md"
+        },
+        {
+          "kind": "manifest",
+          "path": "outputs/bce_state_channel_v1/acceptance.json"
+        },
+        {
+          "kind": "manifest",
+          "path": "docs/evidence/20261124_bce_state_channel/acceptance_manifest.json"
+        }
+      ],
+      "relations": [
+        {
+          "type": "follow_up_to",
+          "target": "p6-linear-native-bce443",
+          "scope": "固定父native名单、标签和扰动，隔离表征与新增状态。"
+        },
+        {
+          "type": "compares_to",
+          "target": "p6-linear-old-bce-baseline",
+          "scope": "同新P6实际选股旧473冻结BCE参考。"
+        }
+      ],
+      "effects": [
+        {
+          "metric": "净CAGR",
+          "condition": "同新P6线性名单标签，固定5%，补状态对新z，10bp，295周",
+          "unit": "%",
+          "candidate": 35.98962171405772,
+          "control": 20.82873781741813,
+          "delta": 15.160883896639588,
+          "source": "outputs/bce_state_channel_v1/metrics.csv"
+        },
+        {
+          "metric": "最大回撤",
+          "condition": "同新P6线性名单标签，固定5%，补状态对新z，10bp，295周",
+          "unit": "%",
+          "candidate": 54.49038405475053,
+          "control": 53.21201756328956,
+          "delta": 1.2783664914609694,
+          "source": "outputs/bce_state_channel_v1/metrics.csv"
+        },
+        {
+          "metric": "净CAGR",
+          "condition": "同新P6线性名单标签，固定5%，补状态对新z，30bp，295周",
+          "unit": "%",
+          "candidate": 10.20895478241709,
+          "control": -1.9863300737675,
+          "delta": 12.19528485618459,
+          "source": "outputs/bce_state_channel_v1/metrics.csv"
+        },
+        {
+          "metric": "最大回撤",
+          "condition": "同新P6线性名单标签，固定5%，补状态对新z，30bp，295周",
+          "unit": "%",
+          "candidate": 60.31702200646025,
+          "control": 59.69655572304284,
+          "delta": 0.6204662834174091,
+          "source": "outputs/bce_state_channel_v1/metrics.csv"
+        }
+      ]
+    },
+    {
+      "id": "p6-linear-five-encoder-bce",
+      "name": "新P6线性五真实编码器BCE",
+      "group": "allocation",
+      "kind": "experiment",
+      "status": "complete",
+      "status_as_of": "2026-11-24T00:59:49+08:00",
+      "notes": {
+        "控制": "同443训练/123验证/295历史、原五seed线性选股、公共名单/标签及双费用，补真实编码器45/46各0/5%头；先锁后测试。",
+        "进度": "原三头12头5900周账修复完成，五头扩充4新头400步、4720周账完成并独立复算。",
+        "结果": "固定5%五头年化22.87/−0.41%、MDD53.29/59.22%，低于当前旧冻结baseline；主费对新三头周差+3.75bp，95%区间跨零。五头只44/295周全多，未解决方向偏空。"
+      },
+      "sources": [
+        {
+          "kind": "protocol",
+          "path": "docs/research_20261123_p6_linear_five_encoder_bce_protocol.md"
+        },
+        {
+          "kind": "report",
+          "path": "docs/research_20261123_p6_linear_five_encoder_bce_status.md"
+        },
+        {
+          "kind": "report",
+          "path": "docs/research_20261124_p6_linear_five_encoder_bce_review.md"
+        },
+        {
+          "kind": "report",
+          "path": "docs/research_20261123_p6_linear_five_encoder_bce_results.md"
+        },
+        {
+          "kind": "manifest",
+          "path": "outputs/p6_linear_five_encoder_bce_v1/complete.json"
+        },
+        {
+          "kind": "manifest",
+          "path": "outputs/p6_linear_five_encoder_bce_v1/input_manifest.json"
+        },
+        {
+          "kind": "state",
+          "path": "outputs/p6_linear_five_encoder_bce_v1/state.json"
+        }
+      ],
+      "relations": [
+        {
+          "type": "follow_up_to",
+          "target": "p6-linear-native-bce443",
+          "scope": "同一公共名单和监督，三真实编码器扩成五头raw logit平均。"
+        },
+        {
+          "type": "compares_to",
+          "target": "p6-linear-old-bce-baseline",
+          "scope": "同一实际交易名单的旧473冻结5% BCE方向作为当前baseline。"
+        }
+      ]
+    },
+    {
+      "id": "p6-linear-old-bce-baseline",
+      "name": "当前组合baseline · 新P6＋原线性＋旧冻结5%BCE",
+      "group": "baselines",
+      "kind": "baseline",
+      "status": "complete",
+      "status_as_of": "2026-11-23T22:32:00+08:00",
+      "notes": {
+        "用户确认": "登记p6-linear-old-bce-v1作为当前研究组合默认对照，五seed42–46完整秩集成、原线性头、旧fixed_5 BCE全多空切换。",
+        "固定结果": "295周实际集成10/30bp净年化60.01/33.45%，MDD24.96/31.96%；去2026为55.62/29.81%。",
+        "身份": "72文件及各成员轮窗、线性检查点和旧三BCE头已核对SHA，原始权重和行情仅本机。"
+      },
+      "sources": [
+        {
+          "kind": "report",
+          "path": "docs/combination_baseline.md"
+        },
+        {
+          "kind": "manifest",
+          "path": "docs/evidence/20261123_combination_baseline/manifest.json"
+        },
+        {
+          "kind": "report",
+          "path": "docs/research_20261123_p6_linear_frozen_bce_results.md"
+        }
+      ],
+      "relations": [
+        {
+          "type": "derived_from",
+          "target": "p6-linear-frozen-bce",
+          "scope": "用户将已完成的原版新P6线性旧BCE组合登记为当前研究组合baseline。"
+        },
+        {
+          "type": "reuses",
+          "target": "p6-muon-linear-seeds",
+          "scope": "五个Muon/SquaredReLU主干、各腿原验证窗口、OOF线性头及原排名集成。"
+        }
+      ]
+    },
     {
       "id": "b0-q1",
       "name": "B0 · Q1 三年验证",
@@ -1033,21 +1231,19 @@
       "name": "主干训练周 × 标签口径",
       "group": "bce-representation",
       "kind": "experiment",
-      "status": "waiting",
+      "status": "complete",
       "batch_id": "research_20261119_bce_backbone_factor_protocol",
       "notes": {
         "改动与对照": "旧763周/新779周 × 旧open_open/Q1 scheduled_open_open，OO、NO、ON、NN 四臂×三seed×八轮。固定旧输入、覆盖门槛、实现、初始化配对和预算。再固定旧40/10、473/123/295、旧20/10回放，比较固定e3与验证best。",
-        "结果": "等待 P4/Muon、空侧 RankNet 和后层精排。CPU与队列自检已过，尚未训练新主干。",
-        "待验证": "同seed同周报告主效应和交互 NN−NO−ON+OO。779周中46周在旧标签下无主收益监督，周因素含日期组成和监督支持。"
+        "结果": "12主干96轮、48头4800步、88指标25960周完整验收。全旧best与历史三权重逐张量误差0，旧BCE2360周完全复现；固定e3无增强A/B/C/D的10bp全切换年化44.22/36.44/43.37/30.96%，统一best为50.01/44.43/44.10/32.72%。旧best固定5%仍51.41/31.97%（10/30bp）。",
+        "待验证": "未进一步单独隔离删30周/增46周、标签值/有效mask和更新次数；NN仍固定旧输入与覆盖，不等于原生B0完整复刻。独立未来/PIT/真实券源未验证。",
+        "恢复边界": "11-19因磁盘在6/12后停止，11-20按原冻结口径恢复，04:50完整结束；恢复证据保留，无当前等待。",
+        "原因与边界": "固定轮次的日期直接因素较大；标签与验证选轮联动放大效应，叠加负交互。best无增强D−A净差−23.09/−28.19bp/周，毛差−18.24，择时协方差−15.23、平均暴露−3.00，费用另计；不能只凭命中率或平均多空比解释。78/80净均差区间跨0，已读历史探索。"
       },
       "sources": [
         {
           "kind": "protocol",
           "path": "docs/research_20261119_bce_backbone_factor_protocol.md"
-        },
-        {
-          "kind": "metrics",
-          "path": "outputs/dataset_v2/trials.csv"
         },
         {
           "kind": "state",
@@ -1056,6 +1252,46 @@
         {
           "kind": "log",
           "path": "outputs/bce_backbone_factor_v1/supervisor.log"
+        },
+        {
+          "kind": "report",
+          "path": "docs/research_20261119_bce_backbone_factor_results.md"
+        },
+        {
+          "kind": "archive",
+          "path": "docs/evidence/20261119_bce_backbone_factor/recovery_20261120/README.md"
+        },
+        {
+          "kind": "log",
+          "path": "outputs/bce_backbone_factor_v1/supervisor.resume_20261120.log"
+        },
+        {
+          "kind": "manifest",
+          "path": "outputs/bce_backbone_factor_v1/recovery_audit_20261120.json"
+        },
+        {
+          "kind": "report",
+          "path": "docs/research_20261120_bce_backbone_factor_acceptance_results.md"
+        },
+        {
+          "kind": "metrics",
+          "path": "outputs/bce_backbone_factor_v1/metrics.csv"
+        },
+        {
+          "kind": "metrics",
+          "path": "outputs/bce_backbone_factor_v1/factorial_contrasts.csv"
+        },
+        {
+          "kind": "metrics",
+          "path": "outputs/bce_backbone_factor_v1/acceptance_20261120/all_metrics_with_accuracy.csv"
+        },
+        {
+          "kind": "archive",
+          "path": "docs/evidence/20261119_bce_backbone_factor/acceptance_20261120/README.md"
+        },
+        {
+          "kind": "manifest",
+          "path": "outputs/bce_backbone_factor_v1/acceptance_20261120/verification.json"
         }
       ],
       "relations": [
@@ -1077,17 +1313,17 @@
         {
           "type": "waits_for",
           "target": "p4-muon-seeds",
-          "scope": "已登记队列依赖，前序批结束后再竞争共享GPU。"
+          "scope": "历史入队前序关系，相关批次结束后才运行；本批现已完成，非当前等待。"
         },
         {
           "type": "waits_for",
           "target": "short-ranknet",
-          "scope": "已登记队列依赖，前序批结束后再竞争共享GPU。"
+          "scope": "历史入队前序关系，相关批次结束后才运行；本批现已完成，非当前等待。"
         },
         {
           "type": "waits_for",
           "target": "anchor-linear-seeds",
-          "scope": "已登记队列依赖，前序批结束后再竞争共享GPU。"
+          "scope": "历史入队前序关系，相关批次结束后才运行；本批现已完成，非当前等待。"
         },
         {
           "type": "cites",
@@ -1095,7 +1331,51 @@
           "scope": "原协议明确引用。具体对照或复用范围查原句和实际锁。"
         }
       ],
-      "status_as_of": "2026-11-19T16:34:36+08:00"
+      "status_as_of": "2026-11-20T09:19:57.679558+08:00",
+      "effects": [
+        {
+          "metric": "净周均差",
+          "condition": "固定e3，无增强，旧20/10，295周，全切换，10bp；换训练周B−A",
+          "unit": "bp/周",
+          "delta": -10.716,
+          "interval_95": [
+            -29.0056,
+            6.6112
+          ],
+          "source": "docs/research_20261120_bce_backbone_factor_acceptance_results.md"
+        },
+        {
+          "metric": "净周均差",
+          "condition": "固定e3，无增强，旧20/10，295周，全切换，10bp；换标签C−A",
+          "unit": "bp/周",
+          "delta": -1.1604,
+          "interval_95": [
+            -10.0198,
+            5.6264
+          ],
+          "source": "docs/research_20261120_bce_backbone_factor_acceptance_results.md"
+        },
+        {
+          "metric": "净周均差",
+          "condition": "固定e3，无增强，旧20/10，295周，全切换，10bp；交互D−B−C+A",
+          "unit": "bp/周",
+          "delta": -6.0698,
+          "interval_95": [
+            -32.1975,
+            20.7059
+          ],
+          "source": "docs/research_20261120_bce_backbone_factor_acceptance_results.md"
+        },
+        {
+          "metric": "净复合年化",
+          "condition": "统一best，无增强，旧20/10，295周，全切换，10bp；D两者都换对A全旧",
+          "unit": "%",
+          "control": 50.01,
+          "candidate": 32.72,
+          "delta": -17.29,
+          "source": "docs/research_20261120_bce_backbone_factor_acceptance_results.md"
+        }
+      ]
     },
     {
       "id": "bce-native40-transfer",
@@ -3105,12 +3385,12 @@
       "name": "后层表示精排",
       "group": "ranking",
       "kind": "experiment",
-      "status": "waiting",
+      "status": "complete",
       "batch_id": "research_20261119_anchor_linear_seeds_protocol",
-      "status_as_of": "2026-11-19T16:34:36+08:00",
+      "status_as_of": "2026-11-20T09:07:28.528793+08:00",
       "notes": {
         "改动与对照": "B0后层128维锚点表示加3项分数，比较131/161维线性与旧33维线性和直接排序；包含五 seed 集成。",
-        "结果": "等待 P4 五 seed 完成，新候选绩效0周。",
+        "结果": "128及30＋128五seed集成17.96%/18.43%年化、14.44%/14.41%MDD；相对旧线性回撤低2.26/2.29个百分点但收益较低。组合集成回撤低于自身5/5，仍高于B0直接12.75%。75600周主表完成。",
         "复现与边界": "计划408成熟OOF训练周、153验证周、297历史复检周。"
       },
       "sources": [
@@ -3133,6 +3413,26 @@
         {
           "kind": "log",
           "path": "outputs/anchor_linear_seeds_v1/supervisor.stdout.log"
+        },
+        {
+          "kind": "report",
+          "path": "docs/research_20261120_p4_anchor_queue_review.md"
+        },
+        {
+          "kind": "manifest",
+          "path": "outputs/anchor_linear_seeds_v1/calendar_recovery_20261120.json"
+        },
+        {
+          "kind": "log",
+          "path": "outputs/anchor_linear_seeds_v1/supervisor.recovery_20261120.stdout.log"
+        },
+        {
+          "kind": "report",
+          "path": "docs/research_20261120_anchor_p6_pseries_queue_review.md"
+        },
+        {
+          "kind": "manifest",
+          "path": "outputs/anchor_linear_seeds_v1/audit_20261120.json"
         }
       ],
       "relations": [
@@ -3535,12 +3835,12 @@
       "name": "Muon＋Squared ReLU 五种子复核",
       "group": "backbone",
       "kind": "experiment",
-      "status": "running",
+      "status": "complete",
       "batch_id": "research_20261119_p4_muon_seeds_protocol",
-      "status_as_of": "2026-11-19T16:34:36+08:00",
+      "status_as_of": "2026-11-20T01:38:00+08:00",
       "notes": {
         "改动与对照": "P4 对联合配置。新增四个 seed 只安排两臂，单换 Muon、单换激活的矩阵来自旧 seed42 批。",
-        "结果": "新增4/8臂已训满并完成验证锁，seed45 P4 正在训练。两臂seed42发现评分已经复用；新批历史结果尚未发布。",
+        "结果": "两臂五seed和集成完成；候选对父年化/Sharpe/回撤均5/5改善。集成19.13%/MDD14.92%，原P4 12.12%/24.23%；候选集成只低于自身3/5成员MDD。压力候选年化−1.36%。",
         "复现与边界": "原候选 seed42 权重已清理，归档评分和选择锁可查。"
       },
       "sources": [
@@ -3563,6 +3863,14 @@
         {
           "kind": "log",
           "path": "outputs/p4_muon_seeds_v1/supervisor.stdout.log"
+        },
+        {
+          "kind": "report",
+          "path": "docs/research_20261120_p4_anchor_queue_review.md"
+        },
+        {
+          "kind": "manifest",
+          "path": "outputs/p4_muon_seeds_v1/audit_20261120.json"
         }
       ],
       "relations": [
@@ -3655,18 +3963,22 @@
       "name": "空侧 RankNet 辅助损失",
       "group": "backbone",
       "kind": "experiment",
-      "status": "waiting",
+      "status": "complete",
       "batch_id": "research_20261119_short_ranknet_protocol",
-      "status_as_of": "2026-11-19T16:34:36+08:00",
+      "status_as_of": "2026-11-19T19:46:49+08:00",
       "notes": {
-        "改动与对照": "计划仅训空侧辅助损失，固定 B0 多腿，同 seed 43–46 比 B0 与双腿训练后只取空腿。",
-        "结果": "等待共享GPU，盘点时持锁者为 P4 五 seed 批。新候选绩效0周。",
+        "改动与对照": "仅训空侧辅助损失，固定 B0 多腿，同 seed 43–46 比 B0 与双腿训练后只取空腿。",
+        "结果": "四个八轮主干完成。10 bp 去掉 2026 后，50/50 较 B0 +0.22 bp/周，冻结 BCE +4.71 bp/周，配对区间均跨零。",
         "复现与边界": "登记153验证、295历史及 255周前缀，8周块区间。"
       },
       "sources": [
         {
           "kind": "protocol",
           "path": "docs/research_20261119_short_ranknet_protocol.md"
+        },
+        {
+          "kind": "report",
+          "path": "docs/research_20261119_short_ranknet_results.md"
         },
         {
           "kind": "state",
@@ -3700,7 +4012,283 @@
         {
           "type": "waits_for_gpu_lock",
           "target": "p4-muon-seeds",
-          "scope": "2026-11-19 16:34 北京时间，状态文件显示 P4 持共享GPU。"
+          "scope": "2026-11-19 16:34 北京时间 P4 持共享 GPU，17:46 已完成 GPU 交接。"
+        }
+      ]
+    },
+    {
+      "id": "short-ranknet-bce-attribution",
+      "name": "空侧 RankNet 与冻结 BCE 方向归因",
+      "group": "backbone",
+      "kind": "audit",
+      "status": "complete",
+      "status_as_of": "2026-11-20T01:37:15+08:00",
+      "batch_id": "research_20261120_short_ranknet_bce_attribution_protocol",
+      "notes": {
+        "方向归因": "255 周中 193 周选多、62 周选空。冻结 BCE 选多周空腿毛差归零，选空周的毛差是固定 50/50 的两倍。10 bp 相对 B0 的交易费贡献为 −0.15 bp/周。",
+        "集中度": "10 bp BCE 相对 B0 整年去掉 2024 后仍 +4.45 bp/周，去掉贡献最大三周 −0.12，去掉最大五周 −2.77。压力档与旧混搭对照同样依赖少数贡献最大的周。所有区间跨零。",
+        "复现": "复用既有已验收账本，按每条对照 10 bp 的四 seed 平均净差选相同删周日期，保留原交易成本。"
+      },
+      "sources": [
+        {
+          "kind": "protocol",
+          "path": "docs/research_20261120_short_ranknet_bce_attribution_protocol.md"
+        },
+        {
+          "kind": "report",
+          "path": "docs/research_20261120_short_ranknet_bce_attribution_results.md"
+        },
+        {
+          "kind": "metrics",
+          "path": "outputs/backbone_short_ranknet_attribution_v1/by_direction.csv"
+        },
+        {
+          "kind": "metrics",
+          "path": "outputs/backbone_short_ranknet_attribution_v1/sensitivity.csv"
+        }
+      ],
+      "relations": [
+        {
+          "type": "reuses",
+          "target": "short-ranknet",
+          "scope": "复用三组两费档的冻结周账本，按原 BCE 划周。"
+        },
+        {
+          "type": "compares_to",
+          "target": "ranknet-leg-short",
+          "scope": "旧混搭是同 seed 的 B0 多腿加双侧 RankNet 空腿。"
+        }
+      ]
+    },
+    {
+      "id": "short-ranknet-bce-first-short",
+      "name": "冻结 BCE 多切空首周使用空侧 RankNet",
+      "group": "backbone",
+      "kind": "experiment",
+      "status": "complete",
+      "status_as_of": "2026-11-20T02:35:06+08:00",
+      "batch_id": "research_20261120_short_ranknet_transition_protocol",
+      "notes": {
+        "改动": "多切空首个决策周用空侧 RankNet，续空用 B0，选多固定 B0。复用原冻结 BCE、同 seed 锁定分数，重算连续费用。",
+        "结果": "2021–2025 对 B0 周净差 +4.64/+4.46 bp，回撤差 0/+0.19 个百分点。删上轮最强五周仍为正，删自身前五周转为 −1.15/−1.34 bp。",
+        "复现": "9,440 条周账本，7,080 条三组对照逐字段复现。两套删周各自共用日期，保留原成本。"
+      },
+      "sources": [
+        {
+          "kind": "protocol",
+          "path": "docs/research_20261120_short_ranknet_transition_protocol.md"
+        },
+        {
+          "kind": "report",
+          "path": "docs/research_20261120_short_ranknet_transition_results.md"
+        },
+        {
+          "kind": "metrics",
+          "path": "outputs/backbone_short_ranknet_transition_v1/paired.csv"
+        },
+        {
+          "kind": "manifest",
+          "path": "outputs/backbone_short_ranknet_transition_v1/complete.json"
+        }
+      ],
+      "relations": [
+        {
+          "type": "reuses",
+          "target": "short-ranknet",
+          "scope": "复用三组锁定分数、同一 BCE 与历史执行方程，重算四组费用。"
+        },
+        {
+          "type": "follow_up_to",
+          "target": "short-ranknet-bce-attribution",
+          "scope": "将多切空的归因写成单一首周规则，核对收益是否仍集中在高贡献周。"
+        }
+      ]
+    },
+    {
+      "id": "short-ranknet-first-short-prospective",
+      "name": "冻结 BCE 首周规则的真正样本外验证",
+      "group": "backbone",
+      "kind": "experiment",
+      "status": "waiting",
+      "status_as_of": "2026-11-21T15:22:10+08:00",
+      "batch_id": "research_20261120_short_ranknet_prospective_protocol",
+      "notes": {
+        "提前冻结": "同一固定 5% BCE、seed43–46 已锁定 B0 和空侧主干、两组费档和三条执行臂。旧信号已复现。",
+        "待验证": "首个登记决策 2026-11-20 已签档，BCE 空转多。首个标签于 2026-11-30 18:00 后核对，当前零成熟周。",
+        "边界": "此前结果仅作开发证据，按连续前瞻签档及共用市场日期比较累计净收益和回撤。"
+      },
+      "sources": [
+        {
+          "kind": "protocol",
+          "path": "docs/research_20261120_short_ranknet_prospective_protocol.md"
+        },
+        {
+          "kind": "report",
+          "path": "docs/research_20261120_short_ranknet_prospective_status.md"
+        },
+        {
+          "kind": "lock",
+          "path": "outputs/backbone_short_ranknet_prospective_v1/rule_lock_v2.json"
+        },
+        {
+          "kind": "archive",
+          "path": "outputs/backbone_short_ranknet_prospective_v1/signed/2026-11-20.json"
+        }
+      ],
+      "relations": [
+        {
+          "type": "follow_up_to",
+          "target": "short-ranknet-bce-first-short",
+          "scope": "在看样本外收益前登记首周规则与两条对照。"
+        }
+      ]
+    },
+    {
+      "id": "short-ranknet-mature-weeks",
+      "name": "B0、P6 首周规则成熟新增周补评",
+      "group": "backbone",
+      "kind": "experiment",
+      "status": "complete",
+      "status_as_of": "2026-11-23T17:05:00+08:00",
+      "batch_id": "research_20261123_short_ranknet_mature_protocol",
+      "notes": {
+        "纠正": "先前仅等待11月27日未来签档，遗漏已成熟新增周评价，现补10月30日、11月6日，96条账本复算通过。",
+        "结果": "11月6日多切空。B0首周较原版累计多约0.74pp，P6少约1.04pp，两费档周频回撤均略增。首周与全程新空腿路径相同。",
+        "限制": "两周早于登记，只有一次触发；确认本规则既有回放未使用这两周，其他研究的全局曝光未穷尽。"
+      },
+      "sources": [
+        {
+          "kind": "protocol",
+          "path": "docs/research_20261123_short_ranknet_mature_protocol.md"
+        },
+        {
+          "kind": "report",
+          "path": "docs/research_20261123_short_ranknet_mature_results.md"
+        },
+        {
+          "kind": "metrics",
+          "path": "outputs/short_ranknet_mature_weeks_v1/performance.csv"
+        },
+        {
+          "kind": "manifest",
+          "path": "outputs/short_ranknet_mature_weeks_v1/complete.json"
+        }
+      ],
+      "relations": [
+        {
+          "type": "follow_up_to",
+          "target": "p6-short-ranknet-first-short-prospective",
+          "scope": "补齐用户先看已成熟且未用于本规则比较的周这一要求。"
+        },
+        {
+          "type": "reuses",
+          "target": "short-ranknet-first-short-prospective",
+          "scope": "复用同一冻结BCE、B0权重、费用及原多腿。"
+        }
+      ]
+    },
+    {
+      "id": "p6-short-ranknet-first-short-prospective",
+      "name": "P6 与 B0 冻结 BCE 首周规则前瞻验证",
+      "group": "backbone",
+      "kind": "experiment",
+      "status": "waiting",
+      "status_as_of": "2026-11-21T19:44:28+08:00",
+      "batch_id": "research_20261121_p6_short_ranknet_prospective_protocol",
+      "notes": {
+        "登记": "P6 原版和空侧新训各四个 seed43–46，固定原多腿和 B0 已登记的冻结 BCE，同两档费并行比较各自三组。",
+        "边界": "11 月 20 日两家族预测在入场前签档，BCE 空转多，P6 单列为先行。当前零成熟周。",
+        "进度": "未来签档进程等11月27日。此前漏做的10月30日、11月6日成熟新增周评价已完成，见独立补评节点。"
+      },
+      "sources": [
+        {
+          "kind": "protocol",
+          "path": "docs/research_20261121_p6_short_ranknet_prospective_protocol.md"
+        },
+        {
+          "kind": "report",
+          "path": "docs/research_20261121_p6_short_ranknet_prospective_status.md"
+        },
+        {
+          "kind": "lock",
+          "path": "outputs/p6_short_ranknet_prospective_v1/rule_lock.json"
+        },
+        {
+          "kind": "archive",
+          "path": "outputs/p6_short_ranknet_prospective_v1/pilot/2026-11-20.json"
+        },
+        {
+          "kind": "state",
+          "path": "outputs/p6_short_ranknet_prospective_v1/first_common_week/state.json"
+        }
+      ],
+      "relations": [
+        {
+          "type": "follow_up_to",
+          "target": "p4-p6-short-ranknet-first-short",
+          "scope": "复用 P6 原版与空侧新训的选择锁和权重，测试未来共同市场周。"
+        },
+        {
+          "type": "reuses",
+          "target": "short-ranknet-first-short-prospective",
+          "scope": "原 B0 签档、冻结 BCE、费用和采用共同已成熟周的三臂比较。"
+        }
+      ]
+    },
+    {
+      "id": "p4-p6-short-ranknet-first-short",
+      "name": "P4、P6 空侧跨界 RankNet 首周规则",
+      "group": "backbone",
+      "kind": "experiment",
+      "status": "complete",
+      "status_as_of": "2026-11-21T03:08:24+08:00",
+      "batch_id": "research_20261120_p4_p6_short_ranknet_protocol",
+      "notes": {
+        "设计": "原 P4、P6 各四个 seed，固定本家族原多腿，同一原冻结 BCE 与两档费用，比较原版、全程新空腿和仅多切空首周用新空腿。",
+        "验收": "原监督在两个前序批完整验收后自动接续。八个新主干各八轮，16 份验证锁及 14,160 条历史回放周账全部验收。",
+        "结论": "去掉 2026 后首周规则 P4 两档收益下降、回撤增加。P6 两档周均净差 +2.81/+2.65 bp，区间均跨零；再去除最强三周累计收益差转负，去除五周回撤高于原版。各 seed 共用已读行情。"
+      },
+      "sources": [
+        {
+          "kind": "protocol",
+          "path": "docs/research_20261120_p4_p6_short_ranknet_protocol.md"
+        },
+        {
+          "kind": "report",
+          "path": "docs/research_20261120_p4_p6_short_ranknet_results.md"
+        },
+        {
+          "kind": "report",
+          "path": "docs/research_20261120_p4_p6_short_ranknet_status.md"
+        },
+        {
+          "kind": "state",
+          "path": "outputs/p4_p6_short_ranknet_v1/state.json"
+        },
+        {
+          "kind": "metrics",
+          "path": "outputs/p4_p6_short_ranknet_v1/paired.csv"
+        },
+        {
+          "kind": "manifest",
+          "path": "outputs/p4_p6_short_ranknet_v1/complete.json"
+        }
+      ],
+      "relations": [
+        {
+          "type": "follow_up_to",
+          "target": "short-ranknet-bce-first-short",
+          "scope": "把空侧辅助损失和首周选择规则迁移到两个原金融主干。"
+        },
+        {
+          "type": "waits_for",
+          "target": "p6-muon-seeds",
+          "scope": "待原 P6 seed43–46 完整评分和锁可复用。"
+        },
+        {
+          "type": "waits_for",
+          "target": "pseries-linear-seeds",
+          "scope": "排在已经登记的 P 系列线性精排全批之后。"
         }
       ]
     },
@@ -5505,6 +6093,211 @@
       ]
     },
     {
+      "id": "stock-option-short-v2",
+      "name": "全历史股票多头与期权空侧替换",
+      "group": "options",
+      "kind": "experiment",
+      "status": "complete",
+      "status_as_of": "2026-11-21T10:58:18+08:00",
+      "batch_id": "research_20261120_stock_option_short_v2_protocol",
+      "notes": {
+        "改动与对照": "用户确认训练截至2022年末，2023-01至2024-06验证，2024-07至2025-12测试。S/SI/SIO三臂各三seed八轮，股票1035训练周，固定e8。",
+        "执行": "合格put负Delta、标的预测下跌、预计扣费盈利；优选净利润或三指数Bottom1。目标50%股票和50%负Delta名义，保费上限5%；无合格或无法买到时全多。",
+        "边界": "IO/MO认沽训练标签132/18，HO截止前无成熟收益监督，使用共享Ridge冷启动。沪深ETF历史合约数据仍缺失。",
+        "验收与结果": "九个八轮主干、5400条期权周账及108指标验收。测试三seed均值年化S/SI/SIO纯多78.45/84.41/77.63%，认沽净盈利优选24.54/28.90/26.44%，Bottom1为26.92/31.17/28.85%；两规则全部成员年化低于自身纯多。验证回撤下降较多，测试改善较小。"
+      },
+      "sources": [
+        {
+          "kind": "protocol",
+          "path": "docs/research_20261120_stock_option_short_v2_protocol.md"
+        },
+        {
+          "kind": "report",
+          "path": "docs/research_20261120_stock_option_short_v2_results.md"
+        },
+        {
+          "kind": "manifest",
+          "path": "outputs/stock_option_short_v2/manifest.json"
+        },
+        {
+          "kind": "metrics",
+          "path": "outputs/stock_option_short_v2/report/option_metrics.csv"
+        },
+        {
+          "kind": "manifest",
+          "path": "outputs/stock_option_short_v2/acceptance_20261121.json"
+        },
+        {
+          "kind": "state",
+          "path": "outputs/stock_option_short_v2/state.json"
+        }
+      ],
+      "relations": [
+        {
+          "type": "derived_from",
+          "target": "stock-option-joint",
+          "scope": "复用三臂和训练器，扩大至各自起点至2022年末，验证/测试各18个月。"
+        },
+        {
+          "type": "follow_up_to",
+          "target": "option-put-rotation",
+          "scope": "按用户修正以认沽承担空侧，无候选改全多，替换原固定95%股票加保护的执行。"
+        }
+      ]
+    },
+    {
+      "id": "option-put-rotation",
+      "name": "固定 B0 Top20 的三品种认沽空腿",
+      "group": "options",
+      "kind": "experiment",
+      "status": "complete",
+      "status_as_of": "2026-11-20T01:50:59+08:00",
+      "batch_id": "research_20261120_option_put_rotation_protocol",
+      "notes": {
+        "改动与对照": "同 95% B0 Top20 底仓，留 5% 现金、隔周固定 IO/HO/MO、动态在三品种中买一手或留现金。",
+        "验收与边界": "两批散列与依赖锁通过。920 条周账、552 条候选记录、736 条现金与固定对照逐值复现。2026 为已读历史复检。",
+        "结果": "两档费均为 2025 留现金累计收益最高、固定 IO 回撤最浅，2026 固定 MO 两项最优。补充共同90周基础年化满仓B0/现金/固定MO/动态/旧BCE全切换为35.57/33.70/32.11/29.04/57.63%，BCE沿用自身名单。",
+        "口径": "共同90周按实际入场/退出对齐，全年化按52周年率折算。期权压力只提高期权费用，股票腿仍10bp。"
+      },
+      "sources": [
+        {
+          "kind": "protocol",
+          "path": "docs/research_20261120_option_put_rotation_protocol.md"
+        },
+        {
+          "kind": "report",
+          "path": "docs/research_20261120_option_put_rotation_results.md"
+        },
+        {
+          "kind": "manifest",
+          "path": "outputs/option_put_rotation_v1/input_manifest.json"
+        },
+        {
+          "kind": "metrics",
+          "path": "outputs/option_put_rotation_v1/report/metrics.csv"
+        },
+        {
+          "kind": "metrics",
+          "path": "outputs/option_put_rotation_v1/comparison_20261120/metrics.csv"
+        },
+        {
+          "kind": "manifest",
+          "path": "outputs/option_put_rotation_v1/report/complete.json"
+        },
+        {
+          "kind": "state",
+          "path": "outputs/option_put_rotation_v1/state.json"
+        }
+      ],
+      "relations": [
+        {
+          "type": "reuses",
+          "target": "io-ho-mo-hedge",
+          "scope": "复用父批冻结的底仓、认沽开平账、预测和样本外误差，与原现金及固定规则核对。"
+        },
+        {
+          "type": "waits_for",
+          "target": "stock-option-joint",
+          "scope": "三臂训练与验收完成后自动启动 CPU 回放；底仓沿用旧锁。"
+        }
+      ]
+    },
+    {
+      "id": "stock-option-joint",
+      "name": "股票、指数价量与期权曲面从头训练",
+      "group": "options",
+      "kind": "experiment",
+      "status": "complete",
+      "status_as_of": "2026-11-20T01:50:43+08:00",
+      "batch_id": "research_20261119_stock_option_joint_protocol",
+      "notes": {
+        "改动与对照": "S、SI、SIO 同宽输入，依次加入标的指数价量和 IO/HO/MO 曲面特征。每臂 seed42–44 从头训练 8 轮，固定第 8 轮与共同 96/51/42 周。",
+        "验收与边界": "恢复磁盘空间后完成九个主干各八轮，1,674 条周账及最终散列通过。2025 与 2026 均为已读历史。",
+        "结果": "固定 e8，SIO 相对 SI 的三 seed 等权周净收益差为 2025 +14.60/+12.44 bp（区间跨零），2026 −24.69/−29.79 bp。"
+      },
+      "sources": [
+        {
+          "kind": "protocol",
+          "path": "docs/research_20261119_stock_option_joint_protocol.md"
+        },
+        {
+          "kind": "report",
+          "path": "docs/research_20261119_stock_option_joint_results.md"
+        },
+        {
+          "kind": "manifest",
+          "path": "outputs/stock_option_joint_v1/manifest.json"
+        },
+        {
+          "kind": "metrics",
+          "path": "outputs/stock_option_joint_v1/report/paired.csv"
+        },
+        {
+          "kind": "manifest",
+          "path": "outputs/stock_option_joint_v1/report/complete.json"
+        },
+        {
+          "kind": "state",
+          "path": "outputs/stock_option_joint_v1/state.json"
+        },
+        {
+          "kind": "log",
+          "path": "outputs/stock_option_joint_v1/supervisor.retry1.log"
+        }
+      ],
+      "relations": [
+        {
+          "type": "derived_from",
+          "target": "b0-q1",
+          "scope": "沿用 B0 训练与选股配方，在新窗口从头训练。"
+        },
+        {
+          "type": "reuses",
+          "target": "io-ho-mo-hedge",
+          "scope": "沿用三条冻结标的指数日线和 r2 合约链。"
+        },
+        {
+          "type": "waits_for",
+          "target": "bce-backbone-factor",
+          "scope": "在主干 2×2 及其已登记前序之后取得共享 GPU 锁。"
+        }
+      ]
+    },
+    {
+      "id": "io-ho-mo-hedge",
+      "name": "IO、HO、MO 单训与合并保护",
+      "group": "options",
+      "kind": "experiment",
+      "status": "complete",
+      "batch_id": "research_20261119_io_ho_mo_hedge_protocol",
+      "notes": {
+        "改动与对照": "同 B0 Top20 股票账、费用和合同预算，三品种固定隔周、各自 Ridge 和共同 Ridge。",
+        "结果": "2026 固定 MO 累计 −2.82%，固定 IO ES95 5.94%，HO 单训择时 ES95 5.84%。共同 Ridge 未稳定增加表现。",
+        "复现与边界": "100 个训练周、51 个验证周、41 个股票复检周，日线执行代理。"
+      },
+      "sources": [
+        {
+          "kind": "protocol",
+          "path": "docs/research_20261119_io_ho_mo_hedge_protocol.md"
+        },
+        {
+          "kind": "report",
+          "path": "docs/research_20261119_io_ho_mo_hedge_results.md"
+        },
+        {
+          "kind": "metrics",
+          "path": "outputs/io_ho_mo_hedge_v1/metrics.csv"
+        }
+      ],
+      "relations": [
+        {
+          "type": "reuses",
+          "target": "io-weekly",
+          "scope": "共用 B0 Top20 底仓、费率和逐腿现金账"
+        }
+      ]
+    },
+    {
       "id": "io-native",
       "name": "开放合约模板",
       "group": "options",
@@ -6282,6 +7075,1252 @@
           "type": "follow_up_to",
           "target": "bce-basket-sizes",
           "scope": "拆解父批篮子大小同时改变输入和标签的退化。"
+        }
+      ]
+    },
+    {
+      "id": "p6-muon-seeds",
+      "name": "P6 Muon与Squared ReLU五seed",
+      "group": "backbone",
+      "kind": "experiment",
+      "status": "complete",
+      "status_as_of": "2026-11-20T21:24:48.981346+08:00",
+      "batch_id": "research_20261120_p6_muon_seeds_protocol",
+      "notes": {
+        "改动与对照": "原P6 .1组内pair保留，九个八轮主干，原42复用；CPU源兼容和2700周复现已过，未有新绩效。",
+        "结果": "两臂五seed及集成完成；候选集成18.54%/MDD14.08%/Sharpe1.270/换手167.53%，父12.31%/26.47%。收益4/5、Sharpe5/5、MDD4/5改善，候选集成回撤低于自身4/5成员；压力年化−1.95%。"
+      },
+      "sources": [
+        {
+          "kind": "protocol",
+          "path": "docs/research_20261120_p6_muon_seeds_protocol.md"
+        },
+        {
+          "kind": "report",
+          "path": "docs/research_20261120_p6_muon_seeds_results.md"
+        },
+        {
+          "kind": "manifest",
+          "path": "outputs/p6_muon_seeds_v1/input_manifest.json"
+        },
+        {
+          "kind": "state",
+          "path": "outputs/p6_muon_seeds_v1/state.json"
+        },
+        {
+          "kind": "report",
+          "path": "docs/research_20261120_anchor_p6_pseries_queue_review.md"
+        },
+        {
+          "kind": "report",
+          "path": "docs/research_20261120_p6_pseries_judge_queue_review.md"
+        },
+        {
+          "kind": "manifest",
+          "path": "outputs/p6_muon_seeds_v1/audit_20261120.json"
+        }
+      ],
+      "relations": [
+        {
+          "type": "compares_to",
+          "target": "p6-q1",
+          "scope": "本批登记的顺序依赖、父对照或复用；实际状态核对各批state和产物。"
+        },
+        {
+          "type": "follow_up_to",
+          "target": "p4-muon-seeds",
+          "scope": "本批登记的顺序依赖、父对照或复用；实际状态核对各批state和产物。"
+        },
+        {
+          "type": "waits_for",
+          "target": "anchor-linear-seeds",
+          "scope": "本批登记的顺序依赖、父对照或复用；实际状态核对各批state和产物。"
+        },
+        {
+          "type": "waits_for",
+          "target": "bce-backbone-factor",
+          "scope": "本批登记的顺序依赖、父对照或复用；实际状态核对各批state和产物。"
+        }
+      ],
+      "effects": [
+        {
+          "metric": "净CAGR",
+          "condition": "LS50五seed实际排名集成；297周历史，10bp/8.35%",
+          "unit": "%",
+          "control": 12.3123,
+          "candidate": 18.544,
+          "delta": 6.2317,
+          "source": "docs/research_20261120_p6_pseries_judge_queue_review.md"
+        },
+        {
+          "metric": "最大回撤",
+          "condition": "LS50五seed实际排名集成；297周历史，10bp/8.35%",
+          "unit": "%",
+          "control": 26.4684,
+          "candidate": 14.0823,
+          "delta": -12.386099999999999,
+          "source": "docs/research_20261120_p6_pseries_judge_queue_review.md"
+        },
+        {
+          "metric": "Sharpe",
+          "condition": "LS50五seed实际排名集成；297周历史，10bp/8.35%",
+          "unit": "",
+          "control": 0.839532,
+          "candidate": 1.270408,
+          "delta": 0.43087600000000004,
+          "source": "docs/research_20261120_p6_pseries_judge_queue_review.md"
+        },
+        {
+          "metric": "周均双边换手",
+          "condition": "LS50五seed实际排名集成；297周历史，10bp/8.35%",
+          "unit": "%",
+          "control": 158.6606,
+          "candidate": 167.5308,
+          "delta": 8.870200000000011,
+          "source": "docs/research_20261120_p6_pseries_judge_queue_review.md"
+        }
+      ]
+    },
+    {
+      "id": "pseries-linear-seeds",
+      "name": "P4/P6及新P4接旧线性五seed",
+      "group": "ranking",
+      "kind": "experiment",
+      "status": "running",
+      "status_as_of": "2026-11-20T21:24:48.981346+08:00",
+      "batch_id": "research_20261120_pseries_linear_seeds_protocol",
+      "notes": {
+        "改动与对照": "30个2010/2014八轮前缀、30个12轮33维线性头；原单位mu三轮平均后zscore，完整池排名集成；等待P6完整结束。",
+        "结果": "25/30八轮OOF前缀完成，第26个P4_MUON_SQRELU seed44/2014在训；尚无完整精排绩效。"
+      },
+      "sources": [
+        {
+          "kind": "protocol",
+          "path": "docs/research_20261120_pseries_linear_seeds_protocol.md"
+        },
+        {
+          "kind": "report",
+          "path": "docs/research_20261120_pseries_linear_seeds_results.md"
+        },
+        {
+          "kind": "manifest",
+          "path": "outputs/pseries_linear_seeds_v1/input_manifest.json"
+        },
+        {
+          "kind": "state",
+          "path": "outputs/pseries_linear_seeds_v1/state.json"
+        },
+        {
+          "kind": "report",
+          "path": "docs/research_20261120_anchor_p6_pseries_queue_review.md"
+        },
+        {
+          "kind": "report",
+          "path": "docs/research_20261120_p6_pseries_judge_queue_review.md"
+        }
+      ],
+      "relations": [
+        {
+          "type": "waits_for",
+          "target": "p6-muon-seeds",
+          "scope": "本批登记的顺序依赖、父对照或复用；实际状态核对各批state和产物。"
+        },
+        {
+          "type": "derived_from",
+          "target": "linear-seed-ensemble",
+          "scope": "本批登记的顺序依赖、父对照或复用；实际状态核对各批state和产物。"
+        },
+        {
+          "type": "compares_to",
+          "target": "p4-q1",
+          "scope": "本批登记的顺序依赖、父对照或复用；实际状态核对各批state和产物。"
+        },
+        {
+          "type": "compares_to",
+          "target": "p6-q1",
+          "scope": "本批登记的顺序依赖、父对照或复用；实际状态核对各批state和产物。"
+        },
+        {
+          "type": "reuses",
+          "target": "p4-muon-seeds",
+          "scope": "本批登记的顺序依赖、父对照或复用；实际状态核对各批state和产物。"
+        }
+      ]
+    },
+    {
+      "id": "anchor-judge-seeds",
+      "name": "128维候选池全比较裁判五seed",
+      "group": "ranking",
+      "kind": "experiment",
+      "status": "complete",
+      "status_as_of": "2026-11-21T00:14:57.757230+08:00",
+      "batch_id": "research_20261120_anchor_judge_seeds_protocol",
+      "notes": {
+        "改动与对照": "原131维全比较裁判补seed43–46，复用发现42；三组同口径五seed对照与各自排名集成。",
+        "结果": "候选池全比较五seed集成年化18.41%/MDD15.31%/Sharpe1.353/周均换手122.05%，回撤低于自身4/5成员。",
+        "复现与边界": "八个新头、发现seed42复用，全部12轮408周；Top100/Bottom50候选池全比较，不是580全池。all5/new4分列，已读历史探索性复检。"
+      },
+      "sources": [
+        {
+          "kind": "protocol",
+          "path": "docs/research_20261120_anchor_judge_seeds_protocol.md"
+        },
+        {
+          "kind": "report",
+          "path": "docs/research_20261120_anchor_judge_seeds_results.md"
+        },
+        {
+          "kind": "manifest",
+          "path": "outputs/anchor_judge_seeds_v1/input_manifest.json"
+        },
+        {
+          "kind": "state",
+          "path": "outputs/anchor_judge_seeds_v1/state.json"
+        },
+        {
+          "kind": "report",
+          "path": "docs/research_20261120_p6_pseries_judge_queue_review.md"
+        },
+        {
+          "kind": "metrics",
+          "path": "outputs/anchor_judge_seeds_v1/report/metrics.csv"
+        }
+      ],
+      "relations": [
+        {
+          "type": "waits_for",
+          "target": "pseries-linear-seeds",
+          "scope": "现有GPU/CPU顺序队列末尾完整报告之后启动。"
+        },
+        {
+          "type": "reuses",
+          "target": "anchor-linear-seeds",
+          "scope": "各seed冻结滚动OOF/最终表示缓存和seed42已选裁判。"
+        },
+        {
+          "type": "derived_from",
+          "target": "anchor-linear-seeds",
+          "scope": "同一131维反对称裁判、候选池图汇总和固定预算。"
+        },
+        {
+          "type": "compares_to",
+          "target": "b0-q1",
+          "scope": "各seed原三轮直接排序及五seed实际集成。"
+        },
+        {
+          "type": "compares_to",
+          "target": "linear-seed-ensemble",
+          "scope": "旧33维线性各seed及实际集成。"
+        },
+        {
+          "type": "compares_to",
+          "target": "anchor-linear-seeds",
+          "scope": "其中30＋128线性各seed及实际集成。"
+        }
+      ],
+      "effects": [
+        {
+          "metric": "净CAGR",
+          "condition": "历史297周LS50，10bp/8.35%，五seed实际排名集成；对照B0_direct",
+          "unit": "%",
+          "control": 17.022109729742336,
+          "candidate": 18.41025700458539,
+          "delta": 1.388147274843052,
+          "source": "outputs/anchor_judge_seeds_v1/report/metrics.csv"
+        },
+        {
+          "metric": "最大回撤",
+          "condition": "历史297周LS50，10bp/8.35%，五seed实际排名集成；对照B0_direct",
+          "unit": "%",
+          "control": 12.751810083663994,
+          "candidate": 15.307603258884972,
+          "delta": 2.5557931752209773,
+          "source": "outputs/anchor_judge_seeds_v1/report/metrics.csv"
+        },
+        {
+          "metric": "Sharpe",
+          "condition": "历史297周LS50，10bp/8.35%，五seed实际排名集成；对照B0_direct",
+          "unit": "",
+          "control": 1.3132433336133251,
+          "candidate": 1.3532667929124795,
+          "delta": 0.04002345929915441,
+          "source": "outputs/anchor_judge_seeds_v1/report/metrics.csv"
+        },
+        {
+          "metric": "周均双边换手",
+          "condition": "历史297周LS50，10bp/8.35%，五seed实际排名集成；对照B0_direct",
+          "unit": "%",
+          "control": 122.06445471610765,
+          "candidate": 122.04776883217228,
+          "delta": -0.016685883935374513,
+          "source": "outputs/anchor_judge_seeds_v1/report/metrics.csv"
+        },
+        {
+          "metric": "净CAGR",
+          "condition": "历史297周LS50，10bp/8.35%，五seed实际排名集成；对照B0_linear",
+          "unit": "%",
+          "control": 18.79332542135371,
+          "candidate": 18.41025700458539,
+          "delta": -0.38306841676832015,
+          "source": "outputs/anchor_judge_seeds_v1/report/metrics.csv"
+        },
+        {
+          "metric": "最大回撤",
+          "condition": "历史297周LS50，10bp/8.35%，五seed实际排名集成；对照B0_linear",
+          "unit": "%",
+          "control": 16.699555420804845,
+          "candidate": 15.307603258884972,
+          "delta": -1.3919521619198738,
+          "source": "outputs/anchor_judge_seeds_v1/report/metrics.csv"
+        },
+        {
+          "metric": "Sharpe",
+          "condition": "历史297周LS50，10bp/8.35%，五seed实际排名集成；对照B0_linear",
+          "unit": "",
+          "control": 1.3174603723522509,
+          "candidate": 1.3532667929124795,
+          "delta": 0.03580642056022865,
+          "source": "outputs/anchor_judge_seeds_v1/report/metrics.csv"
+        },
+        {
+          "metric": "周均双边换手",
+          "condition": "历史297周LS50，10bp/8.35%，五seed实际排名集成；对照B0_linear",
+          "unit": "%",
+          "control": 121.30210059341526,
+          "candidate": 122.04776883217228,
+          "delta": 0.7456682387570135,
+          "source": "outputs/anchor_judge_seeds_v1/report/metrics.csv"
+        },
+        {
+          "metric": "净CAGR",
+          "condition": "历史297周LS50，10bp/8.35%，五seed实际排名集成；对照B0_raw_anchor_linear",
+          "unit": "%",
+          "control": 18.432955474269825,
+          "candidate": 18.41025700458539,
+          "delta": -0.022698469684434563,
+          "source": "outputs/anchor_judge_seeds_v1/report/metrics.csv"
+        },
+        {
+          "metric": "最大回撤",
+          "condition": "历史297周LS50，10bp/8.35%，五seed实际排名集成；对照B0_raw_anchor_linear",
+          "unit": "%",
+          "control": 14.410548023519688,
+          "candidate": 15.307603258884972,
+          "delta": 0.897055235365285,
+          "source": "outputs/anchor_judge_seeds_v1/report/metrics.csv"
+        },
+        {
+          "metric": "Sharpe",
+          "condition": "历史297周LS50，10bp/8.35%，五seed实际排名集成；对照B0_raw_anchor_linear",
+          "unit": "",
+          "control": 1.3030121652864488,
+          "candidate": 1.3532667929124795,
+          "delta": 0.05025462762603072,
+          "source": "outputs/anchor_judge_seeds_v1/report/metrics.csv"
+        },
+        {
+          "metric": "周均双边换手",
+          "condition": "历史297周LS50，10bp/8.35%，五seed实际排名集成；对照B0_raw_anchor_linear",
+          "unit": "%",
+          "control": 121.89865966144401,
+          "candidate": 122.04776883217228,
+          "delta": 0.14910917072825658,
+          "source": "outputs/anchor_judge_seeds_v1/report/metrics.csv"
+        },
+        {
+          "metric": "集成MDD低于自身单seed数",
+          "condition": "历史297周LS50，10bp/8.35%，全部五个成员",
+          "unit": "个（共5）",
+          "candidate": 4,
+          "source": "docs/research_20261120_anchor_judge_seeds_results.md"
+        }
+      ]
+    },
+    {
+      "id": "bce-week-components",
+      "name": "旧主干训练日期删30/加46与更新匹配",
+      "group": "bce-representation",
+      "kind": "experiment",
+      "status": "complete",
+      "status_as_of": "2026-11-21T20:08:48.309877+08:00",
+      "batch_id": "research_20261120_bce_week_components_protocol",
+      "notes": {
+        "改动与对照": "固定旧标签及父批输入/覆盖/初始化，BASE763/DROP733/ADD809/BOTH779；常规8遍历对384更新，原生第3轮对144更新阶段，统一各八端点best。三seed，9条新共享轨迹映射24预算政策，96头/152指标，旧40/10和473/123/295及旧20/10不变。",
+        "结果": "9轨迹/3552主干更新、24预算政策、96头及152指标44840周完成；普通8遍历与384更新阶段分列，详见原结果与对照。",
+        "待验证": "删30、加46、交互和同日期M−N；阶段不等于完整epoch，实际访问次数/小batch位置仍有差异。BOTH-N真实权重须逐轮复现父批NO。",
+        "恢复": "2026-11-21状态文件原子替换WinError5导致前次等待退出；原命令/源码重启，PID28300，DROP seed42真实batch训练，未改预算。",
+        "独立验收": "152组/44840周独立股票选取、漂移/费用回放通过；仅删组固定3由138推进144更新大幅恢复，但共同日期与best仍有交互/选择路径，旧best固定5%未被全面超过。"
+      },
+      "sources": [
+        {
+          "kind": "protocol",
+          "path": "docs/research_20261120_bce_week_components_protocol.md"
+        },
+        {
+          "kind": "report",
+          "path": "docs/research_20261120_bce_week_components_results.md"
+        },
+        {
+          "kind": "archive",
+          "path": "docs/evidence/20261120_bce_week_components/queued/README.md"
+        },
+        {
+          "kind": "state",
+          "path": "outputs/bce_week_components_v1/state.json"
+        },
+        {
+          "kind": "log",
+          "path": "outputs/bce_week_components_v1/supervisor.log"
+        },
+        {
+          "kind": "manifest",
+          "path": "outputs/bce_week_components_v1/input_manifest.json"
+        },
+        {
+          "kind": "metrics",
+          "path": "outputs/bce_week_components_v1/metrics.csv"
+        },
+        {
+          "kind": "archive",
+          "path": "docs/evidence/20261120_bce_week_components/README.md"
+        },
+        {
+          "kind": "report",
+          "path": "docs/research_20261121_bce_week_components_acceptance_results.md"
+        },
+        {
+          "kind": "archive",
+          "path": "docs/evidence/20261121_bce_week_components_acceptance/README.md"
+        }
+      ],
+      "relations": [
+        {
+          "type": "follow_up_to",
+          "target": "bce-backbone-factor",
+          "scope": "拆日期因素为删30/加46，加入384更新对照；旧标签固定。"
+        },
+        {
+          "type": "reuses",
+          "target": "legacy-bce-40-10",
+          "scope": "固定原40/10任务/473周/验证/旧20/10执行，原冻结BCE参数；不换行业任务。"
+        },
+        {
+          "type": "waits_for",
+          "target": "p6-muon-seeds",
+          "scope": "本次入队前已有的GPU队列，等待结束后取共享锁，不抢在其后续GPU阶段之前。"
+        },
+        {
+          "type": "waits_for",
+          "target": "pseries-linear-seeds",
+          "scope": "本次入队前已有的GPU队列，等待结束后取共享锁，不抢在其后续GPU阶段之前。"
+        },
+        {
+          "type": "waits_for",
+          "target": "p4-p6-short-ranknet-first-short",
+          "scope": "本次入队前已有的GPU队列，等待结束后取共享锁，不抢在其后续GPU阶段之前。"
+        },
+        {
+          "type": "waits_for",
+          "target": "anchor-judge-seeds",
+          "scope": "本次入队前已有的GPU队列，等待结束后取共享锁，不抢在其后续GPU阶段之前。"
+        }
+      ]
+    },
+    {
+      "id": "ensemble-frozen-bce",
+      "name": "冻结BCE换七种五seed集成名单",
+      "group": "ranking",
+      "kind": "experiment",
+      "status": "complete",
+      "status_as_of": "2026-11-20T23:27:01.362539+08:00",
+      "notes": {
+        "改动与对照": "同一fixed_5信号，七组五seed执行名单；295周，两费用，固定50/50配对。",
+        "结果": "10bp新P6最高55.74%/MDD25.90%；压力旧线性33.15%/27.69%较稳，优势区间仍跨零。"
+      },
+      "sources": [
+        {
+          "kind": "protocol",
+          "path": "docs/research_20261120_ensemble_frozen_bce_protocol.md"
+        },
+        {
+          "kind": "report",
+          "path": "docs/research_20261120_ensemble_frozen_bce_results.md"
+        },
+        {
+          "kind": "metrics",
+          "path": "outputs/ensemble_frozen_bce_v1/metrics.csv"
+        }
+      ],
+      "relations": [
+        {
+          "type": "reuses",
+          "target": "bce-final-audit",
+          "scope": "原295周fixed_5冻结配比信号，不改变输入/阈值。"
+        },
+        {
+          "type": "reuses",
+          "target": "linear-seed-ensemble",
+          "scope": "原B0直接/线性五seed排名。"
+        },
+        {
+          "type": "reuses",
+          "target": "anchor-linear-seeds",
+          "scope": "30＋128线性五seed排名。"
+        },
+        {
+          "type": "reuses",
+          "target": "p4-muon-seeds",
+          "scope": "原/新P4五seed排名。"
+        },
+        {
+          "type": "reuses",
+          "target": "p6-muon-seeds",
+          "scope": "原/新P6五seed排名。"
+        }
+      ]
+    },
+    {
+      "id": "p6-muon-linear-seeds",
+      "name": "P6＋Muon＋Squared ReLU · 旧线性精排五seed",
+      "group": "ranking",
+      "kind": "experiment",
+      "status": "complete",
+      "status_as_of": "2026-11-21T23:31:06.038568+08:00",
+      "notes": {
+        "范围": "P6_MUON_SQRELU五seed42–46，直接/旧33维线性各自单seed及等权完整排名集成；新增10个八轮OOF前缀和10个十二轮头。",
+        "待验证": "收益、回撤、Sharpe及换手是否在新P6基础上进一步改善，集成回撤低于自身几个成员；尚无叠加绩效。",
+        "口径": "2010/2014截止滚动样本外元训练，最终2018父模型复用，153验证/297历史，两费档，Top100/Bottom50。",
+        "队列": "前次因前序状态文件WinError5退出，尚无新增训练。原命令重启PID35280，先核原清单再等待已恢复的bce_week_components完整结束。",
+        "结果": "新P6旧线性五seed集成年化20.88%/MDD20.30%/Sharpe1.350/周均换手165.07%，回撤低于自身1/5成员；相对直接集成年化差+2.34、MDD改善-6.21个百分点。",
+        "复现与边界": "P6 Muon/SquaredReLU各seed独立2010/2014八轮前缀，十个12轮408周旧33维头；直接账本复现、all5/new4分列，已读历史探索性复检。",
+        "2026-11-23复核": "完成证据SHA全匹配；32400周重算144全期/648年度指标一致。叠加提高收益但集成MDD扩大6.21个百分点，不支持进一步降回撤。三方案全部成员逐年四指标见汇总。"
+      },
+      "sources": [
+        {
+          "kind": "protocol",
+          "path": "docs/research_20261120_p6_muon_linear_seeds_protocol.md"
+        },
+        {
+          "kind": "report",
+          "path": "docs/research_20261120_p6_muon_linear_seeds_results.md"
+        },
+        {
+          "kind": "state",
+          "path": "outputs/p6_muon_linear_seeds_v1/state.json"
+        },
+        {
+          "kind": "manifest",
+          "path": "outputs/p6_muon_linear_seeds_v1/input_manifest.json"
+        },
+        {
+          "kind": "lock",
+          "path": "outputs/p6_muon_linear_seeds_v1/rule_lock.json"
+        },
+        {
+          "kind": "log",
+          "path": "outputs/p6_muon_linear_seeds_v1/supervisor.stdout.log"
+        },
+        {
+          "kind": "metrics",
+          "path": "outputs/p6_muon_linear_seeds_v1/report/metrics.csv"
+        },
+        {
+          "kind": "report",
+          "path": "docs/research_20261123_p6_muon_linear_summary_results.md"
+        }
+      ],
+      "relations": [
+        {
+          "type": "reuses",
+          "target": "p6-muon-seeds",
+          "scope": "复用P6_MUON_SQRELU最终2018五seed锁定模型/分数，直接排序配对对照。"
+        },
+        {
+          "type": "derived_from",
+          "target": "pseries-linear-seeds",
+          "scope": "相同旧33维有界线性配方和滚动OOF/预算，不修改旧批冻结源码。"
+        },
+        {
+          "type": "compares_to",
+          "target": "linear-seed-ensemble",
+          "scope": "B0直接和旧线性仅作同口径历史系统参考。"
+        },
+        {
+          "type": "waits_for",
+          "target": "bce-week-components",
+          "scope": "当前登记队尾完整完成后才申请GPU。"
+        }
+      ],
+      "effects": [
+        {
+          "metric": "净CAGR",
+          "condition": "297周历史LS50，10bp/8.35%，五seed实际排名集成，新P6旧线性对新P6直接",
+          "unit": "%",
+          "control": 18.54403450576577,
+          "candidate": 20.8827794155612,
+          "delta": 2.3387449097954316,
+          "source": "outputs/p6_muon_linear_seeds_v1/report/metrics.csv"
+        },
+        {
+          "metric": "最大回撤",
+          "condition": "297周历史LS50，10bp/8.35%，五seed实际排名集成，新P6旧线性对新P6直接",
+          "unit": "%",
+          "control": 14.082336626969328,
+          "candidate": 20.29676914637526,
+          "delta": 6.214432519405932,
+          "source": "outputs/p6_muon_linear_seeds_v1/report/metrics.csv"
+        },
+        {
+          "metric": "Sharpe",
+          "condition": "297周历史LS50，10bp/8.35%，五seed实际排名集成，新P6旧线性对新P6直接",
+          "unit": "",
+          "control": 1.2704081809242578,
+          "candidate": 1.3497698366504807,
+          "delta": 0.07936165572622289,
+          "source": "outputs/p6_muon_linear_seeds_v1/report/metrics.csv"
+        },
+        {
+          "metric": "周均双边换手",
+          "condition": "297周历史LS50，10bp/8.35%，五seed实际排名集成，新P6旧线性对新P6直接",
+          "unit": "%",
+          "control": 167.53083477876183,
+          "candidate": 165.06724486152444,
+          "delta": -2.4635899172373854,
+          "source": "outputs/p6_muon_linear_seeds_v1/report/metrics.csv"
+        },
+        {
+          "metric": "线性集成MDD低于自身成员数",
+          "condition": "297周历史LS50，10bp/8.35%，全部五成员",
+          "unit": "个（共5）",
+          "candidate": 1,
+          "source": "docs/research_20261120_p6_muon_linear_seeds_results.md"
+        }
+      ]
+    },
+    {
+      "id": "aris-readonly-audit",
+      "name": "ARIS项目适配与冻结BCE只读审计",
+      "group": "data-validation",
+      "kind": "audit",
+      "status": "complete",
+      "status_as_of": "2026-11-21T20:52:07.898466+08:00",
+      "notes": {
+        "范围": "三个显式项目技能；仅实验审计做实批试用，不改原协议/产物，不训练或扩队列。",
+        "结果": "8260周、28全期/168年度和28配对数值通过；来源WARN：旧助手指纹记录不一致及实际调用依赖覆盖不足，未确认收益错误。",
+        "限制": "同家族新上下文审查provisional，历史旧助手原件unknown，未重跑全逐股交易和所有父训练。"
+      },
+      "sources": [
+        {
+          "kind": "protocol",
+          "path": "docs/research_20261121_aris_readonly_audit_protocol.md"
+        },
+        {
+          "kind": "report",
+          "path": "docs/research_20261121_aris_readonly_audit_results.md"
+        },
+        {
+          "kind": "archive",
+          "path": "docs/evidence/20261121_aris_readonly_audit/README.md"
+        },
+        {
+          "kind": "manifest",
+          "path": "docs/evidence/20261121_aris_readonly_audit/audit.json"
+        }
+      ],
+      "relations": [
+        {
+          "type": "follow_up_to",
+          "target": "ensemble-frozen-bce",
+          "scope": "复核原完成批与旧审计，原数据/选择/成本不变，仅新增来源追溯记录。"
+        }
+      ]
+    },
+    {
+      "id": "bce-local-updates",
+      "name": "旧BCE四日期组逐更新检查点细扫",
+      "group": "bce-representation",
+      "kind": "experiment",
+      "status": "complete",
+      "status_as_of": "2026-11-23T19:12:19.937177+08:00",
+      "notes": {
+        "范围": "132—156逐更新，四组×三seed，600头；集成验证BCE先锁八组再看295测试。",
+        "状态": "12轨迹600头、200验证候选、八选择及40指标11800周完成验收；八信号均未超旧BCE年化，未验证未选候选测试邻域，不能认定旧best平台稳定。"
+      },
+      "sources": [
+        {
+          "kind": "protocol",
+          "path": "docs/research_20261121_bce_local_updates_protocol.md"
+        },
+        {
+          "kind": "report",
+          "path": "docs/research_20261121_bce_session_conclusions_results.md"
+        },
+        {
+          "kind": "state",
+          "path": "outputs/bce_local_updates_v1/state.json"
+        },
+        {
+          "kind": "archive",
+          "path": "docs/evidence/20261121_bce_local_updates_queued/README.md"
+        },
+        {
+          "kind": "report",
+          "path": "docs/research_20261123_bce_local_updates_recovery_results.md"
+        },
+        {
+          "kind": "report",
+          "path": "docs/research_20261123_bce_local_updates_acceptance_results.md"
+        }
+      ],
+      "relations": [
+        {
+          "type": "follow_up_to",
+          "target": "bce-week-components",
+          "scope": "排查138与144更新收益敏感性；固定其它变量，不按测试选更新。"
+        }
+      ]
+    },
+    {
+      "id": "p6-linear-frozen-bce",
+      "name": "新P6＋旧线性排名集成 · 冻结BCE",
+      "group": "ranking",
+      "kind": "experiment",
+      "status": "complete",
+      "status_as_of": "2026-11-23T15:55:59.460629+08:00",
+      "notes": {
+        "范围": "同一冻结fixed_5 BCE只替换实际选股名单，四臂/两预算/两费档，295周，不重训。",
+        "待验证": "能否在新P6直接＋BCE与B0旧线性＋BCE基础上改善收益或回撤。",
+        "结果": "主费60.01%/MDD24.96%/Sharpe1.762，较新P6直接BCE点估计改善；压力33.45%/31.96%，B0旧线性33.15%/27.69%，未全面胜出。配对收益增量区间跨零。"
+      },
+      "sources": [
+        {
+          "kind": "protocol",
+          "path": "docs/research_20261123_p6_linear_frozen_bce_protocol.md"
+        },
+        {
+          "kind": "report",
+          "path": "docs/research_20261123_p6_linear_frozen_bce_results.md"
+        },
+        {
+          "kind": "metrics",
+          "path": "outputs/p6_linear_frozen_bce_v1/metrics.csv"
+        },
+        {
+          "kind": "manifest",
+          "path": "outputs/p6_linear_frozen_bce_v1/input_manifest.json"
+        }
+      ],
+      "relations": [
+        {
+          "type": "reuses",
+          "target": "ensemble-frozen-bce",
+          "scope": "原fixed_5信号及完整连续交易账本逻辑，已有BCE对照复现"
+        },
+        {
+          "type": "reuses",
+          "target": "p6-muon-linear-seeds",
+          "scope": "新P6直接/旧线性五seed完整排名集成名单"
+        },
+        {
+          "type": "compares_to",
+          "target": "linear-seed-ensemble",
+          "scope": "B0旧线性和直接同信号对照"
+        }
+      ]
+    },
+    {
+      "id": "p6-linear-short-ranknet",
+      "name": "新P6＋冻结线性＋旧BCE加空侧RankNet",
+      "group": "backbone",
+      "kind": "experiment",
+      "status": "complete",
+      "status_as_of": "2026-11-23T22:22:24+08:00",
+      "batch_id": "research_20261123_p6_linear_short_ranknet_protocol",
+      "notes": {
+        "设计": "五seed新P6各八轮空侧RankNet，固定原线性多腿、原OOF线性头及旧fixed_5 BCE，三组双费用与实际五seed排名集成。",
+        "进度": "五个新主干各八轮、十份验证锁及17,700条周账验收完成，两个报告错误修复后22:22发布。",
+        "结论": "首周全期收益提高，去2026后55.34/29.61%略低于原版55.62/29.81%，2/5seed改善；全程新空收益下降、压力回撤增大，冻结线性接法未有稳健增量。",
+        "边界": "本轮固定线性头的迁移干预，线性重新拟合尚未评价。全部历史已读，保留去2026和删最强周诊断。"
+      },
+      "sources": [
+        {
+          "kind": "protocol",
+          "path": "docs/research_20261123_p6_linear_short_ranknet_protocol.md"
+        },
+        {
+          "kind": "report",
+          "path": "docs/research_20261123_p6_linear_short_ranknet_status.md"
+        },
+        {
+          "kind": "report",
+          "path": "docs/research_20261123_p6_linear_short_ranknet_review.md"
+        },
+        {
+          "kind": "report",
+          "path": "docs/research_20261123_p6_linear_short_ranknet_results.md"
+        },
+        {
+          "kind": "manifest",
+          "path": "outputs/p6_linear_short_ranknet_v1/complete.json"
+        },
+        {
+          "kind": "state",
+          "path": "outputs/p6_linear_short_ranknet_v1/state.json"
+        },
+        {
+          "kind": "manifest",
+          "path": "outputs/p6_linear_short_ranknet_v1/input_manifest.json"
+        }
+      ],
+      "relations": [
+        {
+          "type": "follow_up_to",
+          "target": "p6-linear-frozen-bce",
+          "scope": "检验空侧RankNet能否叠加在已完成的新P6线性冻结BCE组合上。"
+        },
+        {
+          "type": "reuses",
+          "target": "p6-muon-linear-seeds",
+          "scope": "复用五个原主干、已训OOF线性头和原多腿。"
+        },
+        {
+          "type": "waits_for",
+          "target": "p6-linear-native-bce",
+          "scope": "仅作GPU资源前序，18:33失败退出后本批恢复竞争共享锁。本批计算使用原旧BCE，不使用该批新BCE产物。"
+        }
+      ]
+    },
+    {
+      "id": "p6-linear-native-bce",
+      "name": "新P6线性名单＋表征 · 旧式BCE重训",
+      "group": "bce-representation",
+      "kind": "experiment",
+      "status": "failed",
+      "status_as_of": "2026-11-23T19:11:04.055829+08:00",
+      "notes": {
+        "范围": "五seed精排共同40/10信号名单＋三真实P6编码器128维向量，旧473/123/295、0/固定5%、六头100步f10。",
+        "边界": "沿旧BCE训练期最终2018回编码，有样本内表示/名单；精排头仍为原OOF，不宣称整体严格OOF。",
+        "待验证": "新BCE是否优于同一新P6线性名单上的旧冻结BCE，保留双费用宽档/全切换及50/50对照。",
+        "队列": "后台PID4152已存活且waiting_dependency，前序BCE逐更新批encoding；CPU和418周名单预检通过，未开始新GPU导出/六头训练。",
+        "故障": "18:33首次训练向量导出失败；旧473周中30周在新P6原可用性规则下无可用股票，max空数组为次级报错。六头未训练，等待用户选择443匹配重训或473旧输入规则桥接；未删周/补零/改预算。",
+        "用户选择": "已批准新旧BCE同443周配对重训，独立登记p6-linear-native-bce443；原失败证据保留。"
+      },
+      "sources": [
+        {
+          "kind": "protocol",
+          "path": "docs/research_20261123_p6_linear_native_bce_protocol.md"
+        },
+        {
+          "kind": "report",
+          "path": "docs/research_20261123_p6_linear_native_bce_results.md"
+        },
+        {
+          "kind": "state",
+          "path": "outputs/p6_linear_native_bce_v1/state.json"
+        },
+        {
+          "kind": "manifest",
+          "path": "outputs/p6_linear_native_bce_v1/input_manifest.json"
+        },
+        {
+          "kind": "report",
+          "path": "outputs/p6_linear_native_bce_v1/launch_check.json"
+        }
+      ],
+      "relations": [
+        {
+          "type": "reuses",
+          "target": "p6-muon-linear-seeds",
+          "scope": "五seed最终主干、精排头及排名规则；三e8编码器"
+        },
+        {
+          "type": "follow_up_to",
+          "target": "p6-linear-frozen-bce",
+          "scope": "固定同选股，改变BCE输入/对应监督并重训"
+        },
+        {
+          "type": "derived_from",
+          "target": "bce-old-roster-vectors",
+          "scope": "旧40/10、473/123/295及f10训练器"
+        },
+        {
+          "type": "waits_for",
+          "target": "bce-local-updates",
+          "scope": "完整结束后申请共享GPU锁，不越过现有队列。"
+        }
+      ]
+    },
+    {
+      "id": "p6-linear-native-bce443",
+      "name": "新旧BCE · 443周配对重训",
+      "group": "bce-representation",
+      "kind": "experiment",
+      "status": "complete",
+      "status_as_of": "2026-11-24T00:54:46.349326+08:00",
+      "notes": {
+        "范围": "用户批准新/旧两家族同443周，123验证/295历史不变；12头各100步f10，221周固定5%增强，统计按443基础周重拟合。",
+        "边界": "精确排除原473周中30个新P6无available周；不改mask/不补零/不再删周。保留原473冻结参考。",
+        "待验证": "同新P6线性实际选股下，新443、旧443及旧473的BCE指导收益/风险与方向质量。",
+        "队列": "监督12636已存活waiting_gpu，当前9496/p6_linear_short_ranknet_v1持锁；不抢占。12实验头未训练，真实443首周CPU前向及全443非空/473原训练器精确回归通过，训练名单/GPU向量门待执行。",
+        "结果": "固定5%全切换：新443周BCE年化20.83%/MDD53.21%/Sharpe0.714，匹配旧443周为51.39%/24.96%，原473冻结参考为60.01%/24.96%。",
+        "复现与边界": "新旧同443周/123验证/295历史，12头1200步；0/5%及宽/全均保留。旧443对473还改变标准化和增强采样，不是纯30周因果效应；新对旧443改变名单/标签/表示整条管道。"
+      },
+      "sources": [
+        {
+          "kind": "protocol",
+          "path": "docs/research_20261123_p6_linear_native_bce443_protocol.md"
+        },
+        {
+          "kind": "report",
+          "path": "docs/research_20261123_p6_linear_native_bce443_results.md"
+        },
+        {
+          "kind": "state",
+          "path": "outputs/p6_linear_native_bce443_v1/state.json"
+        },
+        {
+          "kind": "manifest",
+          "path": "outputs/p6_linear_native_bce443_v1/input_manifest.json"
+        },
+        {
+          "kind": "report",
+          "path": "outputs/p6_linear_native_bce443_v1/launch_check.json"
+        },
+        {
+          "kind": "metrics",
+          "path": "outputs/p6_linear_native_bce443_v1/metrics.csv"
+        }
+      ],
+      "relations": [
+        {
+          "type": "follow_up_to",
+          "target": "p6-linear-native-bce",
+          "scope": "保留原473失败批，用户批准仅排除确切30训练周并增加旧443匹配训练。"
+        },
+        {
+          "type": "reuses",
+          "target": "p6-muon-linear-seeds",
+          "scope": "新P6五seed主干/精排头和实际交易排名"
+        },
+        {
+          "type": "reuses",
+          "target": "p6-linear-frozen-bce",
+          "scope": "原473旧BCE同选股冻结信号参考和固定50/50端点"
+        }
+      ],
+      "effects": [
+        {
+          "metric": "净CAGR",
+          "condition": "同新P6线性选股，295周10bp/8.35%，新443固定5%全切换对匹配旧443",
+          "unit": "%",
+          "candidate": 20.828737817418137,
+          "control": 51.394944831381075,
+          "delta": -30.566207013962938,
+          "source": "outputs/p6_linear_native_bce443_v1/metrics.csv"
+        },
+        {
+          "metric": "最大回撤",
+          "condition": "同新P6线性选股，295周10bp/8.35%，新443固定5%全切换对匹配旧443",
+          "unit": "%",
+          "candidate": 53.21201756328956,
+          "control": 24.957597656243667,
+          "delta": 28.254419907045893,
+          "source": "outputs/p6_linear_native_bce443_v1/metrics.csv"
+        },
+        {
+          "metric": "Sharpe",
+          "condition": "同新P6线性选股，295周10bp/8.35%，新443固定5%全切换对匹配旧443",
+          "unit": "",
+          "candidate": 0.7143955951438906,
+          "control": 1.5605633480564927,
+          "delta": -0.846167752912602,
+          "source": "outputs/p6_linear_native_bce443_v1/metrics.csv"
+        },
+        {
+          "metric": "周均双边换手",
+          "condition": "同新P6线性选股，295周10bp/8.35%，新443固定5%全切换对匹配旧443",
+          "unit": "%",
+          "candidate": 176.673607182582,
+          "control": 173.56520984962873,
+          "delta": 3.108397332953272,
+          "source": "outputs/p6_linear_native_bce443_v1/metrics.csv"
+        },
+        {
+          "metric": "净CAGR",
+          "condition": "同新P6线性选股，295周10bp/8.35%，新443固定5%全切换对原473冻结参考",
+          "unit": "%",
+          "candidate": 20.828737817418137,
+          "control": 60.01287007095249,
+          "delta": -39.18413225353435,
+          "source": "outputs/p6_linear_native_bce443_v1/metrics.csv"
+        },
+        {
+          "metric": "最大回撤",
+          "condition": "同新P6线性选股，295周10bp/8.35%，新443固定5%全切换对原473冻结参考",
+          "unit": "%",
+          "candidate": 53.21201756328956,
+          "control": 24.957597656243667,
+          "delta": 28.254419907045893,
+          "source": "outputs/p6_linear_native_bce443_v1/metrics.csv"
+        },
+        {
+          "metric": "Sharpe",
+          "condition": "同新P6线性选股，295周10bp/8.35%，新443固定5%全切换对原473冻结参考",
+          "unit": "",
+          "candidate": 0.7143955951438906,
+          "control": 1.761583022232226,
+          "delta": -1.0471874270883355,
+          "source": "outputs/p6_linear_native_bce443_v1/metrics.csv"
+        },
+        {
+          "metric": "周均双边换手",
+          "condition": "同新P6线性选股，295周10bp/8.35%，新443固定5%全切换对原473冻结参考",
+          "unit": "%",
+          "candidate": 176.673607182582,
+          "control": 169.70170021377908,
+          "delta": 6.971906968802921,
+          "source": "outputs/p6_linear_native_bce443_v1/metrics.csv"
+        }
+      ]
+    },
+    {
+      "id": "bce-best-neighborhood",
+      "name": "旧BCE三主干各自best逐更新邻域",
+      "group": "bce-representation",
+      "kind": "experiment",
+      "status": "complete",
+      "status_as_of": "2026-11-23T22:01:18.634742+08:00",
+      "notes": {
+        "范围": "中心144/96/288各±12，150头；验证先锁，97邻域两增强测试只诊断不选模。",
+        "状态": "150头、784指标231280周完成验收。两增强验证锁+4但测试低于旧；固定5%同步±1较稳、宽邻域明显退化，seed44单独±1损失>5pp，不是宽广稳定平台。"
+      },
+      "sources": [
+        {
+          "kind": "protocol",
+          "path": "docs/research_20261123_bce_best_neighborhood_protocol.md"
+        },
+        {
+          "kind": "report",
+          "path": "docs/research_20261123_bce_best_neighborhood_status.md"
+        },
+        {
+          "kind": "state",
+          "path": "outputs/bce_best_neighborhood_v1/state.json"
+        },
+        {
+          "kind": "archive",
+          "path": "docs/evidence/20261123_bce_best_neighborhood_queued/README.md"
+        },
+        {
+          "kind": "report",
+          "path": "docs/research_20261123_bce_best_neighborhood_acceptance_results.md"
+        }
+      ],
+      "relations": [
+        {
+          "type": "follow_up_to",
+          "target": "bce-local-updates",
+          "scope": "补旧三主干3/2/6各自best邻域，用户授权读取所有预登记邻域测试，仅诊断稳定性。"
+        }
+      ]
+    },
+    {
+      "id": "bce-comparison-conditions",
+      "name": "旧BCE架构损失数据口径澄清",
+      "group": "bce-representation",
+      "kind": "audit",
+      "status": "documented",
+      "status_as_of": "2026-11-23T22:30:55.399592+08:00",
+      "notes": {
+        "结论": "44.69是bp/周，对应同曲线24.92%年化；早期283周完整标签准确率分母276，当前295周和交易人数/费用/年化分母不同。未新增训练。"
+      },
+      "sources": [
+        {
+          "kind": "report",
+          "path": "docs/research_20261123_bce_comparison_conditions.md"
+        }
+      ],
+      "relations": [
+        {
+          "type": "cites",
+          "target": "bce-best-neighborhood",
+          "scope": "区分最新295周旧BCE基准与早期283周架构/损失试验，未新增模型。"
+        }
+      ]
+    },
+    {
+      "id": "bce-vector-fusion",
+      "name": "旧三向量融合单BCE头",
+      "group": "bce-representation",
+      "kind": "experiment",
+      "status": "complete",
+      "status_as_of": "2026-11-23T22:54:11.057202+08:00",
+      "notes": {
+        "结果": "24头80指标23600周通过；单头主seed42及43/44重复均未超同口径三头年化，拼接最接近；仅旧20/10控制，不替换当前P6组合baseline。"
+      },
+      "sources": [
+        {
+          "kind": "protocol",
+          "path": "docs/research_20261123_bce_vector_fusion_protocol.md"
+        },
+        {
+          "kind": "report",
+          "path": "docs/research_20261123_bce_vector_fusion_results.md"
+        },
+        {
+          "kind": "archive",
+          "path": "docs/evidence/20261123_bce_vector_fusion/README.md"
+        }
+      ],
+      "relations": [
+        {
+          "type": "follow_up_to",
+          "target": "bce-best-neighborhood",
+          "scope": "补三个向量先融合单头的缺失对照，同473/123/295与旧20/10。"
+        }
+      ]
+    },
+    {
+      "id": "bce-learning-curve",
+      "name": "旧BCE头数据宽度更新学习曲线",
+      "group": "bce-representation",
+      "kind": "experiment",
+      "status": "complete",
+      "status_as_of": "2026-11-24T01:00:40.403293+08:00",
+      "notes": {
+        "范围": "128/256/473周×16/32/64宽×100/300更新，108头，验证曲线后锁两组再测试；非严格scalinglaw。",
+        "结果": "108头21600步、36验证配置、16指标4720周通过。验证选128/W64/B300及128/W16/B300，测试35.36/16.29与32.75/13.48%，低于原；未验证可外推scalinglaw。"
+      },
+      "sources": [
+        {
+          "kind": "protocol",
+          "path": "docs/research_20261123_bce_learning_curve_protocol.md"
+        },
+        {
+          "kind": "state",
+          "path": "outputs/bce_learning_curve_v1/state.json"
+        },
+        {
+          "kind": "report",
+          "path": "docs/research_20261124_bce_learning_curve_results.md"
+        }
+      ],
+      "relations": [
+        {
+          "type": "follow_up_to",
+          "target": "bce-vector-fusion",
+          "scope": "探索固定三编码器配比头数据/容量/预算，不扩大股票主干。"
+        }
+      ]
+    },
+    {
+      "id": "bce-native-transfer-diagnosis",
+      "name": "旧BCE迁移优于原生BCE · 原因证据审查",
+      "group": "bce-representation",
+      "kind": "audit",
+      "status": "complete",
+      "status_as_of": "2026-11-24T01:11:52.894683+08:00",
+      "notes": {
+        "结果": "同新标签旧473准确率57.29%/AUC.551，匹配旧44356.95%/.547，新44350.51%/.490；新旧历史标签86.78%一致。未新增训练或交易规则。",
+        "代码机制": "BCE仅两腿z均值，新P6完整预测还需market状态/全池与行业均值；显式市场通道缺口已核代码，但未消融证明其因果份额。",
+        "边界": "旧方案检查点敏感且历史多次选择；不宣称旧表征信息量普适优越或唯一根因。"
+      },
+      "sources": [
+        {
+          "kind": "report",
+          "path": "docs/research_20261124_bce_native_transfer_diagnosis_results.md"
+        },
+        {
+          "kind": "metrics",
+          "path": "outputs/bce_native_transfer_diagnosis_v1/same_new_target.csv"
+        },
+        {
+          "kind": "manifest",
+          "path": "outputs/bce_native_transfer_diagnosis_v1/complete.json"
+        }
+      ],
+      "relations": [
+        {
+          "type": "reuses",
+          "target": "p6-linear-native-bce443",
+          "scope": "仅读取已锁头/数据，重算同目标与各期诊断"
+        },
+        {
+          "type": "compares_to",
+          "target": "p6-linear-frozen-bce",
+          "scope": "原冻结旧信号在新标签上的迁移诊断"
+        }
+      ]
+    },
+    {
+      "id": "bce-width-only",
+      "name": "固定473周BCE宽32/48/64",
+      "group": "bce-representation",
+      "kind": "experiment",
+      "status": "complete",
+      "status_as_of": "2026-11-24T01:15:44.509310+08:00",
+      "notes": {
+        "结果": "新增48维6头/600更新，复用32/64十二头，24指标7080周通过。48历史全切换53.83/34.09%、54.09/34.36%高于32，但区间跨0、验证选64不选48，不能测试倒选升格。"
+      },
+      "sources": [
+        {
+          "kind": "protocol",
+          "path": "docs/research_20261124_bce_width_only_protocol.md"
+        },
+        {
+          "kind": "report",
+          "path": "docs/research_20261124_bce_width_only_results.md"
+        },
+        {
+          "kind": "archive",
+          "path": "docs/evidence/20261124_bce_width_only/README.md"
+        }
+      ],
+      "relations": [
+        {
+          "type": "follow_up_to",
+          "target": "bce-learning-curve",
+          "scope": "用户明确固定473周，仅改32/48/64维，100更新/f10及其它政策不变。"
+        }
+      ]
+    },
+    {
+      "id": "p6-linear-bce48-transfer",
+      "name": "48维旧BCE迁移新P6线性组合",
+      "group": "allocation",
+      "kind": "experiment",
+      "status": "complete",
+      "status_as_of": "2026-11-24T01:34:35.563436+08:00",
+      "notes": {
+        "控制": "固定新P6线性名单及执行，5信号2规则2费用，不训练；原登记和同口径32同时保留。",
+        "结果": "48固定5%全多空年化62.93/35.86%、MDD24.96/26.95%；登记32为60.01/33.45%、24.96/31.96%。宽档压力回撤略增。",
+        "验收": "72登记身份/149输入hash/5900逐股票周账/20指标/590基准行独立复算通过，原baseline不变。",
+        "限制": "48用户依据已读历史指定，原验证优选64；增量区间跨0，准确率未提高，非独立未来确认。"
+      },
+      "sources": [
+        {
+          "kind": "protocol",
+          "path": "docs/research_20261124_p6_linear_bce48_transfer_protocol.md"
+        },
+        {
+          "kind": "report",
+          "path": "docs/research_20261124_p6_linear_bce48_transfer_results.md"
+        },
+        {
+          "kind": "archive",
+          "path": "docs/evidence/20261124_p6_linear_bce48_transfer/README.md"
+        }
+      ],
+      "relations": [
+        {
+          "type": "follow_up_to",
+          "target": "bce-width-only",
+          "scope": "复用已锁32/48三头平均logit，固定原473周训练口径，不重新选阈值。"
+        },
+        {
+          "type": "compares_to",
+          "target": "p6-linear-old-bce-baseline",
+          "scope": "固定同295周股票/费用，全多空登记32固定5%590行精确复现；同口径32另列控制。"
         }
       ]
     }

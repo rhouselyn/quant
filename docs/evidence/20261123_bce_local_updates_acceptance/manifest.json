@@ -1,0 +1,52 @@
+[
+  {
+    "source": "outputs\\bce_local_updates_v1\\acceptance_20261123\\audit.py",
+    "copy": "audit.py",
+    "sha256": "692d73e25cceb76d205f75c00a15e7de764903356a8d6154575449fe7e2c5635"
+  },
+  {
+    "source": "outputs\\bce_local_updates_v1\\acceptance_20261123\\verification.json",
+    "copy": "verification.json",
+    "sha256": "20954ff59e6f0491d6b3c819c54bc348a1b141468a336b0a0c9d36a6111785e8"
+  },
+  {
+    "source": "outputs\\bce_local_updates_v1\\acceptance_20261123\\selected_neighborhood.csv",
+    "copy": "selected_neighborhood.csv",
+    "sha256": "61575da6b12829f4522d76b8d3ccefe36dd693935c3d5e73630edeb6e94fa37f"
+  },
+  {
+    "source": "outputs\\bce_local_updates_v1\\scan_selection_lock.json",
+    "copy": "scan_selection_lock.json",
+    "sha256": "6ae6c5021a2b5340b64793e9aaaf847d0bb7ee78d692cf4ecfe146a937a8da6f"
+  },
+  {
+    "source": "outputs\\bce_local_updates_v1\\validation_curve.csv",
+    "copy": "validation_curve.csv",
+    "sha256": "b949cbc4c002d763a7de1d5fd154d567816c0caae71cf8d685d1f2174b0cba8f"
+  },
+  {
+    "source": "outputs\\bce_local_updates_v1\\validation_logits.csv",
+    "copy": "validation_logits.csv",
+    "sha256": "133624e145fb4a4c1dc110986a022cbcadfcf358b7dc54c488ebf2e854e8dcdd"
+  },
+  {
+    "source": "outputs\\bce_local_updates_v1\\metrics.csv",
+    "copy": "metrics.csv",
+    "sha256": "09d65828e95aeed8588b490bf5a6f1a68ed652c227c95e61cd720aef5c42a315"
+  },
+  {
+    "source": "outputs\\bce_local_updates_v1\\test_diagnostics.csv",
+    "copy": "test_diagnostics.csv",
+    "sha256": "f60db6bb1c184ae9d60a7f10a2ccfe634de8cf9a62428f14d34435c6c77f5f74"
+  },
+  {
+    "source": "outputs\\bce_local_updates_v1\\complete.json",
+    "copy": "complete.json",
+    "sha256": "d6a7bfb0a0d2e4a3c114a0e0265238b970f64c7468f70ac443711a4f6b88b7b1"
+  },
+  {
+    "source": "outputs\\bce_local_updates_v1\\input_manifest.json",
+    "copy": "input_manifest.json",
+    "sha256": "ba687239c8b2f665d42f6d1b6165a3a232787fee293e6e49db9e481727cbac12"
+  }
+]

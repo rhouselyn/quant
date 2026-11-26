@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "head_checks": 600,
+  "validation_curves": 200,
+  "chosen_groups": 8,
+  "metrics": 40,
+  "weekly_rows": 11800,
+  "input_hashes": 166,
+  "source_hashes": 25,
+  "limitations": "Only validation neighbors evaluated; original best3/2/6 neighborhood not fully covered; no unselected candidate test returns inspected."
+}

@@ -1,0 +1,30 @@
+[Unit]
+Description=SCNet task monitor and result staging
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=scnet-monitor
+Group=scnet-monitor
+WorkingDirectory=/opt/scnet-monitor
+Environment=HOME=/opt/scnet-monitor
+Environment=XDG_RUNTIME_DIR=/opt/scnet-monitor/run
+Environment=XDG_CACHE_HOME=/opt/scnet-monitor/cache
+Environment=AGENT_BROWSER_SOCKET_DIR=/opt/scnet-monitor/run
+ExecStart=/usr/bin/python3 /opt/scnet-monitor/monitor.py serve
+Restart=on-failure
+RestartSec=15
+UMask=0077
+Nice=10
+CPUQuota=50%
+MemoryMax=900M
+TasksMax=192
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/opt/scnet-monitor
+
+[Install]
+WantedBy=multi-user.target

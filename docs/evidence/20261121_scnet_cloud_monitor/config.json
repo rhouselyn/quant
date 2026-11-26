@@ -1,0 +1,9 @@
+{
+  "agent_browser": "/opt/scnet-monitor/runtime/node_modules/agent-browser/bin/agent-browser-linux-x64",
+  "chrome": "/opt/scnet-monitor/chrome/chrome",
+  "console_url": "https://www.scnet.cn/ui/console/index.html#/notebook",
+  "instance_id": "2120066740007739393",
+  "jupyter_url": "https://n-2120066740007739393.zzai.scnet.cn:58043/jupyter-forward/2120066740007739393/lab/tree/root",
+  "jupyter_base": "/jupyter-forward/2120066740007739393/",
+  "poll_seconds": 5
+}

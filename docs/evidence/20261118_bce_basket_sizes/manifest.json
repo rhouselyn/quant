@@ -1,0 +1,77 @@
+{
+  "status": "complete",
+  "files": [
+    {
+      "source": "outputs/bce_basket_sizes_v1/run.py",
+      "archive": "run.py",
+      "size": 15914,
+      "sha256": "ccdea8709552e3ede5e77a4a81acf5abcd29bfe944496e9a91be942d5e515344"
+    },
+    {
+      "source": "outputs/bce_basket_sizes_v1/metrics.csv",
+      "archive": "metrics.csv",
+      "size": 7201,
+      "sha256": "ca99bc7ecff355f30de51b8370851361495c3263ea30873f90032e315df45879"
+    },
+    {
+      "source": "outputs/bce_basket_sizes_v1/paired.csv",
+      "archive": "paired.csv",
+      "size": 6569,
+      "sha256": "9007a79cb47e6c945bd428108bda4b2ce5967d500194add33118df8c24ca7b0e"
+    },
+    {
+      "source": "outputs/bce_basket_sizes_v1/data_schema.json",
+      "archive": "data_schema.json",
+      "size": 73562,
+      "sha256": "e0891719aeae49537ae51cf44c6b6efd18a0dc354d891e5f9ae2b8757e27c8f1"
+    },
+    {
+      "source": "outputs/bce_basket_sizes_v1/training_identity.csv",
+      "archive": "training_identity.csv",
+      "size": 6393,
+      "sha256": "7cc81037df9f4d6e859eee6b7d4fb7db8716cb1aa7f9b09f540e97aa54d4a2f5"
+    },
+    {
+      "source": "outputs/bce_basket_sizes_v1/label_diagnostic.csv",
+      "archive": "label_diagnostic.csv",
+      "size": 182,
+      "sha256": "194c02cc7e4bee09bfb16c1c9d4f07820441706d3775916fff8cde6bffffa924"
+    },
+    {
+      "source": "outputs/bce_basket_sizes_v1/direction_changes.json",
+      "archive": "direction_changes.json",
+      "size": 15524,
+      "sha256": "488d971353526553d24bda3cd69aee717d7e53532a0aec5fc098d103f34b0be0"
+    },
+    {
+      "source": "outputs/bce_basket_sizes_v1/verification.json",
+      "archive": "verification.json",
+      "size": 645,
+      "sha256": "ec789608f3b93364717e9f9e921e88ea3a9885fbb84b40cd2ac1cadd0344dc0a"
+    },
+    {
+      "source": "outputs/bce_basket_sizes_v1/validation_lock.json",
+      "archive": "validation_lock.json",
+      "size": 100079,
+      "sha256": "c44eaac9c17a092959c257eeab0a978918d5f4bd901d0cbcf240cd8e3aac50ef"
+    },
+    {
+      "source": "outputs/bce_basket_sizes_v1/signals.csv",
+      "archive": "signals.csv",
+      "size": 45236,
+      "sha256": "094f4f3ab011df8e8a30ec1c4d27b83013d25f841dcdc03d844dbaada5961b60"
+    },
+    {
+      "source": "outputs/bce_basket_sizes_v1/inputs.json",
+      "archive": "inputs.json",
+      "size": 12104,
+      "sha256": "54dce2216ca974259cdf4b23f39ed15989b3813d67f5b4098956c6268443c398"
+    },
+    {
+      "source": "outputs/bce_basket_sizes_v1/training_loss.csv",
+      "archive": "training_loss.csv",
+      "size": 190128,
+      "sha256": "7f3becfa38151ccbc9a27effe35addbc1dead9346dd9700594ceb8c3e4456b02"
+    }
+  ]
+}

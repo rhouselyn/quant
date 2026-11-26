@@ -1,0 +1,7 @@
+执行者 follow-up 1：
+收到，请继续完成配对和源码漂移影响核查：区分文件其它函数改动与本批实际 called helper 变化；若旧版本不可取，明确未知，不称数值失效。请返回完整原始报告后停止，不写文件。我正独立复算包括28组paired区间及目标前后哈希，准备按规则归档。
+
+执行者 follow-up 2：
+补充原件指针（非判断）：rg 30cdf674/900cb483发现 docs/research_20261118_rolling_anchor_seeds_results.md:497、docs/research_20261119_linear_seed_ensemble_results.md:211、docs/research_20261119_rank_blend_results.md:113、docs/research_20261119_rank_ensemble_results.md:227 均记录当前900cb483。请把审计记录不一致与“确实后续源码漂移”区分，旧hash缺少原件不能确定时间原因。我的独立复算28 paired误差5.68e-14且目标未变。
+
+说明：初始审查为全新上下文、只传原始路径和检查表；上述跟进发生在审查者自主报告哈希不匹配后，属于交叉核验，不冒充完全无交互审查。

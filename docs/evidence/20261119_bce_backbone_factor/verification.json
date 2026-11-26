@@ -1,0 +1,9 @@
+{
+  "status": "complete",
+  "same_seed_initializations_verified": true,
+  "fixed_training_date_lists": true,
+  "label_mask_changes_explicit": true,
+  "independent_metrics": 88,
+  "full_forward_checks": 72,
+  "reference_rows_reproduced": 7080
+}

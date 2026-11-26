@@ -1,0 +1,112 @@
+[
+  {
+    "source": "outputs/p6_linear_bce48_transfer_v1/metrics.csv",
+    "copy": "metrics.csv",
+    "sha256": "cf65909de0b461f72de2b1af5e5b760f9f8673916e644c19f17302aee05e9feb"
+  },
+  {
+    "source": "outputs/p6_linear_bce48_transfer_v1/metrics_2021_2025.csv",
+    "copy": "metrics_2021_2025.csv",
+    "sha256": "43002d3b269be4530c92a0f426d338eb6f187cc22c238e0d1a7f8b64c92dcf07"
+  },
+  {
+    "source": "outputs/p6_linear_bce48_transfer_v1/weekly.parquet",
+    "copy": "weekly.parquet",
+    "sha256": "f82d8617a97b7a7c5a243a649d150231a9c65ca63624816809f86ab1bcb0b56c"
+  },
+  {
+    "source": "outputs/p6_linear_bce48_transfer_v1/yearly.csv",
+    "copy": "yearly.csv",
+    "sha256": "0786003217d4d0a10b65fab8b3314a6bcfa141dfdfa4d68d2c7ed426e8e4cb4f"
+  },
+  {
+    "source": "outputs/p6_linear_bce48_transfer_v1/paired.csv",
+    "copy": "paired.csv",
+    "sha256": "b224247f5d4a03acb4c13a23a877cc7ba33e4043260561dd4c42b468d3528d5c"
+  },
+  {
+    "source": "outputs/p6_linear_bce48_transfer_v1/directions.csv",
+    "copy": "directions.csv",
+    "sha256": "cf3717d176bb3c9b059ef3bb5ceca5416d2c887806716014bbfa4ccbae09f6e3"
+  },
+  {
+    "source": "outputs/p6_linear_bce48_transfer_v1/quality.csv",
+    "copy": "quality.csv",
+    "sha256": "b4b696a407d046f859c7e83556061f668bbb483fc1611f3c1f4db623c3532fa5"
+  },
+  {
+    "source": "outputs/p6_linear_bce48_transfer_v1/frozen_signals.csv",
+    "copy": "frozen_signals.csv",
+    "sha256": "9a487e7bd686ec2a710912f45b709a1c00106e07881555d8134a477262ba982a"
+  },
+  {
+    "source": "outputs/p6_linear_bce48_transfer_v1/frozen_baskets.csv",
+    "copy": "frozen_baskets.csv",
+    "sha256": "9c93a787848240ccd07792bdd37f355116350a9db2f74409d558695ebb2207be"
+  },
+  {
+    "source": "outputs/p6_linear_bce48_transfer_v1/new_book_gross_targets.csv",
+    "copy": "new_book_gross_targets.csv",
+    "sha256": "007e90ca501780b6ac71cee55ee750b5b61d22b18fccdaae4a662e86d41da0fa"
+  },
+  {
+    "source": "outputs/p6_linear_bce48_transfer_v1/one_week_bridge.csv",
+    "copy": "one_week_bridge.csv",
+    "sha256": "045e38308a353593ff0c66a30aa525af37fde5361a940f8068ee184d692684ce"
+  },
+  {
+    "source": "outputs/p6_linear_bce48_transfer_v1/input_manifest.json",
+    "copy": "input_manifest.json",
+    "sha256": "0f0b96537e9e273a84d7b99f918e7f49cf904de1d840b41ac3555d09223457f2"
+  },
+  {
+    "source": "outputs/p6_linear_bce48_transfer_v1/signal_lock.json",
+    "copy": "signal_lock.json",
+    "sha256": "de17cca3f9ab847ae75f158f3a3b123d36109443fcb75ccec83fd931f4322e8f"
+  },
+  {
+    "source": "outputs/p6_linear_bce48_transfer_v1/source_drift.json",
+    "copy": "source_drift.json",
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "source": "outputs/p6_linear_bce48_transfer_v1/complete.json",
+    "copy": "complete.json",
+    "sha256": "8b25d933e4630b03cd3d5c506ac5b61cbe829eb9f3e413e51c375cfe78f8d847"
+  },
+  {
+    "source": "outputs/p6_linear_bce48_transfer_v1/state.json",
+    "copy": "state.json",
+    "sha256": "ac49a6c30e98b0705f67af16072a9259daeed11e5e0f17d3f8bc26d48df12e58"
+  },
+  {
+    "source": "outputs/p6_linear_bce48_transfer_v1/source/replay_p6_linear_bce48_transfer.py",
+    "copy": "replay_p6_linear_bce48_transfer.py",
+    "sha256": "c039cec59528ba362879c42c7345f7b0aa798d78eb9bab98438a0a0b61733b5d"
+  },
+  {
+    "source": "outputs/p6_linear_bce48_transfer_v1/acceptance_20261124/audit.py",
+    "copy": "audit.py",
+    "sha256": "826261d40ce86d821ed660822a3ff1b409c622f609164f6b1240c90d6b4c5cf8"
+  },
+  {
+    "source": "outputs/p6_linear_bce48_transfer_v1/acceptance_20261124/verification.json",
+    "copy": "verification.json",
+    "sha256": "68dc574dd30f45184182d93ff119213af116f864ddda92a18c089c14cecf64d3"
+  },
+  {
+    "source": "outputs/p6_linear_bce48_transfer_v1/acceptance_20261124/independent_replay.csv",
+    "copy": "independent_replay.csv",
+    "sha256": "b4b40ba49ff1bc3e51172bd9ae3627049583c8bcaffbe616bead3ed1b04bf2d4"
+  },
+  {
+    "source": "outputs/p6_linear_bce48_transfer_v1/acceptance_20261124/metrics_with_quality.csv",
+    "copy": "metrics_with_quality.csv",
+    "sha256": "f23169c9f0a88548c3f4645aea8f4d5fd72d21f544d5213fb8fc7eef2caab733"
+  },
+  {
+    "source": "outputs/p6_linear_bce48_transfer_v1/acceptance_20261124/registered_controlled_bridge.csv",
+    "copy": "registered_controlled_bridge.csv",
+    "sha256": "4e1108ebeadf4c535cc62d66a0d355066dd2745df31be3cc193a9c7b13dd96a8"
+  }
+]

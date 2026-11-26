@@ -1,0 +1,26 @@
+{
+  "chosen": [
+    {
+      "n": 128,
+      "width": 64,
+      "budget": 300,
+      "family": "N128_W64_B300",
+      "suffix": "plain",
+      "validation_bce": 0.6635697484016418,
+      "mean_member_step": 64.33333333333333,
+      "members_at_budget": 0
+    },
+    {
+      "n": 128,
+      "width": 16,
+      "budget": 300,
+      "family": "N128_W16_B300",
+      "suffix": "fixed5",
+      "validation_bce": 0.6643273830413818,
+      "mean_member_step": 124.0,
+      "members_at_budget": 0
+    }
+  ],
+  "head_lock_sha256": "ed042d4ce8f48af3ed99e2634b3e6274e9de88c65c2d708de1c3088c9d65bb25",
+  "selection": "minimum ensemble validation BCE; ties smallN/smallW/smallB"
+}

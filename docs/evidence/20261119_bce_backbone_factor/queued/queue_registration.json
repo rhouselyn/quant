@@ -1,0 +1,38 @@
+{
+  "registered_at": "2026-11-19T08:28:12.422016+00:00",
+  "supervisor_pid": 6956,
+  "command": "python -u scripts/run_bce_backbone_factor.py --run",
+  "state_at_registration": {
+    "status": "waiting_dependencies",
+    "pid": 6956,
+    "updated_at": "2026-11-19T08:28:42.440773+00:00",
+    "pending": [
+      "p4_muon_seeds_v1",
+      "backbone_short_ranknet_v1",
+      "anchor_linear_seeds_v1"
+    ],
+    "dependencies": {
+      "p4_muon_seeds_v1": {
+        "status": "training",
+        "pid": 50620,
+        "updated_at": "2026-11-19T08:14:34.815420+00:00"
+      },
+      "backbone_short_ranknet_v1": {
+        "status": "waiting_gpu",
+        "pid": 35308,
+        "updated_at": "2026-11-19T16:28:40.322455+08:00"
+      },
+      "anchor_linear_seeds_v1": {
+        "status": "waiting_dependency",
+        "pid": 46636,
+        "updated_at": "2026-11-19T08:28:22.494303+00:00"
+      }
+    }
+  },
+  "backbones": 12,
+  "epochs_per_backbone": 8,
+  "bce_heads": 48,
+  "input_manifest_sha256": "9d0c7e2dcb6bed0e1074dda4066c03442263258f9f7969b6252ddd3c8e7c0288",
+  "cpu_selfcheck_sha256": "d74ca3838159f23e3114b0ed2aa4a37c918e9b146d2ba43e726d301288e3e33b",
+  "queue_selfcheck_sha256": "7fe4346cee34f714403a8aba3ef6e1d3427dbb50f76b2e3da229cfaa1f287e06"
+}

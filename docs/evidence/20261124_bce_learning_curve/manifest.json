@@ -1,0 +1,92 @@
+[
+  {
+    "source": "outputs\\bce_learning_curve_v1\\acceptance_20261124\\audit.py",
+    "copy": "audit.py",
+    "sha256": "b12bf9d2edb774ee61b812dc83e30c76e3cf7ce20499d8550ff25bf9fa785495"
+  },
+  {
+    "source": "outputs\\bce_learning_curve_v1\\acceptance_20261124\\verification.json",
+    "copy": "verification.json",
+    "sha256": "7eab3cbd3a12dab086684ea02f19b1e863c175d1d6853576b1e91455333fa77a"
+  },
+  {
+    "source": "outputs\\bce_learning_curve_v1\\acceptance_20261124\\training_support.csv",
+    "copy": "training_support.csv",
+    "sha256": "fdd40afa9360598a8a3a4f5fdb2dfb2214e17d74a396a43b219e689d46f6b6dd"
+  },
+  {
+    "source": "outputs\\bce_learning_curve_v1\\acceptance_20261124\\selected_steps.csv",
+    "copy": "selected_steps.csv",
+    "sha256": "6e3935c0ef5c61b8bd8fa93c7b28852de74d57ee6da94e7b1d9f16387b146623"
+  },
+  {
+    "source": "outputs\\bce_learning_curve_v1\\acceptance_20261124\\metrics_with_accuracy.csv",
+    "copy": "metrics_with_accuracy.csv",
+    "sha256": "184c46814aa7a45a7cb84350e8568be380e338540c407aee11046066f7c8e0e7"
+  },
+  {
+    "source": "outputs\\bce_learning_curve_v1\\acceptance_20261124\\paired.csv",
+    "copy": "paired.csv",
+    "sha256": "a542fc079e9a027e819b7633aa7773ed5826186e260d33cc2e65e4a80ba992b2"
+  },
+  {
+    "source": "outputs\\bce_learning_curve_v1\\acceptance_20261124\\directions.csv",
+    "copy": "directions.csv",
+    "sha256": "c1b4a671b7d503f9b2cc251e5f4e7e9ffd52e2926611c0989d1bd932993bb6fd"
+  },
+  {
+    "source": "outputs\\bce_learning_curve_v1\\acceptance_20261124\\validation_learning_curves.png",
+    "copy": "validation_learning_curves.png",
+    "sha256": "745681778589e1d3b6dc5de73fce992045127ab8de555958c79c8e75e1838753"
+  },
+  {
+    "source": "outputs\\bce_learning_curve_v1\\input_manifest.json",
+    "copy": "input_manifest.json",
+    "sha256": "7f4edf4fa8dc3dfb9c81007d6c7f9ce90d3993e931920b23af3eacc353e66b1c"
+  },
+  {
+    "source": "outputs\\bce_learning_curve_v1\\complete.json",
+    "copy": "complete.json",
+    "sha256": "ea6fb805162878c1baec8175b304c117af9b1ee933cafcb2e274894a18261b22"
+  },
+  {
+    "source": "outputs\\bce_learning_curve_v1\\training_subsets.json",
+    "copy": "training_subsets.json",
+    "sha256": "b599a140c76cae12bea7b41da9a5990a674fb1ff254557f93ca098c65cb1b55c"
+  },
+  {
+    "source": "outputs\\bce_learning_curve_v1\\selfcheck.json",
+    "copy": "selfcheck.json",
+    "sha256": "b7bb043711854081f34f152e73a7adf23cd0580f7587ece89d654c7686e4c5e3"
+  },
+  {
+    "source": "outputs\\bce_learning_curve_v1\\validation_learning_curves.csv",
+    "copy": "validation_learning_curves.csv",
+    "sha256": "dca0d71ab2d7b0f9a06a8319039c59da1d6c459dc8591a852f231107767612c6"
+  },
+  {
+    "source": "outputs\\bce_learning_curve_v1\\policy_selection_lock.json",
+    "copy": "policy_selection_lock.json",
+    "sha256": "e5de046953d72fce42f81666cdd73f7f24fd40bfe69ad3cbebee5b47b670af39"
+  },
+  {
+    "source": "outputs\\bce_learning_curve_v1\\baseline_reproduction.csv",
+    "copy": "baseline_reproduction.csv",
+    "sha256": "15ead1bde3fdd90780dec19365f6108d3aa499427858e90f48ecaf5f2ef5fa7d"
+  },
+  {
+    "source": "outputs\\bce_learning_curve_v1\\budget_prefix_checks.csv",
+    "copy": "budget_prefix_checks.csv",
+    "sha256": "fbf1d5c4805454bf964165f702b325a96ab4713c6bac24280fb58e62711242ef"
+  },
+  {
+    "source": "outputs\\bce_learning_curve_v1\\source\\frozen_head.py",
+    "copy": "frozen_head.py",
+    "sha256": "6d24aa4c7a0cc98e24b735c29f095b7b82fd213b579e497bb99786f4cec57ef3"
+  },
+  {
+    "source": "outputs\\bce_learning_curve_v1\\source\\run_bce_learning_curve.py",
+    "copy": "run_bce_learning_curve.py",
+    "sha256": "da02c33bcc0736e7394e66b87d2c316d73254f82866c4312559774468304cef5"
+  }
+]

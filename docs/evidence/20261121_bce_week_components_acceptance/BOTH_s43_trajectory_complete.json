@@ -1,0 +1,11 @@
+{
+  "status": "complete",
+  "kind": "BOTH",
+  "seed": 43,
+  "registered_weeks": 779,
+  "native_steps": 392,
+  "matched_steps": 384,
+  "actual_updates": 392,
+  "saved_validation_segments": 16,
+  "parent_native_checkpoints_reproduced": 8
+}

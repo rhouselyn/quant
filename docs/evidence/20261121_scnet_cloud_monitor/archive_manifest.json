@@ -1,0 +1,22 @@
+{
+  "a_metrics.json": "268a1cc677bcca281f51bbd78b0112cf180de574877ce48385fd223ed167c97e",
+  "a_return_manifest.json": "4fccacd390ad0e088dcd084e8521b31c7431bdc4164d62f81bc651f99e8c0372",
+  "a_return_receipt.json": "283d9b0533fceba61303bc8c1a3ff471106e30c4bd8931daf0456526c57f7ea4",
+  "b_metrics.json": "dc05c4f747e7a5818ef173d01f25b2aad8eddd87f48ab5a114fa42c64dda9d27",
+  "b_return_manifest.json": "57d66c954947d79bf5cb04fccd97bca2c69c9b10db1b60789272e36f6ffadbf6",
+  "b_return_receipt.json": "bce76506b1c96155a471401a69ea59724e088d4e1a6344778cf84ac61f8c4d88",
+  "collect_scnet_results.py": "987dcd145be500cc0d1502c8764c599399b2f7988674e665a613f1698a8f89fc",
+  "config.json": "9ac229384195eb1cf40a6a6898e103c7e359a8f4c02088f62f51f7a9bf235cb2",
+  "existing_services_before.txt": "52d7798fcf48674164a179a29b5b18819e01d7e1b56943289df118f268369789",
+  "final_server_audit.json": "821cb4a4cb011853bc04458cc48e051ce6ddca2775cf9a980f4e6708ea8acc60",
+  "job_a.json": "7614da9f314239a68dd1e5c5d4afb6b9e59ee644107012cb66b13565dc051468",
+  "job_b.json": "61790a0dd7bb2ce8574136c2920b7c27209fc83391663184e535f64a54ee7010",
+  "monitor.py": "f8e249113c146c86d29fda8682720e56cbe144e7fc541f3593efde890b98b849",
+  "README.md": "09b9eca213a1ec6c64af6db88112da350a4557ff5f6dfe7de8af44ea5df64c0a",
+  "running_services.json": "6b93e0da2786c15194b34a12d67c7fa21c8f4b70c16c61acaea670e892bb92a3",
+  "scnet-monitor.service": "7d3149ffb41693431cc9565e6e9dbf1f724941639e04c1573921325a806f88c5",
+  "state_a.json": "701a9151ffce9c9a94020541f64d45f30f873f3e811df877fd25eec73412fa8f",
+  "state_b.json": "e2f1cd76b64cf158f645c6a5596b8459871c742045e1ad3b2dd825734fd1e47e",
+  "test_worker.py": "0c229056fcf8eaf4cabd021cee93d5788acc131628f62a099c43e1a1edf1d693",
+  "tests.txt": "9cd6adf0aba291ee72b087a517c94180adc9f7783f51ef56b19d76f477c01fe8"
+}

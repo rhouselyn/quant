@@ -1,0 +1,37 @@
+[
+  {
+    "source": "docs\\research_20261123_bce_best_neighborhood_protocol.md",
+    "copy": "research_20261123_bce_best_neighborhood_protocol.md",
+    "sha256": "3084bdb8561e31b55069f59adba3c840825246845a1ee740f6cf71edbae737bc"
+  },
+  {
+    "source": "docs\\research_20261123_bce_best_neighborhood_status.md",
+    "copy": "research_20261123_bce_best_neighborhood_status.md",
+    "sha256": "fc56cd1447c178f36fe276b7b146c218269ea7ea707611a499922afd186c4d1e"
+  },
+  {
+    "source": "outputs\\bce_best_neighborhood_v1\\input_manifest.json",
+    "copy": "input_manifest.json",
+    "sha256": "ae6abc9f3678bf8af63e41f8412054a2d9c10cc1b506ba732b713bc54b66111b"
+  },
+  {
+    "source": "outputs\\bce_best_neighborhood_v1\\cpu_selfcheck.json",
+    "copy": "cpu_selfcheck.json",
+    "sha256": "71bef87bb7261098a094c1669977ddf036e4dc47840dcd562163b6b189d94ace"
+  },
+  {
+    "source": "outputs\\bce_best_neighborhood_v1\\neighborhood_selfcheck.json",
+    "copy": "neighborhood_selfcheck.json",
+    "sha256": "829300f373c976e89b0267067cb27f76d0b512eda60a2a0f34804edcde7d5259"
+  },
+  {
+    "source": "outputs\\bce_best_neighborhood_v1\\state.json",
+    "copy": "state.json",
+    "sha256": "eb1a717f911b9e8350ff8b4759d340420d95ec1a94bcf4455399b5a37d6dccf0"
+  },
+  {
+    "source": "outputs\\bce_best_neighborhood_v1\\source\\scripts\\run_bce_best_neighborhood.py",
+    "copy": "run_bce_best_neighborhood.py",
+    "sha256": "1d22cd426a3e0aff83f6c3ac892d9dc948cbd09ab0db18d2bce20f8763e68032"
+  }
+]

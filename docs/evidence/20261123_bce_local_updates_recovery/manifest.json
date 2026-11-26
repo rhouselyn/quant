@@ -1,0 +1,37 @@
+[
+  {
+    "source": "docs\\research_20261123_bce_local_updates_recovery_results.md",
+    "copy": "0_research_20261123_bce_local_updates_recovery_results.md",
+    "sha256": "db6081dcbb0f41a26e3d6feabf355dd73d9268a3ed66a88065d0206737af1138"
+  },
+  {
+    "source": "outputs\\bce_local_updates_v1\\recovery_20261123\\endpoint_regression.json",
+    "copy": "1_endpoint_regression.json",
+    "sha256": "ce8cb0884dd0e004700d6caf3fd3fccf3d9774466dc04a88adf48878749f3c99"
+  },
+  {
+    "source": "outputs\\bce_local_updates_v1\\recovery_20261123\\state.json",
+    "copy": "2_state.json",
+    "sha256": "7d4437b2ad7b09a3bd7cf3fd8e5a894f9f5abe2e9cca4b1edea1c58eb441c5f5"
+  },
+  {
+    "source": "outputs\\bce_local_updates_v1\\recovery_20261123\\run_bce_local_updates.py",
+    "copy": "3_run_bce_local_updates.py",
+    "sha256": "48f260ca659bc13f4e78ac5db6621bfc2178bc7cc42a65c1e376a34d7d2f9cfd"
+  },
+  {
+    "source": "outputs\\bce_local_updates_v1\\source\\scripts\\run_bce_local_updates.py",
+    "copy": "4_run_bce_local_updates.py",
+    "sha256": "e94157510bed4e981bce9af183bec49d6a839fcdb7860c3b11d720d5dad6c44d"
+  },
+  {
+    "source": "outputs\\bce_local_updates_v1\\input_manifest.json",
+    "copy": "5_input_manifest.json",
+    "sha256": "ba687239c8b2f665d42f6d1b6165a3a232787fee293e6e49db9e481727cbac12"
+  },
+  {
+    "source": "outputs\\bce_local_updates_v1\\trajectories\\DROP_s42\\prefix_reproduction.json",
+    "copy": "6_prefix_reproduction.json",
+    "sha256": "a6d14dbbc3536229d3e5ac0c8b1ec2637f30d9fe2df3fa35c5d6ee91b21a7bff"
+  }
+]

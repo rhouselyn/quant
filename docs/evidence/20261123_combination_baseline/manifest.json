@@ -1,0 +1,243 @@
+{
+  "id": "p6-linear-old-bce-v1",
+  "registered_at": "2026-11-23T22:33:18.498795+08:00",
+  "role": "current research combination baseline",
+  "arm": "P6_MUON_SQRELU_linear",
+  "ranking_seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "stock_members": [
+    {
+      "seed": 42,
+      "run": "outputs\\p6_muon_seeds_v1\\seed42\\runs\\research_P6_MUON_SQRELU_F0_s42_a1",
+      "selection": "outputs\\p6_muon_seeds_v1\\seed42\\selections\\P6_MUON_SQRELU\\lock.json",
+      "long_epochs": [
+        4,
+        5,
+        6
+      ],
+      "short_epochs": [
+        2,
+        3,
+        4
+      ],
+      "linear_heads": "outputs\\p6_muon_linear_seeds_v1\\P6_MUON_SQRELU\\seed42\\heads.pt",
+      "linear_epochs": {
+        "long": 3,
+        "short": 7
+      }
+    },
+    {
+      "seed": 43,
+      "run": "outputs\\p6_muon_seeds_v1\\seed43\\runs\\research_P6_MUON_SQRELU_F0_s43_a1",
+      "selection": "outputs\\p6_muon_seeds_v1\\seed43\\selections\\P6_MUON_SQRELU\\lock.json",
+      "long_epochs": [
+        1,
+        2,
+        3
+      ],
+      "short_epochs": [
+        4,
+        5,
+        6
+      ],
+      "linear_heads": "outputs\\p6_muon_linear_seeds_v1\\P6_MUON_SQRELU\\seed43\\heads.pt",
+      "linear_epochs": {
+        "long": 3,
+        "short": 9
+      }
+    },
+    {
+      "seed": 44,
+      "run": "outputs\\p6_muon_seeds_v1\\seed44\\runs\\research_P6_MUON_SQRELU_F0_s44_a1",
+      "selection": "outputs\\p6_muon_seeds_v1\\seed44\\selections\\P6_MUON_SQRELU\\lock.json",
+      "long_epochs": [
+        1,
+        2,
+        3
+      ],
+      "short_epochs": [
+        1,
+        2,
+        3
+      ],
+      "linear_heads": "outputs\\p6_muon_linear_seeds_v1\\P6_MUON_SQRELU\\seed44\\heads.pt",
+      "linear_epochs": {
+        "long": 1,
+        "short": 12
+      }
+    },
+    {
+      "seed": 45,
+      "run": "outputs\\p6_muon_seeds_v1\\seed45\\runs\\research_P6_MUON_SQRELU_F0_s45_a1",
+      "selection": "outputs\\p6_muon_seeds_v1\\seed45\\selections\\P6_MUON_SQRELU\\lock.json",
+      "long_epochs": [
+        3,
+        4,
+        5
+      ],
+      "short_epochs": [
+        2,
+        3,
+        4
+      ],
+      "linear_heads": "outputs\\p6_muon_linear_seeds_v1\\P6_MUON_SQRELU\\seed45\\heads.pt",
+      "linear_epochs": {
+        "long": 1,
+        "short": 1
+      }
+    },
+    {
+      "seed": 46,
+      "run": "outputs\\p6_muon_seeds_v1\\seed46\\runs\\research_P6_MUON_SQRELU_F0_s46_a1",
+      "selection": "outputs\\p6_muon_seeds_v1\\seed46\\selections\\P6_MUON_SQRELU\\lock.json",
+      "long_epochs": [
+        5,
+        6,
+        7
+      ],
+      "short_epochs": [
+        3,
+        4,
+        5
+      ],
+      "linear_heads": "outputs\\p6_muon_linear_seeds_v1\\P6_MUON_SQRELU\\seed46\\heads.pt",
+      "linear_epochs": {
+        "long": 4,
+        "short": 6
+      }
+    }
+  ],
+  "bce_members": [
+    {
+      "seed": 42,
+      "run": "outputs\\abl2000_base",
+      "weights": "outputs\\abl2000_base\\best.pt",
+      "head": "outputs\\bce_resample_low_grid_v1\\fixed_5_42.pt"
+    },
+    {
+      "seed": 43,
+      "run": "outputs\\abl2000_base_s43",
+      "weights": "outputs\\abl2000_base_s43\\best.pt",
+      "head": "outputs\\bce_resample_low_grid_v1\\fixed_5_43.pt"
+    },
+    {
+      "seed": 44,
+      "run": "outputs\\abl2000_base_s44",
+      "weights": "outputs\\abl2000_base_s44\\best.pt",
+      "head": "outputs\\bce_resample_low_grid_v1\\fixed_5_44.pt"
+    }
+  ],
+  "direction": "mean old fixed_5 logit >0: 100% long L20; otherwise: 100% short S10",
+  "fees": [
+    {
+      "trade_bps": 10,
+      "borrow_annual": 0.0835
+    },
+    {
+      "trade_bps": 30,
+      "borrow_annual": 0.12
+    }
+  ],
+  "historical_dates": {
+    "first": "2021-01-08",
+    "last": "2026-10-09",
+    "weeks": 295
+  },
+  "metrics": [
+    {
+      "trade_bps": 10,
+      "borrow_annual": 0.0835,
+      "cagr": 0.6001287007095248,
+      "max_drawdown": 0.2495759765624366,
+      "sharpe": 1.761583022232226,
+      "mean_turnover": 1.6970170021377908
+    },
+    {
+      "trade_bps": 30,
+      "borrow_annual": 0.12,
+      "cagr": 0.3345451581793734,
+      "max_drawdown": 0.3195618136318316,
+      "sharpe": 1.1360445724108288,
+      "mean_turnover": 1.6998457170200587
+    }
+  ],
+  "files": {
+    "outputs\\abl2000_base\\best.pt": "c412a0fd7554e77b37179a44050b8b5a6a727990dcae6db856f662a09c9d7f93",
+    "outputs\\abl2000_base\\config.yaml": "c440e769ae99f05059bd46c15217a65bd4be0a3dc85f167184a6d8f05d20382c",
+    "outputs\\abl2000_base\\preprocessing.json": "04b37038d83945541324e4088c34db482790e1af49b9a75c6ae1c36a6f3a9872",
+    "outputs\\abl2000_base_s43\\best.pt": "5236b9dfbb738f5d28c855ad619cc0dd394186208f2f7648c7a6ee262c0af453",
+    "outputs\\abl2000_base_s43\\config.yaml": "5ec7d2047789879f02d3520b9f125c62c56aee8e0aa578bedb599421cd8fc955",
+    "outputs\\abl2000_base_s43\\preprocessing.json": "04b37038d83945541324e4088c34db482790e1af49b9a75c6ae1c36a6f3a9872",
+    "outputs\\abl2000_base_s44\\best.pt": "746feeb045544bdd737b7e3bb1d139ba226af9c63626988ba4321cef338cdbf5",
+    "outputs\\abl2000_base_s44\\config.yaml": "874b2cddb894129b66ccf2ef1d16b49199145a458802dd9759e039f6d11a71b5",
+    "outputs\\abl2000_base_s44\\preprocessing.json": "04b37038d83945541324e4088c34db482790e1af49b9a75c6ae1c36a6f3a9872",
+    "outputs\\backbone_short_ranknet_prospective_v1\\rule_lock_v2.json": "281295ee2ae38a0b62507b99d79a2dd7e6cb226983053cad75b6933214c144f0",
+    "outputs\\bce_final_audit_v1\\complete_calendar_signals.csv": "95f01d427b975dfe483dbe272382daedc02e654aa8a9c8df6d1853a195710d57",
+    "outputs\\bce_final_audit_v1\\final_inputs.json": "3329236acd4f7a8e1814d47b947af0a2a6786b637f09bde47aea185a2d61a095",
+    "outputs\\bce_resample_low_grid_v1\\fixed_5_42.pt": "db21acd2219e3f66444c4afd34698d3bd5fa982d67b602ccbfa219ea1ad4a534",
+    "outputs\\bce_resample_low_grid_v1\\fixed_5_43.pt": "a1cad5b067da73839d79e367bfb4f7e5aa5e9964fcc140f60612fc0ee6eb90e8",
+    "outputs\\bce_resample_low_grid_v1\\fixed_5_44.pt": "7c29fb1ad30360261b265bc8b557140fc19e00a2c128020eeb3a745559d45af6",
+    "outputs\\p6_linear_frozen_bce_v1\\complete.json": "966c0a7c33b94451f4f517888b6d9bbd37057b3c0376c570f56b43be0f0631a8",
+    "outputs\\p6_linear_frozen_bce_v1\\input_manifest.json": "4f508728a4cdf18f38590470fc9d858884cef7c28aa794e3eee9afacb3a6c7b5",
+    "outputs\\p6_linear_frozen_bce_v1\\metrics.csv": "e885aebbc64c4eb66b719fd7891985c5a0f6e9b8e3478982dbb4ca41a0349bae",
+    "outputs\\p6_linear_frozen_bce_v1\\weekly.parquet": "c0120283671996de9dbb25e20ddeb7af643ee6a77c80f019bc6b443e64fb7a93",
+    "outputs\\p6_linear_frozen_bce_v1\\yearly.csv": "d3abba06db9d214fb39680876f0ac5c06addfaf950dfc9a857e17ece327d4462",
+    "outputs\\p6_muon_linear_seeds_v1\\all_validation_locked.json": "202df88dc0aea70e901a56fa105b3777d6102838ac63de9aa8333d6bb20e56d4",
+    "outputs\\p6_muon_linear_seeds_v1\\P6_MUON_SQRELU\\seed42\\heads.pt": "d33c67b21220ab9510ea1cf1b36e804aeb1d5f292f1095b222aab474c1f89b16",
+    "outputs\\p6_muon_linear_seeds_v1\\P6_MUON_SQRELU\\seed42\\validation_lock.json": "bb2c364164a7ddad75e2bae811518ff60315fb609e05e09e3c15a5dea889f87d",
+    "outputs\\p6_muon_linear_seeds_v1\\P6_MUON_SQRELU\\seed43\\heads.pt": "00d00ea407011cc146496098eb21b36905050d57197cb947c14a85c12cf1c7c3",
+    "outputs\\p6_muon_linear_seeds_v1\\P6_MUON_SQRELU\\seed43\\validation_lock.json": "d410962e3ee117ef8a4821c08cb2008c1a049aa34df3d4adc07666d39fe22ca1",
+    "outputs\\p6_muon_linear_seeds_v1\\P6_MUON_SQRELU\\seed44\\heads.pt": "05e68612d840e0e3719ba971fe242687e4f0e186d3ee11ed628a3003dc319357",
+    "outputs\\p6_muon_linear_seeds_v1\\P6_MUON_SQRELU\\seed44\\validation_lock.json": "631164fff2eef55c666de4446bd2a5a2fce0ecba0aa53c45bcefca6efe3f2686",
+    "outputs\\p6_muon_linear_seeds_v1\\P6_MUON_SQRELU\\seed45\\heads.pt": "ddc2fb722c027c90d9d5ac9e00898f2d160a7da9724881e804d87670bfa9e29e",
+    "outputs\\p6_muon_linear_seeds_v1\\P6_MUON_SQRELU\\seed45\\validation_lock.json": "dd3ee769127a18664e2f7f4635a13bbb47641c9836485fb4f5fce6aa6d672dfc",
+    "outputs\\p6_muon_linear_seeds_v1\\P6_MUON_SQRELU\\seed46\\heads.pt": "ae33aaf7933ea70308109f2f1bd063217c354ed923bd10ccb881ed5a041abdc7",
+    "outputs\\p6_muon_linear_seeds_v1\\P6_MUON_SQRELU\\seed46\\validation_lock.json": "3868f38c517de15c7f2793e340e9b1a0769d4e056c694f1fddaf23d760d4ac0e",
+    "outputs\\p6_muon_linear_seeds_v1\\report\\complete.json": "c605d15738731968ec3f9354660df16d144d0135343f9dd179bea420b8c7263b",
+    "outputs\\p6_muon_linear_seeds_v1\\rule_lock.json": "4bc24bc62e4804811efe3ed5d469cd07e5281b8a30ac280e89fbaf1949395d4a",
+    "outputs\\p6_muon_linear_seeds_v1\\specs.json": "a15b73a6f037a52c8df3dc9923a3091a80050b40bf240ddf5b3aa064cbddcd56",
+    "outputs\\p6_muon_seeds_v1\\seed42\\runs\\research_P6_MUON_SQRELU_F0_s42_a1\\config.yaml": "e626b7fdb03600d48e19e28ab24c2ad85bc089e3802723e5007d0938c6fe154d",
+    "outputs\\p6_muon_seeds_v1\\seed42\\runs\\research_P6_MUON_SQRELU_F0_s42_a1\\epoch_2.pt": "8b049233d335820ce99c6943b75569684b46a5e45f85a58d261f82362f841a9b",
+    "outputs\\p6_muon_seeds_v1\\seed42\\runs\\research_P6_MUON_SQRELU_F0_s42_a1\\epoch_3.pt": "4600273f037f09d6467a08104adc884e3f8f9b45472862e5eb98239f7ddc836b",
+    "outputs\\p6_muon_seeds_v1\\seed42\\runs\\research_P6_MUON_SQRELU_F0_s42_a1\\epoch_4.pt": "20f28eb1fb97a7dfdb4fbb651d0978a9d41dd598a3040ccace72b9e3d1b1fa4d",
+    "outputs\\p6_muon_seeds_v1\\seed42\\runs\\research_P6_MUON_SQRELU_F0_s42_a1\\epoch_5.pt": "e61e8c77ad8248974085994fe075646a258e1a35040bec1bd5748862ebd77f28",
+    "outputs\\p6_muon_seeds_v1\\seed42\\runs\\research_P6_MUON_SQRELU_F0_s42_a1\\epoch_6.pt": "756f2c664eb67786632e7b239db68b616ef8839d6fab52991d36409575ba06e7",
+    "outputs\\p6_muon_seeds_v1\\seed42\\runs\\research_P6_MUON_SQRELU_F0_s42_a1\\preprocessing.json": "2fe766b7f0a9b0bb115954955837f8b1f7a5c0fbc7ccce1a4b95f90d5a921b94",
+    "outputs\\p6_muon_seeds_v1\\seed42\\selections\\P6_MUON_SQRELU\\lock.json": "01cb70d62b664710d302a59d23de2ea333bb8daf36f8515b53d14f2c77f2ce8b",
+    "outputs\\p6_muon_seeds_v1\\seed43\\runs\\research_P6_MUON_SQRELU_F0_s43_a1\\config.yaml": "8c7bc4227fd136680abcd5f6236e75adb2773acf2dcf64cb22b2d659cc963aa3",
+    "outputs\\p6_muon_seeds_v1\\seed43\\runs\\research_P6_MUON_SQRELU_F0_s43_a1\\epoch_1.pt": "38d8d13bb387e4577d864debc7c5b8025561fd865b7417fd80098099492c81a9",
+    "outputs\\p6_muon_seeds_v1\\seed43\\runs\\research_P6_MUON_SQRELU_F0_s43_a1\\epoch_2.pt": "3c5e5dd4f01a8952d33067f43d275f3db61bb4fb94fcc22130a62c438f577bf6",
+    "outputs\\p6_muon_seeds_v1\\seed43\\runs\\research_P6_MUON_SQRELU_F0_s43_a1\\epoch_3.pt": "64f19eab10bc94c35daf43830080a70bfd3b51798051f4a3be29d74eee70849d",
+    "outputs\\p6_muon_seeds_v1\\seed43\\runs\\research_P6_MUON_SQRELU_F0_s43_a1\\epoch_4.pt": "0cf56a2e43007da3d728ef9e1de4278871c08a6c76700b8d8ff8d2d37ec34bab",
+    "outputs\\p6_muon_seeds_v1\\seed43\\runs\\research_P6_MUON_SQRELU_F0_s43_a1\\epoch_5.pt": "7744e8bc45935d57fd2b56d97282abc7792fe3aeba3b166c528596c9c1e46dc7",
+    "outputs\\p6_muon_seeds_v1\\seed43\\runs\\research_P6_MUON_SQRELU_F0_s43_a1\\epoch_6.pt": "9c62c5a69116910802c2eeeb5c10a135ffa5efc79ef6cfe8a9b31ab8aea5e9f3",
+    "outputs\\p6_muon_seeds_v1\\seed43\\runs\\research_P6_MUON_SQRELU_F0_s43_a1\\preprocessing.json": "2fe766b7f0a9b0bb115954955837f8b1f7a5c0fbc7ccce1a4b95f90d5a921b94",
+    "outputs\\p6_muon_seeds_v1\\seed43\\selections\\P6_MUON_SQRELU\\lock.json": "7f56e7d07f4996531af729e80f967b523abd9f5acceb3ab97cd991775a6fa595",
+    "outputs\\p6_muon_seeds_v1\\seed44\\runs\\research_P6_MUON_SQRELU_F0_s44_a1\\config.yaml": "320b782ef5ca6b7e8ac1af7edc1ab489ea8e0c8f611528c15d04a39f63c65d2f",
+    "outputs\\p6_muon_seeds_v1\\seed44\\runs\\research_P6_MUON_SQRELU_F0_s44_a1\\epoch_1.pt": "7c59afc8aba165574dfd614b6c144aae8bd31e679376f58b4aab4c1b2dd20ee7",
+    "outputs\\p6_muon_seeds_v1\\seed44\\runs\\research_P6_MUON_SQRELU_F0_s44_a1\\epoch_2.pt": "6b84de4ab9ecd20393eaf897883562c74938d0650ff5207c84c7c4d87f7944fb",
+    "outputs\\p6_muon_seeds_v1\\seed44\\runs\\research_P6_MUON_SQRELU_F0_s44_a1\\epoch_3.pt": "908437244e075b11fca369aa572bbe6764558f3b2b67d7a85ad1d49dec3cc1a0",
+    "outputs\\p6_muon_seeds_v1\\seed44\\runs\\research_P6_MUON_SQRELU_F0_s44_a1\\preprocessing.json": "2fe766b7f0a9b0bb115954955837f8b1f7a5c0fbc7ccce1a4b95f90d5a921b94",
+    "outputs\\p6_muon_seeds_v1\\seed44\\selections\\P6_MUON_SQRELU\\lock.json": "4054c6b06c383aa2b4c24d0a8daa2951bbacb41a0eb2e8428fceaafb8e009848",
+    "outputs\\p6_muon_seeds_v1\\seed45\\runs\\research_P6_MUON_SQRELU_F0_s45_a1\\config.yaml": "1442c666f69959d7d1db566c2cbd11fe4a68c60c7fb8034bb8accaa5d2255ee5",
+    "outputs\\p6_muon_seeds_v1\\seed45\\runs\\research_P6_MUON_SQRELU_F0_s45_a1\\epoch_2.pt": "fa60d76be82215a3c927cd430da2382edad6370be457790ffb14e60b2b671451",
+    "outputs\\p6_muon_seeds_v1\\seed45\\runs\\research_P6_MUON_SQRELU_F0_s45_a1\\epoch_3.pt": "12ba3facc425e2da32fdcb80f34faa58980425856de86865c7d571968e0910c7",
+    "outputs\\p6_muon_seeds_v1\\seed45\\runs\\research_P6_MUON_SQRELU_F0_s45_a1\\epoch_4.pt": "1ff56d687081188bcb865c0f1dec345a1467e7cda523cdf34c5e1024a6acf8ed",
+    "outputs\\p6_muon_seeds_v1\\seed45\\runs\\research_P6_MUON_SQRELU_F0_s45_a1\\epoch_5.pt": "1829933d1d620c69fbc30677aa8a349506dcbbd9b2fda59daa09b1bb40f1efa5",
+    "outputs\\p6_muon_seeds_v1\\seed45\\runs\\research_P6_MUON_SQRELU_F0_s45_a1\\preprocessing.json": "2fe766b7f0a9b0bb115954955837f8b1f7a5c0fbc7ccce1a4b95f90d5a921b94",
+    "outputs\\p6_muon_seeds_v1\\seed45\\selections\\P6_MUON_SQRELU\\lock.json": "95241417861a02f0077f0a6bae308f535fd67e8040d73b5d326ff592df87b1e9",
+    "outputs\\p6_muon_seeds_v1\\seed46\\runs\\research_P6_MUON_SQRELU_F0_s46_a1\\config.yaml": "7d746bbac1c38ee1509d0c9120f50d9f840d4ea4f7140b0fdfd9d4b3753f4208",
+    "outputs\\p6_muon_seeds_v1\\seed46\\runs\\research_P6_MUON_SQRELU_F0_s46_a1\\epoch_3.pt": "bb23fde186c8efb33be6da4b946a41847b08f7b6e06f8c4dd26da32aa6dee177",
+    "outputs\\p6_muon_seeds_v1\\seed46\\runs\\research_P6_MUON_SQRELU_F0_s46_a1\\epoch_4.pt": "4f680315ec7e1785fc08ed5c8379bb9dce04441182bf75f23e65f360161bd28b",
+    "outputs\\p6_muon_seeds_v1\\seed46\\runs\\research_P6_MUON_SQRELU_F0_s46_a1\\epoch_5.pt": "d8bdb9ec398d86dca6a738107c0e660ee34062f1421e841ab6724265d4e495c0",
+    "outputs\\p6_muon_seeds_v1\\seed46\\runs\\research_P6_MUON_SQRELU_F0_s46_a1\\epoch_6.pt": "00d3c8f05bcb5f038c4b182503947657595441507165f8e3522282a76a3ef567",
+    "outputs\\p6_muon_seeds_v1\\seed46\\runs\\research_P6_MUON_SQRELU_F0_s46_a1\\epoch_7.pt": "bdd1983e0601d06a7d83da4c16b6b11c5bf904459c6ee86fb4307bdcac94da19",
+    "outputs\\p6_muon_seeds_v1\\seed46\\runs\\research_P6_MUON_SQRELU_F0_s46_a1\\preprocessing.json": "2fe766b7f0a9b0bb115954955837f8b1f7a5c0fbc7ccce1a4b95f90d5a921b94",
+    "outputs\\p6_muon_seeds_v1\\seed46\\selections\\P6_MUON_SQRELU\\lock.json": "b3745497f7a3647d972d154d55f8d8fbd83d76b3e84050b7a4ac307b1654ce6c"
+  }
+}

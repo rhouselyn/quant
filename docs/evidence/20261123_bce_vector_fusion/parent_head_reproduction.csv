@@ -1,0 +1,7 @@
+seed,suffix,parameter_error,step
+42,plain,0,100
+42,fixed5,0,100
+43,plain,0,14
+43,fixed5,0,14
+44,plain,0,67
+44,fixed5,0,81

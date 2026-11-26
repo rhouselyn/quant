@@ -1,0 +1,18 @@
+{
+  "chosen": [
+    {
+      "width": 64,
+      "suffix": "plain",
+      "validation_bce": 0.6821198463439941,
+      "steps": "100/13/2"
+    },
+    {
+      "width": 64,
+      "suffix": "fixed5",
+      "validation_bce": 0.682401716709137,
+      "steps": "100/13/2"
+    }
+  ],
+  "head_lock_sha256": "a9c258451a85e1bc96b9d5e19368c6347d1e869751605f3bd301780ed31e5013",
+  "rule": "minimum ensemble validation BCE; smallestwidth tie1e-12; all registered widths reported on test"
+}

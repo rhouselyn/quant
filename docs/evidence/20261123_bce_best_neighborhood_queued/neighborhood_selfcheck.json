@@ -1,0 +1,31 @@
+{
+  "status": "passed",
+  "plans": [
+    {
+      "seed": 42,
+      "center": 144,
+      "min_update": 132,
+      "max_update": 156,
+      "total_updates": 156,
+      "candidate_count": 25
+    },
+    {
+      "seed": 43,
+      "center": 96,
+      "min_update": 84,
+      "max_update": 108,
+      "total_updates": 108,
+      "candidate_count": 25
+    },
+    {
+      "seed": 44,
+      "center": 288,
+      "min_update": 276,
+      "max_update": 300,
+      "total_updates": 300,
+      "candidate_count": 25
+    }
+  ],
+  "unique_diagnostic_configurations": 97,
+  "all_common_epoch_endpoints_retained": true
+}

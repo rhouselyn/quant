@@ -1,0 +1,25 @@
+[
+  {
+    "path": "hierarchy_engine.py",
+    "original_sha256": "f302189627f1c7d0b11581aa5480cb154797c9c30f54274f5e7d23fb99a08649",
+    "patched_sha256": "7796af000b2617afe5839fbd121d457a132c310a41087db4a1e9225ad1f5f0d3",
+    "patches": [
+      [
+        "from .training_state import (",
+        "from .factor_week_schedule import segment_batches, scheduled_offsets\nfrom .training_state import ("
+      ],
+      [
+        "        indices=np.random.default_rng(cfg['seed']+epoch).permutation(train_dates)",
+        "        batches=segment_batches(cfg,train_dates,epoch)\n        indices=np.concatenate([np.asarray(ts,dtype=np.int64) for ts in batches])"
+      ],
+      [
+        "        for offset in range(0,len(indices),cfg['batch_size']):\n            ts=indices[offset:offset+cfg['batch_size']].tolist()",
+        "        for offset,ts in scheduled_offsets(batches):"
+      ],
+      [
+        "int(np.ceil(len(indices)/cfg[\"batch_size\"]))",
+        "len(batches)"
+      ]
+    ]
+  }
+]

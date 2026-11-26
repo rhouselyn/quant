@@ -1,0 +1,134 @@
+# Baseline (2026-11-04, fourth switch): the ORIGINAL 30-feature monopen model,
+# retrained on the current akshare-hfq dataset (ak2000, 1399 weeks).
+# Only the dataset changed relative to the 2004-yahoo baseline; architecture,
+# feature set (30), loss, 8 epochs and split calendar (train->2018,
+# val 2018-2020, test 2021+) are unchanged.  Frozen reference ledger =
+# merge_abl2000_base_3seed (3 seeds x best+/-1 ens3 z-fusion, 283 test weeks).
+# fin2 (32 features) was retired by the abl2000 2x2: same-start 30 vs 32
+# RankIC gap C-D +0.0069 (t=3.40) and fin2/32 had the worst official long-only
+# book (+26.0bps/Sharpe 0.850); archived as
+# configs/hierarchical_580_monopen_baseline_fin2_20261104.yaml.
+# Deployment candidate (recency split, not this baseline):
+# abl2000_base_r2023, 5 seeds, train->2023-10, val 2023-11..2026-08.
+seed: 42
+n_stocks: 580
+activation_checkpointing: true
+n_days: 1399
+frequency: weekly
+lookback: 40
+context_lengths:
+- 40
+n_features: 36
+feature_names:
+- ret1
+- ret2
+- ret5
+- ret10
+- ret20
+- ret60
+- oc
+- hl
+- close_pos
+- vol5
+- vol20
+- vol60
+- mom5
+- mom20
+- mom60
+- vlog
+- vchg
+- volume_z5
+- volume_z20
+- volume_z60
+- range5
+- range20
+- range60
+- amount_z20
+- d_on
+- d_in
+- dfront
+- d_onn
+- d_back
+- d_mon
+d_model: 128
+n_layers: 4
+embedding_dim: 128
+n_score_heads: 1
+group_size: 8
+batch_size: 16
+epochs: 8
+learning_rate: 0.0008
+weight_decay: 1.0e-05
+train_end: 939
+valid_end: 1096
+transaction_cost_bps: 10
+label_mode: open_open
+execution: monday_open
+score_weight: 1.0
+temporal_weight: 0.1
+rankic_weight: 0.5
+rankic_temperature: 0.05
+block_rank_weight: 0.0
+block_rank_blocks: 4
+block_rank_temperature: 0.1
+score_temperature: 1.0
+temperature: 0.1
+temporal_horizon: 5
+temporal_horizons:
+- 5
+extreme_frac: 0.2
+ema_decay: 0.99
+group_weight: 0.0
+group_warmup_epochs: 0
+provider: yahoo
+cache_path: data/sw_580_observed_features_2000_fri_path30/weekly.parquet
+output_dir: outputs
+score_top_weight: 1.0
+score_bottom_weight: 1.0
+selection_metric: long_net_sharpe
+long_top_n: 20
+save_epoch_checkpoints: false
+save_epoch_scores: true
+screened_universe: true
+universe_name: 'baseline: original monopen 30-feature recipe on the current ak2000
+  dataset'
+universe_path: data/sw_580_observed_features_2000_fri_path30/universe.csv
+industry_classification: Shenwan level 1 (current snapshot, retrospective)
+prepare_command: python scripts/prepare_hierarchy_580_mon.py --freq W-FRI --start
+  2000-01-07 --n-weeks 1399 --valid-start 939 --path-set path6 --out data/sw_580_observed_features_2000_fri_path30
+  --raw-dir data/sw_file_20/raw_ak2000 --cutoff 2026-10-23 (akshare hfq full rebuild;
+  + scripts/add_fin_features.py for fin columns)
+anchor: Friday (W-FRI bars, 2000-01-07 .. 2026-10-23) + daily-path features, akshare
+  hfq prices
+encoder_chunk_size: 580
+model_type: hierarchical_market
+market_path: data/sw_580_observed_features_2000_fri_path30/market_features.csv
+attention_heads: 4
+global_layers: 2
+market_tokens: 1
+market_features: 6
+relation_gate_init: 0.0
+dropout: 0.1
+eval_batch_dates: 4
+min_history_weeks: 32
+common_training_horizon: 5
+torch_num_threads: 4
+freeze_relation_gates: true
+industry_exposure_weight: 1.0
+temporal_encoder: attn
+temporal_heads: 4
+attn_ffn_mult: 3
+
+# F1: industry-relative inputs (base columns demeaned within SW L1 industry,
+# then rescaled cross-sectionally).  n_features 30 -> 36.
+industry_relative_names:
+- ret5
+- ret20
+- ret60
+- vol20
+- range20
+- amount_z20
+
+# M1+F1: both changes in one model.
+market_film: true
+market_film_hidden: 16

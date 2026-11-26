@@ -1,0 +1,25 @@
+{
+  "files": {
+    "audit.json": "0f73921e5d6eb73bd6407ba945ba417ceb34f90d9d526f626fe2112d9f052bcb",
+    "install_validation.json": "5abd0cde6c8ae2c6627e8e2912c8f83eed842dd4b4fe39f57d2f8fa200a7ced1",
+    "reviewer_followups.txt": "b4c4561a55b2313cf44b52b0dc485ba25408338c178c0a3e9377279fa7d7fd1f",
+    "reviewer_prompt.txt": "8542afefa7d0dcbbbf25be4d6d6f72e16d4674b308ad23a071b950e16085d073",
+    "reviewer_raw.md": "b7e5d4f96a15b8a7efe10a0172b24f2920ac47d96870dd39fb0977dc2193f71a",
+    "target_before.json": "83ac33c03e051377710e74bc5a2e17575b533e58f1f67868b4c0e5a2cb5eee4f",
+    "verification.json": "7ef0b7343cb7b6ea1344cdd2af60bd47a99f3e46a4e8bf6f17260945cb197ac7",
+    "verify.py": "dcb18a85d5c79065fa8d7498449f8dc9df62bd083b03d968d3cc1defb2a2a7ed",
+    "current_source/scripts/complementary_books_data.py": "88f2d7a99450e4f4710ebb3158805008db0d5cb15f9d8a93b88b6e1cfc1ec61c",
+    "current_source/scripts/evaluate_dataset_three_year.py": "e55d0bd173d6e614597ec8d450e02694fcb22c826bce14a919aa3b1a7ccc7d2d",
+    "current_source/scripts/eval_dataset_experiments.py": "46b3100d4daad230507f92c10b159e03a139a8ba6207f7c828993ab7bc454cdd",
+    "current_source/scripts/eval_weekly_architecture.py": "312563181e8e5a5759aa1d53e239d08989785c1f012a6ed0e8feb2fdc319eacd",
+    "current_source/scripts/r1111_common.py": "840dd39011b0ba477eb1ded0375fc0a59d942dc8bd0fc59af738fdd60713ee0f",
+    "current_source/scripts/replay_ensemble_frozen_bce.py": "a2688b889e95ba515f0722801f75510df5119dc5d38e9c6c3cec7f39f93a9d01",
+    "current_source/scripts/replay_kit_risk.py": "edf206fea0d45036cdc38ecf8dd1fd9c495235623c19002bd1876a3d1fcc8ae2",
+    "current_source/scripts/replay_tail_rerank.py": "d41aaf7ec1655725037573feb13eaee4e61939f221f19141d82037d58694b0b3",
+    "current_source/scripts/report_rolling_anchor_seeds.py": "900cb4832c1429d5b6810efa237680b830c9005f04e9d223bd21ead5031f47da"
+  },
+  "upstream_revision": "4ba94ae2a1c1fbbb14858750dd8764cabf6c28bd",
+  "install_manifest_sha256": "b886c7839487b54b56a6498eeaedeae5548c19f37535da754990c70e03a3a1e8",
+  "report_sha256": "65a1772f58c5fd39fe5bf9e1b9f8e6d30b01a00a14d6e46de1cda71c2aa3b0f1",
+  "AGENTS_sha256": "bc5c1e955833beba3bf9d38d616b459edce8e9902f2f0caf8134310545b06dfe"
+}

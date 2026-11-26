@@ -1,0 +1,13 @@
+case,policy,suffix,weekly_rows,max_net_error
+NB,e3,plain,1180,0.0
+NB,e3,fixed5,1180,0.0
+NB,best,plain,1180,0.0
+NB,best,fixed5,1180,0.0
+MB,e3,plain,1180,0.0
+MB,e3,fixed5,1180,0.0
+MB,best,plain,1180,0.0
+MB,best,fixed5,1180,0.0
+NC,e3,plain,1180,0.0
+NC,e3,fixed5,1180,0.0
+NC,best,plain,1180,0.0
+NC,best,fixed5,1180,0.0

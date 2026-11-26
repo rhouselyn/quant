@@ -1,0 +1,8 @@
+{
+  "id": "cloud-test-20261121-a",
+  "remote_dir": "root/private_data/scnet-monitor-cloud-test-20261121-a",
+  "tasks": [
+    "prepare",
+    "evaluate"
+  ]
+}

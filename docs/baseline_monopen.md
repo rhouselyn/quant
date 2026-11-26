@@ -1,6 +1,6 @@
 # 基准操作文件：monopen 30 特征标准训练验证流程（2026-11-04 修订）
 
-本文件是仓库的**当前默认臂**：任何新想法都以此为对照、相对它只改一处、用同一套流程验证。
+当前研究组合对照已于2026-11-23登记为[新P6＋原线性精排＋旧冻结5%BCE](combination_baseline.md)。本文件保留历史monopen模型流程及各版研究基线的复现口径，后续组合研究以新登记为默认对照。
 配套：配置 `configs/hierarchical_580_monopen_baseline.yaml`，一键入口 `scripts/run_monopen_baseline.py`。
 历史全账见 [experiment_ledger.md](experiment_ledger.md)；本文件只固化"标准流程"。
 

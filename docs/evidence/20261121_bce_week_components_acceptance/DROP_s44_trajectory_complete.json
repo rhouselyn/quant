@@ -1,0 +1,11 @@
+{
+  "status": "complete",
+  "kind": "DROP",
+  "seed": 44,
+  "registered_weeks": 733,
+  "native_steps": 368,
+  "matched_steps": 384,
+  "actual_updates": 384,
+  "saved_validation_segments": 16,
+  "parent_native_checkpoints_reproduced": 0
+}

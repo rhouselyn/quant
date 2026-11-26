@@ -1,0 +1,20 @@
+{
+  "aris-experiment-audit": {
+    "frontmatter": "Skill is valid!",
+    "explicit_only": true,
+    "installed_hashes_match": true,
+    "upstream_snapshot_unchanged": true
+  },
+  "aris-result-to-claim": {
+    "frontmatter": "Skill is valid!",
+    "explicit_only": true,
+    "installed_hashes_match": true,
+    "upstream_snapshot_unchanged": true
+  },
+  "aris-claim-challenge": {
+    "frontmatter": "Skill is valid!",
+    "explicit_only": true,
+    "installed_hashes_match": true,
+    "upstream_snapshot_unchanged": true
+  }
+}

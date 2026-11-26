@@ -1,0 +1,92 @@
+[
+  {
+    "kind": "DROP",
+    "seed": 42,
+    "checked_steps": [
+      48,
+      96,
+      138,
+      144
+    ]
+  },
+  {
+    "kind": "DROP",
+    "seed": 43,
+    "checked_steps": [
+      48,
+      96,
+      138,
+      144
+    ]
+  },
+  {
+    "kind": "DROP",
+    "seed": 44,
+    "checked_steps": [
+      48,
+      96,
+      138,
+      144
+    ]
+  },
+  {
+    "kind": "ADD",
+    "seed": 42,
+    "checked_steps": [
+      48,
+      96,
+      144,
+      153
+    ]
+  },
+  {
+    "kind": "ADD",
+    "seed": 43,
+    "checked_steps": [
+      48,
+      96,
+      144,
+      153
+    ]
+  },
+  {
+    "kind": "ADD",
+    "seed": 44,
+    "checked_steps": [
+      48,
+      96,
+      144,
+      153
+    ]
+  },
+  {
+    "kind": "BOTH",
+    "seed": 42,
+    "checked_steps": [
+      48,
+      96,
+      144,
+      147
+    ]
+  },
+  {
+    "kind": "BOTH",
+    "seed": 43,
+    "checked_steps": [
+      48,
+      96,
+      144,
+      147
+    ]
+  },
+  {
+    "kind": "BOTH",
+    "seed": 44,
+    "checked_steps": [
+      48,
+      96,
+      144,
+      147
+    ]
+  }
+]

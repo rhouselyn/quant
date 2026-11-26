@@ -1,0 +1,6 @@
+{
+  "status": "failed",
+  "pid": 38984,
+  "updated_at": "2026-11-21T15:49:36.619917+00:00",
+  "error": "CalledProcessError(1, ['C:\\\\Users\\\\14815\\\\anaconda3\\\\python.exe', '-u', 'C:\\\\Users\\\\14815\\\\Projects\\\\quant\\\\outputs\\\\bce_local_updates_v1\\\\source\\\\scripts\\\\run_bce_local_updates.py', '--mode', 'train', '--kind', 'DROP', '--seed', '42'])"
+}

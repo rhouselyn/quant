@@ -1,0 +1,206 @@
+[
+  {
+    "source": "outputs\\bce_week_components_v1\\queue_registration.json",
+    "copy": "queue_registration.json",
+    "sha256": "e00000c38a496d5089c5c861cc6b94cab6f46ce47808b654112c702eaa764d54",
+    "bytes": 1669
+  },
+  {
+    "source": "outputs\\bce_week_components_v1\\input_manifest.json",
+    "copy": "input_manifest.json",
+    "sha256": "b2ebe3e11e5279a1e877f447b2f8b8acf6bdab50e2ab97c1a69740627089f09e",
+    "bytes": 26137
+  },
+  {
+    "source": "outputs\\bce_week_components_v1\\source_patch.json",
+    "copy": "source_patch.json",
+    "sha256": "83cd5797dbb765d55ea27ec269963e24b306286bbc3117fa78e86bdb3698185c",
+    "bytes": 1017
+  },
+  {
+    "source": "outputs\\bce_week_components_v1\\cpu_selfcheck.json",
+    "copy": "cpu_selfcheck.json",
+    "sha256": "71bef87bb7261098a094c1669977ddf036e4dc47840dcd562163b6b189d94ace",
+    "bytes": 303
+  },
+  {
+    "source": "outputs\\bce_week_components_v1\\schedule_selfcheck.csv",
+    "copy": "schedule_selfcheck.csv",
+    "sha256": "3399f7e6b3b34343f8b05eeb66a2c1c1fae11b7f231b02c25e9b98c0b8ab4693",
+    "bytes": 375
+  },
+  {
+    "source": "outputs\\bce_week_components_v1\\planned_trajectories.csv",
+    "copy": "planned_trajectories.csv",
+    "sha256": "3c584d209dbeb265c9f511d2c37293cd710ac9e9eacf66c3b8e137b56e555472",
+    "bytes": 379
+  },
+  {
+    "source": "outputs\\bce_week_components_v1\\training_support.csv",
+    "copy": "training_support.csv",
+    "sha256": "20bb8aeb5a279172f8e3d0613bb9aed5b41e349e112c28647780a8e9466c7c32",
+    "bytes": 75396
+  },
+  {
+    "source": "outputs\\bce_week_components_v1\\backbone_dates.json",
+    "copy": "backbone_dates.json",
+    "sha256": "48eddcfb164ce7a492b96c7b502267138c2bffc8b6120387b156d11a459aa42a",
+    "bytes": 58670
+  },
+  {
+    "source": "outputs\\bce_week_components_v1\\date_differences.json",
+    "copy": "date_differences.json",
+    "sha256": "a09a6c8ff5fc29d1aac3214cc3aa1a3639c7fdc224675fd65bcbc38c2d71d7ea",
+    "bytes": 1487
+  },
+  {
+    "source": "outputs\\bce_week_components_v1\\added_week_loss_support.csv",
+    "copy": "added_week_loss_support.csv",
+    "sha256": "9685048216fa26f264b75398941cfc84aea2c24fae71c33c21e10988cda00084",
+    "bytes": 964
+  },
+  {
+    "source": "docs\\research_20261120_bce_week_components_protocol.md",
+    "copy": "protocol.md",
+    "sha256": "877efee499a0226791fc166a5bb6c824749f5f314fe58eab3c99dad46c905558",
+    "bytes": 6849
+  },
+  {
+    "source": "docs\\research_20261120_bce_week_components_results.md",
+    "copy": "queue_handoff.md",
+    "sha256": "457692957c24391d2d34208a80ef33be22661ac58e69be6494bdbd718575bc5f",
+    "bytes": 3734
+  },
+  {
+    "source": "outputs\\bce_week_components_v1\\configs\\ADD_s42.yaml",
+    "copy": "configs/ADD_s42.yaml",
+    "sha256": "066a729c8cdb03701ebcd00ffb233a7e3025fa3daaee9125f6270ba55cec8f32",
+    "bytes": 2988
+  },
+  {
+    "source": "outputs\\bce_week_components_v1\\configs\\ADD_s43.yaml",
+    "copy": "configs/ADD_s43.yaml",
+    "sha256": "0e5c6cf68469f9343f07de92373aa2d0f3c20b4c7b3bd65df75878747d276e5e",
+    "bytes": 2988
+  },
+  {
+    "source": "outputs\\bce_week_components_v1\\configs\\ADD_s44.yaml",
+    "copy": "configs/ADD_s44.yaml",
+    "sha256": "5a14b3f3e95bab97b1a8e848633d71487d99666429cd19d6bc3dc826546b97b2",
+    "bytes": 2988
+  },
+  {
+    "source": "outputs\\bce_week_components_v1\\configs\\BOTH_s42.yaml",
+    "copy": "configs/BOTH_s42.yaml",
+    "sha256": "051c61540e31664cba20da4fd2da1881bee2a0d7b5b9b6d81f98bbc7550e7142",
+    "bytes": 2990
+  },
+  {
+    "source": "outputs\\bce_week_components_v1\\configs\\BOTH_s43.yaml",
+    "copy": "configs/BOTH_s43.yaml",
+    "sha256": "b6436177e011d5f63f06b3dd21f51a99732349509e0b1127f9fa4ae63903a2b2",
+    "bytes": 2990
+  },
+  {
+    "source": "outputs\\bce_week_components_v1\\configs\\BOTH_s44.yaml",
+    "copy": "configs/BOTH_s44.yaml",
+    "sha256": "e8e75737430623d2d8a02d5e0644423ea124bdf90e19101437b4d4fe382a9e70",
+    "bytes": 2990
+  },
+  {
+    "source": "outputs\\bce_week_components_v1\\configs\\DROP_s42.yaml",
+    "copy": "configs/DROP_s42.yaml",
+    "sha256": "3150a9db0630486cc2e45158941b57bee74178dd154b8df474bb29405b9837e6",
+    "bytes": 2990
+  },
+  {
+    "source": "outputs\\bce_week_components_v1\\configs\\DROP_s43.yaml",
+    "copy": "configs/DROP_s43.yaml",
+    "sha256": "a930be3603c7ac6df99bdb53b881a9876dc4eb326c43ef13a57d664d2ab91269",
+    "bytes": 2990
+  },
+  {
+    "source": "outputs\\bce_week_components_v1\\configs\\DROP_s44.yaml",
+    "copy": "configs/DROP_s44.yaml",
+    "sha256": "bc9602bc521bff324a94da69f4fba18cc701ec9c2364d8a2b3b8977e1d8916ca",
+    "bytes": 2990
+  },
+  {
+    "source": "outputs\\bce_week_components_v1\\plans\\ADD_s42.json",
+    "copy": "plans/ADD_s42.json",
+    "sha256": "3e5b1fa5d9a7a7b63b89c4c060713f06c897fde158a93b9b4d252fa897d525d7",
+    "bytes": 233963
+  },
+  {
+    "source": "outputs\\bce_week_components_v1\\plans\\ADD_s43.json",
+    "copy": "plans/ADD_s43.json",
+    "sha256": "9f2226685349d8dc97a0cd7dedf2c776a23b918ef3d2eca7fbf6c06689c523a6",
+    "bytes": 233963
+  },
+  {
+    "source": "outputs\\bce_week_components_v1\\plans\\ADD_s44.json",
+    "copy": "plans/ADD_s44.json",
+    "sha256": "f4f3f0af3e8938a799dc572f6e13d473f3044e7346ffdf922f25bc435c4a0f0c",
+    "bytes": 233963
+  },
+  {
+    "source": "outputs\\bce_week_components_v1\\plans\\BOTH_s42.json",
+    "copy": "plans/BOTH_s42.json",
+    "sha256": "c841b849b22b90a8f63a4fdadcedcfd3e324f2acd5959b3aa19dbc69e7479646",
+    "bytes": 225342
+  },
+  {
+    "source": "outputs\\bce_week_components_v1\\plans\\BOTH_s43.json",
+    "copy": "plans/BOTH_s43.json",
+    "sha256": "9bb9a0009a52bc470cd27cbc742f28d37b26bfd06e5e23a064334ee72354e97b",
+    "bytes": 225342
+  },
+  {
+    "source": "outputs\\bce_week_components_v1\\plans\\BOTH_s44.json",
+    "copy": "plans/BOTH_s44.json",
+    "sha256": "42daa90fe5b932cfd1f32371a7445d39491a5848b9786694d733aef783b4ee1d",
+    "bytes": 225342
+  },
+  {
+    "source": "outputs\\bce_week_components_v1\\plans\\DROP_s42.json",
+    "copy": "plans/DROP_s42.json",
+    "sha256": "3663e2574ccd9033877373af8a25ff32301d368e16163643b918b8cf1c0f3847",
+    "bytes": 220920
+  },
+  {
+    "source": "outputs\\bce_week_components_v1\\plans\\DROP_s43.json",
+    "copy": "plans/DROP_s43.json",
+    "sha256": "a7e558bec1f052be96af8ad872d7749d445cfcf6547179d4c0085b474982e8b9",
+    "bytes": 220920
+  },
+  {
+    "source": "outputs\\bce_week_components_v1\\plans\\DROP_s44.json",
+    "copy": "plans/DROP_s44.json",
+    "sha256": "3ae77024c501df5a048d0601af11ae13265e15f23cf5305ac5f81ebca7484752",
+    "bytes": 220920
+  },
+  {
+    "source": "outputs\\bce_week_components_v1\\source\\scripts\\run_bce_week_components.py",
+    "copy": "run_bce_week_components.py",
+    "sha256": "6720fadbb6334cbb479d42ee9a3f21f474d05e94d414e2326e9d972bb662533e",
+    "bytes": 8693
+  },
+  {
+    "source": "outputs\\bce_week_components_v1\\source\\scripts\\train_bce_week_components.py",
+    "copy": "train_bce_week_components.py",
+    "sha256": "cb9144536b82ed346089fbfe107784933154de0936bb1d0d8ec193a50e07403f",
+    "bytes": 9068
+  },
+  {
+    "source": "outputs\\bce_week_components_v1\\source\\scripts\\finish_bce_week_components.py",
+    "copy": "finish_bce_week_components.py",
+    "sha256": "2403fac3cf488f213b91bac5428beeb0a032b3c970ca6a796bda11d48a30a655",
+    "bytes": 29817
+  },
+  {
+    "source": "outputs\\bce_week_components_v1\\source\\src\\quant_mvp\\factor_week_schedule.py",
+    "copy": "factor_week_schedule.py",
+    "sha256": "9f25f913c094d8f9274751f0d6a0f9746914986b7a25630b5711801bb3285eb3",
+    "bytes": 1895
+  }
+]

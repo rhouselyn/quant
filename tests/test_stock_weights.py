@@ -38,5 +38,22 @@ class StockWeightTests(unittest.TestCase):
         self.assertTrue(torch.isfinite(s.grad).all())
 
 
+class CutoffPairwiseTests(unittest.TestCase):
+    def test_correct_long_and_short_order_lowers_loss_and_has_gradients(self):
+        from quant_mvp.model import cutoff_pairwise_loss
+        good=torch.tensor([[3.,2.,1.,0.,-1.,-3.]],requires_grad=True)
+        bad=torch.tensor([[0.,2.,1.,3.,-1.,2.]],requires_grad=True)
+        long_pairs=[(torch.tensor([0]),torch.tensor([1,2]))]
+        short_pairs=[(torch.tensor([5]),torch.tensor([3,4]))]
+        good_loss=cutoff_pairwise_loss(good,long_pairs,short_pairs)
+        bad_loss=cutoff_pairwise_loss(bad,long_pairs,short_pairs)
+        self.assertLess(good_loss.item(),bad_loss.item())
+        good_loss.backward()
+        self.assertLess(good.grad[0,0].item(),0.)
+        self.assertTrue(bool((good.grad[0,1:3]>0).all()))
+        self.assertGreater(good.grad[0,5].item(),0.)
+        self.assertTrue(bool((good.grad[0,3:5]<0).all()))
+
+
 if __name__ == '__main__':
     unittest.main()

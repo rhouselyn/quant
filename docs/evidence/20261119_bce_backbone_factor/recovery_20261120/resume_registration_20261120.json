@@ -1,0 +1,18 @@
+{
+  "as_of": "2026-11-20T01:38:23.911835+08:00",
+  "supervisor_pid": 3516,
+  "live_state_snapshot": {
+    "status": "waiting_gpu",
+    "pid": 3516,
+    "updated_at": "2026-11-19T17:38:19.299351+00:00",
+    "owner": {
+      "pid": 35128,
+      "task": "stock_option_joint_v1"
+    }
+  },
+  "protocol_unchanged": true,
+  "completed_backbones_verified": 6,
+  "remaining_backbones": 6,
+  "resume_stdout": "outputs/bce_backbone_factor_v1/supervisor.resume_20261120.log",
+  "source_manifest_sha256": "9d0c7e2dcb6bed0e1074dda4066c03442263258f9f7969b6252ddd3c8e7c0288"
+}

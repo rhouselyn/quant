@@ -1,0 +1,54 @@
+{
+  "audit_skill": "aris-experiment-audit",
+  "audit_id": "aris-readonly-audit",
+  "status": "complete",
+  "verdict": "WARN",
+  "numerical_checks": "PASS",
+  "reviewer_agent": "/root/aris_readonly_reviewer",
+  "reviewer_model": "unknown",
+  "executor_model": "unknown",
+  "review_independence": "same-family",
+  "acceptance_status": "provisional",
+  "initial_context": "fresh; paths and checklist only",
+  "followups": "reviewer_followups.txt; after reviewer reported its finding",
+  "findings": [
+    {
+      "id": "F1",
+      "severity": "WARN",
+      "new_vs_old_audit": true,
+      "summary": "Recorded formula helper hash differs from current file and earlier reports; actual called helper dependencies not fully covered by main input manifest",
+      "recorded": "30cdf67451572c842788a449250eae65ae96202d3019e5634984732fce18c5dc",
+      "current": "900cb4832c1429d5b6810efa237680b830c9005f04e9d223bd21ead5031f47da",
+      "historical_version_reason": "unknown",
+      "confirmed_return_error": false
+    }
+  ],
+  "deterministic_coverage": {
+    "input_hashes": 28,
+    "output_hashes": 4,
+    "weekly_rows": 8260,
+    "full_metrics": 28,
+    "annual_metrics": 168,
+    "paired_rows": 28,
+    "parent_fixed50_cases": 14
+  },
+  "readonly": {
+    "before_files": 11,
+    "includes_own_frozen_protocol": true,
+    "all_before_hashes_unchanged": true,
+    "batch_directory_file_set_unchanged": true,
+    "all_28_manifest_inputs_still_match": true,
+    "AGENTS_sha256": "bc5c1e955833beba3bf9d38d616b459edce8e9902f2f0caf8134310545b06dfe"
+  },
+  "unverified": [
+    "historical helper version recovery",
+    "full per-stock execution replay",
+    "all parent training/OOF/selection/rank generation",
+    "complete vendor PIT and raw price accuracy",
+    "real loan inventory and auction fills",
+    "cross-family review",
+    "other two skills real-batch end-to-end runs",
+    "next-turn host discovery UI"
+  ],
+  "generated_at": "2026-11-21T20:52:07.898466+08:00"
+}

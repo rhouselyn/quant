@@ -1,0 +1,67 @@
+[
+  {
+    "source": "outputs\\bce_width_only_v1\\acceptance_20261124\\audit.py",
+    "copy": "audit.py",
+    "sha256": "98f54ff137568b01e3e7e169cc1b1fe98860d06b5f5f8f7cc955c4d462043171"
+  },
+  {
+    "source": "outputs\\bce_width_only_v1\\acceptance_20261124\\verification.json",
+    "copy": "verification.json",
+    "sha256": "006b8dc15926a40861908a46aa62e0a57e280278ee3a15c6a4f9b9ee4df6ad81"
+  },
+  {
+    "source": "outputs\\bce_width_only_v1\\acceptance_20261124\\metrics_with_accuracy.csv",
+    "copy": "metrics_with_accuracy.csv",
+    "sha256": "335792b7244ac9b577c4c4e2d7dc66b3fa59c1d33f3d1a47861f499ff7af8b0d"
+  },
+  {
+    "source": "outputs\\bce_width_only_v1\\acceptance_20261124\\selected_steps.csv",
+    "copy": "selected_steps.csv",
+    "sha256": "ab26609adda4923b22650cebd82f5dff5a6efae20188b6493cb00e61d98fc587"
+  },
+  {
+    "source": "outputs\\bce_width_only_v1\\input_manifest.json",
+    "copy": "input_manifest.json",
+    "sha256": "c8d26358ad8eb1b428bc1586342ef0201a26b1d205fbb9fef5b1dd68e6fb6719"
+  },
+  {
+    "source": "outputs\\bce_width_only_v1\\complete.json",
+    "copy": "complete.json",
+    "sha256": "f7ad200b2904124dcdbe8604abaf85909e5b79780604a9297cdbf86ddf194722"
+  },
+  {
+    "source": "outputs\\bce_width_only_v1\\validation_curve.csv",
+    "copy": "validation_curve.csv",
+    "sha256": "010b233ad4860ea83e5d28f9bdb882ce4a7f700f796901693ffc21f6b0561c7f"
+  },
+  {
+    "source": "outputs\\bce_width_only_v1\\width_selection_lock.json",
+    "copy": "width_selection_lock.json",
+    "sha256": "d80e62b9f94c466c49111ea8b238510bae5fe480c7853184e349dcdad85ec732"
+  },
+  {
+    "source": "outputs\\bce_width_only_v1\\reuse_inventory.csv",
+    "copy": "reuse_inventory.csv",
+    "sha256": "2ea5ef390bd2a4bd984d385947463c0a1d29fb5f1b14d7a57e52a2beff0dfe61"
+  },
+  {
+    "source": "outputs\\bce_width_only_v1\\paired.csv",
+    "copy": "paired.csv",
+    "sha256": "a0f84c7f5a57cb7c5b79b056cc60ec269d724a25720023f3bd5c41b63178cb6b"
+  },
+  {
+    "source": "outputs\\bce_width_only_v1\\directions.csv",
+    "copy": "directions.csv",
+    "sha256": "00d04f0c20dbdf468083496cb7f5b63748e9833c9723a1ee78f3bbe15ebdfb61"
+  },
+  {
+    "source": "outputs\\bce_width_only_v1\\source\\frozen_head.py",
+    "copy": "frozen_head.py",
+    "sha256": "6d24aa4c7a0cc98e24b735c29f095b7b82fd213b579e497bb99786f4cec57ef3"
+  },
+  {
+    "source": "outputs\\bce_width_only_v1\\source\\run_bce_width_only.py",
+    "copy": "run_bce_width_only.py",
+    "sha256": "12ad0b2c770587d90296875987eeac7e47819f69db25de8c13873a8a120777c2"
+  }
+]

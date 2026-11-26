@@ -1,0 +1,80 @@
+[
+  {
+    "source": "outputs\\bce_backbone_factor_v1\\acceptance_20261120\\accuracy_and_magnitude.csv",
+    "copy": "accuracy_and_magnitude.csv",
+    "bytes": 2631,
+    "sha256": "d58e7eee3b3bd527453f0c163eb873cd51ff70d5b782d5b9ecf9cd9c9ca6a031"
+  },
+  {
+    "source": "outputs\\bce_backbone_factor_v1\\acceptance_20261120\\all_metrics_with_accuracy.csv",
+    "copy": "all_metrics_with_accuracy.csv",
+    "bytes": 26524,
+    "sha256": "a7aabc2951d31f15269b26e22fcf6747a472e1217c9a1420b8310fddfb99a0a0"
+  },
+  {
+    "source": "outputs\\bce_backbone_factor_v1\\acceptance_20261120\\audit.py",
+    "copy": "audit.py",
+    "bytes": 14068,
+    "sha256": "bff7e731947176e5d7228f70e998d2fc0a46998d554bf3d3272ed1d3ca21261a"
+  },
+  {
+    "source": "outputs\\bce_backbone_factor_v1\\acceptance_20261120\\backbone_acceptance.csv",
+    "copy": "backbone_acceptance.csv",
+    "bytes": 318,
+    "sha256": "0135887faa92fbfa7a67f729920578e3b65ac40d6fc74fda376f66afbcf0c8a8"
+  },
+  {
+    "source": "outputs\\bce_backbone_factor_v1\\acceptance_20261120\\checkpoint_selection_bridge.csv",
+    "copy": "checkpoint_selection_bridge.csv",
+    "bytes": 1980,
+    "sha256": "05634d2f4fd4098fca4bc6386e4a0f46ff4dfdc3ef5c46c9b78c37d047139c4e"
+  },
+  {
+    "source": "outputs\\bce_backbone_factor_v1\\acceptance_20261120\\direction_changes.csv",
+    "copy": "direction_changes.csv",
+    "bytes": 7669,
+    "sha256": "98d55b3016469fca7720ab214ddb45bc5db9a72b2bcfb7bb9ce328ba4b34ee78"
+  },
+  {
+    "source": "outputs\\bce_backbone_factor_v1\\acceptance_20261120\\direction_cost_attribution.csv",
+    "copy": "direction_cost_attribution.csv",
+    "bytes": 9270,
+    "sha256": "a62d20a7095a58dccf56196f3039278e8249038a45ad8ad98212c83b0c7f4e5e"
+  },
+  {
+    "source": "outputs\\bce_backbone_factor_v1\\acceptance_20261120\\final_tables.md",
+    "copy": "final_tables.md",
+    "bytes": 6297,
+    "sha256": "ef2f86740952c82838028ea2af801cbb585bc0da56230f4fff5087ce33a069f7"
+  },
+  {
+    "source": "outputs\\bce_backbone_factor_v1\\acceptance_20261120\\logit_reproduction.csv",
+    "copy": "logit_reproduction.csv",
+    "bytes": 2559,
+    "sha256": "13b3a8f9ced9f280022584f2de2f4bebe9072694905f5863761b2c39ada66aca"
+  },
+  {
+    "source": "outputs\\bce_backbone_factor_v1\\acceptance_20261120\\old_weight_reproduction.csv",
+    "copy": "old_weight_reproduction.csv",
+    "bytes": 67,
+    "sha256": "c103914b3367c17fd41129509dd541143c6d654ff5b9adc3871964086391103d"
+  },
+  {
+    "source": "outputs\\bce_backbone_factor_v1\\acceptance_20261120\\publish.py",
+    "copy": "publish.py",
+    "bytes": 15175,
+    "sha256": "b6d82aebc98c6f6cd3d5d67fa295a426468f1fa09efa32326115993543aa8f0d"
+  },
+  {
+    "source": "outputs\\bce_backbone_factor_v1\\acceptance_20261120\\verification.json",
+    "copy": "verification.json",
+    "bytes": 573,
+    "sha256": "430b1e44b859022c862b9e5c29de0c0f978c23b2e43b8c8883bbb101b95e841c"
+  },
+  {
+    "source": "docs\\research_20261120_bce_backbone_factor_acceptance_results.md",
+    "copy": "acceptance_report.md",
+    "bytes": 15710,
+    "sha256": "8c1b0c9514a8aaf9d75600ce69e9bd207c96b484a75171e1355ad21670fa9644"
+  }
+]

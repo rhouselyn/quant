@@ -1,0 +1,188 @@
+[
+  {
+    "source": "outputs\\bce_week_components_v1\\input_manifest.json",
+    "copy": "input_manifest.json",
+    "sha256": "b2ebe3e11e5279a1e877f447b2f8b8acf6bdab50e2ab97c1a69740627089f09e",
+    "bytes": 26137
+  },
+  {
+    "source": "outputs\\bce_week_components_v1\\source_patch.json",
+    "copy": "source_patch.json",
+    "sha256": "83cd5797dbb765d55ea27ec269963e24b306286bbc3117fa78e86bdb3698185c",
+    "bytes": 1017
+  },
+  {
+    "source": "outputs\\bce_week_components_v1\\cpu_selfcheck.json",
+    "copy": "cpu_selfcheck.json",
+    "sha256": "71bef87bb7261098a094c1669977ddf036e4dc47840dcd562163b6b189d94ace",
+    "bytes": 303
+  },
+  {
+    "source": "outputs\\bce_week_components_v1\\schedule_selfcheck.csv",
+    "copy": "schedule_selfcheck.csv",
+    "sha256": "3399f7e6b3b34343f8b05eeb66a2c1c1fae11b7f231b02c25e9b98c0b8ab4693",
+    "bytes": 375
+  },
+  {
+    "source": "outputs\\bce_week_components_v1\\backbone_dates.json",
+    "copy": "backbone_dates.json",
+    "sha256": "48eddcfb164ce7a492b96c7b502267138c2bffc8b6120387b156d11a459aa42a",
+    "bytes": 58670
+  },
+  {
+    "source": "outputs\\bce_week_components_v1\\date_differences.json",
+    "copy": "date_differences.json",
+    "sha256": "a09a6c8ff5fc29d1aac3214cc3aa1a3639c7fdc224675fd65bcbc38c2d71d7ea",
+    "bytes": 1487
+  },
+  {
+    "source": "outputs\\bce_week_components_v1\\training_support.csv",
+    "copy": "training_support.csv",
+    "sha256": "20bb8aeb5a279172f8e3d0613bb9aed5b41e349e112c28647780a8e9466c7c32",
+    "bytes": 75396
+  },
+  {
+    "source": "outputs\\bce_week_components_v1\\planned_trajectories.csv",
+    "copy": "planned_trajectories.csv",
+    "sha256": "3c584d209dbeb265c9f511d2c37293cd710ac9e9eacf66c3b8e137b56e555472",
+    "bytes": 379
+  },
+  {
+    "source": "outputs\\bce_week_components_v1\\predecessors_finished.json",
+    "copy": "predecessors_finished.json",
+    "sha256": "8deb8fe6f6600ee179cee3044a95125d37ce182292ce24739f9103ced32deac1",
+    "bytes": 544
+  },
+  {
+    "source": "outputs\\bce_week_components_v1\\backbone_lock.json",
+    "copy": "backbone_lock.json",
+    "sha256": "9ae3b6e2f281f3a19609cc74aef04dbdc514c79ec4fa8c4ab6c01c5f715fcdd0",
+    "bytes": 33368
+  },
+  {
+    "source": "outputs\\bce_week_components_v1\\policy_validation_points.csv",
+    "copy": "policy_validation_points.csv",
+    "sha256": "15d532e3117227d2a10091d8423adb30dd54b5a88c22eae4f2489bb2e86fda2e",
+    "bytes": 10078
+  },
+  {
+    "source": "outputs\\bce_week_components_v1\\selected_backbone_checkpoints.csv",
+    "copy": "selected_backbone_checkpoints.csv",
+    "sha256": "9f988c4c19c109ad7ac75e03416bb8d86bbe9d13491bb6c03b2f24a99144b46e",
+    "bytes": 1731
+  },
+  {
+    "source": "outputs\\bce_week_components_v1\\full_forward_checks.csv",
+    "copy": "full_forward_checks.csv",
+    "sha256": "301affc164be25b579fc8fa152cd4385fb0430a9292306f9cb9c5dedb634c10c",
+    "bytes": 6522
+  },
+  {
+    "source": "outputs\\bce_week_components_v1\\validation_lock.json",
+    "copy": "validation_lock.json",
+    "sha256": "500f28238dfa368f107fa1737cfd9751011fed81e3409ed230caa97ec7555a1c",
+    "bytes": 76832
+  },
+  {
+    "source": "outputs\\bce_week_components_v1\\training_loss.csv",
+    "copy": "training_loss.csv",
+    "sha256": "4f878a3d6a4be2bb1832890e65005766da0ab6e62b3184c3885971880db63a0f",
+    "bytes": 745547
+  },
+  {
+    "source": "outputs\\bce_week_components_v1\\loss_checks.csv",
+    "copy": "loss_checks.csv",
+    "sha256": "cd68610b440d4a940bcacc546d689360d65525e5acc12c9b8d85eec019afc1a2",
+    "bytes": 6957
+  },
+  {
+    "source": "outputs\\bce_week_components_v1\\head_identity.csv",
+    "copy": "head_identity.csv",
+    "sha256": "176e137dde72980083c04ffde5318acc379d8cb1e2ef9c3c55c402aceb8331b5",
+    "bytes": 26611
+  },
+  {
+    "source": "outputs\\bce_week_components_v1\\parent_head_reproduction.csv",
+    "copy": "parent_head_reproduction.csv",
+    "sha256": "ffc8945bda47d64fee7516545b7c2da06c4d0e83d7ddf8be563a500e6bce827e",
+    "bytes": 778
+  },
+  {
+    "source": "outputs\\bce_week_components_v1\\parent_weekly_reproduction.csv",
+    "copy": "parent_weekly_reproduction.csv",
+    "sha256": "85083498e6ec7e545c3afc44ea83c15b55d3b8d939153b6a418f31c5bec3a6c5",
+    "bytes": 328
+  },
+  {
+    "source": "outputs\\bce_week_components_v1\\selected_steps.csv",
+    "copy": "selected_steps.csv",
+    "sha256": "54560fcf58ce5e595b1f4f2f574a3a044ff20347808f4c4279f160825aba0663",
+    "bytes": 3723
+  },
+  {
+    "source": "outputs\\bce_week_components_v1\\prediction_diagnostics.csv",
+    "copy": "prediction_diagnostics.csv",
+    "sha256": "b77e0cfeb7db06f71f8d38b7e76fe64643271937bafcf186a687cfb79cb62a57",
+    "bytes": 18274
+  },
+  {
+    "source": "outputs\\bce_week_components_v1\\actual20_diagnostics.csv",
+    "copy": "actual20_diagnostics.csv",
+    "sha256": "735cd027b303e0b328d6a8d53c5a17f3ef8b2a98cbfebbb92bb00594185bbb4f",
+    "bytes": 2147
+  },
+  {
+    "source": "outputs\\bce_week_components_v1\\contrasts.csv",
+    "copy": "contrasts.csv",
+    "sha256": "c2de6c6c5042836bbc19e21529b034a30abb3e14fc86149aab5cea2d2eb076ae",
+    "bytes": 33740
+  },
+  {
+    "source": "outputs\\bce_week_components_v1\\directions.csv",
+    "copy": "directions.csv",
+    "sha256": "914c73cc4e4adee664c1694603d2d1dcb47f0ea8adc528ec1c2ca6610373d7ef",
+    "bytes": 11700
+  },
+  {
+    "source": "outputs\\bce_week_components_v1\\yearly.csv",
+    "copy": "yearly.csv",
+    "sha256": "413559cc883dede095afd7eb2ba52278a286d10cf07118a128b1f08b20448dcd",
+    "bytes": 83769
+  },
+  {
+    "source": "outputs\\bce_week_components_v1\\metrics.csv",
+    "copy": "metrics.csv",
+    "sha256": "76e17615cb99c1223f8d32050402116f355533655837018216261ab99080dcea",
+    "bytes": 31111
+  },
+  {
+    "source": "outputs\\bce_week_components_v1\\verification.json",
+    "copy": "verification.json",
+    "sha256": "2f1f0a47f06b8c43b1a9d5601996a05e6148fb1aad639a59dd4bf0de90fa7471",
+    "bytes": 318
+  },
+  {
+    "source": "docs\\research_20261120_bce_week_components_protocol.md",
+    "copy": "protocol.md",
+    "sha256": "877efee499a0226791fc166a5bb6c824749f5f314fe58eab3c99dad46c905558",
+    "bytes": 6849
+  },
+  {
+    "source": "outputs\\bce_week_components_v1\\source\\scripts\\run_bce_week_components.py",
+    "copy": "run_bce_week_components.py",
+    "sha256": "6720fadbb6334cbb479d42ee9a3f21f474d05e94d414e2326e9d972bb662533e",
+    "bytes": 8693
+  },
+  {
+    "source": "outputs\\bce_week_components_v1\\source\\scripts\\train_bce_week_components.py",
+    "copy": "train_bce_week_components.py",
+    "sha256": "cb9144536b82ed346089fbfe107784933154de0936bb1d0d8ec193a50e07403f",
+    "bytes": 9068
+  },
+  {
+    "source": "outputs\\bce_week_components_v1\\source\\scripts\\finish_bce_week_components.py",
+    "copy": "finish_bce_week_components.py",
+    "sha256": "2403fac3cf488f213b91bac5428beeb0a032b3c970ca6a796bda11d48a30a655",
+    "bytes": 29817
+  }
+]

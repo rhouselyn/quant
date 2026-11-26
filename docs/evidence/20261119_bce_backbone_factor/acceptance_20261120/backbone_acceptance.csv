@@ -1,0 +1,13 @@
+arm,seed,best_epoch,weeks,full_state,optimizer_steps
+OO,42,3,763,True,384
+NO,42,2,779,True,392
+ON,42,3,763,True,384
+NN,42,3,779,True,392
+OO,43,2,763,True,384
+NO,43,2,779,True,392
+ON,43,5,763,True,384
+NN,43,5,779,True,392
+OO,44,6,763,True,384
+NO,44,4,779,True,392
+ON,44,3,763,True,384
+NN,44,4,779,True,392

@@ -1,0 +1,10 @@
+{
+  "status": "complete",
+  "heads": 24,
+  "head_training_rows": 2400,
+  "test_signals": 20,
+  "metric_rows": 80,
+  "weekly_rows": 23600,
+  "lock_sha256": "f381823184ef22a29b1e3641c776902037771cca191d1a459af6a8e39006df0a",
+  "metric_sha256": "73c2809991ab6a02548d92465ec7adabec76612067e281eb024d1bf2e812327a"
+}

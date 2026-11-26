@@ -224,11 +224,11 @@ def baostock_panel(n_stocks: int = 200, n_days: int = 1260, seed: int = 42,
     return panel[panel.date.isin(dates)].sort_values(["symbol", "date"]).reset_index(drop=True)
 
 
-def aggregate_weekly(panel: pd.DataFrame) -> pd.DataFrame:
-    """Aggregate daily OHLCV bars to Friday-ending weekly bars.
+def aggregate_weekly(panel: pd.DataFrame, freq: str = "W-FRI") -> pd.DataFrame:
+    """Aggregate daily OHLCV bars to weekly bars ending on ``freq``'s weekday.
 
-    ``date`` is labelled with the end of the trading week (Friday).  A week
-    containing a holiday therefore still receives the next Friday label, while
+    ``date`` is labelled with the end of the aggregation window.  A window
+    containing a holiday therefore still receives the next anchor label, while
     OHLC values are taken from the observations that actually traded.  This
     helper intentionally aggregates only raw OHLCV columns so it can also be
     used on a cached daily panel before feature engineering.
@@ -248,7 +248,7 @@ def aggregate_weekly(panel: pd.DataFrame) -> pd.DataFrame:
     }
     if "amount" in raw.columns:
         agg["amount"] = "sum"
-    out = (raw.groupby(["symbol", pd.Grouper(key="date", freq="W-FRI", label="right", closed="right")],
+    out = (raw.groupby(["symbol", pd.Grouper(key="date", freq=freq, label="right", closed="right")],
                        sort=True, observed=True)
               .agg(agg).reset_index())
     out = out.dropna(subset=["close"]).sort_values(["symbol", "date"]).reset_index(drop=True)

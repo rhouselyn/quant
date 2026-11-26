@@ -1,0 +1,9 @@
+{
+  "source_width_selection_sha256": "d80e62b9f94c466c49111ea8b238510bae5fe480c7853184e349dcdad85ec732",
+  "signal_sha256": "9a487e7bd686ec2a710912f45b709a1c00106e07881555d8134a477262ba982a",
+  "baskets_sha256": "9c93a787848240ccd07792bdd37f355116350a9db2f74409d558695ebb2207be",
+  "width48_user_requested": true,
+  "registered_vs_controlled32_changed_dates": [
+    "2023-02-24"
+  ]
+}

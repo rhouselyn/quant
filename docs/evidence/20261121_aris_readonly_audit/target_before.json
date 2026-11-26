@@ -1,0 +1,13 @@
+{
+  "outputs/ensemble_frozen_bce_v1/audit_20261120.json": "dac42624044f211a09f895c8d1c1bcfadde29fc11d32122729dd230e391a440f",
+  "outputs/ensemble_frozen_bce_v1/complete.json": "fed840098a45e259e4666cd8eb59bebb08a2fbe479ed894928849f5b1ffa6d4e",
+  "outputs/ensemble_frozen_bce_v1/input_manifest.json": "71a1eb9a4437451c58dec0725747e2124352cbbb81b4a25b2f0406f7a0841240",
+  "outputs/ensemble_frozen_bce_v1/metrics.csv": "d5f2ad80dfdbbb108c4504724ab7af5cebe2c8e39fea2145a264c35c9c944986",
+  "outputs/ensemble_frozen_bce_v1/paired.csv": "13b20683dcb53d0ff56a92d656a3722860fff3224edbcefb6742c41d55977ac0",
+  "outputs/ensemble_frozen_bce_v1/weekly.parquet": "abfe0be4a860fe67f2827e99437481455bd8ab9561a0f589b02216d4e1b1f180",
+  "outputs/ensemble_frozen_bce_v1/yearly.csv": "c0dd2654a4ff99d0af9f422fe12f5c1b5e6f7ddc9a323d2eaf09803dbc8f6605",
+  "docs/research_20261120_ensemble_frozen_bce_protocol.md": "fb9777bd8ec739ef2b9f09747ddcefb5f37e3ef4bb1fca8fa07f3d82c6c6a0bd",
+  "docs/research_20261120_ensemble_frozen_bce_results.md": "41e729d29267c4772c5e2b5e587a84b63bb4d13eb8d7eb020dd6636f2bb56fad",
+  "scripts/replay_ensemble_frozen_bce.py": "a2688b889e95ba515f0722801f75510df5119dc5d38e9c6c3cec7f39f93a9d01",
+  "docs/research_20261121_aris_readonly_audit_protocol.md": "10e73c594b34c8957072fcb9ebfe77b648c1a1c1d5ed685fb5645a2b37f9734f"
+}

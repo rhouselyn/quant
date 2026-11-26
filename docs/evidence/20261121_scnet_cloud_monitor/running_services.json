@@ -1,0 +1,52 @@
+{
+  "before": [
+    "NetworkManager.service",
+    "acpid.service",
+    "atd.service",
+    "chronyd.service",
+    "cloudflared.service",
+    "crond.service",
+    "dbus-broker.service",
+    "getty@tty1.service",
+    "qwent-cloud.service",
+    "qwent-mcp.service",
+    "rngd.service",
+    "rsyslog.service",
+    "serial-getty@ttyS0.service",
+    "sshd.service",
+    "systemd-journald.service",
+    "systemd-logind.service",
+    "systemd-udevd.service",
+    "tat_agent.service",
+    "user@0.service"
+  ],
+  "after": [
+    "NetworkManager.service",
+    "acpid.service",
+    "atd.service",
+    "chronyd.service",
+    "cloudflared.service",
+    "crond.service",
+    "dbus-broker.service",
+    "getty@tty1.service",
+    "polkit.service",
+    "qwent-cloud.service",
+    "qwent-mcp.service",
+    "rngd.service",
+    "rsyslog.service",
+    "scnet-monitor.service",
+    "serial-getty@ttyS0.service",
+    "sshd.service",
+    "systemd-journald.service",
+    "systemd-logind.service",
+    "systemd-udevd.service",
+    "tat_agent.service",
+    "user@0.service"
+  ],
+  "added_running": [
+    "polkit.service",
+    "scnet-monitor.service"
+  ],
+  "existing_running_services_still_running": true,
+  "note": "polkit.service also became active during inspection; no start/stop/restart or unit modification for it was issued; left unchanged."
+}

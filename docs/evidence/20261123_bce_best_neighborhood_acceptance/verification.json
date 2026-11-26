@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "heads": 150,
+  "metric_rows": 784,
+  "weekly_rows": 231280,
+  "diagnostic_configurations": 194,
+  "summary_rows": 128,
+  "selection_unchanged": true,
+  "summary_includes_center": true,
+  "limitations": "No independent stock-level second replay; historical robustness diagnostic, not future confirmation."
+}

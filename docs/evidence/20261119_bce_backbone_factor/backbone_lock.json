@@ -1,0 +1,268 @@
+{
+  "models": [
+    {
+      "family": "OOe3",
+      "arm": "OO",
+      "policy": "e3",
+      "seed": 42,
+      "epoch": 3,
+      "run": "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_backbone_factor_v1\\runs\\OO_s42",
+      "encoder_sha256": "80caa2ed69c6fe75f153ac4a42c27630720102eb7fc8e97ba4db52c9b1315de3",
+      "checkpoint_sha256": "4ca2b81b97da5bc2edf192c858fa910ba59674a3b6b7884a4c2d14f0e068fd6a"
+    },
+    {
+      "family": "OObest",
+      "arm": "OO",
+      "policy": "best",
+      "seed": 42,
+      "epoch": 3,
+      "run": "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_backbone_factor_v1\\runs\\OO_s42",
+      "encoder_sha256": "80caa2ed69c6fe75f153ac4a42c27630720102eb7fc8e97ba4db52c9b1315de3",
+      "checkpoint_sha256": "4ca2b81b97da5bc2edf192c858fa910ba59674a3b6b7884a4c2d14f0e068fd6a"
+    },
+    {
+      "family": "NOe3",
+      "arm": "NO",
+      "policy": "e3",
+      "seed": 42,
+      "epoch": 3,
+      "run": "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_backbone_factor_v1\\runs\\NO_s42",
+      "encoder_sha256": "3370886baf14c0ba6178867c922e01982bd7d07cc2203bc75d334988e61b8580",
+      "checkpoint_sha256": "c2802261c26e4b77855a9c7583fcf5b0e090876a361f80dfe4bd60421f259eae"
+    },
+    {
+      "family": "NObest",
+      "arm": "NO",
+      "policy": "best",
+      "seed": 42,
+      "epoch": 2,
+      "run": "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_backbone_factor_v1\\runs\\NO_s42",
+      "encoder_sha256": "396d2e7766803dd2c3de2f2ebbb5d4bf27c85252dc0e88b8f43b05654880e3cb",
+      "checkpoint_sha256": "2b6cf1cb5fd6d6d4b5340309de7c5c0c04337e09df6948d3e1e485c2104fdcff"
+    },
+    {
+      "family": "ONe3",
+      "arm": "ON",
+      "policy": "e3",
+      "seed": 42,
+      "epoch": 3,
+      "run": "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_backbone_factor_v1\\runs\\ON_s42",
+      "encoder_sha256": "6bfe831f2292d0f72de37b3009dc3e6353a49a13c25ae42ae614ff38a0f314ac",
+      "checkpoint_sha256": "bb3b7d9e229762e18fe9d6b474dd8662c5c589bb02226e0a991f343d0f053022"
+    },
+    {
+      "family": "ONbest",
+      "arm": "ON",
+      "policy": "best",
+      "seed": 42,
+      "epoch": 3,
+      "run": "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_backbone_factor_v1\\runs\\ON_s42",
+      "encoder_sha256": "6bfe831f2292d0f72de37b3009dc3e6353a49a13c25ae42ae614ff38a0f314ac",
+      "checkpoint_sha256": "bb3b7d9e229762e18fe9d6b474dd8662c5c589bb02226e0a991f343d0f053022"
+    },
+    {
+      "family": "NNe3",
+      "arm": "NN",
+      "policy": "e3",
+      "seed": 42,
+      "epoch": 3,
+      "run": "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_backbone_factor_v1\\runs\\NN_s42",
+      "encoder_sha256": "b52065dc87e482cf7269f7843dad850317aa78749b803e06585ca144fb8f7f12",
+      "checkpoint_sha256": "351dff645cc6fb408e80ba4d0363402d1885582bcb047a103e16f5f1624cd644"
+    },
+    {
+      "family": "NNbest",
+      "arm": "NN",
+      "policy": "best",
+      "seed": 42,
+      "epoch": 3,
+      "run": "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_backbone_factor_v1\\runs\\NN_s42",
+      "encoder_sha256": "b52065dc87e482cf7269f7843dad850317aa78749b803e06585ca144fb8f7f12",
+      "checkpoint_sha256": "351dff645cc6fb408e80ba4d0363402d1885582bcb047a103e16f5f1624cd644"
+    },
+    {
+      "family": "OOe3",
+      "arm": "OO",
+      "policy": "e3",
+      "seed": 43,
+      "epoch": 3,
+      "run": "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_backbone_factor_v1\\runs\\OO_s43",
+      "encoder_sha256": "8689a4df7585a39c7616211721fcfb2a079f3eda9f7fbaf3b592f15f4e6c91b8",
+      "checkpoint_sha256": "71c71f80cf2dae6d30b8ba810d8c5b998bd4b685f94af3545901983f37662ea7"
+    },
+    {
+      "family": "OObest",
+      "arm": "OO",
+      "policy": "best",
+      "seed": 43,
+      "epoch": 2,
+      "run": "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_backbone_factor_v1\\runs\\OO_s43",
+      "encoder_sha256": "89a0bc639e1edf9c215a440b039699e5e7d1f04123a9a68f02e4b3d10981f246",
+      "checkpoint_sha256": "4911b7ab0632e4f623266cf4ff1a1fd64b1f479e3fe2641f86e7ef8f0396d852"
+    },
+    {
+      "family": "NOe3",
+      "arm": "NO",
+      "policy": "e3",
+      "seed": 43,
+      "epoch": 3,
+      "run": "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_backbone_factor_v1\\runs\\NO_s43",
+      "encoder_sha256": "62a45eaddd003d30cca7c87c86756e357ab43158280bc611e1cb030c7cc219b0",
+      "checkpoint_sha256": "c0088f3ab6bce97958218e691d6b518fa679cc60374339e6589273e5b5c32ed2"
+    },
+    {
+      "family": "NObest",
+      "arm": "NO",
+      "policy": "best",
+      "seed": 43,
+      "epoch": 2,
+      "run": "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_backbone_factor_v1\\runs\\NO_s43",
+      "encoder_sha256": "f0c46f25205b4f8053292edf20987c70ed73e75b31cdb43d6634b6ce121911cf",
+      "checkpoint_sha256": "697c2b94d6be81518c424704b0e77a4f055b3c3a70d80b466546276567fdf2a7"
+    },
+    {
+      "family": "ONe3",
+      "arm": "ON",
+      "policy": "e3",
+      "seed": 43,
+      "epoch": 3,
+      "run": "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_backbone_factor_v1\\runs\\ON_s43",
+      "encoder_sha256": "6cb6d6471e3c41e19bc2f8c774d1ef0623395d293928ac762fb374c916b6dc6e",
+      "checkpoint_sha256": "eb55e41c3cfdc80b3f4be700f1623fedfe09d60d89ea88b3e6ff6a085f6cabc8"
+    },
+    {
+      "family": "ONbest",
+      "arm": "ON",
+      "policy": "best",
+      "seed": 43,
+      "epoch": 5,
+      "run": "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_backbone_factor_v1\\runs\\ON_s43",
+      "encoder_sha256": "71d0faec7e79cce085cc16b9f9d81a500bc3b486700bcc229bbc939a36cbc171",
+      "checkpoint_sha256": "b98c170283298463c868ca999edb28460113aa84dbb60706d7fb2b6015ed8b24"
+    },
+    {
+      "family": "NNe3",
+      "arm": "NN",
+      "policy": "e3",
+      "seed": 43,
+      "epoch": 3,
+      "run": "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_backbone_factor_v1\\runs\\NN_s43",
+      "encoder_sha256": "89f44116e47e1b615d8c24cb517a0e3219db80c3249cf5e7c5822a1a1f54ac08",
+      "checkpoint_sha256": "7dc78d87c11946f85581649b221a1fa18e354012254f16020cebf88c9bacfc85"
+    },
+    {
+      "family": "NNbest",
+      "arm": "NN",
+      "policy": "best",
+      "seed": 43,
+      "epoch": 5,
+      "run": "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_backbone_factor_v1\\runs\\NN_s43",
+      "encoder_sha256": "7f8f3b1195663ecc961a7adeab49259f0d94d72faaef33b20551e477eea807e2",
+      "checkpoint_sha256": "6c9970a99df0a78c0ec199e8201e5a4d7842fe286f41e5fc55401fc38d189e86"
+    },
+    {
+      "family": "OOe3",
+      "arm": "OO",
+      "policy": "e3",
+      "seed": 44,
+      "epoch": 3,
+      "run": "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_backbone_factor_v1\\runs\\OO_s44",
+      "encoder_sha256": "ee8389bcb3d9938afc11f6425d3faa2e5073198de13d137811ae51e7d8f3bf1b",
+      "checkpoint_sha256": "41195e784916c9f00d58f09cece088dc1fa014d8834d7a892c3f4bb04307882a"
+    },
+    {
+      "family": "OObest",
+      "arm": "OO",
+      "policy": "best",
+      "seed": 44,
+      "epoch": 6,
+      "run": "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_backbone_factor_v1\\runs\\OO_s44",
+      "encoder_sha256": "5e1ac11bf450bd0f28340704430b8243d256f9aa61332b94bba12b839d69f4ba",
+      "checkpoint_sha256": "2ff25c9bb97bee6129f9aa38d210c322141c4560378476af2a93b113c1df924a"
+    },
+    {
+      "family": "NOe3",
+      "arm": "NO",
+      "policy": "e3",
+      "seed": 44,
+      "epoch": 3,
+      "run": "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_backbone_factor_v1\\runs\\NO_s44",
+      "encoder_sha256": "4014e7eccbc8ec2e9d37bacf82d34fb550d673257212ff3528a64549d5285a60",
+      "checkpoint_sha256": "6f13b8ee80f6c2cae36c8959e3a89d5615d7e36bd908d20d135a2848c6520e01"
+    },
+    {
+      "family": "NObest",
+      "arm": "NO",
+      "policy": "best",
+      "seed": 44,
+      "epoch": 4,
+      "run": "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_backbone_factor_v1\\runs\\NO_s44",
+      "encoder_sha256": "597e0aebc9aa5c06da91ddea7e6b734ab6b2458688f81044690ae0690d76d954",
+      "checkpoint_sha256": "1b879f8e68ed96e2d4186b49bb64733bfb65ddc075de8625384b97b59887c0cc"
+    },
+    {
+      "family": "ONe3",
+      "arm": "ON",
+      "policy": "e3",
+      "seed": 44,
+      "epoch": 3,
+      "run": "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_backbone_factor_v1\\runs\\ON_s44",
+      "encoder_sha256": "edacca08c316b6d5adef963f9a6259cfbc6767a6e1efee6f665fd68cdf3986e2",
+      "checkpoint_sha256": "1bb779f6c49eedbbd4827448911c8d24a3af73bb2293276242180b3d2ee9333c"
+    },
+    {
+      "family": "ONbest",
+      "arm": "ON",
+      "policy": "best",
+      "seed": 44,
+      "epoch": 3,
+      "run": "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_backbone_factor_v1\\runs\\ON_s44",
+      "encoder_sha256": "edacca08c316b6d5adef963f9a6259cfbc6767a6e1efee6f665fd68cdf3986e2",
+      "checkpoint_sha256": "1bb779f6c49eedbbd4827448911c8d24a3af73bb2293276242180b3d2ee9333c"
+    },
+    {
+      "family": "NNe3",
+      "arm": "NN",
+      "policy": "e3",
+      "seed": 44,
+      "epoch": 3,
+      "run": "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_backbone_factor_v1\\runs\\NN_s44",
+      "encoder_sha256": "f77fd3fe251dbc0fc53a4dffaabcd6daafcfbebc9e60550a9ab8dc0b456ace71",
+      "checkpoint_sha256": "b3a6ad24598cc3e86de1c624515cde020b278ed64dd3610f17b7b1536f2c8fae"
+    },
+    {
+      "family": "NNbest",
+      "arm": "NN",
+      "policy": "best",
+      "seed": 44,
+      "epoch": 4,
+      "run": "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_backbone_factor_v1\\runs\\NN_s44",
+      "encoder_sha256": "10caad7e938c35453179565d6c35494abb4594905dab61b578db128d6ccc1cb8",
+      "checkpoint_sha256": "80ab894e0c904f358f9f6866bdb2db6fdb790a045b5e83595768c01141312759"
+    }
+  ],
+  "selection": "fixed e3 primary; common legacy mature validation long netSharpe best secondary",
+  "source_sha256": {
+    "scripts\\finish_bce_backbone_factor.py": "b317163d0f62d23325830bc8d259a60985be0c014f67e6befe0eeefda18fa3ec",
+    "scripts\\run_bce_backbone_factor.py": "92a5a3dc16c44fafc9ddab5f55cb9305e3510df2ba7cabb7981f806c9436eb9d",
+    "scripts\\train_bce_backbone_factor.py": "377be441fea9425c7e07dedebc5e82a10430e5da72915b3f44ff30cd40c799bf",
+    "src\\quant_mvp\\data.py": "6761092fb36e4957b35cbb1a34a526c6641f8287c0b7ea92033d79c89ed8deb4",
+    "src\\quant_mvp\\dataset_ledger.py": "953a45b96a3211624819994d006835a04ef3abad05cf6ba3e3f580caeb5ef27e",
+    "src\\quant_mvp\\dataset_store.py": "a28abe28dbffbd10aedcb625585575badcb46d3d1907d7ceb29693582e796716",
+    "src\\quant_mvp\\data_trials.py": "5a421134311af5b50b0ec3836678a230c8738b4240c92447cebb6c4ef9cc6dd0",
+    "src\\quant_mvp\\engine.py": "eac54433a4e270ffe9ba9c67c9658706f86136fb0d591a80d11fbb506ee948cd",
+    "src\\quant_mvp\\financial_return.py": "689f3dd9256413d46e1800a091d8ce2e8100f1896a2ea5ddf54185dd3f41de7f",
+    "src\\quant_mvp\\financial_scoring.py": "58b1275e81234e2962fc5345a00db5a45e0d5737b2e77cbc57e541d501f22334",
+    "src\\quant_mvp\\hierarchy.py": "f1b0a921486ae03f33ad6f7df084487de49049d7da22c179c2befd2057592ce6",
+    "src\\quant_mvp\\hierarchy_data.py": "00d017e9c2298ac83d657afd9226982eca56014073829516174093cd52b3b5bd",
+    "src\\quant_mvp\\hierarchy_engine.py": "f302189627f1c7d0b11581aa5480cb154797c9c30f54274f5e7d23fb99a08649",
+    "src\\quant_mvp\\live_score.py": "df3f334f14a831644710e102d2381b74a7b6cff0f7a9574e0ba1a9c8fb3c02d2",
+    "src\\quant_mvp\\long_only.py": "0a5aaaf63380bee0ad666370bf9b431c3d4b856a1c402254eb5e76ed01fdf478",
+    "src\\quant_mvp\\model.py": "3fa945908470a0b0b4472d3c8f571c4a212328686f91d62d55bcc75c72bd14a6",
+    "src\\quant_mvp\\reliability.py": "4c1edd9170f742478bb26a24f3c8c548bddb1e707ace9d4a8f5f3041a16dedf6",
+    "src\\quant_mvp\\sizing.py": "2f751614e67353d9d9ff3384bf4ee45f7fc40e0954d94d2a2d1ebc75a0ab2931",
+    "src\\quant_mvp\\style.py": "39a59b9a5319c8c0861bce11477dbcd4c800f740ce0e880c4acedb5fcc1aab2e",
+    "src\\quant_mvp\\training_state.py": "6db9941c2a44b7f2019407b149aab44d2622fd6c01cb23ef457ebd45650e685f",
+    "src\\quant_mvp\\__init__.py": "bb6db128c1c0ba7383fd3547508b29a7a478c9cdf6fe8c1d5acf533d987bee67"
+  }
+}

@@ -1,0 +1,164 @@
+[
+  {
+    "source": "outputs\\bce_backbone_factor_v1\\input_manifest.json",
+    "copy": "input_manifest.json",
+    "sha256": "9d0c7e2dcb6bed0e1074dda4066c03442263258f9f7969b6252ddd3c8e7c0288",
+    "bytes": 13815
+  },
+  {
+    "source": "outputs\\bce_backbone_factor_v1\\cpu_selfcheck.json",
+    "copy": "cpu_selfcheck.json",
+    "sha256": "d74ca3838159f23e3114b0ed2aa4a37c918e9b146d2ba43e726d301288e3e33b",
+    "bytes": 811
+  },
+  {
+    "source": "outputs\\bce_backbone_factor_v1\\initial_models.json",
+    "copy": "initial_models.json",
+    "sha256": "179fcede0a88ef3aca1caec83cf2cb0d73a1eb46a9a1603d51d7988dc0c0e240",
+    "bytes": 615
+  },
+  {
+    "source": "outputs\\bce_backbone_factor_v1\\backbone_dates.json",
+    "copy": "backbone_dates.json",
+    "sha256": "67565e2b5cad62762bf3fabc657c8407baf799215bbbffb21b543232bfcad247",
+    "bytes": 29335
+  },
+  {
+    "source": "outputs\\bce_backbone_factor_v1\\training_support.csv",
+    "copy": "training_support.csv",
+    "sha256": "339c512d0f43c5b8a99793f78648961963955b17555f63e5cef841bf55679bea",
+    "bytes": 116500
+  },
+  {
+    "source": "outputs\\bce_backbone_factor_v1\\predecessors_finished.json",
+    "copy": "predecessors_finished.json",
+    "sha256": "8108a5bf9e6ac52b02a0888113953d6cf464221a9e3f4314f602113228f17b48",
+    "bytes": 542
+  },
+  {
+    "source": "outputs\\bce_backbone_factor_v1\\backbone_lock.json",
+    "copy": "backbone_lock.json",
+    "sha256": "bd85caae787ecdfb4adabdae459393fac535b69f85db262e611e7006ede498f4",
+    "bytes": 12222
+  },
+  {
+    "source": "outputs\\bce_backbone_factor_v1\\backbone_training_metrics.csv",
+    "copy": "backbone_training_metrics.csv",
+    "sha256": "009b63f6f9bcb692a0e27a15c985b372731e958a771dbca5469ea5268298383f",
+    "bytes": 38090
+  },
+  {
+    "source": "outputs\\bce_backbone_factor_v1\\backbone_identities.csv",
+    "copy": "backbone_identities.csv",
+    "sha256": "d2179f8860d178ce9b085f8cf5d7d273c5bb6bcb4524f7ef0032d89b57306353",
+    "bytes": 1200
+  },
+  {
+    "source": "outputs\\bce_backbone_factor_v1\\full_forward_checks.csv",
+    "copy": "full_forward_checks.csv",
+    "sha256": "799de20f675237f0aaa31bc3ea965a467bb9236d0d8e2b2b0e28977a9cb994d1",
+    "bytes": 3011
+  },
+  {
+    "source": "outputs\\bce_backbone_factor_v1\\validation_lock.json",
+    "copy": "validation_lock.json",
+    "sha256": "e1726fcd9a67220d73c4e95ae9a9a7298b32ed1684c35be8cccd044f75c8650b",
+    "bytes": 47892
+  },
+  {
+    "source": "outputs\\bce_backbone_factor_v1\\training_loss.csv",
+    "copy": "training_loss.csv",
+    "sha256": "ac8e9d10a84bae9e8d09e7e09989f7c1438886949b0664c2473425e9611606a3",
+    "bytes": 372849
+  },
+  {
+    "source": "outputs\\bce_backbone_factor_v1\\loss_checks.csv",
+    "copy": "loss_checks.csv",
+    "sha256": "0ce3a709dfd057753fa6373cb1171ce96af2fa9e3c763a73d98fe403ede97ab8",
+    "bytes": 3551
+  },
+  {
+    "source": "outputs\\bce_backbone_factor_v1\\head_identity.csv",
+    "copy": "head_identity.csv",
+    "sha256": "f0667d3df02ba6fc14f99071db16b846a72d14e04f2930bf85ef4728ce341c48",
+    "bytes": 16466
+  },
+  {
+    "source": "outputs\\bce_backbone_factor_v1\\selected_steps.csv",
+    "copy": "selected_steps.csv",
+    "sha256": "fd9773a98b72a3720cd6a42074d247238bcd82d979151a234f4019b3ba0cdd17",
+    "bytes": 2138
+  },
+  {
+    "source": "outputs\\bce_backbone_factor_v1\\prediction_diagnostics.csv",
+    "copy": "prediction_diagnostics.csv",
+    "sha256": "485c4e6084a9d10cb2aff11e643c73fd8727662099e4038a33209f120d8b037f",
+    "bytes": 10601
+  },
+  {
+    "source": "outputs\\bce_backbone_factor_v1\\member_diagnostics.csv",
+    "copy": "member_diagnostics.csv",
+    "sha256": "6437cd9e43e7971a4194e4a8316346a4a3fbb046eb57b852f225340f6fdcd590",
+    "bytes": 15900
+  },
+  {
+    "source": "outputs\\bce_backbone_factor_v1\\directions.csv",
+    "copy": "directions.csv",
+    "sha256": "4832cf2afedbbc2e3a3122ee4a2261bb1877254875941f1dacb7a061fb46a653",
+    "bytes": 7744
+  },
+  {
+    "source": "outputs\\bce_backbone_factor_v1\\factorial_contrasts.csv",
+    "copy": "factorial_contrasts.csv",
+    "sha256": "91183e8938afdb1a6963c840c3d9db7761b5dc391c64519988a942aff39cd736",
+    "bytes": 15676
+  },
+  {
+    "source": "outputs\\bce_backbone_factor_v1\\paired.csv",
+    "copy": "paired.csv",
+    "sha256": "3731c6497c9ed8eb2d2013b202a82cb4de798142c261668a2e8a8109fd69a41e",
+    "bytes": 13490
+  },
+  {
+    "source": "outputs\\bce_backbone_factor_v1\\yearly.csv",
+    "copy": "yearly.csv",
+    "sha256": "9e2324d906ffc667b37f15db76b3178d4f8e1c835fc036d65e0daa7d8de2e2f2",
+    "bytes": 48309
+  },
+  {
+    "source": "outputs\\bce_backbone_factor_v1\\metrics.csv",
+    "copy": "metrics.csv",
+    "sha256": "44b284d80bf9f919c1cfcc257b9c8aea16ae17db251a975dc9cf6c3076bebaa2",
+    "bytes": 18018
+  },
+  {
+    "source": "outputs\\bce_backbone_factor_v1\\verification.json",
+    "copy": "verification.json",
+    "sha256": "f272ca847dc73173ab5c84038be68411c9a6b104ca6c679a7e24c463d7420f80",
+    "bytes": 251
+  },
+  {
+    "source": "outputs\\bce_backbone_factor_v1\\source\\scripts\\run_bce_backbone_factor.py",
+    "copy": "run_bce_backbone_factor.py",
+    "sha256": "92a5a3dc16c44fafc9ddab5f55cb9305e3510df2ba7cabb7981f806c9436eb9d",
+    "bytes": 12085
+  },
+  {
+    "source": "outputs\\bce_backbone_factor_v1\\source\\scripts\\train_bce_backbone_factor.py",
+    "copy": "train_bce_backbone_factor.py",
+    "sha256": "377be441fea9425c7e07dedebc5e82a10430e5da72915b3f44ff30cd40c799bf",
+    "bytes": 6877
+  },
+  {
+    "source": "outputs\\bce_backbone_factor_v1\\source\\scripts\\finish_bce_backbone_factor.py",
+    "copy": "finish_bce_backbone_factor.py",
+    "sha256": "b317163d0f62d23325830bc8d259a60985be0c014f67e6befe0eeefda18fa3ec",
+    "bytes": 27779
+  },
+  {
+    "source": "docs\\research_20261119_bce_backbone_factor_protocol.md",
+    "copy": "protocol.md",
+    "sha256": "78991af07bc5ff1fc8658e8ca4ccfd9897299cdaca1ba00b6e594d17f80e93a1",
+    "bytes": 7280
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "input_hashes": 140,
+  "source_hashes": 24,
+  "published_evidence": 31,
+  "trajectories": 9,
+  "backbone_updates": 3552,
+  "policy_slots": 24,
+  "representations": 48,
+  "head_fits": 96,
+  "training_rows": 9600,
+  "phase_logit_checks": 96,
+  "diagnostic_checks": 114,
+  "metrics": 152,
+  "weekly_rows": 44840,
+  "contrasts": 192,
+  "mean_intervals_excluding_zero": 24,
+  "notes": "Original artifacts preserved; matched endpoints are update stages, not complete passes. CSV case NA read as literal string.",
+  "independent_stock_replay_books": 152,
+  "independent_stock_replay_rows": 44840,
+  "reference_reproduced_rows": 7080,
+  "bootstrap_mean_intervals": 192
+}

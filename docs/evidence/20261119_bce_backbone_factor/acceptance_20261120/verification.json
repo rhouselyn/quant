@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "backbones": 12,
+  "epochs": 96,
+  "head_checkpoints": 48,
+  "training_rows": 4800,
+  "metric_rows": 88,
+  "weekly_rows": 25960,
+  "original_artifact_hashes_verified": true,
+  "input_hashes": 59,
+  "source_hashes": 21,
+  "evidence_copies": 27,
+  "old_three_best_parameters_exact": true,
+  "old_best_weekly_rows_exact": 2360,
+  "reference_rows_exact": 7080,
+  "independent_diagnostics": 66,
+  "independent_contrasts": 80,
+  "mean_logit_checked": true,
+  "selected_validation_checked": true,
+  "frozen_projection_checked": true
+}

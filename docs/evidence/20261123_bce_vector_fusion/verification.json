@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "input_hashes": 72,
+  "source_hashes": 2,
+  "heads": 24,
+  "head_rows": 2400,
+  "member_logit_checks": 48,
+  "metric_rows": 80,
+  "weekly_rows": 23600,
+  "parent_heads_exact": 6,
+  "train_only_alignment": true,
+  "limitations": "No independent second stock-level execution replay; single-head seed42 primary,43/44 sensitivity, no seed selection."
+}

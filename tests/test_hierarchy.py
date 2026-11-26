@@ -179,12 +179,75 @@ class HierarchyTests(unittest.TestCase):
             data=arrays(cfg)
         class ConstantModel:
             def eval(self):return self
-            def __call__(self,windows,market,available):
+            def __call__(self,windows,daily_windows,market,available):
                 return None,None,torch.zeros(windows.shape[:2]),None
         prediction=predict(ConstantModel(),data,cfg,2,3,torch.device('cpu')).set_index('symbol')
         self.assertAlmostEqual(prediction.loc[symbols[0],'realized_return'],.4,places=6)
         self.assertAlmostEqual(prediction.loc[symbols[1],'realized_return'],-.6,places=6)
         self.assertTrue(np.isnan(prediction.loc[symbols[2],'realized_return']))
+
+
+class CellBalanceTests(unittest.TestCase):
+    def test_weights_equalise_cell_mass_and_zero_invalid(self):
+        from quant_mvp.hierarchy_engine import cell_sample_weights
+        cells=torch.tensor([[0,0,1,1,1,2,2,2,2,2],
+                            [0,1,0,1,0,1,0,1,0,1]])
+        valid=torch.ones_like(cells,dtype=torch.bool)
+        valid[1,8:]=False
+        weights=cell_sample_weights(cells,valid,alpha=1.,cap=10.,floor=0.)
+        self.assertGreater(float(weights[0,0]),float(weights[0,2]))
+        self.assertGreater(float(weights[0,2]),float(weights[0,5]))
+        self.assertAlmostEqual(float(weights[0][valid[0]].mean()),1.,places=5)
+        self.assertAlmostEqual(float(weights[1,0]),float(weights[1,1]),places=5)
+        self.assertLess(float(weights[1,8:].abs().max()),1e-6)
+
+    def test_weights_respect_floor_cap_and_invalid_cells(self):
+        from quant_mvp.hierarchy_engine import cell_sample_weights
+        cells=torch.tensor([[0,1,1,1,1,1,1,1,1,1],
+                            [0,0,-1,-1,-1,-1,-1,-1,-1,-1]])
+        valid=torch.ones_like(cells,dtype=torch.bool)
+        weights=cell_sample_weights(cells,valid,alpha=1.,cap=2.,floor=.5)
+        self.assertLessEqual(float(weights.max()),2.+1e-6)
+        self.assertGreaterEqual(float(weights[weights>0].min()),.5-1e-6)
+        self.assertLess(float(weights[1,2:].abs().max()),1e-6)
+
+
+class TailLabelTests(unittest.TestCase):
+    def test_global_labels_match_cross_section_quantiles(self):
+        from quant_mvp.hierarchy_engine import extreme_tail_labels
+        torch.manual_seed(3)
+        targets=torch.randn(2,12)
+        valid=torch.ones_like(targets,dtype=torch.bool)
+        labels=extreme_tail_labels(targets,valid,.2)
+        for row in range(2):
+            order=torch.argsort(targets[row])
+            self.assertEqual(labels[row,order[:2]].unique().tolist(),[-1.])
+            self.assertEqual(labels[row,order[-2:]].unique().tolist(),[1.])
+            self.assertEqual(int((labels[row]!=0).sum()),4)
+
+    def test_within_industry_tails_label_each_industry(self):
+        from quant_mvp.hierarchy_engine import extreme_tail_labels
+        targets=torch.tensor([[10.,9.,8.,7.,6.,1.,0.,-1.,-2.,-3.]])
+        valid=torch.ones_like(targets,dtype=torch.bool)
+        ids=torch.tensor([0,0,0,0,0,1,1,1,1,1])
+        labels=extreme_tail_labels(targets,valid,.2,industry_ids=ids)
+        # Group 0 owns the global top and group 1 the global bottom, yet each
+        # industry contributes its own top AND bottom name.
+        self.assertEqual(labels[0,0].tolist(),1.)    # group0 top (10)
+        self.assertEqual(labels[0,4].tolist(),-1.)   # group0 bottom (6)
+        self.assertEqual(labels[0,5].tolist(),1.)    # group1 top (1): global tails miss it
+        self.assertEqual(labels[0,9].tolist(),-1.)   # group1 bottom (-3)
+        self.assertEqual(int((labels[0]!=0).sum()),4)
+
+    def test_single_name_industries_are_skipped(self):
+        from quant_mvp.hierarchy_engine import extreme_tail_labels
+        targets=torch.tensor([[5.,1.,4.,3.,2.]])
+        valid=torch.ones_like(targets,dtype=torch.bool)
+        ids=torch.tensor([0,1,0,0,0])
+        labels=extreme_tail_labels(targets,valid,.4,industry_ids=ids)
+        self.assertEqual(labels[0,1].tolist(),0.)    # singleton industry untouched
+        self.assertEqual(labels[0,0].tolist(),1.)
+        self.assertEqual(sorted(labels[0,labels[0]!=0].tolist()),[-1.,-1.,1.,1.])
 
 
 class StickinessTests(unittest.TestCase):
@@ -250,6 +313,159 @@ class StickinessTests(unittest.TestCase):
         self.assertAlmostEqual(float(weekly_stickiness_loss(swapped, base, valid, valid, capacity=.25, dead_zone=.2)), .1, places=4)
         free = weekly_stickiness_loss(reinforced := torch.tensor([[4., 2., 1., 0., -1., -2.]]), base, valid, valid, capacity=.25, dead_zone=.25)
         self.assertAlmostEqual(float(free), 0., places=6)
+
+
+class TailDepthPipelineTests(unittest.TestCase):
+    def pipeline(self):
+        from pathlib import Path
+        import runpy
+        path=Path(__file__).parents[1]/'scripts'/'run_tail_depth_ablation.py'
+        self.assertTrue(path.exists(),'tail/depth pipeline is not implemented')
+        return runpy.run_path(str(path))
+
+    def test_epoch_fusion_restores_entry_tradability(self):
+        scores=pd.DataFrame({
+            'epoch':[1]*3,'date':['2021-01-08']*3,'symbol':['A','B','C'],
+            'score':[3.,2.,1.],'realized_return':[.03,.02,.01],
+            'tradable':[True,False,True]})
+        fused=self.pipeline()['fuse_epochs'](scores,[1])
+        self.assertIn('tradable',fused.columns)
+        self.assertFalse(bool(fused.set_index('symbol').loc['B','tradable']))
+        self.assertAlmostEqual(fused.set_index('symbol').loc['A','realized_return'],.03)
+
+    def test_long_short_combination_is_50_50_for_gross_net_and_turnover(self):
+        long=pd.DataFrame({'date':['2021-01-08'],'long_gross_return':[.02],
+                           'long_net_return':[.018],'long_turnover':[.4]})
+        short=pd.DataFrame({'date':['2021-01-08'],'short_gross_return':[-.01],
+                            'short_net_return':[-.012],'short_turnover':[.6]})
+        curve=self.pipeline()['combine_curves'](long,short).iloc[0]
+        self.assertAlmostEqual(curve.combined_gross_return,.005)
+        self.assertAlmostEqual(curve.combined_net_return,.003)
+        self.assertAlmostEqual(curve.combined_turnover,.5)
+
+    def test_epoch_fusion_zscores_each_epoch_before_averaging(self):
+        scores=pd.DataFrame({
+            'epoch':[1]*3+[2]*3,'date':['2021-01-08']*6,
+            'symbol':['A','B','C']*2,'score':[3.,2.,1.,30.,20.,10.],
+            'realized_return':[.03,.02,.01]*2,
+            'tradable':[True]*6})
+        fused=self.pipeline()['fuse_epochs'](scores,[1,2]).set_index('symbol')
+        self.assertAlmostEqual(fused.loc['A','score'],1.224744871,places=6)
+        self.assertAlmostEqual(fused.loc['C','score'],-1.224744871,places=6)
+
+    def test_curve_metrics_include_cumulative_return_and_cost_drag(self):
+        curve=pd.DataFrame({
+            'long_gross_return':[.02],'long_net_return':[.018],'long_turnover':[.4],
+            'short_gross_return':[-.01],'short_net_return':[-.012],'short_turnover':[.6],
+            'combined_gross_return':[.005],'combined_net_return':[.003],
+            'combined_turnover':[.5]})
+        metrics=self.pipeline()['curve_metrics'](curve)
+        self.assertAlmostEqual(metrics['combined_net_total_return'],.003)
+        self.assertAlmostEqual(metrics['combined_cost_drag_bps_week'],20.)
+        self.assertAlmostEqual(metrics['long_turnover'],.4)
+
+
+class ContinuousTailWeightTests(unittest.TestCase):
+    def setUp(self):
+        from quant_mvp import hierarchy_engine
+        self.weight_fn=getattr(hierarchy_engine,'continuous_tail_weights',None)
+
+    def weights(self,*args,**kwargs):
+        self.assertIsNotNone(self.weight_fn,'continuous_tail_weights is not implemented')
+        return self.weight_fn(*args,**kwargs)
+
+    def test_weights_are_smooth_symmetric_and_tail_emphasizing(self):
+        raw=torch.tensor([[.5,.4,.3,.2,.1,0.,-.1,-.2,-.3,-.4,-.5]])
+        weights=self.weights(raw,fraction=.2,strength=2.,temperature=.03)
+        torch.testing.assert_close(weights[0,[0,10]],torch.tensor([3.,3.]),atol=.003,rtol=0.)
+        torch.testing.assert_close(weights[0,[2,8]],torch.tensor([2.,2.]),atol=1e-5,rtol=0.)
+        self.assertAlmostEqual(weights[0,5].item(),1.,places=3)
+        self.assertTrue(1.<weights[0,3].item()<2.)
+        torch.testing.assert_close(weights,weights.flip(1),atol=1e-6,rtol=0.)
+
+    def test_invalid_names_have_zero_weight_and_do_not_move_percentiles(self):
+        raw=torch.tensor([[.5,.4,.3,.2,.1,0.,-.1,-.2,-.3,-.4,-.5]])
+        expected=self.weights(raw)
+        padded=torch.cat([torch.tensor([[float('nan'),99.]]),raw],dim=1)
+        valid=torch.tensor([[True,False]+[True]*11])
+        actual=self.weights(padded,valid)
+        torch.testing.assert_close(actual[0,2:],expected[0])
+        self.assertEqual(actual[0,:2].abs().sum().item(),0.)
+
+    def test_tied_returns_receive_the_same_weight(self):
+        raw=torch.tensor([[.3,.3,.2,0.,-.2,-.3,-.3]])
+        weights=self.weights(raw)
+        self.assertEqual(weights[0,0].item(),weights[0,1].item())
+        self.assertEqual(weights[0,5].item(),weights[0,6].item())
+
+
+class ScoreSmoothingTests(unittest.TestCase):
+    def test_median_labels_and_epsilon_only_change_score_weights(self):
+        from quant_mvp.hierarchy_engine import continuous_tail_weights, smoothed_score_targets
+        raw=torch.tensor([[.5,.4,.3,.2,.1,-.1,-.2,-.3,-.4,-.5]])
+        valid=torch.ones_like(raw,dtype=torch.bool)
+        labels,score_weights,rankic_weights=smoothed_score_targets(
+            raw,valid,fraction=.2,strength=2.,temperature=.03,
+            middle_fraction=.25,middle_weight=.05)
+        base=continuous_tail_weights(
+            raw,valid,fraction=.2,strength=2.,temperature=.03)
+        expected=base.clone();expected[0,3:7]*=.05
+        torch.testing.assert_close(labels,torch.tensor([[1.,1.,1.,1.,1.,-1.,-1.,-1.,-1.,-1.]]))
+        torch.testing.assert_close(score_weights,expected)
+        torch.testing.assert_close(rankic_weights,base)
+
+    def test_invalid_names_leave_score_labels_and_do_not_move_percentiles(self):
+        from quant_mvp.hierarchy_engine import smoothed_score_targets
+        raw=torch.tensor([[.5,.4,.3,.2,.1,-.1,-.2,-.3,-.4,-.5]])
+        expected=smoothed_score_targets(raw,middle_weight=.05)
+        padded=torch.cat([torch.tensor([[float('nan'),99.]]),raw],dim=1)
+        valid=torch.tensor([[True,False]+[True]*10])
+        actual=smoothed_score_targets(padded,valid,middle_weight=.05)
+        for actual_part,expected_part in zip(actual,expected):
+            torch.testing.assert_close(actual_part[0,2:],expected_part[0])
+            self.assertEqual(actual_part[0,:2].abs().sum().item(),0.)
+
+
+class StratifiedTailTargetTests(unittest.TestCase):
+    def test_raw_return_order_survives_clipping_ties(self):
+        from quant_mvp.hierarchy_engine import build_stratified_tail_targets
+        raw=torch.tensor([[.30,.50,.20,.40,-.20,-.50,-.30,-.40]])
+        valid=torch.ones_like(raw,dtype=torch.bool)
+        kwargs=dict(fraction=.25,long_core=1,short_core=1,long_candidate=2,short_candidate=2)
+        labels,_,long_pairs,_=build_stratified_tail_targets(raw,valid,**kwargs)
+        clipped_labels,_,clipped_long,_=build_stratified_tail_targets(raw.clamp(-.25,.25),valid,**kwargs)
+        self.assertEqual(long_pairs[0][0].tolist(),[1])
+        self.assertEqual(labels[0,1].item(),1.)
+        self.assertNotEqual(clipped_long[0][0].tolist(),long_pairs[0][0].tolist())
+
+    def test_untradable_names_leave_labels_and_pairs(self):
+        from quant_mvp.hierarchy_engine import build_stratified_tail_targets
+        raw=torch.tensor([[.5,.4,.3,.2,-.2,-.3,-.4,-.5]])
+        valid=torch.ones_like(raw,dtype=torch.bool)
+        tradable=valid.clone();tradable[0,0]=False;tradable[0,7]=False
+        labels,weights,long_pairs,short_pairs=build_stratified_tail_targets(
+            raw,valid,tradable=tradable,fraction=.25,long_core=1,short_core=1,
+            long_candidate=3,short_candidate=3)
+        self.assertEqual(labels[0,[0,7]].abs().sum().item(),0.)
+        self.assertEqual(weights[0,[0,7]].sum().item(),0.)
+        for pairs in (long_pairs,short_pairs):
+            core,candidates=pairs[0]
+            self.assertFalse(bool(((core==0)|(core==7)).any()))
+            self.assertFalse(bool(((candidates==0)|(candidates==7)).any()))
+
+    def test_core_candidate_and_coarse_regions_have_distinct_weights(self):
+        from quant_mvp.hierarchy_engine import build_stratified_tail_targets
+        raw=torch.tensor([[.9,.8,.7,.6,.1,-.1,-.6,-.7,-.8,-.9]])
+        valid=torch.ones_like(raw,dtype=torch.bool)
+        labels,weights,long_pairs,short_pairs=build_stratified_tail_targets(
+            raw,valid,fraction=.4,long_core=1,short_core=1,long_candidate=3,
+            short_candidate=3,core_weight=3.,candidate_weight=1.,coarse_weight=.5)
+        self.assertEqual(labels.tolist(),[[1.,1.,1.,1.,0.,0.,-1.,-1.,-1.,-1.]])
+        self.assertEqual(weights.tolist(),[[3.,1.,1.,.5,0.,0.,.5,1.,1.,3.]])
+        self.assertEqual(long_pairs[0][0].tolist(),[0])
+        self.assertEqual(long_pairs[0][1].tolist(),[1,2])
+        self.assertEqual(short_pairs[0][0].tolist(),[9])
+        self.assertEqual(short_pairs[0][1].tolist(),[8,7])
 
 
 if __name__=='__main__':unittest.main()

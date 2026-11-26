@@ -1,0 +1,78 @@
+{
+  "chosen": [
+    {
+      "kind": "ADD",
+      "updates": 141,
+      "suffix": "fixed5",
+      "arm": "ADDu141_fixed5_f10",
+      "validation_bce": 0.682847261428833,
+      "validation_long_weeks": 102,
+      "changed_vs_previous_update": 1.0
+    },
+    {
+      "kind": "ADD",
+      "updates": 141,
+      "suffix": "plain",
+      "arm": "ADDu141_plain_f10",
+      "validation_bce": 0.6826331615447998,
+      "validation_long_weeks": 102,
+      "changed_vs_previous_update": 1.0
+    },
+    {
+      "kind": "BASE",
+      "updates": 132,
+      "suffix": "fixed5",
+      "arm": "BASEu132_fixed5_f10",
+      "validation_bce": 0.6842976212501526,
+      "validation_long_weeks": 104,
+      "changed_vs_previous_update": NaN
+    },
+    {
+      "kind": "BASE",
+      "updates": 132,
+      "suffix": "plain",
+      "arm": "BASEu132_plain_f10",
+      "validation_bce": 0.6840973496437073,
+      "validation_long_weeks": 104,
+      "changed_vs_previous_update": NaN
+    },
+    {
+      "kind": "BOTH",
+      "updates": 135,
+      "suffix": "fixed5",
+      "arm": "BOTHu135_fixed5_f10",
+      "validation_bce": 0.6842243075370789,
+      "validation_long_weeks": 107,
+      "changed_vs_previous_update": 3.0
+    },
+    {
+      "kind": "BOTH",
+      "updates": 135,
+      "suffix": "plain",
+      "arm": "BOTHu135_plain_f10",
+      "validation_bce": 0.6840956211090088,
+      "validation_long_weeks": 103,
+      "changed_vs_previous_update": 1.0
+    },
+    {
+      "kind": "DROP",
+      "updates": 153,
+      "suffix": "fixed5",
+      "arm": "DROPu153_fixed5_f10",
+      "validation_bce": 0.6864067912101746,
+      "validation_long_weeks": 99,
+      "changed_vs_previous_update": 1.0
+    },
+    {
+      "kind": "DROP",
+      "updates": 153,
+      "suffix": "plain",
+      "arm": "DROPu153_plain_f10",
+      "validation_bce": 0.6863681077957153,
+      "validation_long_weeks": 100,
+      "changed_vs_previous_update": 0.0
+    }
+  ],
+  "rule": "minimum ensemble validation BCE; earliest update tie 1e-12",
+  "head_lock_sha256": "ea1d16e0bd798effa011317ed8f8522d4edb5b8179d4df88d56f9007e607f880"
+}

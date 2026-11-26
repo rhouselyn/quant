@@ -1,0 +1,15 @@
+{
+  "status": "waiting_dependencies",
+  "pid": 17156,
+  "updated_at": "2026-11-23T11:20:14.017295+00:00",
+  "pending": [
+    "p6_linear_short_ranknet_v1"
+  ],
+  "dependencies": {
+    "p6_linear_short_ranknet_v1": {
+      "status": "training",
+      "pid": 9496,
+      "updated_at": "2026-11-23T11:12:12.884320+00:00"
+    }
+  }
+}

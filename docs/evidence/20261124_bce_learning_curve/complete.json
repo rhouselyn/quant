@@ -1,0 +1,10 @@
+{
+  "status": "complete",
+  "heads": 108,
+  "training_rows": 21600,
+  "curve_configurations": 36,
+  "selected_signals": 2,
+  "metric_rows": 16,
+  "weekly_rows": 4720,
+  "selection_sha256": "e5de046953d72fce42f81666cdd73f7f24fd40bfe69ad3cbebee5b47b670af39"
+}

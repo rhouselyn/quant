@@ -1,0 +1,130 @@
+# ============================================================================
+# 派生臂 allval2021（2026-11-02）：实盘前"全期验证"设计
+# 训练 2004→2020 年末（train_end 888 = 2021 首个交易周），2021-01-08 ~
+# 2026-10-16（302 周）全部作为验证集，测试段为空（valid_end 1190）。
+# 相对 canonical（731/888）只改 train_end + valid_end。
+#
+# 角色声明（重要）：
+#   这段 2021+ 窗口承担"验证/选轮"角色，不是测试集。因此本臂在这段窗口上
+#   的任何回测读数都是选择窗内读数（含 argmax±1 的赢家诅咒），只能作为
+#   "实盘前模型的最后一次体检"，不能当预期实盘收益，也不能再用来和 baseline
+#   做 keep/kill 判决（baseline 的 2021+ 是未参与选择的测试段，两者角色不同）。
+#   真正的无偏证据只能来自上线后的前向数据。
+#
+# 无测试段处理：engine 以 defer_test=True 训练；epoch_scores 为空，
+#   ens3 由 val_scores.parquet 构建（scripts/queue_allval2021.py）。
+# ============================================================================
+seed: 42
+n_stocks: 580
+activation_checkpointing: true
+n_days: 1191
+frequency: weekly
+lookback: 40
+context_lengths:
+- 40
+n_features: 30
+feature_names:
+- ret1
+- ret2
+- ret5
+- ret10
+- ret20
+- ret60
+- oc
+- hl
+- close_pos
+- vol5
+- vol20
+- vol60
+- mom5
+- mom20
+- mom60
+- vlog
+- vchg
+- volume_z5
+- volume_z20
+- volume_z60
+- range5
+- range20
+- range60
+- amount_z20
+- d_on
+- d_in
+- dfront
+- d_onn
+- d_back
+- d_mon
+d_model: 96
+n_layers: 4
+embedding_dim: 128
+n_score_heads: 1
+group_size: 8
+batch_size: 16
+epochs: 8
+learning_rate: 0.0008
+weight_decay: 1.0e-05
+train_end: 888
+valid_end: 1190
+transaction_cost_bps: 10
+label_mode: open_open
+execution: monday_open
+score_weight: 1.0
+temporal_weight: 0.1
+rankic_weight: 0.5
+rankic_temperature: 0.05
+block_rank_weight: 0.0
+block_rank_blocks: 4
+block_rank_temperature: 0.1
+score_temperature: 1.0
+temperature: 0.1
+temporal_horizon: 5
+temporal_horizons:
+- 5
+extreme_frac: 0.2
+ema_decay: 0.99
+group_weight: 0.0
+group_warmup_epochs: 0
+provider: yahoo
+cache_path: data/sw_580_observed_features_2004_fri_path30/weekly.parquet
+output_dir: outputs
+score_top_weight: 1.0
+score_bottom_weight: 1.0
+selection_metric: long_net_sharpe
+long_top_n: 20
+save_epoch_checkpoints: false
+save_epoch_scores: true
+screened_universe: true
+universe_name: Shenwan 29 industries x original 20 random eligible stocks
+universe_path: data/sw_580_observed_features_2004_fri_path30/universe.csv
+industry_classification: Shenwan level 1 (current snapshot, retrospective)
+prepare_command: python scripts/prepare_hierarchy_580_mon.py --freq W-FRI --start
+  2004-01-02 --n-weeks 1191 --valid-start 920 --path-set path6 --out data/sw_580_observed_features_2004_fri_path30
+  --verify-against data/sw_580_observed_features_2014_path30 --raw-dir data/sw_file_20/raw_2004
+  --cutoff 2026-10-23
+anchor: Friday (W-FRI bars, 2014-01-03 .. 2026-09-11) plus daily-path features d_on/d_in/dfront/d_onn/d_back/d_mon
+encoder_chunk_size: 580
+model_type: hierarchical_market
+market_path: data/sw_580_observed_features_2004_fri_path30/market_features.csv
+attention_heads: 4
+global_layers: 2
+market_tokens: 1
+market_features: 6
+relation_gate_init: 0.0
+dropout: 0.1
+eval_batch_dates: 4
+min_history_weeks: 32
+common_training_horizon: 5
+torch_num_threads: 4
+freeze_relation_gates: true
+industry_exposure_weight: 1.0
+
+# 头数臂: d_model 128 不变，temporal_heads 8 -> 4（head_dim 32，RoPE 要求偶数 ✓），
+# attn_ffn_mult=3。与 attnenc_d128(8头) 是零参数差的纯头数消融（QKVO/FFN 参数量
+# 只由 d_model 决定）；与 d96/d112(4头) 组成同头数宽度轴 96/112/128。
+# 其余(monopen 30 特征、8ep、ens3 best±1、Top-20、10bps)不动。
+# 描述性扫描，不设 keep/kill 门；家族级结论以三 seed merge 对比为准。
+# =====================================================================
+temporal_encoder: attn
+temporal_heads: 4
+attn_ffn_mult: 3
+d_model: 128

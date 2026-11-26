@@ -1,0 +1,192 @@
+{
+  "status": "pass",
+  "python": "3.11.7 | packaged by Anaconda, Inc. | (main, Dec 15 2023, 18:05:47) [MSC v.1916 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "pandas": "2.1.4",
+  "numpy": "1.26.4",
+  "input_hashes": {
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\dataset_v2\\replay_inputs_full\\raw_open.parquet": {
+      "expected": "12500f64c7cdb25f93e475d01647a809ec8c1dbc8897345d60f6b3f5037fa4f0",
+      "actual": "12500f64c7cdb25f93e475d01647a809ec8c1dbc8897345d60f6b3f5037fa4f0"
+    },
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_muon_seeds_v1\\orders\\P6_MUON_SQRELU\\test\\S10.parquet": {
+      "expected": "7ac368de458a80e134aee960c652e344484608d3ecec95364ea2fdd090bdee9d",
+      "actual": "7ac368de458a80e134aee960c652e344484608d3ecec95364ea2fdd090bdee9d"
+    },
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\linear_seed_ensemble_v1\\orders\\test\\linear\\LS50.parquet": {
+      "expected": "1831908223b97165f7c0b139f2c33502a3a8a11eabd0cc7d0ca59bdfe00a79f0",
+      "actual": "1831908223b97165f7c0b139f2c33502a3a8a11eabd0cc7d0ca59bdfe00a79f0"
+    },
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\p4_muon_seeds_v1\\orders\\P4_MUON_SQRELU\\test\\LS50.parquet": {
+      "expected": "f7f7e4bef9cc5597a263437d983d917b0653646098e4fab069e068cb9efb118d",
+      "actual": "f7f7e4bef9cc5597a263437d983d917b0653646098e4fab069e068cb9efb118d"
+    },
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\linear_seed_ensemble_v1\\orders\\test\\direct\\LS50.parquet": {
+      "expected": "ae7b0f4117b472882f534df4596ce4a8deed3fab411bca9cdb33482713a71eec",
+      "actual": "ae7b0f4117b472882f534df4596ce4a8deed3fab411bca9cdb33482713a71eec"
+    },
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_muon_seeds_v1\\orders\\P6\\test\\LS50.parquet": {
+      "expected": "bbb5717df535f52b2760439b6a7a0b673c9864866b106109bcc0cd7bf30ea41f",
+      "actual": "bbb5717df535f52b2760439b6a7a0b673c9864866b106109bcc0cd7bf30ea41f"
+    },
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\anchor_linear_seeds_v1\\orders\\test\\raw_anchor_linear\\ranks.parquet": {
+      "expected": "0ab8a8fb68d047f5628fba66708ff578475874b62da2ef4d75a1e27d36ad42de",
+      "actual": "0ab8a8fb68d047f5628fba66708ff578475874b62da2ef4d75a1e27d36ad42de"
+    },
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\dataset_v2\\replay_inputs_full\\eligibility.parquet": {
+      "expected": "04de5a165482e9b641e11a6bb9ca7134b82af7288f3f7600a44d36fdb81c6708",
+      "actual": "04de5a165482e9b641e11a6bb9ca7134b82af7288f3f7600a44d36fdb81c6708"
+    },
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_muon_seeds_v1\\orders\\P6_MUON_SQRELU\\test\\L20.parquet": {
+      "expected": "c3beee9ac9f27a24ece182dbcb281a7a33edd0c5e2fd6ff0aae0ae85e41e6c45",
+      "actual": "c3beee9ac9f27a24ece182dbcb281a7a33edd0c5e2fd6ff0aae0ae85e41e6c45"
+    },
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_final_audit_v1\\complete_calendar_signals.csv": {
+      "expected": "95f01d427b975dfe483dbe272382daedc02e654aa8a9c8df6d1853a195710d57",
+      "actual": "95f01d427b975dfe483dbe272382daedc02e654aa8a9c8df6d1853a195710d57"
+    },
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\p4_muon_seeds_v1\\orders\\P4\\test\\S10.parquet": {
+      "expected": "6b0efb8bac3eb171b8b053f0b4aca57be2198273f5b7075808746404042e99a2",
+      "actual": "6b0efb8bac3eb171b8b053f0b4aca57be2198273f5b7075808746404042e99a2"
+    },
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\linear_seed_ensemble_v1\\orders\\test\\linear\\S10.parquet": {
+      "expected": "bd449e9985adcc5152f55ff18e1af2194b7d38efd021b836c11a8587ac6c73b6",
+      "actual": "bd449e9985adcc5152f55ff18e1af2194b7d38efd021b836c11a8587ac6c73b6"
+    },
+    "C:\\Users\\14815\\Projects\\quant\\docs\\research_20261120_ensemble_frozen_bce_protocol.md": {
+      "expected": "fb9777bd8ec739ef2b9f09747ddcefb5f37e3ef4bb1fca8fa07f3d82c6c6a0bd",
+      "actual": "fb9777bd8ec739ef2b9f09747ddcefb5f37e3ef4bb1fca8fa07f3d82c6c6a0bd"
+    },
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\linear_seed_ensemble_v1\\orders\\test\\direct\\S10.parquet": {
+      "expected": "b8bbe8a00264f0ee30ef389a7c74d24217564f3202544062ad048078a868d38e",
+      "actual": "b8bbe8a00264f0ee30ef389a7c74d24217564f3202544062ad048078a868d38e"
+    },
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\anchor_linear_seeds_v1\\report\\weekly.parquet": {
+      "expected": "4587256bcd8f7e71c8792c9ccb293ce7c8cc7d3af2223ad2ac1429a0418d2e10",
+      "actual": "4587256bcd8f7e71c8792c9ccb293ce7c8cc7d3af2223ad2ac1429a0418d2e10"
+    },
+    "C:\\Users\\14815\\Projects\\quant\\scripts\\replay_ensemble_frozen_bce.py": {
+      "expected": "a2688b889e95ba515f0722801f75510df5119dc5d38e9c6c3cec7f39f93a9d01",
+      "actual": "a2688b889e95ba515f0722801f75510df5119dc5d38e9c6c3cec7f39f93a9d01"
+    },
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\p4_muon_seeds_v1\\orders\\P4_MUON_SQRELU\\test\\S10.parquet": {
+      "expected": "13eab2768ecbfbb51361e26710ba81aa6f9881843bef21342b968b21926f4422",
+      "actual": "13eab2768ecbfbb51361e26710ba81aa6f9881843bef21342b968b21926f4422"
+    },
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_muon_seeds_v1\\orders\\P6\\test\\S10.parquet": {
+      "expected": "df0a96e6e042bfe9af777e259bea447b17f459952d6d437d6302e521b14ee8dc",
+      "actual": "df0a96e6e042bfe9af777e259bea447b17f459952d6d437d6302e521b14ee8dc"
+    },
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\p4_muon_seeds_v1\\orders\\P4\\test\\L20.parquet": {
+      "expected": "16c4e0ad0dbb9a88ab420854e027820984e2f1431af4865ed7cc42c637332815",
+      "actual": "16c4e0ad0dbb9a88ab420854e027820984e2f1431af4865ed7cc42c637332815"
+    },
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_muon_seeds_v1\\report\\weekly.parquet": {
+      "expected": "4b177da3fa8742aa48db4a6c282e4a4ce8797e67cc7ceef6544f2e806ceb6dee",
+      "actual": "4b177da3fa8742aa48db4a6c282e4a4ce8797e67cc7ceef6544f2e806ceb6dee"
+    },
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\linear_seed_ensemble_v1\\report\\weekly.parquet": {
+      "expected": "9fe4ce7b2d6ccb5e1eb38ebd1f8e997135ff3976fe72d9d7dde043b18392b628",
+      "actual": "9fe4ce7b2d6ccb5e1eb38ebd1f8e997135ff3976fe72d9d7dde043b18392b628"
+    },
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\linear_seed_ensemble_v1\\orders\\test\\linear\\L20.parquet": {
+      "expected": "1831908223b97165f7c0b139f2c33502a3a8a11eabd0cc7d0ca59bdfe00a79f0",
+      "actual": "1831908223b97165f7c0b139f2c33502a3a8a11eabd0cc7d0ca59bdfe00a79f0"
+    },
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_muon_seeds_v1\\orders\\P6_MUON_SQRELU\\test\\LS50.parquet": {
+      "expected": "c3beee9ac9f27a24ece182dbcb281a7a33edd0c5e2fd6ff0aae0ae85e41e6c45",
+      "actual": "c3beee9ac9f27a24ece182dbcb281a7a33edd0c5e2fd6ff0aae0ae85e41e6c45"
+    },
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\p4_muon_seeds_v1\\orders\\P4_MUON_SQRELU\\test\\L20.parquet": {
+      "expected": "f7f7e4bef9cc5597a263437d983d917b0653646098e4fab069e068cb9efb118d",
+      "actual": "f7f7e4bef9cc5597a263437d983d917b0653646098e4fab069e068cb9efb118d"
+    },
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\linear_seed_ensemble_v1\\orders\\test\\direct\\L20.parquet": {
+      "expected": "ae7b0f4117b472882f534df4596ce4a8deed3fab411bca9cdb33482713a71eec",
+      "actual": "ae7b0f4117b472882f534df4596ce4a8deed3fab411bca9cdb33482713a71eec"
+    },
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_muon_seeds_v1\\orders\\P6\\test\\L20.parquet": {
+      "expected": "bbb5717df535f52b2760439b6a7a0b673c9864866b106109bcc0cd7bf30ea41f",
+      "actual": "bbb5717df535f52b2760439b6a7a0b673c9864866b106109bcc0cd7bf30ea41f"
+    },
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\p4_muon_seeds_v1\\report\\weekly.parquet": {
+      "expected": "fa6333c07ceb4749b37ce38efe048bfbe44d2bf3d152fd5bd763fac45cf2df93",
+      "actual": "fa6333c07ceb4749b37ce38efe048bfbe44d2bf3d152fd5bd763fac45cf2df93"
+    },
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\p4_muon_seeds_v1\\orders\\P4\\test\\LS50.parquet": {
+      "expected": "16c4e0ad0dbb9a88ab420854e027820984e2f1431af4865ed7cc42c637332815",
+      "actual": "16c4e0ad0dbb9a88ab420854e027820984e2f1431af4865ed7cc42c637332815"
+    }
+  },
+  "output_hashes": {
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\ensemble_frozen_bce_v1\\weekly.parquet": true,
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\ensemble_frozen_bce_v1\\metrics.csv": true,
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\ensemble_frozen_bce_v1\\yearly.csv": true,
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\ensemble_frozen_bce_v1\\paired.csv": true
+  },
+  "complete_bindings": {
+    "results_sha256": {
+      "expected": "41e729d29267c4772c5e2b5e587a84b63bb4d13eb8d7eb020dd6636f2bb56fad",
+      "actual": "41e729d29267c4772c5e2b5e587a84b63bb4d13eb8d7eb020dd6636f2bb56fad"
+    },
+    "audit_sha256": {
+      "expected": "dac42624044f211a09f895c8d1c1bcfadde29fc11d32122729dd230e391a440f",
+      "actual": "dac42624044f211a09f895c8d1c1bcfadde29fc11d32122729dd230e391a440f"
+    }
+  },
+  "weekly_rows": 8260,
+  "full_metrics": 28,
+  "annual_metrics": 168,
+  "paired_rows": 28,
+  "maximum_absolute_numeric_errors": {
+    "metrics.csv": 4.440892098500626e-16,
+    "yearly.csv": 2.842170943040401e-14,
+    "paired.csv": 5.684341886080802e-14
+  },
+  "target_unchanged": {
+    "outputs/ensemble_frozen_bce_v1/audit_20261120.json": true,
+    "outputs/ensemble_frozen_bce_v1/complete.json": true,
+    "outputs/ensemble_frozen_bce_v1/input_manifest.json": true,
+    "outputs/ensemble_frozen_bce_v1/metrics.csv": true,
+    "outputs/ensemble_frozen_bce_v1/paired.csv": true,
+    "outputs/ensemble_frozen_bce_v1/weekly.parquet": true,
+    "outputs/ensemble_frozen_bce_v1/yearly.csv": true,
+    "docs/research_20261120_ensemble_frozen_bce_protocol.md": true,
+    "docs/research_20261120_ensemble_frozen_bce_results.md": true,
+    "scripts/replay_ensemble_frozen_bce.py": true,
+    "docs/research_20261121_aris_readonly_audit_protocol.md": true
+  },
+  "previous_audit_helper_binding": {
+    "path": "scripts/report_rolling_anchor_seeds.py",
+    "recorded": "30cdf67451572c842788a449250eae65ae96202d3019e5634984732fce18c5dc",
+    "actual": "900cb4832c1429d5b6810efa237680b830c9005f04e9d223bd21ead5031f47da"
+  },
+  "actual_helper_hashes": {
+    "scripts/complementary_books_data.py": "88f2d7a99450e4f4710ebb3158805008db0d5cb15f9d8a93b88b6e1cfc1ec61c",
+    "scripts/evaluate_dataset_three_year.py": "e55d0bd173d6e614597ec8d450e02694fcb22c826bce14a919aa3b1a7ccc7d2d",
+    "scripts/eval_weekly_architecture.py": "312563181e8e5a5759aa1d53e239d08989785c1f012a6ed0e8feb2fdc319eacd",
+    "scripts/report_rolling_anchor_seeds.py": "900cb4832c1429d5b6810efa237680b830c9005f04e9d223bd21ead5031f47da",
+    "scripts/replay_tail_rerank.py": "d41aaf7ec1655725037573feb13eaee4e61939f221f19141d82037d58694b0b3",
+    "scripts/eval_dataset_experiments.py": "46b3100d4daad230507f92c10b159e03a139a8ba6207f7c828993ab7bc454cdd",
+    "scripts/r1111_common.py": "840dd39011b0ba477eb1ded0375fc0a59d942dc8bd0fc59af738fdd60713ee0f",
+    "scripts/replay_kit_risk.py": "edf206fea0d45036cdc38ecf8dd1fd9c495235623c19002bd1876a3d1fcc8ae2"
+  },
+  "helpers_not_in_batch_manifest": [
+    "scripts/complementary_books_data.py",
+    "scripts/evaluate_dataset_three_year.py",
+    "scripts/eval_weekly_architecture.py",
+    "scripts/report_rolling_anchor_seeds.py",
+    "scripts/replay_tail_rerank.py",
+    "scripts/eval_dataset_experiments.py",
+    "scripts/r1111_common.py",
+    "scripts/replay_kit_risk.py"
+  ],
+  "snapshot_current_hashes": {
+    "outputs\\dataset_v2\\standard_v1\\snapshots\\history\\manifest.json": "11c9622d5219aa5401924601162f55ba92d811d6e5e44108a34cb37e11968f5b",
+    "outputs\\dataset_v2\\standard_v1\\snapshots\\history\\labels.parquet": "796b6f1c423dc4a356b83425b74209b7be453b47cf9fe39e333e698edb9114ec",
+    "outputs\\dataset_v2\\standard_v1\\snapshots\\history\\sessions.parquet": "28389a82727679af9e6f153cafcec954969758d9ab0d6400615b66757ee391f0",
+    "outputs\\dataset_v2\\standard_v1\\snapshots\\history\\weekly.parquet": "2bd3354f6a05ecbffd976e8f33c4f04a62fd0e483b047f7e5397dd0e5ae74479"
+  },
+  "snapshot_files_in_batch_manifest": [],
+  "limits": "No training, GPU, original main(), full per-stock replay or historical helper version reconstruction."
+}

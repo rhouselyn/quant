@@ -1,0 +1,62 @@
+[
+  {
+    "source": "outputs\\bce_best_neighborhood_v1\\acceptance_20261123\\audit.py",
+    "copy": "audit.py",
+    "sha256": "4d8d139a0d2fb244ff7317620fc9f4c004c16fcb1b339b66a05c4bd99173c0ea"
+  },
+  {
+    "source": "outputs\\bce_best_neighborhood_v1\\acceptance_20261123\\verification.json",
+    "copy": "verification.json",
+    "sha256": "6ae4ebabbe4c23eec05358fe8e9bc2c77bd13fe8de5270e75a0917f583abcf70"
+  },
+  {
+    "source": "outputs\\bce_best_neighborhood_v1\\acceptance_20261123\\stability_with_center.csv",
+    "copy": "stability_with_center.csv",
+    "sha256": "95c196464ce418fc42003b4ca30984e26540c45189ae93d6485a46be59b864d2"
+  },
+  {
+    "source": "outputs\\bce_best_neighborhood_v1\\metrics.csv",
+    "copy": "metrics.csv",
+    "sha256": "b158521ab604972c4c70516ec18b90e90fd942f7578fb92d93f5d6bed2ef41e9"
+  },
+  {
+    "source": "outputs\\bce_best_neighborhood_v1\\scan_selection_lock.json",
+    "copy": "scan_selection_lock.json",
+    "sha256": "6d61c9d27ebc541a4398156c1149a830dcab5cd8988e48466edee3d244ea0b3b"
+  },
+  {
+    "source": "outputs\\bce_best_neighborhood_v1\\validation_curve.csv",
+    "copy": "validation_curve.csv",
+    "sha256": "68c3270adba2ed264f067e2e8e71982998c22281c5f13af0bc786d4da72ef61b"
+  },
+  {
+    "source": "outputs\\bce_best_neighborhood_v1\\test_direction_changes.csv",
+    "copy": "test_direction_changes.csv",
+    "sha256": "10a75e5b08d5cb56d349ed5fb63ccdd0ead827586c6e55a18467174e9d42990c"
+  },
+  {
+    "source": "outputs\\bce_best_neighborhood_v1\\diagnostic_configurations.csv",
+    "copy": "diagnostic_configurations.csv",
+    "sha256": "f4cfb85420221264932a8801bc2606afa6ecc85a599f62f3e52e7ee8db842b99"
+  },
+  {
+    "source": "outputs\\bce_best_neighborhood_v1\\center_prediction_check_plain.json",
+    "copy": "center_prediction_check_plain.json",
+    "sha256": "b12bb61e4526168b1448c5901182142f989c2cf468bf77950bbb6a72d7245786"
+  },
+  {
+    "source": "outputs\\bce_best_neighborhood_v1\\center_prediction_check_fixed5.json",
+    "copy": "center_prediction_check_fixed5.json",
+    "sha256": "6ddecb73bef640f590e5b305bfd6d3597b86e6d6e65291d8aee9bc6280c1423e"
+  },
+  {
+    "source": "outputs\\bce_best_neighborhood_v1\\input_manifest.json",
+    "copy": "input_manifest.json",
+    "sha256": "cdd4e3b1de9635eb9742bd9b3ed074ff13b5ea252468fe03dc9ac89a8b2d11b5"
+  },
+  {
+    "source": "outputs\\bce_best_neighborhood_v1\\complete.json",
+    "copy": "complete.json",
+    "sha256": "1c967af08a9a0d56404a9d6999cc873fcae06098a2169b67d0c0ef5de1220cf9"
+  }
+]

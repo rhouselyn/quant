@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "run_count": 2,
+  "hostname": "crdnotebook-2120066740007739393-houselyn-87108",
+  "uid": 0,
+  "hashes": {
+    "input.json": "ee22923d8badf0d151d10e66c38c19b76e3901bbf6c4246aa85fc88d416a67f9",
+    "fixture.bin": "40aff2e9d2d8922e47afd4648e6967497158785fbd1da870e7110266bf944880",
+    "system_marker.txt": "5b837a4a633414ec35e8480da6323fc9d429154b07776d0c088d243c65a08baf"
+  },
+  "authorized_key_present": true
+}

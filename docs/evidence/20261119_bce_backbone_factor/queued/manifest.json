@@ -1,0 +1,140 @@
+[
+  {
+    "source": "outputs\\bce_backbone_factor_v1\\queue_registration.json",
+    "copy": "queue_registration.json",
+    "sha256": "e6caeea9f9721c0bca762fe850d9474790ae207351f062499a3cd74dab510de3",
+    "bytes": 1253
+  },
+  {
+    "source": "outputs\\bce_backbone_factor_v1\\input_manifest.json",
+    "copy": "input_manifest.json",
+    "sha256": "9d0c7e2dcb6bed0e1074dda4066c03442263258f9f7969b6252ddd3c8e7c0288",
+    "bytes": 13815
+  },
+  {
+    "source": "outputs\\bce_backbone_factor_v1\\cpu_selfcheck.json",
+    "copy": "cpu_selfcheck.json",
+    "sha256": "d74ca3838159f23e3114b0ed2aa4a37c918e9b146d2ba43e726d301288e3e33b",
+    "bytes": 811
+  },
+  {
+    "source": "outputs\\bce_backbone_factor_v1\\queue_selfcheck.json",
+    "copy": "queue_selfcheck.json",
+    "sha256": "7fe4346cee34f714403a8aba3ef6e1d3427dbb50f76b2e3da229cfaa1f287e06",
+    "bytes": 172
+  },
+  {
+    "source": "outputs\\bce_backbone_factor_v1\\initial_models.json",
+    "copy": "initial_models.json",
+    "sha256": "179fcede0a88ef3aca1caec83cf2cb0d73a1eb46a9a1603d51d7988dc0c0e240",
+    "bytes": 615
+  },
+  {
+    "source": "outputs\\bce_backbone_factor_v1\\training_support.csv",
+    "copy": "training_support.csv",
+    "sha256": "339c512d0f43c5b8a99793f78648961963955b17555f63e5cef841bf55679bea",
+    "bytes": 116500
+  },
+  {
+    "source": "outputs\\bce_backbone_factor_v1\\backbone_dates.json",
+    "copy": "backbone_dates.json",
+    "sha256": "67565e2b5cad62762bf3fabc657c8407baf799215bbbffb21b543232bfcad247",
+    "bytes": 29335
+  },
+  {
+    "source": "docs\\research_20261119_bce_backbone_factor_protocol.md",
+    "copy": "protocol.md",
+    "sha256": "78991af07bc5ff1fc8658e8ca4ccfd9897299cdaca1ba00b6e594d17f80e93a1",
+    "bytes": 7280
+  },
+  {
+    "source": "outputs\\bce_backbone_factor_v1\\source\\scripts\\run_bce_backbone_factor.py",
+    "copy": "run_bce_backbone_factor.py",
+    "sha256": "92a5a3dc16c44fafc9ddab5f55cb9305e3510df2ba7cabb7981f806c9436eb9d",
+    "bytes": 12085
+  },
+  {
+    "source": "outputs\\bce_backbone_factor_v1\\source\\scripts\\train_bce_backbone_factor.py",
+    "copy": "train_bce_backbone_factor.py",
+    "sha256": "377be441fea9425c7e07dedebc5e82a10430e5da72915b3f44ff30cd40c799bf",
+    "bytes": 6877
+  },
+  {
+    "source": "outputs\\bce_backbone_factor_v1\\source\\scripts\\finish_bce_backbone_factor.py",
+    "copy": "finish_bce_backbone_factor.py",
+    "sha256": "b317163d0f62d23325830bc8d259a60985be0c014f67e6befe0eeefda18fa3ec",
+    "bytes": 27779
+  },
+  {
+    "source": "outputs\\bce_backbone_factor_v1\\configs\\NN_s42.yaml",
+    "copy": "configs/NN_s42.yaml",
+    "sha256": "cf6c85e85c5dec6a233d726f8cbeca600dddb6e3e8057b072e3ee0ee383aeed0",
+    "bytes": 2833
+  },
+  {
+    "source": "outputs\\bce_backbone_factor_v1\\configs\\NN_s43.yaml",
+    "copy": "configs/NN_s43.yaml",
+    "sha256": "4b9b93dcd445fbc5b08e4e93442fe5c970250b50171f49b64724daf0f6f10faf",
+    "bytes": 2833
+  },
+  {
+    "source": "outputs\\bce_backbone_factor_v1\\configs\\NN_s44.yaml",
+    "copy": "configs/NN_s44.yaml",
+    "sha256": "3805f0ae5656d72858dc7083e786840fba8654ffbf2f5ef42f12501050119450",
+    "bytes": 2833
+  },
+  {
+    "source": "outputs\\bce_backbone_factor_v1\\configs\\NO_s42.yaml",
+    "copy": "configs/NO_s42.yaml",
+    "sha256": "d70b815390c0a98bb8b2d1795974c2cd43777e7acc919d9d4a32361cce3f7a61",
+    "bytes": 2833
+  },
+  {
+    "source": "outputs\\bce_backbone_factor_v1\\configs\\NO_s43.yaml",
+    "copy": "configs/NO_s43.yaml",
+    "sha256": "90c2a253b28e9f65826cd0dc57841f51d62822728246b26703a5bb807c73607d",
+    "bytes": 2833
+  },
+  {
+    "source": "outputs\\bce_backbone_factor_v1\\configs\\NO_s44.yaml",
+    "copy": "configs/NO_s44.yaml",
+    "sha256": "82b8269b7288803c4d6b181e9ae445ac000964900302cd149b22aa33a9a936a1",
+    "bytes": 2833
+  },
+  {
+    "source": "outputs\\bce_backbone_factor_v1\\configs\\ON_s42.yaml",
+    "copy": "configs/ON_s42.yaml",
+    "sha256": "f21e5e87370001e70c6f8ab777dfb6b1a069629f231e745af47589e05069e4be",
+    "bytes": 2833
+  },
+  {
+    "source": "outputs\\bce_backbone_factor_v1\\configs\\ON_s43.yaml",
+    "copy": "configs/ON_s43.yaml",
+    "sha256": "f30ae419e852a5f665278920f7dc64a72d24ba2dfe100afdb4ea76104b8ef019",
+    "bytes": 2833
+  },
+  {
+    "source": "outputs\\bce_backbone_factor_v1\\configs\\ON_s44.yaml",
+    "copy": "configs/ON_s44.yaml",
+    "sha256": "da5957e6f52863aa935c8e36087738107955a2af9058394a609eca566e155acf",
+    "bytes": 2833
+  },
+  {
+    "source": "outputs\\bce_backbone_factor_v1\\configs\\OO_s42.yaml",
+    "copy": "configs/OO_s42.yaml",
+    "sha256": "4eb9c25454ccc1c6b9ed2ca9abd46297fc648f041a40aec09b1150a39d5bbc07",
+    "bytes": 2833
+  },
+  {
+    "source": "outputs\\bce_backbone_factor_v1\\configs\\OO_s43.yaml",
+    "copy": "configs/OO_s43.yaml",
+    "sha256": "ac8870504fccffe4b1c80846e5edf9fce0738fd45a7032eb3889bd9e93bbc1cf",
+    "bytes": 2833
+  },
+  {
+    "source": "outputs\\bce_backbone_factor_v1\\configs\\OO_s44.yaml",
+    "copy": "configs/OO_s44.yaml",
+    "sha256": "4cf1d628dc22971a91eddbf1d4440fec5a377948ff956ed1e737b44040576f16",
+    "bytes": 2833
+  }
+]

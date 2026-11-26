@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "registered_set_sizes": {
+    "BASE": 763,
+    "DROP": 733,
+    "ADD": 809,
+    "BOTH": 779
+  },
+  "schedule_checks": 12,
+  "native_vs_probe_model_teacher_optimizer_and_rng_exact": true,
+  "cpu_integration_uses_real_engine_and_losses": true,
+  "no_gpu_used": true
+}

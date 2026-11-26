@@ -1,0 +1,28 @@
+{
+  "upstream": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
+  "revision": "4ba94ae2a1c1fbbb14858750dd8764cabf6c28bd",
+  "installed_at": "2026-11-21T20:43:34.170105+08:00",
+  "scope": "project-local",
+  "mode": "adapted-readonly-explicit",
+  "installer": "skill-installer _validate_skill and _copy_skill; pinned raw upstream snapshots",
+  "skills": {
+    "aris-experiment-audit": {
+      ".agents/skills/aris-experiment-audit/LICENSE": "e30cf5dd5f49b4f9b656590e23d782b4756c924a9f0ff0162b3e7b5d87006bf5",
+      ".agents/skills/aris-experiment-audit/SKILL.md": "0beebcde2993cb8eb4bd875f72ba647254883bc8cb8439c8de2ddd6d1b6ea555",
+      ".agents/skills/aris-experiment-audit/agents/openai.yaml": "3bf863a8856d04a6a1c4f23b3aae6cbf5388544129662c55cc733c2d9c23bbbf",
+      ".agents/skills/aris-experiment-audit/references/upstream-SKILL.md": "355a22aa16bbd08ca78cd3e83784d77606fe4405790969273426f5cfdfec0da3"
+    },
+    "aris-result-to-claim": {
+      ".agents/skills/aris-result-to-claim/LICENSE": "e30cf5dd5f49b4f9b656590e23d782b4756c924a9f0ff0162b3e7b5d87006bf5",
+      ".agents/skills/aris-result-to-claim/SKILL.md": "1c995dca4b7f5d61e686d252c7afb5836dd4eaeef33714e968ee0b4c37398659",
+      ".agents/skills/aris-result-to-claim/agents/openai.yaml": "3bf863a8856d04a6a1c4f23b3aae6cbf5388544129662c55cc733c2d9c23bbbf",
+      ".agents/skills/aris-result-to-claim/references/upstream-SKILL.md": "2e67d8bc7eb178aba18f3a3b646b59d3ca25836a42154acabe35dfa705f9f0ec"
+    },
+    "aris-claim-challenge": {
+      ".agents/skills/aris-claim-challenge/LICENSE": "e30cf5dd5f49b4f9b656590e23d782b4756c924a9f0ff0162b3e7b5d87006bf5",
+      ".agents/skills/aris-claim-challenge/SKILL.md": "fc90366d8b2c27e12fa673000fc03a82795f2cbae1c4cc9645d6747a20e44b70",
+      ".agents/skills/aris-claim-challenge/agents/openai.yaml": "3bf863a8856d04a6a1c4f23b3aae6cbf5388544129662c55cc733c2d9c23bbbf",
+      ".agents/skills/aris-claim-challenge/references/upstream-SKILL.md": "daa82cfa7089f234e0e54f399a55e23e80fa18bd68d080c9b875bb1029e63ec4"
+    }
+  }
+}

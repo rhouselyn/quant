@@ -1,0 +1,82 @@
+[
+  {
+    "source": "outputs\\bce_vector_fusion_v1\\acceptance_20261123\\audit.py",
+    "copy": "audit.py",
+    "sha256": "b61208aee68fcb12ad0b3e5adeb95d70f900be3a97d2bcbd5c16931b574a4f2d"
+  },
+  {
+    "source": "outputs\\bce_vector_fusion_v1\\acceptance_20261123\\verification.json",
+    "copy": "verification.json",
+    "sha256": "e02a7b5c36dea10221e686e3c519df7109818d48fb102d9651de3c3fe6420f75"
+  },
+  {
+    "source": "outputs\\bce_vector_fusion_v1\\acceptance_20261123\\all_metrics_with_accuracy.csv",
+    "copy": "all_metrics_with_accuracy.csv",
+    "sha256": "2817b08724cf59dba18a84c48b8d397ea09296930af9d4d69e727e941c2bc0f8"
+  },
+  {
+    "source": "outputs\\bce_vector_fusion_v1\\acceptance_20261123\\initialization_sensitivity.csv",
+    "copy": "initialization_sensitivity.csv",
+    "sha256": "2a2e71e69c8471d9dda3adfe2561623b3b63d220e348d8dcd83b8f19049995f7"
+  },
+  {
+    "source": "outputs\\bce_vector_fusion_v1\\acceptance_20261123\\selected_steps.csv",
+    "copy": "selected_steps.csv",
+    "sha256": "97bfbd04195d97539f9f13b87bf295e7fe163022a716fc115f41c6d63b5a8a0d"
+  },
+  {
+    "source": "outputs\\bce_vector_fusion_v1\\input_manifest.json",
+    "copy": "input_manifest.json",
+    "sha256": "bf1798455a7ff5a38a5988fc581a6c4022666ac0154d5a14e4c2022297755cb5"
+  },
+  {
+    "source": "outputs\\bce_vector_fusion_v1\\complete.json",
+    "copy": "complete.json",
+    "sha256": "3aa17503e377a7c9bf22b578fbe6c10ecd6066d68730dd591bd4c76eb2151c39"
+  },
+  {
+    "source": "outputs\\bce_vector_fusion_v1\\alignment_selfcheck.json",
+    "copy": "alignment_selfcheck.json",
+    "sha256": "52437b6c611477eddf3678ca85951d59029f1f35554409dba65625afe8cc7cf0"
+  },
+  {
+    "source": "outputs\\bce_vector_fusion_v1\\alignment_diagnostics.csv",
+    "copy": "alignment_diagnostics.csv",
+    "sha256": "12312cea2a39570e070e370072a6de1580bd0e99a05610bb3eefad983a7be445"
+  },
+  {
+    "source": "outputs\\bce_vector_fusion_v1\\parent_head_reproduction.csv",
+    "copy": "parent_head_reproduction.csv",
+    "sha256": "0ac7e5e2b4ad665f7504e89e339cd607109306d3aa8d478b12b2e6aabca97b0a"
+  },
+  {
+    "source": "outputs\\bce_vector_fusion_v1\\parameter_counts.csv",
+    "copy": "parameter_counts.csv",
+    "sha256": "3aed46ab8021ff2ce6a92aaad273381e6e67547a5658bd96509ab4bbd7bc0a0f"
+  },
+  {
+    "source": "outputs\\bce_vector_fusion_v1\\training_cost.csv",
+    "copy": "training_cost.csv",
+    "sha256": "e34b11d39f89d5b48d492787e41e4ad18df296adf784f277c11206dbfa721abd"
+  },
+  {
+    "source": "outputs\\bce_vector_fusion_v1\\paired.csv",
+    "copy": "paired.csv",
+    "sha256": "0f6193e393cb1456e3971e220a15cc0703e4e7c4d2926bee621f7f20aed73fe3"
+  },
+  {
+    "source": "outputs\\bce_vector_fusion_v1\\directions.csv",
+    "copy": "directions.csv",
+    "sha256": "d218b35a7eb03bef946e3c268ac31d110a06e3984f4c0b7d8c1acb0ec85eb2f0"
+  },
+  {
+    "source": "outputs\\bce_vector_fusion_v1\\source\\frozen_head.py",
+    "copy": "frozen_head.py",
+    "sha256": "298d6bc4ae6c667f41b6275fda030d5892ca91e1ef2e215221aa8b0afa071993"
+  },
+  {
+    "source": "outputs\\bce_vector_fusion_v1\\source\\run_bce_vector_fusion.py",
+    "copy": "run_bce_vector_fusion.py",
+    "sha256": "3d8851c1dcdd7fd0cb6a5d10ad4f03149759d6e2dd1291bd0b03490cb854f19c"
+  }
+]

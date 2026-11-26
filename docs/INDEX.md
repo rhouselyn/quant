@@ -11,15 +11,85 @@
 
 ## 按任务查找
 
+48维旧BCE迁移当前P6线性组合（2026-11-24完成）：[协议](research_20261124_p6_linear_bce48_transfer_protocol.md) · [全部指标/归因/验收](research_20261124_p6_linear_bce48_transfer_results.md)。同295周、固定新P6线性名单，48固定5%全多空10/30bp年化62.93/35.86%、回撤24.96/26.95%，登记32为60.01/33.45%、24.96/31.96%；宽档压力回撤略增。5900周独立复算通过，区间跨零、非独立测试，不替换baseline。
+
+固定新P6标签的BCE状态通道消融（2026-11-24完成）：[协议](research_20261124_bce_state_channel_protocol.md) · [结论与独立验收](research_20261124_bce_state_channel_review.md) · [完整机器表](research_20261124_bce_state_channel_results.md)。18头1800步、4720周通过。固定5%补状态年化35.99/10.21%、MDD54.49/60.32%，收益点估计升但回撤升，删最强3周增量转负；旧z按新任务重训仅11.77/−9.45%，不替换旧冻结baseline。
+
+固定473周只扩宽BCE（2026-11-24完成）：[协议](research_20261124_bce_width_only_protocol.md) · [32/48/64同口径结果](research_20261124_bce_width_only_results.md)。新增48六头、复用12头，24指标7080周；48历史点估计改善，64退步且验证选64，区间跨零，不替换baseline。
+
+旧BCE迁移与新原生BCE差距诊断（2026-11-24）：[事实/控制实验/机制与边界](research_20261124_bce_native_transfer_diagnosis_results.md)。同新标签旧473准确率57.29%/AUC.551，新44350.51%/.490；仅只读诊断。BCE未直接读取新P6完整市场预测状态，因果消融尚未做；旧优势有检查点和历史选择敏感性。
+
+旧三向量融合单BCE（2026-11-23完成）：[协议](research_20261123_bce_vector_fusion_protocol.md) · [同口径结果](research_20261123_bce_vector_fusion_results.md)。24头80指标，单头均未超原三头，拼接最接近；不替换当前组合baseline。[学习曲线也完成](research_20261124_bce_learning_curve_results.md)：108头验证选128周，但测试收益/概率评分退步，未建立scaling law。
+
+新P6线性五编码器BCE（2026-11-24完成）：[协议](research_20261123_p6_linear_five_encoder_bce_protocol.md) · [三头修复、五头及baseline结论](research_20261124_p6_linear_five_encoder_bce_review.md)。同443/123/295、公共名单和两费档，新五头固定5%年化22.87%/−0.41%、MDD53.29%/59.22%；新三头20.83%/−1.99%，均低于旧冻结baseline。原三头批已恢复完成，全部指纹与周账独立复算通过。
+
+**当前研究组合 baseline（2026-11-23用户确认）**：[新P6＋原线性精排＋旧冻结5%BCE](combination_baseline.md) · [72文件身份清单](evidence/20261123_combination_baseline/manifest.json)。五seed42–46实际排名集成、全多空切换；10/30bp全期净年化60.01/33.45%、MDD24.96/31.96%。后续组合研究默认对照此登记，具体历史批次依原协议比较。
+
+旧BCE架构/损失口径澄清（2026-11-23）：[每项条件、准确率与单位](research_20261123_bce_comparison_conditions.md)。44.69bp/周对应同曲线24.92%年化；283周/276完整标签准确率与当前295周不能混表。
+
+旧BCE各自best邻域（2026-11-23完成验收）：[协议](research_20261123_bce_best_neighborhood_protocol.md) · [全部邻域/选择与判决](research_20261123_bce_best_neighborhood_acceptance_results.md)。150头784指标231280周；两增强验证锁+4，测试未胜旧BCE。固定5%同步±1较稳但±12中位42.87/23.33%，seed44单动±1敏感，属于窄高收益区而非宽平台。
+
+新P6线性443周配对BCE（完成）：[协议](research_20261123_p6_linear_native_bce443_protocol.md) · [完整逐年与配对结果](research_20261123_p6_linear_native_bce443_results.md)。固定5%全切换：新443周BCE年化20.83%/MDD53.21%/Sharpe0.714，匹配旧443周为51.39%/24.96%，原473冻结参考为60.01%/24.96%。新旧两家族0/5%全保留，旧473仅作完整训练参考。
+
+新P6＋冻结线性＋旧BCE加空侧RankNet（2026-11-23完成）：[协议](research_20261123_p6_linear_short_ranknet_protocol.md) · [结论与验收](research_20261123_p6_linear_short_ranknet_review.md) · [全部结果](research_20261123_p6_linear_short_ranknet_results.md)。五个八轮主干、17,700周账完成。首周全期10/30bp年化61.91/35.09%，去2026为55.34/29.61%，略低于原版55.62/29.81%；全程新空腿收益下降，压力回撤增大，未得稳健叠加。
+
+B0、P6 首周规则成熟新增周补评（2026-11-23完成）：[补评登记与等待边界更正](research_20261123_short_ranknet_mature_protocol.md) · [三组双费用及首周增量](research_20261123_short_ranknet_mature_results.md)。已补10月30日和11月6日共96条账本，后者触发多切空。B0首周较原版累计多0.74个百分点，P6少约1.04个百分点，两档回撤均略增；首周与全程新空腿路径相同。未来签档时间曾被误作全部结果前置条件，现纠正。
+
+新P6线性原生BCE（2026-11-23训练输入不兼容，待选择）：[协议](research_20261123_p6_linear_native_bce_protocol.md) · [交接与后续结果](research_20261123_p6_linear_native_bce_results.md)。新名单/向量/对应标签沿旧40/10、三编码器0/5%、六头f10训练，前序已完成；首次导出发现旧473训练周中30周新P6无可用股票，六头未训练，需选择训练输入/日期桥接，尚无新绩效。
+
+新P6＋线性接冻结BCE（2026-11-23完成）：[协议](research_20261123_p6_linear_frozen_bce_protocol.md) · [全期/逐年/压力对比](research_20261123_p6_linear_frozen_bce_results.md)。主费集成60.01%/MDD24.96%，压力33.45%/31.96%；收益增量区间跨零，未全面胜过B0旧线性费用风险。4720周复算与旧对照复现通过，不重训BCE。
+
+BCE逐更新细扫（2026-11-23完成）：[协议](research_20261121_bce_local_updates_protocol.md) · [验证邻域/锁定测试验收](research_20261123_bce_local_updates_acceptance_results.md)。四组132—156更新、600头完成；原/删/加/删加两增强分别选132/153/141/135，均未超旧BCE年化；不能据此确认旧best邻域稳定。
+
+ARIS 项目技能与只读试审计（2026-11-21）：[使用与兼容规则](aris_research_skills.md) · [审计协议](research_20261121_aris_readonly_audit_protocol.md) · [结果与增益](research_20261121_aris_readonly_audit_results.md)。安装三个仅显式调用的项目适配版，保留既有研究规则。冻结BCE七集成批8260周、28全期/168年度及28配对数值复算通过；新增来源追溯WARN：旧审计助手指纹不匹配、实际调用依赖覆盖不足，尚未确认收益错误。未改原批、未训练或扩实验；仅实验审计做了实批试用。
+
+SCNet 远端操作（2026-11-21）：[基础连接与 GPU 训练准备](scnet_notebook_runbook.md) · [腾讯云常驻监控、自动关机与回传清理](scnet_cloud_monitor.md) · [连接/重启原件](evidence/20261121_scnet_notebook_e2e/README.md) · [腾讯云两轮验收](evidence/20261121_scnet_cloud_monitor/README.md)。独立服务已部署，两轮无卡完成检测、自动关机、回传和本机确认后清理通过；现有腾讯云服务未改动。公网 SSH 仍未打通，网页通道可用。GPU/DCU 实训、大文件与长任务待验收，正式队列须先接入完成清单并沿用批次登记。
+
+全历史股票多头与期权空侧替换（2026-11-21完成）：[协议](research_20261120_stock_option_short_v2_protocol.md) · [三组双费档完整结果](research_20261120_stock_option_short_v2_results.md)。训练截至2022，验证/测试各18个月，九主干八轮和5400条期权周账验收通过。测试基础费三seed均值年化S/SI/SIO纯多78.45/84.41/77.63%，认沽净盈利优选24.54/28.90/26.44%；两规则全部成员较自身纯多年化降低。HO共享头冷启动，无期权回退全多。
+
+P6组合旧线性五seed（完成）：[协议](research_20261120_p6_muon_linear_seeds_protocol.md) · [逐年四指标与稳定性](research_20261120_p6_muon_linear_seeds_results.md)。新P6旧线性五seed集成年化20.88%/MDD20.30%/Sharpe1.350/周均换手165.07%，回撤低于自身1/5成员；相对直接集成年化差+2.34、MDD改善-6.21个百分点。
+
+同一冻结BCE接七种五seed选股集成（2026-11-20完成）：[协议](research_20261120_ensemble_frozen_bce_protocol.md) · [全期/逐年四指标/费用对比](research_20261120_ensemble_frozen_bce_results.md)。295周共同信号不重训BCE，七个固定50/50端点逐周复现。10bp新P6最高年化55.74%/MDD25.90%，旧线性51.93%/26.71%；30bp旧线性33.15%/27.69%优于新P6成本风险折衷，不把新选股收益当BCE预测更准。
+
+主干删30/加46周与更新匹配（2026-11-21完成验收）：[冻结协议](research_20261120_bce_week_components_protocol.md) · [原完整结果](research_20261120_bce_week_components_results.md) · [独立验收与归因](research_20261121_bce_week_components_acceptance_results.md)。9轨迹96头、152组44840周独立回放通过；仅删组138→144更新使固定3全切换年化25.98/7.91%恢复45.69/25.54%，但共同日期和best仍受交互/选轮影响，旧best固定5%未被全面超过。
+
+P6组合完成及后两批队列复核（2026-11-20）：[同口径集成、逐年四指标及稳定性](research_20261120_p6_pseries_judge_queue_review.md)。P6＋Muon＋SquaredReLU集成18.54%/MDD14.08%/Sharpe1.270，对原P6 12.31%/26.47%改善，回撤低于自身4/5成员；压力年化−1.95%，未全面胜过旧线性或30＋128。P系列25/30前缀完成，第26个在训；128全比较五seed仍等待。三批状态以各自state/日志为准，未完成批次无完整新历史绩效。
+
+P4、P6 空侧跨界 RankNet 与首周规则（2026-11-21 完成）：[协议](research_20261120_p4_p6_short_ranknet_protocol.md) · [队列时间线、三组双费档与删周结果](research_20261120_p4_p6_short_ranknet_results.md)。前两批完成后自动接续，八个新主干和 14,160 条周账验收通过。去掉 2026 后首周规则在 P4 落后原版，P6 两档周均净差 +2.81/+2.65 bp；再去掉 P6 最强三周后，两档累计净收益差转负。
+
+128维全比较裁判五seed（完成）：[协议](research_20261120_anchor_judge_seeds_protocol.md) · [逐年四指标与稳定性](research_20261120_anchor_judge_seeds_results.md)。候选池全比较五seed集成年化18.41%/MDD15.31%/Sharpe1.353/周均换手122.05%，回撤低于自身4/5成员。三个同口径五seed对照、64800周账本及发现seed42复现通过，非全股票池全比较。
+
+空侧 RankNet 多切空首周前瞻验证（B0 已签首周）：[前瞻协议](research_20261120_short_ranknet_prospective_protocol.md) · [冻结与签档](research_20261120_short_ranknet_prospective_status.md)。11 月 20 日方向由空转多，三组同一多腿，11 月 30 日 18:00 后待核对成熟收益。
+
+P6 加入 B0 首周规则前瞻验证（2026-11-23核对）：[共同前瞻协议](research_20261121_p6_short_ranknet_prospective_protocol.md) · [签档与成熟状态](research_20261121_p6_short_ranknet_prospective_status.md)。各家族 seed43–46、同一冻结 BCE、三组两档。11 月 20 日预测已留档，11 月 27 日签档进程在等待。两个已成熟新增历史周的比较已另行完成，见本页补评入口。
+
+128维精排完成及后续队列复核（2026-11-20）：[集成/逐年四指标/稳定性汇总](research_20261120_anchor_p6_pseries_queue_review.md)。128线性与30＋128集成年化17.96%/18.43%、MDD14.44%/14.41%，相对旧线性回撤低2.26/2.29个百分点但收益较低，仍高于B0直接MDD12.75%；组合集成回撤低于自身5/5成员。P6优化器目前完成4/9新八轮训练、seed44组合在跑，P系列线性继续等待，尚无后二批完整绩效。实时核对各批state/日志，不用旧等待快照判断当前进度。
+
+空侧 RankNet 冻结 BCE 多切空首周（2026-11-20）：[协议](research_20261120_short_ranknet_transition_protocol.md) · [首周回放与删周](research_20261120_short_ranknet_transition_results.md)。固定原 BCE，首周用新空腿、续空回 B0。2021–2025 对 B0 为 +4.64/+4.46 bp/周，删自身最大五周后转负。
+
+P6优化器与P系列线性精排顺序队列（2026-11-20）：[P6协议](research_20261120_p6_muon_seeds_protocol.md) · [P6交接/后续结果](research_20261120_p6_muon_seeds_results.md)；[P系列线性协议](research_20261120_pseries_linear_seeds_protocol.md) · [交接/后续结果](research_20261120_pseries_linear_seeds_results.md)。先等已登记锚点/2×2批，再九个八轮P6配对主干；后接原P4/P6/新P4配方各五seed的30个滚动前缀与30个旧线性头及排名集成。预算/切分/费用不变，已通过CPU兼容和回放自检，未开始新GPU训练；实时以各批state/日志为准。
+
+P4五seed与128维精排队列复核（2026-11-20）：[同口径汇总与逐年四指标](research_20261120_p4_anchor_queue_review.md)。P4批已完整完成，Muon＋SquaredReLU对原P4收益/Sharpe/回撤均5/5改善；集成19.13%/MDD14.92%只低于自身3/5成员，B0直接集成MDD12.75%仍更低，30bp压力候选年化−1.36%。128维首轮导出因154/153周参考范围不一致失败，已修复并恢复等待当前GPU，尚无新精排绩效；实际状态核对原state及recovery_20261120日志。
+
+空侧 RankNet 与冻结 BCE 归因（2026-11-20）：[协议](research_20261120_short_ranknet_bce_attribution_protocol.md) · [方向、成本与删周结果](research_20261120_short_ranknet_bce_attribution_results.md)。2021–2025 冻结 BCE 增量来自选空仓位及避开选多周的空腿拖累。整年去掉 2024 后仍为正，去掉贡献最大的五周后转负。
+
+固定 B0 Top20 的三品种认沽空腿（2026-11-20 完成）：[冻结协议](research_20261120_option_put_rotation_protocol.md) · [两费档收益、回撤及原股票/BCE同周比较](research_20261120_option_put_rotation_results.md)。920 条周账验收通过。共同90周基础年化原满仓B0 35.57%、固定MO 32.11%、动态29.04%、旧BCE全切换57.63%；BCE与期权沿用各自股票名单。动态规则未显示跨期回撤改善。
+
+股票、指数价量与期权曲面三臂从头训练（2026-11-20 完成）：[冻结协议](research_20261119_stock_option_joint_protocol.md) · [结果与验收](research_20261119_stock_option_joint_results.md)。共同 96/51/42 周，3 臂 × 3 seed × 8 轮。固定第 8 轮，SIO 相对 SI 在 2025 验证差值区间跨零，2026 复检均值两档降低。
+
+境内期权建模与股票保护会话归档（2026-11-19）：[统一入口](research_20261119_option_session_archive_results.md)。集中记录数据覆盖、IO 首轮、曲面 GRU、CUDA 逐合约注意力及 IO/HO/MO 单训与联训结果。
+
+IO、HO、MO 联合训练与保护（2026-11-19）：[协议](research_20261119_io_ho_mo_hedge_protocol.md) · [覆盖与结果](research_20261119_io_ho_mo_hedge_results.md)。以同一 B0 L20 为底仓，固定 MO 的 2026 累计最好，固定 IO 最差周风险较低；三品种 Ridge 联训无稳定增量。
+
 [可点击的实验改动树](experiment_tree.html)可按改动展开，也可从 B0、P4、P6 和旧 BCE 沿对照、复用和组合关系查看各批。[供 AI 读取的关系数据](experiment_tree.json) · [新增实验与更新说明](experiment_tree.md)。
 
-主干训练周×标签口径2×2（2026-11-19已入队）：[冻结协议](research_20261119_bce_backbone_factor_protocol.md) · [入队交接/后续结果](research_20261119_bce_backbone_factor_results.md)。固定旧输入/覆盖/初始化和训练参数，4臂×3seed各8轮，后接48头及原473/123/295、旧20/10、0/5%与两费档；CPU及队列锁自检通过。等待P4/Muon、空侧RankNet、锚点精排三批结束后执行，实际状态看outputs/bce_backbone_factor_v1/state.json与supervisor日志。
+主干训练周×标签口径2×2（2026-11-20完整验收）：[协议](research_20261119_bce_backbone_factor_protocol.md) · [全部指标/准确率与原因分解](research_20261120_bce_backbone_factor_acceptance_results.md) · [原始结果](research_20261119_bce_backbone_factor_results.md)。12主干/48头、88指标/25960周验收；全旧三best与原旧权重逐张量误差0、旧BCE逐周复现。e3无增强全切换A/B/C/D年化44.22/36.44/43.37/30.96%（10bp）；共同验证best为50.01/44.43/44.10/32.72%。日期直接因素较大，标签与选轮联动及负交互亦有影响；净差主要在择时毛收益，78/80均值区间跨0。全旧best固定5%仍为51.41/31.97%，均属已读历史复检。
 
 截至 2026-11-19 的跨批对照见[实验对照报告](research_20261119_experiment_comparison_results.md)。首表给出按原口径匹配的效应大小。附表索引各批状态、原值、逐年分腿、费用、同 seed 差值、锁及缺失证据。活动队列状态为报告截点快照。
 
 B0后层128维线性精排与原特征组合（2026-11-19 16:08排队）：[冻结协议](research_20261119_anchor_linear_seeds_protocol.md) · [输入盘点/运行交接/后续结果](research_20261119_anchor_linear_seeds_results.md)。两组线性各五seed及排名集成，对照旧线性/直接；旧MLP及候选裁判按原seed42迁移，full/Swiss6/淘汰共头。已经用128维的全池/滚动锚点裁判不重复改造。后台等待P4五seed完整批次，实际进度见 outputs/anchor_linear_seeds_v1/state.json 和日志，尚无新收益结论。
 
-空侧跨界 RankNet 主干（2026-11-19）：[配对协议](research_20261119_short_ranknet_protocol.md)。seed43–46 固定 B0 多腿，对照原 B0 与旧混搭。前序 P4 Muon 持锁时等待，运行以 `outputs/backbone_short_ranknet_v1/state.json` 和队列日志为准。
+空侧跨界 RankNet 主干（2026-11-19 完成）：[配对协议](research_20261119_short_ranknet_protocol.md) · [互补、回撤与去掉 2026](research_20261119_short_ranknet_results.md)。seed43–46 固定 B0 多腿，与 B0 和旧混搭配对，14,160 条周账本通过复核。10 bp 50/50 前缀较 B0 +0.22 bp/周，同冻结 BCE 较 B0 和旧混搭分别 +4.71 和 +3.94 bp/周，区间均跨零。
 
 B0各seed原生best固定旧40/10任务（2026-11-19完成）：[协议](research_20261119_bce_b0_best_protocol.md) · [完整结果与方向/费用归因](research_20261119_bce_b0_best_results.md) · [最终证据](evidence/20261119_bce_b0_best/final_v2/README.md)。best1/6/3对原e3/e3/e3，固定473/123/295、旧20/10与0/5%；30头实训、64指标/18880周，旧/e3共4720周复现。best全切换36.36/19.03%、36.89/21.11%高于e3但低于旧BCE；毛收益下降，净改善来自交易/券费节省。旧特征源0换向，验证选f30与free并列，未消除差距。
 
@@ -28,6 +98,8 @@ B0各seed原生best固定旧40/10任务（2026-11-19完成）：[协议](researc
 P4与Muon＋Squared ReLU五seed配对及排名集成（2026-11-19 15:30已启动）：[冻结协议](research_20261119_p4_muon_seeds_protocol.md) · [运行交接/后续结果](research_20261119_p4_muon_seeds_results.md)。两臂seed42–46，补八个八轮训练，RankNet完整完成后已开始P4 seed43；153验证/297历史、两费档和原P4原单位三轮融合不变。原候选seed42权重被其它会话清理，保留的评分/锁/清理SHA链单列审计例外。进度核对 outputs/p4_muon_seeds_v1/state.json、supervisor日志及report/complete.json，不把启动当成低回撤已复现。
 
 本地存储清理（2026-11-19完成）见[盘点与执行结果](storage_audit_20261119.md)，包括实盘、baseline、各方向保留权重和实际释放空间。
+
+第二轮只留结果和权重去重（2026-11-20完成）见[实际释放及剩余占用](storage_cleanup_20261120_weights.md)。
 
 固定旧任务的投影冻结10/30/不冻结（2026-11-19完成）：[协议](research_20261119_bce_freeze_steps_protocol.md) · [完整结果](research_20261119_bce_freeze_steps_results.md) · [证据](evidence/20261119_bce_freeze_steps/README.md)。54头新训、5400步记录，72指标/21240周；前10/30步前缀恒等和原f10 7080周复现。六组验证BCE均选不冻结，但测试收益未稳定改善；B0 f30有局部收益改善，P6 free后期头91/88步有验证拟合收益，未消除新旧差距。
 

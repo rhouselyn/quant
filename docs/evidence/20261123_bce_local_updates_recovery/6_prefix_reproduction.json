@@ -1,0 +1,22 @@
+[
+  {
+    "step": 48,
+    "reference": "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_week_components_v1\\trajectories\\DROP_s42\\epoch_2.pt",
+    "parameter_error": 0
+  },
+  {
+    "step": 96,
+    "reference": "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_week_components_v1\\trajectories\\DROP_s42\\epoch_4.pt",
+    "parameter_error": 0
+  },
+  {
+    "step": 138,
+    "reference": "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_week_components_v1\\trajectories\\DROP_s42\\epoch_5.pt",
+    "parameter_error": 0
+  },
+  {
+    "step": 144,
+    "reference": "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_week_components_v1\\trajectories\\DROP_s42\\epoch_6.pt",
+    "parameter_error": 0
+  }
+]

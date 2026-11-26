@@ -1,0 +1,10 @@
+{
+  "status": "complete",
+  "arm": "OO",
+  "seed": 42,
+  "epochs": 8,
+  "train_weeks": 763,
+  "best_epoch": 3,
+  "optimizer_steps": 384,
+  "initial_state_sha256": "9bbe0baf60d341d285a05fc4cfd9c6452190f60f71dbe29d397a288bdb3f5f78"
+}

@@ -1,0 +1,147 @@
+{
+  "files": {
+    "C:\\Users\\14815\\Projects\\quant\\docs\\research_20261119_bce_backbone_factor_protocol.md": "78991af07bc5ff1fc8658e8ca4ccfd9897299cdaca1ba00b6e594d17f80e93a1",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\abl2000_base\\config.yaml": "c440e769ae99f05059bd46c15217a65bd4be0a3dc85f167184a6d8f05d20382c",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\abl2000_base\\preprocessing.json": "04b37038d83945541324e4088c34db482790e1af49b9a75c6ae1c36a6f3a9872",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\dataset_v2\\snapshots\\BQ_F0_r2\\labels.parquet": "bff8d1f5acac321305f4be92f272256272aa06972a989c48dcb7333d06131cbb",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\abl2000_base\\training_protocol.json": "f67604af09f57beb41bf16fbcb49e477e108e76fbf4af36d92bef3860b96f544",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\abl2000_base_s43\\training_protocol.json": "c1690414aed7d99e09a1cf77c2522b7cd67333accde16c96fbceddc41990c68b",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\abl2000_base_s44\\training_protocol.json": "262704b4c8d8e1cd9e32f199d9c8a12fa01397c4aee6363e66d80dd50ca0d67a",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\dataset_v2\\exploratory_F0\\runs\\research_B0_F0_s42_a1\\training_protocol.json": "816ccf043d14429ae624673352cb98850d0717ace8ac175e2ca16245cf739c33",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\kit_transfer_seed_v1\\runs\\research_B0_F0_s43_a1\\training_protocol.json": "9a4e2e387efaba6b6cde9fb77bf9b525a9586b3db0acdf4217963c37aab49167",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\kit_transfer_seed_v1\\runs\\research_B0_F0_s44_a1\\training_protocol.json": "f9a54804a609a5eb98dfdfce7bb03b3d948288bc0cce8e89763fc092929669c5",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_old_roster_vectors_v1\\model_inventory.json": "84c44b5ba8a256eba07018096fadd5e96e3521e472eed1adafbbbcc03fd5667b",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_old_roster_vectors_v1\\dates.json": "87477c8113ed0218aff67b1459d50936635c28556a0f192d9baef8450dedad7f",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_old_roster_vectors_v1\\common_baskets.csv": "70f725f01ba2862f4ad4b6cbc3aa32580fcde42c0196b7a57ec9b60d419c0226",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_old_roster_vectors_v1\\old_s42_data.npz": "1c4e070f95545e20d0de94792280ec6283ac5da0822ffe458af10ce1170116a3",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_b0_best_v1\\signals.csv": "193efc20f1dfd85d08c7e57b22e5ff61a558e1e3f4a321753396c8d072384b95",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_b0_best_v1\\weekly.parquet": "4301ec7c5596ea861bd0f7a4856a00593ea2b8fffe5f00465bd65b9b8d42457a",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_b0_best_v1\\validation_lock.json": "9f922b485fb7e03b4c7ce508f496c1e2fa0a5d727e69575ee9cd39c4aab95578",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_freeze_steps_v1\\run.py": "68166f1d60ac3e54f9947f9ed0efbb3df7ad4251ccb0c9f2c1c8878b5a67267b",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_equiv_init_v1\\run.py": "6b81cfbfd7bce6892f9f15a9b24ccccecb11a3a2c1fd316904330cb79755419b",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_final_audit_v1\\audit.py": "d438907debf36397f1e1d211383a9f291dd4caf0ddb68364b3c87a65b383adaf",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_b0_best_v1\\report.py": "55cd3c35666c9ede6b8cabb6d4ea31a86e5e9caefbfa338be651c3f04bbff1ad",
+    "C:\\Users\\14815\\Projects\\quant\\data\\sw_580_observed_features_2000_fri_path30\\weekly.parquet": "d3d3a72c50776aa15f6290b9db3b5c5990c3d384329a6cd5da250e48c02d1ac4",
+    "C:\\Users\\14815\\Projects\\quant\\data\\sw_580_observed_features_2000_fri_path30\\market_features.csv": "6b77b8e0d926c39c0270cd3949b472cb95f94f73004401976779f5e43678fbd6",
+    "C:\\Users\\14815\\Projects\\quant\\data\\sw_580_observed_features_2000_fri_path30\\universe.csv": "61561d304077b833a9fe675574d4c8abcf05f60bb73ef66f29581bdc81f46e95",
+    "C:\\Users\\14815\\Projects\\quant\\scripts\\attention_followup.py": "c4c01734dbed8cb5ba658122b97a9ea030a7e1800efd29d3e51e02dd9da96f7c",
+    "C:\\Users\\14815\\Projects\\quant\\scripts\\directional_2018_experiment.py": "6f5eb2d8164ab262f6292f7603d38fc39d51716f8f819f903d3027c19c783af5",
+    "C:\\Users\\14815\\Projects\\quant\\scripts\\directional_three_seed.py": "48b011bdc69a0d35d8795240e8e4d0c0b6f1753d6b9876bfc6e5af1cec84274a",
+    "C:\\Users\\14815\\Projects\\quant\\scripts\\replay_equal_weight_model_books.py": "d30ff04f9aba2558c56d3506fb7eb3786d385111061c84f71e66885db58146f8",
+    "C:\\Users\\14815\\Projects\\quant\\scripts\\replay_old_longshort_bce_loss.py": "a86e2c367916153a128d24a8f877d7a6e1dc08f0effc99d9ff4b6b2af2701a0f",
+    "C:\\Users\\14815\\Projects\\quant\\scripts\\replay_longshort_prediction.py": "8457d501b7a5f1ab2234fd35f498bd5a51ef89754c40f5c22cd54046c2536fba",
+    "C:\\Users\\14815\\Projects\\quant\\scripts\\replay_kit_risk.py": "edf206fea0d45036cdc38ecf8dd1fd9c495235623c19002bd1876a3d1fcc8ae2",
+    "C:\\Users\\14815\\Projects\\quant\\scripts\\eval_weekly_architecture.py": "312563181e8e5a5759aa1d53e239d08989785c1f012a6ed0e8feb2fdc319eacd",
+    "C:\\Users\\14815\\Projects\\quant\\scripts\\evaluate_dataset_three_year.py": "e55d0bd173d6e614597ec8d450e02694fcb22c826bce14a919aa3b1a7ccc7d2d",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\group_fox_v1\\catalog.json": "4fb6cd2a77e50e1d9ee5d9c5b9cf1fcb2cca0178c3a6a4fd23a0885446e8c932",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\dataset_v2\\replay_inputs_full\\raw_open.parquet": "12500f64c7cdb25f93e475d01647a809ec8c1dbc8897345d60f6b3f5037fa4f0",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\dataset_v2\\replay_inputs_full\\eligibility.parquet": "04de5a165482e9b641e11a6bb9ca7134b82af7288f3f7600a44d36fdb81c6708",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_backbone_factor_v1\\shared_inputs.npz": "9153eb413a88d3f150a326fd4f94fe48fc5f039f9bab4703c2fb02b4407cfca0",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_backbone_factor_v1\\preprocessing.json": "85c363c97a8a3060605e2c1a563bd010eb9dc9de63db8b08cbad9ac03c475dfd",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_backbone_factor_v1\\backbone_dates.json": "67565e2b5cad62762bf3fabc657c8407baf799215bbbffb21b543232bfcad247",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_backbone_factor_v1\\initial_models.json": "179fcede0a88ef3aca1caec83cf2cb0d73a1eb46a9a1603d51d7988dc0c0e240",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_backbone_factor_v1\\training_support.csv": "339c512d0f43c5b8a99793f78648961963955b17555f63e5cef841bf55679bea",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_backbone_factor_v1\\configs\\NN_s42.yaml": "cf6c85e85c5dec6a233d726f8cbeca600dddb6e3e8057b072e3ee0ee383aeed0",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_backbone_factor_v1\\configs\\NN_s43.yaml": "4b9b93dcd445fbc5b08e4e93442fe5c970250b50171f49b64724daf0f6f10faf",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_backbone_factor_v1\\configs\\NN_s44.yaml": "3805f0ae5656d72858dc7083e786840fba8654ffbf2f5ef42f12501050119450",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_backbone_factor_v1\\configs\\NO_s42.yaml": "d70b815390c0a98bb8b2d1795974c2cd43777e7acc919d9d4a32361cce3f7a61",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_backbone_factor_v1\\configs\\NO_s43.yaml": "90c2a253b28e9f65826cd0dc57841f51d62822728246b26703a5bb807c73607d",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_backbone_factor_v1\\configs\\NO_s44.yaml": "82b8269b7288803c4d6b181e9ae445ac000964900302cd149b22aa33a9a936a1",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_backbone_factor_v1\\configs\\ON_s42.yaml": "f21e5e87370001e70c6f8ab777dfb6b1a069629f231e745af47589e05069e4be",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_backbone_factor_v1\\configs\\ON_s43.yaml": "f30ae419e852a5f665278920f7dc64a72d24ba2dfe100afdb4ea76104b8ef019",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_backbone_factor_v1\\configs\\ON_s44.yaml": "da5957e6f52863aa935c8e36087738107955a2af9058394a609eca566e155acf",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_backbone_factor_v1\\configs\\OO_s42.yaml": "4eb9c25454ccc1c6b9ed2ca9abd46297fc648f041a40aec09b1150a39d5bbc07",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_backbone_factor_v1\\configs\\OO_s43.yaml": "ac8870504fccffe4b1c80846e5edf9fce0738fd45a7032eb3889bd9e93bbc1cf",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_backbone_factor_v1\\configs\\OO_s44.yaml": "4cf1d628dc22971a91eddbf1d4440fec5a377948ff956ed1e737b44040576f16",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_backbone_factor_v1\\initial_s42.pt": "4c6ad6b9ee02d0072c791735b4eed149e38fc34beab0f72432b16920df2e0892",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_backbone_factor_v1\\initial_s43.pt": "eae235b54d812f0ec409a1c973e115b2458f3a91d297cd2871adca9772125960",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_backbone_factor_v1\\initial_s44.pt": "a64c8439a32cf7eb1e87ffebed5f933564a1660bd5e462d0cab73d96e7c803ae",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_b0_best_v1\\train_logits.csv": "1fdaac46540e80b2940623fa0732949bb1e553c84aef206e805d152edac5b446",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_b0_best_v1\\validation_logits.csv": "851aaa120d7e607bfd92608eed015a4177a111771ede6409dea9bb8197bb4be8",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_b0_best_v1\\test_logits.csv": "193efc20f1dfd85d08c7e57b22e5ff61a558e1e3f4a321753396c8d072384b95"
+  },
+  "source": {
+    "scripts\\finish_bce_backbone_factor.py": "b317163d0f62d23325830bc8d259a60985be0c014f67e6befe0eeefda18fa3ec",
+    "scripts\\run_bce_backbone_factor.py": "92a5a3dc16c44fafc9ddab5f55cb9305e3510df2ba7cabb7981f806c9436eb9d",
+    "scripts\\train_bce_backbone_factor.py": "377be441fea9425c7e07dedebc5e82a10430e5da72915b3f44ff30cd40c799bf",
+    "src\\quant_mvp\\data.py": "6761092fb36e4957b35cbb1a34a526c6641f8287c0b7ea92033d79c89ed8deb4",
+    "src\\quant_mvp\\dataset_ledger.py": "953a45b96a3211624819994d006835a04ef3abad05cf6ba3e3f580caeb5ef27e",
+    "src\\quant_mvp\\dataset_store.py": "a28abe28dbffbd10aedcb625585575badcb46d3d1907d7ceb29693582e796716",
+    "src\\quant_mvp\\data_trials.py": "5a421134311af5b50b0ec3836678a230c8738b4240c92447cebb6c4ef9cc6dd0",
+    "src\\quant_mvp\\engine.py": "eac54433a4e270ffe9ba9c67c9658706f86136fb0d591a80d11fbb506ee948cd",
+    "src\\quant_mvp\\financial_return.py": "689f3dd9256413d46e1800a091d8ce2e8100f1896a2ea5ddf54185dd3f41de7f",
+    "src\\quant_mvp\\financial_scoring.py": "58b1275e81234e2962fc5345a00db5a45e0d5737b2e77cbc57e541d501f22334",
+    "src\\quant_mvp\\hierarchy.py": "f1b0a921486ae03f33ad6f7df084487de49049d7da22c179c2befd2057592ce6",
+    "src\\quant_mvp\\hierarchy_data.py": "00d017e9c2298ac83d657afd9226982eca56014073829516174093cd52b3b5bd",
+    "src\\quant_mvp\\hierarchy_engine.py": "f302189627f1c7d0b11581aa5480cb154797c9c30f54274f5e7d23fb99a08649",
+    "src\\quant_mvp\\live_score.py": "df3f334f14a831644710e102d2381b74a7b6cff0f7a9574e0ba1a9c8fb3c02d2",
+    "src\\quant_mvp\\long_only.py": "0a5aaaf63380bee0ad666370bf9b431c3d4b856a1c402254eb5e76ed01fdf478",
+    "src\\quant_mvp\\model.py": "3fa945908470a0b0b4472d3c8f571c4a212328686f91d62d55bcc75c72bd14a6",
+    "src\\quant_mvp\\reliability.py": "4c1edd9170f742478bb26a24f3c8c548bddb1e707ace9d4a8f5f3041a16dedf6",
+    "src\\quant_mvp\\sizing.py": "2f751614e67353d9d9ff3384bf4ee45f7fc40e0954d94d2a2d1ebc75a0ab2931",
+    "src\\quant_mvp\\style.py": "39a59b9a5319c8c0861bce11477dbcd4c800f740ce0e880c4acedb5fcc1aab2e",
+    "src\\quant_mvp\\training_state.py": "6db9941c2a44b7f2019407b149aab44d2622fd6c01cb23ef457ebd45650e685f",
+    "src\\quant_mvp\\__init__.py": "bb6db128c1c0ba7383fd3547508b29a7a478c9cdf6fe8c1d5acf533d987bee67"
+  },
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "arms": {
+    "OO": [
+      "old",
+      "old"
+    ],
+    "NO": [
+      "new",
+      "old"
+    ],
+    "ON": [
+      "old",
+      "new"
+    ],
+    "NN": [
+      "new",
+      "new"
+    ]
+  },
+  "epochs": 8,
+  "dependencies": [
+    "p4_muon_seeds_v1",
+    "backbone_short_ranknet_v1",
+    "anchor_linear_seeds_v1"
+  ],
+  "prelaunch_revision": {
+    "reason": "Before any training: use Sequential first Linear in CPU gradient check and retain member logits; register reference logits",
+    "previous_manifest_sha256": "ed49cc832009d781b520adb36fcf5766d0b2610b00320be7a23a4322247f848a",
+    "changes": [
+      {
+        "path": "scripts\\train_bce_backbone_factor.py",
+        "previous": "4b33b05920961839ce814528bc8200d5ac9183ad335c246e46efa88c96fb7945",
+        "current": "50c5a914dd905221afdd37e072e9c33dab939c6a38e6e3eec0b25882e283d35d"
+      },
+      {
+        "path": "scripts\\finish_bce_backbone_factor.py",
+        "previous": "118295ce13f26bf5bd9ed29af667a91157a8f5d72e1c70e89314b98daf14044d",
+        "current": "289ee295260b7d1fa36446707113d82e28cf032e3ef5c5601dfc0401810d1665"
+      }
+    ]
+  },
+  "prelaunch_final_revision": {
+    "reason": "Before GPU queue launch: archive backbone epoch evidence, verify selected head steps, fee attribution, augmentation pairs, and full CPU forward",
+    "previous_manifest_sha256": "9aa7bded694bc0785c05188fc760a92d403323c6bac206dd0d7c444544c34941",
+    "changes": [
+      {
+        "path": "scripts\\train_bce_backbone_factor.py",
+        "previous": "50c5a914dd905221afdd37e072e9c33dab939c6a38e6e3eec0b25882e283d35d",
+        "current": "377be441fea9425c7e07dedebc5e82a10430e5da72915b3f44ff30cd40c799bf"
+      },
+      {
+        "path": "scripts\\finish_bce_backbone_factor.py",
+        "previous": "289ee295260b7d1fa36446707113d82e28cf032e3ef5c5601dfc0401810d1665",
+        "current": "b317163d0f62d23325830bc8d259a60985be0c014f67e6befe0eeefda18fa3ec"
+      }
+    ]
+  }
+}

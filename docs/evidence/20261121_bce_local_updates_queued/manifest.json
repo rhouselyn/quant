@@ -1,0 +1,27 @@
+[
+  {
+    "source": "docs\\research_20261121_bce_local_updates_protocol.md",
+    "copy": "research_20261121_bce_local_updates_protocol.md",
+    "sha256": "c0c8fb4ce2e6310330a312025992e5eba0bb0f706388b5745380ac6e3ef8967e"
+  },
+  {
+    "source": "outputs\\bce_local_updates_v1\\input_manifest.json",
+    "copy": "input_manifest.json",
+    "sha256": "d25279269bb9b39844f29e5d6759785ff28fc750c126500e0557d00f513a4a52"
+  },
+  {
+    "source": "outputs\\bce_local_updates_v1\\cpu_selfcheck.json",
+    "copy": "cpu_selfcheck.json",
+    "sha256": "71bef87bb7261098a094c1669977ddf036e4dc47840dcd562163b6b189d94ace"
+  },
+  {
+    "source": "outputs\\bce_local_updates_v1\\state.json",
+    "copy": "state.json",
+    "sha256": "c6602aad8223ab1c19abe9313882541d435ba0a3957b0c0732fc310558ec5cea"
+  },
+  {
+    "source": "outputs\\bce_local_updates_v1\\source\\scripts\\run_bce_local_updates.py",
+    "copy": "run_bce_local_updates.py",
+    "sha256": "48f260ca659bc13f4e78ac5db6621bfc2178bc7cc42a65c1e376a34d7d2f9cfd"
+  }
+]

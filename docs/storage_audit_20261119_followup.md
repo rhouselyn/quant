@@ -4,6 +4,8 @@
 
 [逐路径清单](storage_audit_20261119_followup.tsv)列出 932 条记录，包括原路径、同内容路径或归档所需输入、预估字节及可核对的 SHA-256。
 
+2026-11-20，C 盘紧张导致股票期权三臂训练未能启动。对下表登记的 `secondary_status_ohlcv/raw` 应用了原路径 NTFS 透明压缩，3,504 份原始响应的路径和逐文件 SHA-256 前后一致。压缩过程采样的可用空间净增 2,809,167,872 字节，压缩开始前可用空间已较最早盘满观测回升。随后原冻结股票期权三臂成功重启。[核验摘要](../outputs/dataset_v2/archive_completion_v1/ntfs_compression_20261120.json) · [训练重启](research_20261119_stock_option_joint_results.md)
+
 ## 滚动种子与 dataset_v2
 
 滚动种子 `outputs/rolling_anchor_seeds_v1` 当前约 **10.46 GiB**，`outputs/dataset_v2` 约 **7.96 GiB**。这两个目录的下一轮候选合计约 **8.58 GiB**。其中约 **3.69 GiB** 来自重复文件、小账本及透明压缩，约 **0.24 GiB** 关联当前运行输入，约 **4.65 GiB** 要先建立和验证可恢复的排名归档。

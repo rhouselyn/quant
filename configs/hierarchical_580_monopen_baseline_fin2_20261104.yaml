@@ -1,0 +1,136 @@
+# ============================================================================
+# 基准操作配置（canonical baseline）—— 2026-11-03 定稿（第三次基线切换）
+# 数据源切 akshare 后复权全量重建（2000-01-07..2026-10-23，1399 周，W-FRI），
+# 特征集 30 → 32（+fin_npgr +fin_ocfy，PIT 法定披露窗对齐）。
+# 依据（abl2000 消融，seed 42，公共测试窗 2021-01-08..2026-10-09 共 283 周）：
+#   fin2_ens3: RankIC 0.0811 / 净年化 25.6% / Sharpe 0.972 / 超额 +32.3bps (t=3.32)
+#   base_ens3: 0.0795 / 22.7% / 0.891 / +27.7 (2.97) —— 复现旧基线水平，数据口径健康
+#   fin3(+fin_bp): 0.0799 / 21.0% / 0.843 / +24.9 (2.66) —— BP 比 fin2 差 7.4bps (t=-1.67)，杀
+# 新基线账本无需重训：abl2000_fin2{,_ens3}（冻结参考=abl2000_fin2_ens3）。
+# 3seed z 融合（merge_abl2000_fin2_3seed，Sharpe 0.850 < s42 单臂 0.972）不采纳。
+# 上线候选 = fin2 recency 5seed（abl2000_fin2_r2023，训练→2023-10，验证 2023-11→2026-08
+# 全指标优于 canonical ref：28.2 vs 26.0bps / 22.3% vs 21.3% / 0.772 vs 0.758）。
+# 旧 2004-yahoo 配方归档: configs/hierarchical_580_monopen_baseline_ak2004_20261103.yaml；
+# 更旧 mamba 配方归档: configs/hierarchical_580_monopen_baseline_mamba2_20261024.yaml。
+# 数据管道：scripts/update_akshare_data.py（增量行情+季度财务+缓存重建+fin 特征），
+# 文档 docs/akshare_pipeline.md。从头重训单 seed 用
+# run_monopen_arm.py --config 本文件 --run <新名> --seed N。
+# 派生新臂纪律：复制本文件，相对基准只改一处，预注册 keep/kill 判据后再跑
+# （台账 docs/experiment_ledger.md §7-B1）。
+# ----------------------------------------------------------------------------
+seed: 42
+n_stocks: 580
+activation_checkpointing: true
+n_days: 1399
+frequency: weekly
+lookback: 40
+context_lengths:
+- 40
+n_features: 32
+feature_names:
+- ret1
+- ret2
+- ret5
+- ret10
+- ret20
+- ret60
+- oc
+- hl
+- close_pos
+- vol5
+- vol20
+- vol60
+- mom5
+- mom20
+- mom60
+- vlog
+- vchg
+- volume_z5
+- volume_z20
+- volume_z60
+- range5
+- range20
+- range60
+- amount_z20
+- d_on
+- d_in
+- dfront
+- d_onn
+- d_back
+- d_mon
+- fin_npgr
+- fin_ocfy
+d_model: 128
+n_layers: 4
+embedding_dim: 128
+n_score_heads: 1
+group_size: 8
+batch_size: 16
+epochs: 8
+learning_rate: 0.0008
+weight_decay: 1.0e-05
+train_end: 939
+valid_end: 1096
+transaction_cost_bps: 10
+label_mode: open_open
+execution: monday_open
+score_weight: 1.0
+temporal_weight: 0.1
+rankic_weight: 0.5
+rankic_temperature: 0.05
+block_rank_weight: 0.0
+block_rank_blocks: 4
+block_rank_temperature: 0.1
+score_temperature: 1.0
+temperature: 0.1
+temporal_horizon: 5
+temporal_horizons:
+- 5
+extreme_frac: 0.2
+ema_decay: 0.99
+group_weight: 0.0
+group_warmup_epochs: 0
+# provider 键语义 = 从 cache_path 读已构建缓存（yahoo/real/auto 都走缓存路径）；
+# 缓存本体由 akshare hfq 重建（见 prepare_command 与 docs/akshare_pipeline.md）。
+provider: yahoo
+cache_path: data/sw_580_observed_features_2000_fri_path30/weekly.parquet
+output_dir: outputs
+score_top_weight: 1.0
+score_bottom_weight: 1.0
+selection_metric: long_net_sharpe
+long_top_n: 20
+save_epoch_checkpoints: false
+save_epoch_scores: true
+screened_universe: true
+universe_name: 'abl: 30 + fin_npgr + fin_ocfy'
+universe_path: data/sw_580_observed_features_2000_fri_path30/universe.csv
+industry_classification: Shenwan level 1 (current snapshot, retrospective)
+prepare_command: python scripts/prepare_hierarchy_580_mon.py --freq W-FRI --start
+  2000-01-07 --n-weeks 1399 --valid-start 939 --path-set path6 --out data/sw_580_observed_features_2000_fri_path30
+  --raw-dir data/sw_file_20/raw_ak2000 --cutoff 2026-10-23 (akshare hfq full rebuild;
+  + scripts/add_fin_features.py for fin columns)
+anchor: Friday (W-FRI bars, 2000-01-07 .. 2026-10-23) + daily-path features, akshare
+  hfq prices
+encoder_chunk_size: 580
+model_type: hierarchical_market
+market_path: data/sw_580_observed_features_2000_fri_path30/market_features.csv
+attention_heads: 4
+global_layers: 2
+market_tokens: 1
+market_features: 6
+relation_gate_init: 0.0
+dropout: 0.1
+eval_batch_dates: 4
+min_history_weeks: 32
+common_training_horizon: 5
+torch_num_threads: 4
+freeze_relation_gates: true
+industry_exposure_weight: 1.0
+
+# 基线时间编码器: 门控注意力（Qwen3-Next 风格 RoPE + QK-RMSNorm + sigmoid 输出门），
+# d_model 128、4 头、4 层（2026-11-01 切换，沿用）。8 epochs、ens3 best±1、
+# Top-20、10bps、周一开盘执行不变。
+# =====================================================================
+temporal_encoder: attn
+temporal_heads: 4
+attn_ffn_mult: 3

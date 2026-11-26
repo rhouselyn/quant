@@ -1,0 +1,110 @@
+[
+  {
+    "source": "outputs\\bce_backbone_factor_v1\\recovery_audit_20261120.json",
+    "copy": "recovery_audit_20261120.json",
+    "sha256": "56848a5f202963cc078d5b8f780582a3f57ccaf68d7d7f84941460b6010e76db",
+    "bytes": 3353
+  },
+  {
+    "source": "outputs\\bce_backbone_factor_v1\\partial_backbone_audit_20261120.csv",
+    "copy": "partial_backbone_audit_20261120.csv",
+    "sha256": "baa06863e7728b5ffbf4e7cb752834db0cfa19eb0894046f9efa5ed01785c216",
+    "bytes": 965
+  },
+  {
+    "source": "outputs\\bce_backbone_factor_v1\\resume_registration_20261120.json",
+    "copy": "resume_registration_20261120.json",
+    "sha256": "548c6327cbbf094216e9e58b719ffe2db80c8d7dad4516cb562c5a4546388715",
+    "bytes": 578
+  },
+  {
+    "source": "outputs\\bce_backbone_factor_v1\\supervisor.log",
+    "copy": "supervisor.log",
+    "sha256": "8c889151286a65cb12dbe1aeed266f7ceece756672a3cc02242bf14078b3f754",
+    "bytes": 216796
+  },
+  {
+    "source": "outputs\\bce_backbone_factor_v1\\supervisor.err.log",
+    "copy": "supervisor.err.log",
+    "sha256": "704f8f1219b00e630318ab8156051ed4f2e32e4251ce5fd66e1e04755c32dade",
+    "bytes": 778
+  },
+  {
+    "source": "outputs\\bce_backbone_factor_v1\\runs\\NN_s42\\factor_complete.json",
+    "copy": "NN_s42/factor_complete.json",
+    "sha256": "793f382b268ad8c60dc1bcfdd15e70acd50ce2062dac78301bba78b95b4aafcc",
+    "bytes": 240
+  },
+  {
+    "source": "outputs\\bce_backbone_factor_v1\\runs\\NN_s42\\training_metrics.csv",
+    "copy": "NN_s42/training_metrics.csv",
+    "sha256": "0b2992cfb48a82af7e51b4acd3d56f8b627e6fc508dd40055ac5cb9298dc95ef",
+    "bytes": 3712
+  },
+  {
+    "source": "outputs\\bce_backbone_factor_v1\\runs\\NO_s42\\factor_complete.json",
+    "copy": "NO_s42/factor_complete.json",
+    "sha256": "a8a94a74ab77ffca89871a3ef2e41fbe0f64df50bc7835ddd5ffdf5d6b88feca",
+    "bytes": 240
+  },
+  {
+    "source": "outputs\\bce_backbone_factor_v1\\runs\\NO_s42\\training_metrics.csv",
+    "copy": "NO_s42/training_metrics.csv",
+    "sha256": "8dd9652373262819f233470705628283a15dfbfcf83abec99db6116d45fbef93",
+    "bytes": 3706
+  },
+  {
+    "source": "outputs\\bce_backbone_factor_v1\\runs\\NO_s43\\factor_complete.json",
+    "copy": "NO_s43/factor_complete.json",
+    "sha256": "f438c3d6d5b031721c093a768f3b48736018c0e127afdd01f2ddcd07da2b1ad0",
+    "bytes": 240
+  },
+  {
+    "source": "outputs\\bce_backbone_factor_v1\\runs\\NO_s43\\training_metrics.csv",
+    "copy": "NO_s43/training_metrics.csv",
+    "sha256": "377c257c3768288af17b0c52d8a506566d7b38c5e38cb949773155272d1b715e",
+    "bytes": 3699
+  },
+  {
+    "source": "outputs\\bce_backbone_factor_v1\\runs\\ON_s42\\factor_complete.json",
+    "copy": "ON_s42/factor_complete.json",
+    "sha256": "efdb51fe15fe783b49e874b0cbe7ca8a5e146e3d124367e669f17332fef7b0d2",
+    "bytes": 240
+  },
+  {
+    "source": "outputs\\bce_backbone_factor_v1\\runs\\ON_s42\\training_metrics.csv",
+    "copy": "ON_s42/training_metrics.csv",
+    "sha256": "103347792a88be3c32cb3304212456447267d4872527f9c58ee6e7163fa9fadb",
+    "bytes": 3706
+  },
+  {
+    "source": "outputs\\bce_backbone_factor_v1\\runs\\OO_s42\\factor_complete.json",
+    "copy": "OO_s42/factor_complete.json",
+    "sha256": "8b1c44587c19744a825c49b9729d68d01740871e8106dea107377c9079e0d0d1",
+    "bytes": 240
+  },
+  {
+    "source": "outputs\\bce_backbone_factor_v1\\runs\\OO_s42\\training_metrics.csv",
+    "copy": "OO_s42/training_metrics.csv",
+    "sha256": "631bb243d436735cf6c66ce494eaf848134890c9a97a33f2396b4d64bade90fe",
+    "bytes": 3708
+  },
+  {
+    "source": "outputs\\bce_backbone_factor_v1\\runs\\OO_s43\\factor_complete.json",
+    "copy": "OO_s43/factor_complete.json",
+    "sha256": "06b0cbead087a970e02b4845f38812f2ffaf1007ff31ce7bd3ba353ba76dbbe3",
+    "bytes": 240
+  },
+  {
+    "source": "outputs\\bce_backbone_factor_v1\\runs\\OO_s43\\training_metrics.csv",
+    "copy": "OO_s43/training_metrics.csv",
+    "sha256": "ef05866ccce81762eb874e83d3a90ac6557cafa671a3c274f864f126d0b2c1d7",
+    "bytes": 3697
+  },
+  {
+    "source": "docs\\research_20261119_bce_backbone_factor_results.md",
+    "copy": "partial_report.md",
+    "sha256": "0a04b0e461dec65ca508f89a1e241f5ff84d6efee8c89a21d15c43e3a5d73311",
+    "bytes": 6291
+  }
+]

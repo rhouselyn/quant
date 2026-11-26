@@ -1,0 +1,58 @@
+{
+  "as_of": "2026-11-20T21:38:07.451491+08:00",
+  "queued_at": "2026-11-20T13:35:44.360731+00:00",
+  "pid": 50568,
+  "state_snapshot": {
+    "status": "waiting_dependencies",
+    "pid": 50568,
+    "updated_at": "2026-11-20T13:37:44.392675+00:00",
+    "pending": [
+      "pseries_linear_seeds_v1",
+      "p4_p6_short_ranknet_v1",
+      "anchor_judge_seeds_v1"
+    ],
+    "dependencies": {
+      "p6_muon_seeds_v1": {
+        "status": "complete",
+        "pid": 4876,
+        "updated_at": "2026-11-20T04:14:40.924434+00:00"
+      },
+      "pseries_linear_seeds_v1": {
+        "status": "training_oof_prefix",
+        "pid": 35948,
+        "updated_at": "2026-11-20T13:34:43.199628+00:00"
+      },
+      "p4_p6_short_ranknet_v1": {
+        "status": "waiting_dependency",
+        "pid": 25040,
+        "updated_at": "2026-11-20T13:37:38.299620+00:00"
+      },
+      "anchor_judge_seeds_v1": {
+        "status": "waiting_dependency",
+        "pid": 44296,
+        "updated_at": "2026-11-20T13:37:16.829624+00:00"
+      }
+    }
+  },
+  "source_manifest_sha256": "b2ebe3e11e5279a1e877f447b2f8b8acf6bdab50e2ab97c1a69740627089f09e",
+  "new_trajectories": 9,
+  "actual_backbone_updates": 3552,
+  "policy_slots": 24,
+  "head_fits": 96,
+  "native_e3_steps": {
+    "BASE": 144,
+    "DROP": 138,
+    "ADD": 153,
+    "BOTH": 147
+  },
+  "matched_third_stage": 144,
+  "matched_total_updates": 384,
+  "cpu_test_context": {
+    "real_frozen_trainers": true,
+    "synthetic_stocks": 20,
+    "model_width": 16,
+    "compared_updates": 10,
+    "model_ema_optimizer_rng_exact": true,
+    "official_gpu_training_started": false
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "job_id": "cloud-test-20261121-a",
+  "tasks": [
+    {
+      "id": "prepare",
+      "state": "complete",
+      "exit_code": 0
+    },
+    {
+      "id": "evaluate",
+      "state": "complete",
+      "exit_code": 0
+    }
+  ],
+  "writers_done": true,
+  "artifacts": [
+    {
+      "name": "payload.bin",
+      "size": 524288,
+      "sha256": "33bc8aab40703678c3ebe94d2dd8f2afff285dd901f9234e841e4679f8204fd5"
+    },
+    {
+      "name": "metrics.json",
+      "size": 74,
+      "sha256": "268a1cc677bcca281f51bbd78b0112cf180de574877ce48385fd223ed167c97e"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "status": "complete",
+  "new_trajectories": 9,
+  "total_backbone_updates": 3552,
+  "policy_slots": 24,
+  "representations": 48,
+  "heads_trained": 96,
+  "head_training_rows": 9600,
+  "metric_rows": 152,
+  "weekly_rows": 44840,
+  "full_forward_checks": 144,
+  "head_validation_and_metric_checks": true
+}

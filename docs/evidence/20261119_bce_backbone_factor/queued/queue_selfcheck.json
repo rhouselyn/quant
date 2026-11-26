@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "waits_all_three_predecessors": true,
+  "exclusive_lock_refuses_second_owner": true,
+  "own_lock_released": true,
+  "uses_real_gpu": false
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "seed": 42,
+    "state_sha256": "9bbe0baf60d341d285a05fc4cfd9c6452190f60f71dbe29d397a288bdb3f5f78",
+    "file_sha256": "4c6ad6b9ee02d0072c791735b4eed149e38fc34beab0f72432b16920df2e0892"
+  },
+  {
+    "seed": 43,
+    "state_sha256": "9e68893d8de731111806f67f48dd993282a0dd713c0d00bc8b14c3f7fcb4f65e",
+    "file_sha256": "eae235b54d812f0ec409a1c973e115b2458f3a91d297cd2871adca9772125960"
+  },
+  {
+    "seed": 44,
+    "state_sha256": "9a56132e12fc8a77203c0a9bdd542cf97a54c7df9ff7112ead85194cafef6ab0",
+    "file_sha256": "a64c8439a32cf7eb1e87ffebed5f933564a1660bd5e462d0cab73d96e7c803ae"
+  }
+]

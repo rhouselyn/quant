@@ -1,0 +1,176 @@
+{
+  "states": {
+    "cloud-test-20261121-a": {
+      "id": "cloud-test-20261121-a",
+      "phase": "cleaned",
+      "events": [
+        {
+          "phase": "completion_verified",
+          "utc": "2026-11-21T09:47:30Z"
+        },
+        {
+          "phase": "compute_stopped",
+          "utc": "2026-11-21T09:47:48Z"
+        },
+        {
+          "phase": "transfer_running",
+          "utc": "2026-11-21T09:48:00Z"
+        },
+        {
+          "phase": "download_verified",
+          "utc": "2026-11-21T09:48:08Z"
+        },
+        {
+          "phase": "awaiting_ack",
+          "utc": "2026-11-21T09:48:31Z"
+        },
+        {
+          "phase": "cleaned",
+          "utc": "2026-11-21T09:49:51Z"
+        }
+      ],
+      "last_observed_tasks": [
+        {
+          "id": "prepare",
+          "state": "complete",
+          "exit_code": 0
+        },
+        {
+          "id": "evaluate",
+          "state": "running"
+        }
+      ],
+      "incomplete_observations": 6,
+      "completion": {
+        "job_id": "cloud-test-20261121-a",
+        "tasks": [
+          {
+            "id": "prepare",
+            "state": "complete",
+            "exit_code": 0
+          },
+          {
+            "id": "evaluate",
+            "state": "complete",
+            "exit_code": 0
+          }
+        ],
+        "writers_done": true,
+        "artifacts": [
+          {
+            "name": "payload.bin",
+            "size": 524288,
+            "sha256": "33bc8aab40703678c3ebe94d2dd8f2afff285dd901f9234e841e4679f8204fd5"
+          },
+          {
+            "name": "metrics.json",
+            "size": 74,
+            "sha256": "268a1cc677bcca281f51bbd78b0112cf180de574877ce48385fd223ed167c97e"
+          }
+        ]
+      },
+      "local_receipt": {
+        "job_id": "cloud-test-20261121-a",
+        "files": {
+          "payload.bin": "33bc8aab40703678c3ebe94d2dd8f2afff285dd901f9234e841e4679f8204fd5",
+          "metrics.json": "268a1cc677bcca281f51bbd78b0112cf180de574877ce48385fd223ed167c97e"
+        }
+      }
+    },
+    "cloud-test-20261121-b": {
+      "id": "cloud-test-20261121-b",
+      "phase": "cleaned",
+      "events": [
+        {
+          "phase": "completion_verified",
+          "utc": "2026-11-21T09:53:59Z"
+        },
+        {
+          "phase": "compute_stopped",
+          "utc": "2026-11-21T09:54:19Z"
+        },
+        {
+          "phase": "transfer_running",
+          "utc": "2026-11-21T09:54:40Z"
+        },
+        {
+          "phase": "download_verified",
+          "utc": "2026-11-21T09:54:44Z"
+        },
+        {
+          "phase": "awaiting_ack",
+          "utc": "2026-11-21T09:55:08Z"
+        },
+        {
+          "phase": "cleaned",
+          "utc": "2026-11-21T09:57:03Z"
+        }
+      ],
+      "last_observed_tasks": [
+        {
+          "id": "prepare",
+          "state": "complete",
+          "exit_code": 0
+        },
+        {
+          "id": "evaluate",
+          "state": "running"
+        }
+      ],
+      "incomplete_observations": 5,
+      "completion": {
+        "job_id": "cloud-test-20261121-b",
+        "tasks": [
+          {
+            "id": "prepare",
+            "state": "complete",
+            "exit_code": 0
+          },
+          {
+            "id": "evaluate",
+            "state": "complete",
+            "exit_code": 0
+          }
+        ],
+        "writers_done": true,
+        "artifacts": [
+          {
+            "name": "payload.bin",
+            "size": 524288,
+            "sha256": "33bc8aab40703678c3ebe94d2dd8f2afff285dd901f9234e841e4679f8204fd5"
+          },
+          {
+            "name": "metrics.json",
+            "size": 74,
+            "sha256": "dc05c4f747e7a5818ef173d01f25b2aad8eddd87f48ab5a114fa42c64dda9d27"
+          }
+        ]
+      },
+      "local_receipt": {
+        "job_id": "cloud-test-20261121-b",
+        "files": {
+          "payload.bin": "33bc8aab40703678c3ebe94d2dd8f2afff285dd901f9234e841e4679f8204fd5",
+          "metrics.json": "dc05c4f747e7a5818ef173d01f25b2aad8eddd87f48ab5a114fa42c64dda9d27"
+        }
+      }
+    }
+  },
+  "scnet_final": {
+    "no_gpu": false,
+    "off": true,
+    "running": false
+  },
+  "spool_files": [],
+  "sources": {
+    "/opt/scnet-monitor/monitor.py": "f8e249113c146c86d29fda8682720e56cbe144e7fc541f3593efde890b98b849",
+    "/opt/scnet-monitor/test_worker.py": "0c229056fcf8eaf4cabd021cee93d5788acc131628f62a099c43e1a1edf1d693",
+    "/etc/systemd/system/scnet-monitor.service": "7d3149ffb41693431cc9565e6e9dbf1f724941639e04c1573921325a806f88c5"
+  },
+  "legacy_services": "MainPID=477235\nFragmentPath=/etc/systemd/system/qwent-cloud.service\nActiveEnterTimestampMonotonic=11360549308339\n\nMainPID=1710628\nFragmentPath=/etc/systemd/system/qwent-mcp.service\nActiveEnterTimestampMonotonic=11683001326348\n\nMainPID=37455\nFragmentPath=/etc/systemd/system/cloudflared.service\nActiveEnterTimestampMonotonic=1469038047\n",
+  "service_active": "active",
+  "service_enabled": "enabled",
+  "browser_version": "Google Chrome for Testing 156.0.8078.4",
+  "service_memory_bytes": 8564736,
+  "profile_mode": "0o700",
+  "existing_services_unchanged": true
+}

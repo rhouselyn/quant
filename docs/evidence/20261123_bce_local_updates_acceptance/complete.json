@@ -1,0 +1,12 @@
+{
+  "status": "complete",
+  "new_trajectories": 12,
+  "backbone_updates": 1872,
+  "representations": 300,
+  "head_fits": 600,
+  "selected_signals": 8,
+  "metrics": 40,
+  "weekly_rows": 11800,
+  "selection_sha256": "6ae6c5021a2b5340b64793e9aaaf847d0bb7ee78d692cf4ecfe146a937a8da6f",
+  "metrics_sha256": "09d65828e95aeed8588b490bf5a6f1a68ed652c227c95e61cd720aef5c42a315"
+}

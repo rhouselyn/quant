@@ -1,0 +1,18 @@
+{
+  "chosen": [
+    {
+      "suffix": "plain",
+      "delta": 4,
+      "validation_bce": 0.6840486526489258,
+      "changed_vs_center": 1
+    },
+    {
+      "suffix": "fixed5",
+      "delta": 4,
+      "validation_bce": 0.6841853260993958,
+      "changed_vs_center": 1
+    }
+  ],
+  "head_lock_sha256": "61f71d553efd48f0eb1a3ab42517a80a6b18118682ef8d320eef85c69eaff299",
+  "rule": "minimum ensemble validation BCE, joint relative offset, earliest tie1e-12"
+}

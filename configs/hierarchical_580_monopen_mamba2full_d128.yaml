@@ -1,0 +1,116 @@
+# ============================================================================
+# 基准操作配置（canonical baseline）—— 2026-10-24 定稿
+# 详见 docs/baseline_monopen.md；一键流程: python scripts/run_monopen_baseline.py
+# 派生新臂纪律：复制本文件，相对基准只改一处，预注册 keep/kill 判据后再跑
+# （台账 docs/experiment_ledger.md §7-B1）。
+# ----------------------------------------------------------------------------
+seed: 42
+n_stocks: 580
+activation_checkpointing: true
+n_days: 1191
+frequency: weekly
+lookback: 40
+context_lengths:
+- 40
+n_features: 30
+feature_names:
+- ret1
+- ret2
+- ret5
+- ret10
+- ret20
+- ret60
+- oc
+- hl
+- close_pos
+- vol5
+- vol20
+- vol60
+- mom5
+- mom20
+- mom60
+- vlog
+- vchg
+- volume_z5
+- volume_z20
+- volume_z60
+- range5
+- range20
+- range60
+- amount_z20
+- d_on
+- d_in
+- dfront
+- d_onn
+- d_back
+- d_mon
+d_model: 96
+n_layers: 4
+embedding_dim: 128
+n_score_heads: 1
+group_size: 8
+batch_size: 16
+epochs: 8
+learning_rate: 0.0008
+weight_decay: 1.0e-05
+train_end: 731
+valid_end: 888
+transaction_cost_bps: 10
+label_mode: open_open
+execution: monday_open
+score_weight: 1.0
+temporal_weight: 0.1
+rankic_weight: 0.5
+rankic_temperature: 0.05
+block_rank_weight: 0.0
+block_rank_blocks: 4
+block_rank_temperature: 0.1
+score_temperature: 1.0
+temperature: 0.1
+temporal_horizon: 5
+temporal_horizons:
+- 5
+extreme_frac: 0.2
+ema_decay: 0.99
+group_weight: 0.0
+group_warmup_epochs: 0
+provider: yahoo
+cache_path: data/sw_580_observed_features_2004_fri_path30/weekly.parquet
+output_dir: outputs
+score_top_weight: 1.0
+score_bottom_weight: 1.0
+selection_metric: long_net_sharpe
+long_top_n: 20
+save_epoch_checkpoints: false
+save_epoch_scores: true
+screened_universe: true
+universe_name: Shenwan 29 industries x original 20 random eligible stocks
+universe_path: data/sw_580_observed_features_2004_fri_path30/universe.csv
+industry_classification: Shenwan level 1 (current snapshot, retrospective)
+prepare_command: python scripts/prepare_hierarchy_580_mon.py --freq W-FRI --start
+  2004-01-02 --n-weeks 1191 --valid-start 920 --path-set path6 --out data/sw_580_observed_features_2004_fri_path30
+  --verify-against data/sw_580_observed_features_2014_path30 --raw-dir data/sw_file_20/raw_2004
+  --cutoff 2026-10-23
+anchor: Friday (W-FRI bars, 2014-01-03 .. 2026-09-11) plus daily-path features d_on/d_in/dfront/d_onn/d_back/d_mon
+encoder_chunk_size: 580
+model_type: hierarchical_market
+market_path: data/sw_580_observed_features_2004_fri_path30/market_features.csv
+attention_heads: 4
+global_layers: 2
+market_tokens: 1
+market_features: 6
+relation_gate_init: 0.0
+dropout: 0.1
+eval_batch_dates: 4
+min_history_weeks: 32
+common_training_horizon: 5
+torch_num_threads: 4
+freeze_relation_gates: true
+industry_exposure_weight: 1.0
+
+# 第三臂: full Mamba2 (SSD) encoder, d128, headdim=64 (4 heads), d_state=16.
+# 纯 PyTorch chunk 矩阵实现,已对照官方 SSD 递推验证(误差 ~1e-7)。
+# 参数量 442k vs light-mamba 689k vs attn 749k (d128,4 层)。
+d_model: 128
+temporal_encoder: mamba2full
+mamba_headdim: 64

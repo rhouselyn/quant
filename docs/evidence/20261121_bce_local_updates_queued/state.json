@@ -1,0 +1,15 @@
+{
+  "status": "waiting_dependencies",
+  "pid": 38984,
+  "updated_at": "2026-11-21T13:11:45.873044+00:00",
+  "pending": [
+    "p6_muon_linear_seeds_v1"
+  ],
+  "dependencies": {
+    "p6_muon_linear_seeds_v1": {
+      "status": "training_oof_prefix",
+      "pid": 35280,
+      "updated_at": "2026-11-21T13:06:46.339893+00:00"
+    }
+  }
+}
