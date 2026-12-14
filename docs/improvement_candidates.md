@@ -12,13 +12,13 @@
 
 **旧头替代有明确边界。** [按当时能看到的标签逐周选步](research_20261214_walk_head_results.md)后，验证 153 周 BCE 主费年化从 41.02% 降至 15.52%，ROOT 降至 10.66%，联合回撤都到 39.79%。两种新选步仅有一周方向不同，却已超出替代容差。原验证只作开发比较。到 2021 年第一周，两边都可以选定原来的 100、14、81 步，保留此后固定步的已看历史对照。
 
-[六种规则的价格与逐股券量工具](evidence/20261214_pair_portable/ROOT_pair.zip) · [使用说明和压力判决](research_20261214_pair_kit_results.md)。独立计算双窗冲击、趋势保护和逐只可借后的两侧仓位。455 周 391352 笔目标对齐。PLAIN6 在只可借涨幅高组的历史四项对照中超出简化容差。
+[六种规则的价格与逐股券量工具的校验清单](evidence/20261214_pair_portable/archive.json) · [使用说明和压力判决](research_20261214_pair_kit_results.md)。独立计算双窗冲击、趋势保护和逐只可借后的两侧仓位。455 周 391352 笔目标对齐。PLAIN6 在只可借涨幅高组的历史四项对照中超出简化容差。
 
-[ROOT 五种组合的券量执行包](evidence/20261214_reserve_portable/ROOT_offline.zip) · [命令与复算范围](research_20261214_reserve_kit_results.md)。在空目录用 NumPy 运行，按同一可借比例只缩空侧或同时减多侧保持名义方向。
+[ROOT 五种组合的券量执行包的校验清单](evidence/20261214_reserve_portable/archive.json) · [命令与复算范围](research_20261214_reserve_kit_results.md)。在空目录用 NumPy 运行，按同一可借比例只缩空侧或同时减多侧保持名义方向。
 
 [按可借证券逐只限制](research_20261214_name_supply_results.md)后，XBOTH 是唯一在四类各五只的 P6 压力下跨三窗双费 24 项五指标都优于同档 BASE 的候选。SPLIT 通过 20 项，JACK 18 项。XBOTH 最小周差 +1.30 bp，所有配对周差区间仍跨零。重视供给稳健性时优先复验 XBOTH，重视联合回撤时仍看 SPLIT。
 
-[FLOWSP 单周离线包](evidence/20261214_flow_portable/ROOT_flow.zip) · [成交额、逐券压力与核验](research_20261214_flow_supply_results.md)。相同可借名单下，302 周主费只能借高成交额五只时较 BASE 多 5.93 bp/周，低成交额五只则少 6.09 bp。后者在三窗双费都超出相对 SPLIT 的简化容差。
+[FLOWSP 单周离线包的校验清单](evidence/20261214_flow_portable/archive.json) · [成交额、逐券压力与核验](research_20261214_flow_supply_results.md)。相同可借名单下，302 周主费只能借高成交额五只时较 BASE 多 5.93 bp/周，低成交额五只则少 6.09 bp。后者在三窗双费都超出相对 SPLIT 的简化容差。
 
 **足额条件下简化优先看 [FLOWSP](research_20261214_liquid_six_results.md)。** P6 十只按过去 20 个交易日成交额中位数，前五各 12%，后五各 8%，不使用 T2。按当期新篮子定 SPLIT 保护。三窗两费相对 BASE 五项均优，过相对 SPLIT 的简化容差及相对等权 PLAIN6 的增量门。主费 295 周年化 66.02%，106.13 bp，Sharpe 2.091，周回撤 20.30%，联合 24.77%。较 PLAIN6 多 1.31 bp，区间 [−1.88,+4.40]。成交额和可借量关系未经验证。[接续 302 周](research_20261214_flow_extension_results.md)主费年化 71.25%，周均 112.54 bp，Sharpe 2.157，周回撤 20.30%，联合 24.77%，仍过双费全面和简化门。新增 7 周累计比 BASE 低 4.75 个百分点。
 
@@ -30,11 +30,11 @@
 
 [从日线重建旧头](research_20261214_source_replay_results.md)在 435 个有效周逐只复现代理顺序和方向，排除了在冻结输入中必须依赖旧分数缓存的问题。数据可得性及选模偏差另计。
 
-**方向头替换已有可复算实现。** [ROOT 有界胜负分差](research_20261214_matched_loss_results.md)独立训练，不读取 BCE 权重或预测，沿用原 634 条有效增强、冻结编码器和 40/10 代理监督。435 个有效周与旧头同向，295 周主费年化 63.00%、104.19 bp/周、Sharpe 1.842、周回撤 26.04%、联合回撤 33.12%，压力费 42.71%、77.98、1.381、27.05%、33.92%。收录为结构替换。旧方向损失可换，经济优势仍须用完整账户和新样本检验。[六账户离线包](evidence/20261214_root_portable/ROOT_strategy.zip) · [说明和 51,158 项仓位核验](research_20261214_root_kit_results.md) · [逐周决策脚本](../scripts/brier_decision.py) · [逐股贡献核验](evidence/20261214_matched_explanation/check.json)。
+**方向头替换已有可复算实现。** [ROOT 有界胜负分差](research_20261214_matched_loss_results.md)独立训练，不读取 BCE 权重或预测，沿用原 634 条有效增强、冻结编码器和 40/10 代理监督。435 个有效周与旧头同向，295 周主费年化 63.00%、104.19 bp/周、Sharpe 1.842、周回撤 26.04%、联合回撤 33.12%，压力费 42.71%、77.98、1.381、27.05%、33.92%。收录为结构替换。旧方向损失可换，经济优势仍须用完整账户和新样本检验。[六账户离线包的校验清单](evidence/20261214_root_portable/archive.json) · [说明和 51,158 项仓位核验](research_20261214_root_kit_results.md) · [逐周决策脚本](../scripts/brier_decision.py) · [逐股贡献核验](evidence/20261214_matched_explanation/check.json)。
 
 [234 次 ROOT 真标签与配对错配重训](research_20261214_root_pairs_results.md)确认原初值以外的双费容差。分窗 36、34、34 / 39 组，三窗共同通过 31 组。295 周新初值选步主费年化中位数 40.37%，旧头 40.62%，原组 63.00%。验证两者真标签胜错配均 24 / 39，没过 26 组门。固定末步对照训练信号过门，不据此改为末步。
 
-[下载简化策略与四个已结算实例](evidence/20261214_plain_portable/ROOT_slim.zip) · [输入与核验说明](research_20261214_plain_kit_results.md) · [逐周保护和删股敏感性](evidence/20261214_plain_kit/test_panel.csv)
+[简化策略与四个已结算实例的校验清单](evidence/20261214_plain_portable/archive.json) · [输入与核验说明](research_20261214_plain_kit_results.md) · [逐周保护和删股敏感性](evidence/20261214_plain_kit/test_panel.csv)
 
 **独立策略的首选复验。** [去掉快预测与上期状态](research_20261214_plain_guard_results.md)后，ROOT 只在慢趋势反对主方向时检查下行冲击和未收复跌幅。SPLIT 各分一半预算，UNION 取较大者，DEPTH 只看未收复跌幅，PULSE 与旧双窗和 XBOTH 同一配置。153、295、前 255 周在两档费用下分别五项都优于 BASE，三项独立的组合已登记接续。删贡献最大十周后周差转负，未通过相对原保护的独立增量门，不能宣称稳定超额。
 
