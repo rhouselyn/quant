@@ -21594,14 +21594,27 @@
       "name": "可决策多任务模型的股票层预训练",
       "group": "allocation",
       "kind": "experiment",
-      "status": "planned",
+      "status": "complete",
       "notes": {
-        "边界": "仅用 2018 年前的逐股成熟标签，训练同一模型的股票参数。不引入任何旧网络产物，不按后段表现选轮。"
+        "边界": "仅用 2018 年前的逐股成熟标签，训练同一模型的股票参数。不引入任何旧网络产物，不按后段表现选轮。",
+        "结论": "每个成员同结构 37370 个参数、776 周、10 轮，无标签选轮。云端未使用。进入同主干阶段。"
       },
       "sources": [
         {
           "kind": "protocol",
           "path": "docs/research_20261214_native_rank_protocol.md"
+        },
+        {
+          "kind": "report",
+          "path": "docs/research_20261214_native_rank_results.md"
+        },
+        {
+          "kind": "metrics",
+          "path": "docs/evidence/20261214_native_rank/summary.json"
+        },
+        {
+          "kind": "archive",
+          "path": "docs/evidence/20261214_native_rank/archive.json"
         }
       ],
       "relations": [

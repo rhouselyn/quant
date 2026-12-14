@@ -1,0 +1,32 @@
+{
+  "config": {
+    "epochs": 10,
+    "dates": 16,
+    "lr": 0.001,
+    "wd": 0.01,
+    "width": 64,
+    "weeks": 40
+  },
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "seeds": {
+    "42": {
+      "first": 0.6506714820861816,
+      "second": 0.587227463722229,
+      "recovered": 0.587227463722229,
+      "parameters": 37370
+    },
+    "43": {
+      "first": 0.6675522327423096,
+      "second": 0.5913686752319336,
+      "recovered": 0.5913686752319336,
+      "parameters": 37370
+    },
+    "44": {
+      "first": 0.67726731300354,
+      "second": 0.6692556738853455,
+      "recovered": 0.6692556738853455,
+      "parameters": 37370
+    }
+  },
+  "memory": 313768448
+}

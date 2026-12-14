@@ -280,7 +280,7 @@
 
 - 2026-12-14　native-tokens-v1 登记。[同主干的可决策名单与四任务联合注意力](research_20261214_native_tokens_protocol.md)待验证，暂无新候选。
 
-- 2026-12-14　native-rank-v1 登记。[可决策多任务模型的股票层预训练](research_20261214_native_rank_protocol.md)待验证，暂无新候选。
+- 2026-12-14　native-rank-v1 登记及验收。[多任务股票层完成三组 2018 年前逐股预训练](research_20261214_native_rank_results.md)。通过股票层初始化门。无投资候选，不单独以拟合损失评定收益。
 
 - 2026-12-14　native-panel-v1 登记及验收。[同一主干的可见全池、可借代理及成熟回报已分开验收](research_20261214_native_panel_results.md)。通过监督输入与时钟检查。数据底座不作收益候选。任何任务标签都须沿当时本模型选股身份计算。
 

@@ -1,0 +1,26 @@
+{
+  "files": {
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\native_panel_v1\\a001\\summary.json": "533f2027801514607edc103a12e9daeeffc7a5811044aea51a5ffbfdbe80479e",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\native_panel_v1\\a001\\manifest.json": "735a2d3d37d5c2db53e0d80fcc1f93627ef70d7bea3ebc057146200c8f2cf16b",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\native_panel_v1\\a001\\jobs.json": "06bdacc861dba4e8a10c1bd0119fae971e2daebf4bd436bf0ae5eb58bf1e9c66",
+    "C:\\Users\\14815\\Projects\\quant\\docs\\evidence\\20261214_native_panel\\archive.json": "6aa31a9d50d9878525f50a6fc9dbd63d99c315b2c2b3c222a545ab3144bf8d40",
+    "C:\\Users\\14815\\Projects\\quant\\docs\\evidence\\20261214_native_panel\\receipts.json": "aa4544286e496989f35eec2893e0f2522315183b5662409470b8999535b6e1f7",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\native_panel_v1\\a001\\inputs.npz": "1153859abc7b27cf4520b44c8ceb893469e257b1869f597dfbf6a462fb3ddc8c",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\native_panel_v1\\a001\\pretrain.npz": "6b1ccb390e9dd3c1dc5d4ac605951053ab3967dd25d51c158471fdd6e10d7e7a",
+    "C:\\Users\\14815\\Projects\\quant\\tests\\test_native_core.py": "7905c42850499bf46defa223b89d4de2c9dd0a913efaa827c4a3242ccce5a62c",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\native_rank_v1\\a001\\source\\hybrid_persistent.py": "28505a604412a38a346cd8f3e9df819d639b751c1a0e9eed85da9a159ff5564b",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\native_rank_v1\\a001\\source\\native_core.py": "eb2f022616e8bd420488941a172aa10cac4468a5935763f265f2e6929133cdbc",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\native_rank_v1\\a001\\source\\native_jobs.py": "39aeb728b5c8a7e2b5c3616bd7ec6754966638417c11d4758e317e4ff3a21bdf",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\native_rank_v1\\a001\\source\\research_20261214_native_rank_protocol.md": "4f498c6698b661427c40d42f21c9d786703856999f1d8739372b16d7477c179a",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\native_rank_v1\\a001\\source\\run_native_rank.py": "7c23b7b072c7546cd038478032d46574918578401b787bb72003078b7381a52d"
+  },
+  "attempt": "a001",
+  "python": "3.11.7 | packaged by Anaconda, Inc. | (main, Dec 15 2023, 18:05:47) [MSC v.1916 64 bit (AMD64)]",
+  "versions": {
+    "numpy": "1.26.4",
+    "torch": "2.5.1+cu121",
+    "pandas": "2.1.4",
+    "pyarrow": "23.0.1",
+    "PyYAML": "6.0.1"
+  }
+}

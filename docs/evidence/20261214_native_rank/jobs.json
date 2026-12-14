@@ -1,0 +1,173 @@
+[
+  {
+    "id": "native_rank_a001_preflight",
+    "attempt": "native_rank-a001",
+    "resource": "gpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\native_rank_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\native_rank_v1\\a001\\manifest.json",
+    "priority": 65,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\native_rank_v1\\a001\\source\\run_native_rank.py",
+        "preflight"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\native_rank_v1\\a001\\ready.json"
+    ],
+    "needs_states": [
+      "native_panel_a001_report"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+      "CUDA_VISIBLE_DEVICES": "0"
+    }
+  },
+  {
+    "id": "native_rank_a001_warm42",
+    "attempt": "native_rank-a001",
+    "resource": "gpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\native_rank_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\native_rank_v1\\a001\\manifest.json",
+    "priority": 65,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\native_rank_v1\\a001\\source\\run_native_rank.py",
+        "warm42"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\native_rank_v1\\a001\\s42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\native_rank_v1\\a001\\s42.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\native_rank_v1\\a001\\s42\\training_state.pt"
+    ],
+    "needs_states": [
+      "native_rank_a001_preflight"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+      "CUDA_VISIBLE_DEVICES": "0"
+    }
+  },
+  {
+    "id": "native_rank_a001_warm43",
+    "attempt": "native_rank-a001",
+    "resource": "gpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\native_rank_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\native_rank_v1\\a001\\manifest.json",
+    "priority": 65,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\native_rank_v1\\a001\\source\\run_native_rank.py",
+        "warm43"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\native_rank_v1\\a001\\s43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\native_rank_v1\\a001\\s43.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\native_rank_v1\\a001\\s43\\training_state.pt"
+    ],
+    "needs_states": [
+      "native_rank_a001_warm42"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+      "CUDA_VISIBLE_DEVICES": "0"
+    }
+  },
+  {
+    "id": "native_rank_a001_warm44",
+    "attempt": "native_rank-a001",
+    "resource": "gpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\native_rank_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\native_rank_v1\\a001\\manifest.json",
+    "priority": 65,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\native_rank_v1\\a001\\source\\run_native_rank.py",
+        "warm44"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\native_rank_v1\\a001\\s44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\native_rank_v1\\a001\\s44.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\native_rank_v1\\a001\\s44\\training_state.pt"
+    ],
+    "needs_states": [
+      "native_rank_a001_warm43"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+      "CUDA_VISIBLE_DEVICES": "0"
+    }
+  },
+  {
+    "id": "native_rank_a001_report",
+    "attempt": "native_rank-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\native_rank_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\native_rank_v1\\a001\\manifest.json",
+    "priority": 65,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\native_rank_v1\\a001\\source\\run_native_rank.py",
+        "report"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\native_rank_v1\\a001\\summary.json"
+    ],
+    "needs_states": [
+      "native_rank_a001_warm44"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  }
+]
