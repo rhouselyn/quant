@@ -1,0 +1,35 @@
+{
+  "files": {
+    "ranks_46.parquet": "c7866e6a71e0cc9bccb39031972bd98650b4675263bc7c11dff85f744b2745fa"
+  },
+  "years": {
+    "2011": {
+      "model": "53e546d2efcce6693e71ce0210cabb40873576dc0747984ed2c42acc18f6810a",
+      "ranks": "6dc93f7231d610e254672a622c967705a09a6061c7df705efa8916e4a403e7ad"
+    },
+    "2012": {
+      "model": "2ababf1b51200a8e9ebc2a38bef6ada4ff34c44ec7fe68a465909b7f056b37c5",
+      "ranks": "d0800521a12eb61a5d5a51a801cc7c5e8ec6681ec61b42f7dd5f541cd66a14f1"
+    },
+    "2013": {
+      "model": "17a655f434c090377711f75c5cd9e2f8955cde8f4c287b03eced811ccb0460b4",
+      "ranks": "e19d9d41628e1571c7734b8fcae7befb0f37b54f71abd449f6b136cebf8fb00c"
+    },
+    "2014": {
+      "model": "e22da3322723878f1921c3bd8c8fe51e64230e29e1897765b30f3ba32f94a147",
+      "ranks": "04af68c3b7ad48ddaa687c29186b02d02a61aafbc53d8e2404bd194177426eb3"
+    },
+    "2015": {
+      "model": "3fcf3c5b8286d380497b405ab8389028b5b8c3e55f5226f3097a9b657f94676f",
+      "ranks": "2e016641db3392226cdaba53c5ccb3266ab0d46e4ff51a07529c62172b9c1a19"
+    },
+    "2016": {
+      "model": "56e57583844970c9caed66aeca022db5ae80268e38b9bc128a421e3dbbec8bb8",
+      "ranks": "1c605506e4d8cc81b9eba1139c92aa5bbaed274d5167c72462fff3703b906bf6"
+    },
+    "2017": {
+      "model": "b5d1b419329d1d4cc69769c12f66fb659079b3d517ad624392fe65345d86f6c5",
+      "ranks": "13c5b15fac8fe6c49f1fcabc45cef3b2cc5e8ebcd113b1ecbc78285580b109d4"
+    }
+  }
+}

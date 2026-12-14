@@ -1,0 +1,252 @@
+[
+  {
+    "id": "root_steps_a002_preflight",
+    "attempt": "root_steps-a002",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\root_steps_v1\\a002\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\root_steps_v1\\a002\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\root_steps_v1\\a002\\source\\run_root_steps.py",
+        "preflight"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_steps_v1\\a002\\ready.json"
+    ],
+    "needs_states": [
+      "candidate_paths_a001_report",
+      "net_hedge_a002_report",
+      "additive_weights_a001_report",
+      "daily_marks_a001_report",
+      "paired_risk_a001_report",
+      "root_steps_a001_plan_validation",
+      "matched_loss_a001_report",
+      "root_kit_a001_report",
+      "plain_guard_a001_report",
+      "plain_kit_a001_report"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "root_steps_a002_recover",
+    "attempt": "root_steps-a002",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\root_steps_v1\\a002\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\root_steps_v1\\a002\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\root_steps_v1\\a002\\source\\run_root_steps.py",
+        "recover"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_steps_v1\\a002\\restored.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_steps_v1\\a002\\validation_shadow.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_steps_v1\\a002\\validation_lock.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_steps_v1\\a002\\validation_members.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_steps_v1\\a002\\fit_42.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_steps_v1\\a002\\fit_43.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_steps_v1\\a002\\fit_44.json"
+    ],
+    "needs_states": [
+      "root_steps_a002_preflight"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "root_steps_a002_settle_validation",
+    "attempt": "root_steps-a002",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\root_steps_v1\\a002\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\root_steps_v1\\a002\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\root_steps_v1\\a002\\source\\run_root_steps.py",
+        "settle_validation"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_steps_v1\\a002\\validation.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_steps_v1\\a002\\validation_weekly.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_steps_v1\\a002\\validation_intervals.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_steps_v1\\a002\\validation_years.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_steps_v1\\a002\\choice.json"
+    ],
+    "needs_states": [
+      "root_steps_a002_recover"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "root_steps_a002_shadow_test",
+    "attempt": "root_steps-a002",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\root_steps_v1\\a002\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\root_steps_v1\\a002\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\root_steps_v1\\a002\\source\\run_root_steps.py",
+        "shadow_test"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_steps_v1\\a002\\test_members.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_steps_v1\\a002\\test_shadow.json"
+    ],
+    "needs_states": [
+      "root_steps_a002_settle_validation"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "root_steps_a002_plan_test",
+    "attempt": "root_steps-a002",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\root_steps_v1\\a002\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\root_steps_v1\\a002\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\root_steps_v1\\a002\\source\\run_root_steps.py",
+        "plan_test"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_steps_v1\\a002\\test_lock.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_steps_v1\\a002\\test_intents.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_steps_v1\\a002\\test_scenarios.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_steps_v1\\a002\\test_allocation.parquet"
+    ],
+    "needs_states": [
+      "root_steps_a002_shadow_test"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "root_steps_a002_settle_test",
+    "attempt": "root_steps-a002",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\root_steps_v1\\a002\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\root_steps_v1\\a002\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\root_steps_v1\\a002\\source\\run_root_steps.py",
+        "settle_test"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_steps_v1\\a002\\test.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_steps_v1\\a002\\test_weekly.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_steps_v1\\a002\\test_intervals.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_steps_v1\\a002\\test_years.parquet"
+    ],
+    "needs_states": [
+      "root_steps_a002_plan_test"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "root_steps_a002_report",
+    "attempt": "root_steps-a002",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\root_steps_v1\\a002\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\root_steps_v1\\a002\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\root_steps_v1\\a002\\source\\run_root_steps.py",
+        "report"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_steps_v1\\a002\\summary.json"
+    ],
+    "needs_states": [
+      "root_steps_a002_settle_test"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  }
+]

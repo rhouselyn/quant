@@ -1,0 +1,76 @@
+[
+  {
+    "seed": 42,
+    "year": 2010,
+    "rows": 67987,
+    "weeks": 204,
+    "error": 1.4901161193847656e-06,
+    "top20_swaps": 0,
+    "sha256": "766ce321534cbe5e70d5dabca8d2106fd57bdf92cc556209bbb27c617f3e858f"
+  },
+  {
+    "seed": 43,
+    "year": 2010,
+    "rows": 67987,
+    "weeks": 204,
+    "sha256": "59660eb0e5064f3c094f124e21b8dad29976b00ee3a5d6d14f60b294ba5ada00"
+  },
+  {
+    "seed": 44,
+    "year": 2010,
+    "rows": 67987,
+    "weeks": 204,
+    "sha256": "34a1e0abe364263ae7b9ceeef1428921722f25014060b847f2629526d94b1ceb"
+  },
+  {
+    "seed": 45,
+    "year": 2010,
+    "rows": 67987,
+    "weeks": 204,
+    "sha256": "28ade20047f87afe6bad0c9a449351262d9ccdbd9c8fc82f11804d486c2bd63f"
+  },
+  {
+    "seed": 46,
+    "year": 2010,
+    "rows": 67987,
+    "weeks": 204,
+    "sha256": "85d646662a3a8553ef9c5c0b177ac27836700853f81f4e479511f189d09b1c43"
+  },
+  {
+    "seed": 42,
+    "year": 2014,
+    "rows": 79371,
+    "weeks": 206,
+    "error": 2.25752592086792e-06,
+    "top20_swaps": 0,
+    "sha256": "0237a74c68774307373988be432991bae4cbc708156aca8b7581bfc03206f7a5"
+  },
+  {
+    "seed": 43,
+    "year": 2014,
+    "rows": 79371,
+    "weeks": 206,
+    "sha256": "8787e520837e8d8988e69448aafb5a22781fd43ba5a238baab93af58d937ce28"
+  },
+  {
+    "seed": 44,
+    "year": 2014,
+    "rows": 79371,
+    "weeks": 206,
+    "sha256": "702dbb99d9c1b428e3316cf052d9450912ecc6b6020220f0596b706efa6ed5e5"
+  },
+  {
+    "seed": 45,
+    "year": 2014,
+    "rows": 79371,
+    "weeks": 206,
+    "sha256": "7ac081ecb60e4e344ec1c8c63f6d033a3c97d6f09e134b2339df1615bdeb87b1"
+  },
+  {
+    "seed": 46,
+    "year": 2014,
+    "rows": 79371,
+    "weeks": 206,
+    "sha256": "08cfb6c40a1cf1df05813489b38c41a5af3586d5a257aa3a547722c483aceff7"
+  }
+]

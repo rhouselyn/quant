@@ -1,0 +1,73 @@
+{
+  "shares": {
+    "CROSS_BCE": {
+      "295": {
+        "n": 295,
+        "squared": {
+          "encoder": 1.0894054516792144,
+          "initial": 0.6158999163078984,
+          "interaction": 1.6627853385415023
+        },
+        "share": {
+          "encoder": 0.323448964592177,
+          "initial": 0.1828632213241926,
+          "interaction": 0.4936878140836304
+        },
+        "unstable": 105,
+        "against_original": 26
+      },
+      "255": {
+        "n": 255,
+        "squared": {
+          "encoder": 0.9452722207104831,
+          "initial": 0.5679768623633616,
+          "interaction": 1.50749757122275
+        },
+        "share": {
+          "encoder": 0.3129266796889319,
+          "initial": 0.18802532200292038,
+          "interaction": 0.4990479983081478
+        },
+        "unstable": 94,
+        "against_original": 21
+      }
+    },
+    "CROSS_ALT": {
+      "295": {
+        "n": 295,
+        "squared": {
+          "encoder": 1.0587896449302583,
+          "initial": 0.5924377688942218,
+          "interaction": 1.5756579889938949
+        },
+        "share": {
+          "encoder": 0.3281150436905838,
+          "initial": 0.1835943006766786,
+          "interaction": 0.4882906556327376
+        },
+        "unstable": 100,
+        "against_original": 27
+      },
+      "255": {
+        "n": 255,
+        "squared": {
+          "encoder": 0.9169447955835627,
+          "initial": 0.5471231750186347,
+          "interaction": 1.4280759338341373
+        },
+        "share": {
+          "encoder": 0.3170467396788373,
+          "initial": 0.1891756403197601,
+          "interaction": 0.49377762000140263
+        },
+        "unstable": 90,
+        "against_original": 23
+      }
+    }
+  },
+  "files": {
+    "test_detail.parquet": "49da50c5412918ca92eacc6a1f861706245a4136110a4b94dc525ebc9eff6999",
+    "test_permutations.parquet": "8694c3f583565eb26deb1ddb65eceab2d02895ccd53e4aa23942d4bca3ace65c",
+    "test_events.parquet": "a5c63e4688d6ca08880eb09605410d9a5711187a26b8293695c7507f0f64f00c"
+  }
+}

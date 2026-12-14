@@ -1,0 +1,11 @@
+{
+  "selected": [
+    "NET",
+    "SCALED"
+  ],
+  "files": {
+    "validation_lock.json": "6dd4f1d95f1337ad8b0697e0c433393fe5229c9b7b95656e552d93ccb8361c51",
+    "validation_weekly.parquet": "362be880f4d71695e76cece2f8cd178dc58d9ab6326173f12f3c1ccc67c99d10",
+    "validation.json": "6c41e04cc3730005e2fcf0bec5aeb978a211dde714c79322c397d42bc8aa2dd0"
+  }
+}

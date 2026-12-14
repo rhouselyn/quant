@@ -1,0 +1,1223 @@
+{
+  "proof": {
+    "153": {
+      "source": "e24335b469bd5e2e52e8fc025fcb4b5984a77e2e4a29dd10864d4a06f911d44e",
+      "prior": 468,
+      "error": {
+        "cagr": 8.881784197001252e-16,
+        "bp": 2.842170943040401e-14,
+        "sharpe": 6.661338147750939e-16,
+        "dd": 3.3306690738754696e-16,
+        "mark": 4.440892098500626e-16,
+        "turn": 1.5543122344752192e-15,
+        "gross": 7.105427357601002e-14,
+        "trade": 2.842170943040401e-14,
+        "borrow": 8.881784197001252e-15
+      },
+      "individual": {
+        "cases": 96,
+        "net": 5.551115123125783e-17,
+        "joint": 4.440892098500626e-16
+      }
+    },
+    "295": {
+      "source": "17571ff0604ede44f9b6ea149d36f0b1dbd5f188ede4814ba8eb1a6db71375b8",
+      "prior": 468,
+      "error": {
+        "cagr": 8.604228440844963e-16,
+        "bp": 4.263256414560601e-14,
+        "sharpe": 8.881784197001252e-16,
+        "dd": 6.661338147750939e-16,
+        "mark": 6.661338147750939e-16,
+        "turn": 1.5543122344752192e-15,
+        "gross": 1.1368683772161603e-13,
+        "trade": 5.684341886080802e-14,
+        "borrow": 8.881784197001252e-15
+      },
+      "individual": {
+        "cases": 96,
+        "net": 8.326672684688674e-17,
+        "joint": 3.3306690738754696e-16
+      }
+    },
+    "255": {
+      "source": "096eda460241c7d44733704f4242dc2b7a20a9725c1b3f7b41eb42e8d9545240",
+      "prior": 468,
+      "error": {
+        "cagr": 9.992007221626409e-16,
+        "bp": 4.263256414560601e-14,
+        "sharpe": 6.661338147750939e-16,
+        "dd": 6.661338147750939e-16,
+        "mark": 6.661338147750939e-16,
+        "turn": 1.3322676295501878e-15,
+        "gross": 9.947598300641403e-14,
+        "trade": 4.263256414560601e-14,
+        "borrow": 8.881784197001252e-15
+      },
+      "individual": {
+        "cases": 96,
+        "net": 8.326672684688674e-17,
+        "joint": 4.440892098500626e-16
+      }
+    }
+  },
+  "rows": 5616,
+  "comparisons": 9360,
+  "results": {
+    "B-L": {
+      "mean": {
+        "pass_both": false,
+        "common": [
+          12,
+          16,
+          20,
+          23,
+          25,
+          27,
+          38
+        ],
+        "minimum": 16
+      },
+      "risk": {
+        "pass_both": false,
+        "common": [],
+        "minimum": 1
+      },
+      "full": {
+        "pass_both": false,
+        "common": [],
+        "minimum": 0
+      }
+    },
+    "B-T": {
+      "mean": {
+        "pass_both": true,
+        "common": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39
+        ],
+        "minimum": 39
+      },
+      "risk": {
+        "pass_both": false,
+        "common": [
+          37
+        ],
+        "minimum": 5
+      },
+      "full": {
+        "pass_both": false,
+        "common": [
+          37
+        ],
+        "minimum": 5
+      }
+    },
+    "B-U": {
+      "mean": {
+        "pass_both": true,
+        "common": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39
+        ],
+        "minimum": 38
+      },
+      "risk": {
+        "pass_both": false,
+        "common": [],
+        "minimum": 5
+      },
+      "full": {
+        "pass_both": false,
+        "common": [],
+        "minimum": 5
+      }
+    },
+    "DEPTH-B": {
+      "mean": {
+        "pass_both": false,
+        "common": [
+          2,
+          7,
+          8,
+          17,
+          19,
+          30,
+          38,
+          39
+        ],
+        "minimum": 11
+      },
+      "risk": {
+        "pass_both": false,
+        "common": [
+          1,
+          2,
+          3,
+          8,
+          10,
+          11,
+          12,
+          13,
+          16,
+          17,
+          20,
+          23,
+          26,
+          27,
+          28,
+          29,
+          33,
+          36,
+          38
+        ],
+        "minimum": 23
+      },
+      "full": {
+        "pass_both": false,
+        "common": [
+          2,
+          8,
+          17,
+          38
+        ],
+        "minimum": 11
+      }
+    },
+    "DEPTH-MATCH_DEPTH": {
+      "mean": {
+        "pass_both": true,
+        "common": [
+          2,
+          3,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          13,
+          15,
+          17,
+          18,
+          19,
+          20,
+          22,
+          25,
+          26,
+          27,
+          29,
+          30,
+          31,
+          38,
+          39
+        ],
+        "minimum": 33
+      },
+      "risk": {
+        "pass_both": false,
+        "common": [
+          2,
+          3,
+          11,
+          12,
+          17,
+          20,
+          23,
+          26,
+          27,
+          29,
+          33,
+          38
+        ],
+        "minimum": 21
+      },
+      "full": {
+        "pass_both": false,
+        "common": [
+          2,
+          3,
+          11,
+          17,
+          20,
+          26,
+          27,
+          29,
+          38
+        ],
+        "minimum": 20
+      }
+    },
+    "DEPTH-SPLIT": {
+      "mean": {
+        "pass_both": false,
+        "common": [
+          8,
+          38
+        ],
+        "minimum": 5
+      },
+      "risk": {
+        "pass_both": false,
+        "common": [
+          2,
+          8,
+          10,
+          20,
+          26,
+          27,
+          33,
+          38
+        ],
+        "minimum": 20
+      },
+      "full": {
+        "pass_both": false,
+        "common": [
+          8,
+          38
+        ],
+        "minimum": 4
+      }
+    },
+    "DEPTH-U": {
+      "mean": {
+        "pass_both": true,
+        "common": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          13,
+          14,
+          16,
+          17,
+          18,
+          19,
+          20,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          30,
+          31,
+          33,
+          34,
+          38,
+          39
+        ],
+        "minimum": 35
+      },
+      "risk": {
+        "pass_both": true,
+        "common": [
+          1,
+          2,
+          3,
+          6,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          16,
+          17,
+          18,
+          20,
+          22,
+          23,
+          26,
+          27,
+          28,
+          29,
+          30,
+          33,
+          35,
+          36,
+          37,
+          38
+        ],
+        "minimum": 31
+      },
+      "full": {
+        "pass_both": true,
+        "common": [
+          1,
+          2,
+          3,
+          6,
+          8,
+          9,
+          10,
+          11,
+          13,
+          14,
+          16,
+          17,
+          18,
+          20,
+          22,
+          23,
+          26,
+          27,
+          30,
+          33,
+          38
+        ],
+        "minimum": 30
+      }
+    },
+    "L-U": {
+      "mean": {
+        "pass_both": true,
+        "common": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39
+        ],
+        "minimum": 39
+      },
+      "risk": {
+        "pass_both": false,
+        "common": [
+          37
+        ],
+        "minimum": 5
+      },
+      "full": {
+        "pass_both": false,
+        "common": [
+          37
+        ],
+        "minimum": 5
+      }
+    },
+    "PULSE-B": {
+      "mean": {
+        "pass_both": false,
+        "common": [
+          1,
+          5,
+          6,
+          7,
+          10,
+          14,
+          15,
+          17,
+          19,
+          23,
+          25,
+          26,
+          38
+        ],
+        "minimum": 19
+      },
+      "risk": {
+        "pass_both": false,
+        "common": [
+          2,
+          10,
+          13,
+          17,
+          23,
+          26,
+          27,
+          33
+        ],
+        "minimum": 12
+      },
+      "full": {
+        "pass_both": false,
+        "common": [
+          10,
+          17,
+          23,
+          26
+        ],
+        "minimum": 11
+      }
+    },
+    "PULSE-MATCH_PULSE": {
+      "mean": {
+        "pass_both": true,
+        "common": [
+          1,
+          2,
+          4,
+          5,
+          6,
+          7,
+          9,
+          10,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          29,
+          31,
+          38
+        ],
+        "minimum": 31
+      },
+      "risk": {
+        "pass_both": false,
+        "common": [],
+        "minimum": 1
+      },
+      "full": {
+        "pass_both": false,
+        "common": [],
+        "minimum": 1
+      }
+    },
+    "PULSE-SPLIT": {
+      "mean": {
+        "pass_both": false,
+        "common": [
+          32,
+          37
+        ],
+        "minimum": 9
+      },
+      "risk": {
+        "pass_both": false,
+        "common": [],
+        "minimum": 0
+      },
+      "full": {
+        "pass_both": false,
+        "common": [],
+        "minimum": 0
+      }
+    },
+    "PULSE-U": {
+      "mean": {
+        "pass_both": true,
+        "common": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39
+        ],
+        "minimum": 38
+      },
+      "risk": {
+        "pass_both": false,
+        "common": [
+          2,
+          4,
+          6,
+          9,
+          12,
+          14,
+          20,
+          23,
+          32,
+          33,
+          35,
+          38
+        ],
+        "minimum": 19
+      },
+      "full": {
+        "pass_both": false,
+        "common": [
+          2,
+          4,
+          6,
+          9,
+          12,
+          14,
+          20,
+          23,
+          32,
+          33,
+          35,
+          38
+        ],
+        "minimum": 19
+      }
+    },
+    "SPLIT-B": {
+      "mean": {
+        "pass_both": false,
+        "common": [
+          2,
+          7,
+          8,
+          17,
+          19,
+          26,
+          38,
+          39
+        ],
+        "minimum": 15
+      },
+      "risk": {
+        "pass_both": true,
+        "common": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          10,
+          11,
+          12,
+          13,
+          16,
+          17,
+          20,
+          23,
+          26,
+          27,
+          28,
+          29,
+          33,
+          36,
+          37,
+          38
+        ],
+        "minimum": 26
+      },
+      "full": {
+        "pass_both": false,
+        "common": [
+          2,
+          7,
+          8,
+          17,
+          26,
+          38
+        ],
+        "minimum": 15
+      }
+    },
+    "SPLIT-MATCH_SPLIT": {
+      "mean": {
+        "pass_both": true,
+        "common": [
+          1,
+          2,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          13,
+          15,
+          17,
+          18,
+          19,
+          20,
+          22,
+          23,
+          25,
+          26,
+          27,
+          29,
+          30,
+          31,
+          38,
+          39
+        ],
+        "minimum": 33
+      },
+      "risk": {
+        "pass_both": false,
+        "common": [
+          3,
+          8,
+          11,
+          12,
+          20,
+          23,
+          33
+        ],
+        "minimum": 14
+      },
+      "full": {
+        "pass_both": false,
+        "common": [
+          8,
+          11,
+          20,
+          23
+        ],
+        "minimum": 13
+      }
+    },
+    "SPLIT-U": {
+      "mean": {
+        "pass_both": true,
+        "common": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          37,
+          38,
+          39
+        ],
+        "minimum": 37
+      },
+      "risk": {
+        "pass_both": true,
+        "common": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          16,
+          17,
+          18,
+          20,
+          22,
+          23,
+          26,
+          27,
+          29,
+          30,
+          33,
+          35,
+          37,
+          38
+        ],
+        "minimum": 32
+      },
+      "full": {
+        "pass_both": true,
+        "common": [
+          1,
+          2,
+          3,
+          6,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          16,
+          17,
+          18,
+          20,
+          22,
+          23,
+          26,
+          27,
+          29,
+          30,
+          33,
+          37,
+          38
+        ],
+        "minimum": 31
+      }
+    },
+    "T-U": {
+      "mean": {
+        "pass_both": false,
+        "common": [
+          12,
+          16,
+          20,
+          23,
+          25,
+          27,
+          38
+        ],
+        "minimum": 16
+      },
+      "risk": {
+        "pass_both": false,
+        "common": [],
+        "minimum": 2
+      },
+      "full": {
+        "pass_both": false,
+        "common": [],
+        "minimum": 2
+      }
+    },
+    "UNION-B": {
+      "mean": {
+        "pass_both": false,
+        "common": [
+          2,
+          7,
+          8,
+          17,
+          19,
+          26,
+          30,
+          38,
+          39
+        ],
+        "minimum": 13
+      },
+      "risk": {
+        "pass_both": false,
+        "common": [
+          1,
+          2,
+          3,
+          8,
+          10,
+          11,
+          12,
+          13,
+          16,
+          17,
+          20,
+          23,
+          26,
+          27,
+          28,
+          29,
+          33,
+          36,
+          38
+        ],
+        "minimum": 23
+      },
+      "full": {
+        "pass_both": false,
+        "common": [
+          2,
+          8,
+          17,
+          26,
+          38
+        ],
+        "minimum": 13
+      }
+    },
+    "UNION-MATCH_UNION": {
+      "mean": {
+        "pass_both": true,
+        "common": [
+          2,
+          3,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          13,
+          15,
+          17,
+          18,
+          19,
+          20,
+          22,
+          25,
+          26,
+          27,
+          29,
+          30,
+          31,
+          33,
+          38,
+          39
+        ],
+        "minimum": 33
+      },
+      "risk": {
+        "pass_both": false,
+        "common": [
+          2,
+          3,
+          11,
+          12,
+          13,
+          17,
+          20,
+          23,
+          26,
+          27,
+          29,
+          33,
+          38
+        ],
+        "minimum": 21
+      },
+      "full": {
+        "pass_both": false,
+        "common": [
+          2,
+          3,
+          11,
+          13,
+          17,
+          20,
+          26,
+          27,
+          29,
+          33,
+          38
+        ],
+        "minimum": 20
+      }
+    },
+    "UNION-SPLIT": {
+      "mean": {
+        "pass_both": false,
+        "common": [
+          8,
+          38
+        ],
+        "minimum": 4
+      },
+      "risk": {
+        "pass_both": false,
+        "common": [
+          2,
+          8,
+          10,
+          13,
+          20,
+          26,
+          27,
+          28,
+          29,
+          33,
+          38
+        ],
+        "minimum": 20
+      },
+      "full": {
+        "pass_both": false,
+        "common": [
+          8,
+          38
+        ],
+        "minimum": 4
+      }
+    },
+    "UNION-U": {
+      "mean": {
+        "pass_both": true,
+        "common": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          13,
+          14,
+          16,
+          17,
+          18,
+          19,
+          20,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          30,
+          31,
+          33,
+          34,
+          38,
+          39
+        ],
+        "minimum": 36
+      },
+      "risk": {
+        "pass_both": true,
+        "common": [
+          1,
+          2,
+          3,
+          6,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          16,
+          17,
+          18,
+          20,
+          22,
+          23,
+          26,
+          27,
+          28,
+          29,
+          30,
+          33,
+          35,
+          36,
+          37,
+          38
+        ],
+        "minimum": 31
+      },
+      "full": {
+        "pass_both": true,
+        "common": [
+          1,
+          2,
+          3,
+          6,
+          8,
+          9,
+          10,
+          11,
+          13,
+          14,
+          16,
+          17,
+          18,
+          20,
+          22,
+          23,
+          26,
+          27,
+          28,
+          30,
+          33,
+          38
+        ],
+        "minimum": 30
+      }
+    }
+  },
+  "files": {
+    "accounts.parquet": "4850574d5648dfbb1c5260d98516930283e5e28fc5029cbe7f93bad5e16f3471",
+    "admission.parquet": "292a29db47c6ea86823a47646046dd87cfc3b0316441dcf6ef64c5dcb957415b",
+    "changes.parquet": "f183fb6fcced430e72bad9afd6e4b1a3c6c65e986b08d35c9e8108f9ac97cd8e",
+    "measures_153.parquet": "e24335b469bd5e2e52e8fc025fcb4b5984a77e2e4a29dd10864d4a06f911d44e",
+    "measures_255.parquet": "096eda460241c7d44733704f4242dc2b7a20a9725c1b3f7b41eb42e8d9545240",
+    "measures_295.parquet": "17571ff0604ede44f9b6ea149d36f0b1dbd5f188ede4814ba8eb1a6db71375b8",
+    "proof_153.json": "9e026ef3bbd231383e611fd0db4092ef5b0a073063e81e5bd5f5f69d8b716a30",
+    "proof_255.json": "530eb5e0c185f08db1e7564bb5b1d62d8263706331e4cc36ab13809c4ff825d1",
+    "proof_295.json": "0fcb235ea3bddfd29e5df7a3b45525349357ce8b43703369e86452afc6afc528",
+    "ready.json": "3415f113455e07ea1c36f8f89e4600d2d15b7ff3f624a83f2e342d688c1e3ef4",
+    "sides.parquet": "1d6d487c341b9ed75d9b03ceef7c54ecaba3fcea32bc4628591c139fdd310f0b",
+    "test_legs.parquet": "a0459388677bec3bb96b192c1df85a38d3cbb71f35cc6769292409c8637640dd",
+    "test_lock.json": "95d47d1fb00d043d2580f93cc646c67cf3b96e4ba614239b1ca7f559749c7ba0",
+    "validation_legs.parquet": "5d50145d500925b4552d28ceda49e31ceea1de292390e006632093eb97aa8bfd",
+    "validation_lock.json": "2afe1f3915f87de8998080d20c93856bea3e7d9e1ee61ed5c3c8152c8f1e9905",
+    "w153.npz": "2896773b87feb53225dff5c65defeb540c72b5009c37d26f3ecb1efd2d18081c",
+    "w295.npz": "08fcf50b4d1521f1aeba2fc01e219c66395d2edcf7d923ede4934f5f4a4e915e",
+    "w255.npz": "862e01c5fdc3c8a5584989c521c12a47e9b91240524affdd1783f549ea4c3717"
+  }
+}

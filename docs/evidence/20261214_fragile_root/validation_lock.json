@@ -1,0 +1,10 @@
+{
+  "arms": [
+    "JACK"
+  ],
+  "files": {
+    "validation_allocation.parquet": "b43a2da981efd98d70d150067286a8cdb8b7f73e04cb4a1a04b59c5f24340201",
+    "validation_intents.parquet": "8079897ff1e8c117cad24b32724c2a9571a37127fc86ef28560861f91c5bac50",
+    "validation_scenarios.parquet": "f96a1e9d03f10279c83089309c22511c3651f0634f75fba04de8d24d33d5c9de"
+  }
+}

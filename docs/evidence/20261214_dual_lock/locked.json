@@ -1,0 +1,33 @@
+{
+  "targets": {
+    "XBOTH": {
+      "295": "2ad53063c75bb029073598bf54464031ec72932971722040a88f22f6650eb62d",
+      "302": "30ed5c9a4f12963a3c515ca84b3cdc354c978f60b5d7a616137787295f060ce6",
+      "303": "83a3f114e3985f83cfbfcd5a3c6f7ea8ace076b53d4802a61afe3f5d2fc5975c",
+      "304": "c99431cd27ac51afbe12d138f286c068d3ce8da8450252bd8ca3bc68d15a8827"
+    },
+    "XSYNC": {
+      "295": "bca4b251c1ef8bb77e46ad82a316177a9bbd898f61289c1cce595f32eca5aba6",
+      "302": "c4539a3da1af2b77d2cd6b605363ccd718e7b58922159fd32d0169d90147df47",
+      "303": "6310da22e5d9880218b43e50375c2dea2579af8cf27330a1c9f41050c4f9bcff",
+      "304": "d1694219aa658a3d4f699adf1deb155368af52c37e690e38f0b7a6429ef38692"
+    }
+  },
+  "components": {
+    "sealed\\extension.json": "2680090655e7701dd49f04fb5bb5f34deaee212e19c398e8a3971aa0d9841b41",
+    "sealed\\shadow.json": "404f3c5ff30d7f468aa587a28e9fa9c218f759ec8f54e63c5f174f9211a6826b",
+    "sealed\\targets.parquet": "7dbec462dc793b6e7579ef459d617559ab404ef9b3d48f80122ae9c7832930a9"
+  },
+  "days": 304,
+  "created": "2026-12-14T06:59:49.096767+08:00",
+  "before_open": true,
+  "before_label": true,
+  "prefix": true,
+  "checks": {
+    "matched_loss": 0.0,
+    "matched_portfolio": 0.0,
+    "reconstruction": 0.0,
+    "original": 0.0
+  },
+  "overlap_score": 4.193239647176661e-08
+}

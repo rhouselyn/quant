@@ -1,0 +1,133 @@
+[
+  {
+    "id": "t2_retrieve_a001_preflight",
+    "attempt": "t2_retrieve-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\t2_retrieve_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\t2_retrieve_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\t2_retrieve_v1\\a001\\source\\run_t2_retrieve.py",
+        "preflight"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\t2_retrieve_v1\\a001\\ready.json"
+    ],
+    "needs_states": [
+      "sleeve_factorial_a001_report"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "t2_retrieve_a001_transfer",
+    "attempt": "t2_retrieve-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\t2_retrieve_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\t2_retrieve_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\t2_retrieve_v1\\a001\\source\\run_t2_retrieve.py",
+        "transfer"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\t2_retrieve_v1\\a001\\retrieved.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\t2_retrieve_v1\\a001\\s42\\lock.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\t2_retrieve_v1\\a001\\s42\\history.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\t2_retrieve_v1\\a001\\s42\\config.yaml",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\t2_retrieve_v1\\a001\\s42\\preprocessing.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\t2_retrieve_v1\\a001\\s42\\epoch_2.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\t2_retrieve_v1\\a001\\s42\\epoch_3.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\t2_retrieve_v1\\a001\\s42\\epoch_4.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\t2_retrieve_v1\\a001\\s43\\lock.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\t2_retrieve_v1\\a001\\s43\\history.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\t2_retrieve_v1\\a001\\s43\\config.yaml",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\t2_retrieve_v1\\a001\\s43\\preprocessing.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\t2_retrieve_v1\\a001\\s43\\epoch_2.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\t2_retrieve_v1\\a001\\s43\\epoch_3.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\t2_retrieve_v1\\a001\\s43\\epoch_4.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\t2_retrieve_v1\\a001\\s44\\lock.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\t2_retrieve_v1\\a001\\s44\\history.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\t2_retrieve_v1\\a001\\s44\\config.yaml",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\t2_retrieve_v1\\a001\\s44\\preprocessing.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\t2_retrieve_v1\\a001\\s44\\epoch_1.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\t2_retrieve_v1\\a001\\s44\\epoch_2.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\t2_retrieve_v1\\a001\\s44\\epoch_3.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\t2_retrieve_v1\\a001\\s45\\lock.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\t2_retrieve_v1\\a001\\s45\\history.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\t2_retrieve_v1\\a001\\s45\\config.yaml",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\t2_retrieve_v1\\a001\\s45\\preprocessing.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\t2_retrieve_v1\\a001\\s45\\epoch_1.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\t2_retrieve_v1\\a001\\s45\\epoch_2.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\t2_retrieve_v1\\a001\\s45\\epoch_3.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\t2_retrieve_v1\\a001\\s46\\lock.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\t2_retrieve_v1\\a001\\s46\\history.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\t2_retrieve_v1\\a001\\s46\\config.yaml",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\t2_retrieve_v1\\a001\\s46\\preprocessing.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\t2_retrieve_v1\\a001\\s46\\epoch_4.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\t2_retrieve_v1\\a001\\s46\\epoch_5.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\t2_retrieve_v1\\a001\\s46\\epoch_6.pt"
+    ],
+    "needs_states": [
+      "t2_retrieve_a001_preflight"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "t2_retrieve_a001_verify",
+    "attempt": "t2_retrieve-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\t2_retrieve_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\t2_retrieve_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\t2_retrieve_v1\\a001\\source\\run_t2_retrieve.py",
+        "verify"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\t2_retrieve_v1\\a001\\complete.json"
+    ],
+    "needs_states": [
+      "t2_retrieve_a001_transfer"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  }
+]

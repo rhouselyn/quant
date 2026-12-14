@@ -1,0 +1,42 @@
+{
+  "scenario_budget_a001_preflight": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797095746.0113914,
+      "job_digest": "2743e989a7c62062edd4310bae2653ba9d742e6f7f47defa2a7eaa30d79c7715"
+    },
+    "log_hash": "e8b063bfe3cba5f2f82652926053156cc9b321e5ca994d6caae6b7520ea94cba",
+    "duration": 29.752
+  },
+  "scenario_budget_a001_plan": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797095757.5200632,
+      "job_digest": "fa9b63583e9dcf4b73fa07252769749d427914e4e648ecd55b22a2877a0a4c05"
+    },
+    "log_hash": "17530cbe4a5f01ccd9271ff089f830dd44bdb5a32c1276084d824b96b0d82163",
+    "duration": 7.457
+  },
+  "scenario_budget_a001_validation": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797095763.8913326,
+      "job_digest": "fa05fa08c833ed00f8bf0f0b4b7de52ae63c7f6cd1c53ba5598cdd18766e71bb"
+    },
+    "log_hash": "d22e97e5a6ea7da8c4d55573a9b7d5e0daf561a13bbe9869f8a849ce3e7a620d",
+    "duration": 3.766
+  },
+  "scenario_budget_a001_report": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797095769.3777807,
+      "job_digest": "0a5c2796e178addaffebb969ba1de2b259afb427b026e3c87597c446d0c2601c"
+    },
+    "log_hash": "f92e42df93c0bf78cc37ec92984e0d478a87c644991406f885df0b987e453709",
+    "duration": 3.154
+  }
+}

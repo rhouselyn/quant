@@ -1,0 +1,19 @@
+{
+  "choice.json": "04bfe67b327d6f54c62fa7a16ebe53dc0800ee358d7ca13a1a7ce1a41124f005",
+  "fit.json": "f010d798286e2cb49b3d140c5daabb50acf6497fceaf1ecc29debff9f88397e2",
+  "jobs.json": "89b955e1df42e3bed523887796af32f694f18fe05c90ae9f4418bab37c34226b",
+  "manifest.json": "7d6fc71fbf523523897082fbb88067be3369aa3b1d66b33196fd1eea5e368b03",
+  "ready.json": "c1335c616f22c236610bc178ec609a41cd3d0f15be1952177463fbe94c0d40a3",
+  "receipts.json": "1feb47179586d513be169db5a9486d6b40191e24cb3e50bc208bc544d0cc7afe",
+  "summary.json": "6b27021656ed5c280124e2f2ec6dc380e6c4ddc6c2bcd352005d7d7139c17f6a",
+  "test_allocation.csv": "4bc07919447946daa7db6ef7acb0c1c24bdc99a1827bab33d561b3583e8173fb",
+  "test_checks.json": "43ff0ccb5d9dd9542ba770bfd2c1c3c2f5b691f432c6af78fcac27aacba0f09a",
+  "test_lock.json": "333cdd60eb3ff70938af56def91c93916bd5800c21f817601bfbb2b0eaeccfd9",
+  "test_signals.csv": "744a6bf7103cdbc91c49fae606125d3aa29b8d517ee7193d38de5cf6296d0eeb",
+  "test_weekly.csv": "9925cb984838ad67909ddcbf3ff8e9ed745c1bf2e07c316c80ee9fa11e0bec57",
+  "validation_allocation.csv": "04caf4ce1c1e1cb92d32c28e6bb501b9eebbdc9257736520a56c2e62c43ef217",
+  "validation_checks.json": "881b8eefe13ea9935811f5ac3deeea549ad9fbd3340ab42bf431f6b79143ca41",
+  "validation_lock.json": "dedb269d3bfe11f9a94e0a2b8ae2dce30856fc5095a038e3d4484a5ad18f6186",
+  "validation_signals.csv": "161633282464943a687e5647664a33f32def3fdcd2bf317d3820106882c8bfa8",
+  "validation_weekly.csv": "c2a88b5943758eb9ce265aac22c5015f0f51bf09020fc47f9d0dec9f32236f0b"
+}

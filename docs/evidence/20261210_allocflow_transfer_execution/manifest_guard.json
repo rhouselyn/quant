@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-10",
+  "pending_jobs": 257,
+  "manifests_examined": 7,
+  "target_membership": {
+    "scripts/allocflow_policy.py": [],
+    "scripts/allocflow_ledger.py": [],
+    "scripts/allocflow_data.py": [],
+    "scripts/run_allocflow_transfer.py": [],
+    "tests/test_allocflow_policy.py": [],
+    "tests/test_allocflow_ledger.py": [],
+    "docs/research_20261210_allocflow_transfer_execution.md": [],
+    "docs/INDEX.md": [],
+    "docs/experiment_ledger.md": [],
+    "docs/experiment_tree.json": [],
+    "docs/experiment_tree.html": [],
+    "docs/evidence/20261210_allocflow_transfer_execution/manifest_guard.json": []
+  },
+  "passed": true,
+  "scope": "membership only; current central worker verified separately via system process identity"
+}

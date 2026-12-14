@@ -1,0 +1,77 @@
+[
+  {
+    "id": "hybrid_oof_a001_preflight",
+    "attempt": "hybrid_oof-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\hybrid_oof_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\hybrid_oof_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\hybrid_oof_v1\\a001\\source\\run_hybrid_oof.py",
+        "preflight"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\hybrid_oof_v1\\a001\\preflight.json"
+    ],
+    "needs_states": [
+      "hybrid_benchmark_a001_validation",
+      "pure_hybrid_rosters_a001_history"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "hybrid_oof_a001_restore",
+    "attempt": "hybrid_oof-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\hybrid_oof_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\hybrid_oof_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\hybrid_oof_v1\\a001\\source\\run_hybrid_oof.py",
+        "restore"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\hybrid_oof_v1\\a001\\restore.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\hybrid_oof_v1\\a001\\b0_42_2010.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\hybrid_oof_v1\\a001\\b0_42_2014.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\hybrid_oof_v1\\a001\\b0_43_2010.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\hybrid_oof_v1\\a001\\b0_43_2014.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\hybrid_oof_v1\\a001\\b0_44_2010.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\hybrid_oof_v1\\a001\\b0_44_2014.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\hybrid_oof_v1\\a001\\b0_45_2010.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\hybrid_oof_v1\\a001\\b0_45_2014.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\hybrid_oof_v1\\a001\\b0_46_2010.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\hybrid_oof_v1\\a001\\b0_46_2014.parquet"
+    ],
+    "needs_states": [
+      "hybrid_oof_a001_preflight"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "input_manifest": "550cc4a551f24801bde5ff86ae008e4d0481957dd32a4e4d5d1ecebf8c06f5a2",
+  "rows": 48971,
+  "missing": 29736,
+  "reused": 19235,
+  "min_observed": 139,
+  "max_stale": 4,
+  "files": {
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_old_bce128_v1\\windows.npy": "93fed3798325c5a3d78de36934a12f34810d31317fe126d181141676a45bb5fc",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_old_bce128_v1\\observed.npy": "d3492d3bcf70fdaee28ea86339eb1d420e5c34ee019a954ccd1f4af1fac9a907",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_old_bce128_v1\\stamps.npy": "eb5e22d4c6ab0ad5b9357f674e9491f533bb81763cc1681ebb5d29a1bf38fb02",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_old_bce128_v1\\window_keys.csv": "9202777cb6f08a1d2b1569038896f03fa856f1b0569c9da2683e26ac3ca2ab2d",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_old_bce128_v1\\missing_keys.csv": "d8d1a798a83a602a81fc2067b408f94fe9454793f628aa27926b570aa6a83dbe",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_old_bce128_v1\\prior_index.npy": "85101dbefd3980ac0e55e024703b969dc0f5e52f3162e672a54ced40b7e69313",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_old_bce128_v1\\coverage.csv": "2907a87077eb5a5f170b5b5c522d0c6fd73d06e031261dd710c2ce0544484a5b"
+  }
+}

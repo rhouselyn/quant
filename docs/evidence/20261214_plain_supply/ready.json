@@ -1,0 +1,29 @@
+{
+  "spec": {
+    "group": "plain",
+    "study": "plain_guard",
+    "source": "plain_extension",
+    "added": [
+      "DEPTH",
+      "UNION",
+      "SPLIT"
+    ],
+    "arms": [
+      "BASE",
+      "XBUDGET",
+      "DEPTH",
+      "UNION",
+      "SPLIT"
+    ],
+    "cash": [
+      "CASH_DEPTH",
+      "CASH_UNION",
+      "CASH_SPLIT"
+    ]
+  },
+  "inputs": 59,
+  "counts": {
+    "validation": 13425,
+    "continuous": 29881
+  }
+}

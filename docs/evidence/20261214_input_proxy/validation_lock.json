@@ -1,0 +1,15 @@
+{
+  "arms": [
+    "LEGPAIR",
+    "LEGL",
+    "LEGS",
+    "UNITPAIR",
+    "BROADPAIR"
+  ],
+  "files": {
+    "validation_allocation.parquet": "148670c1b69bcd4053625e5167b243459bc462f862e0392e8249f9fd8a0fec55",
+    "validation_intents.parquet": "619835b82975804975898eed5e9a7ec37444454efce6ea5fb86095cc4121d95e",
+    "validation_scenarios.parquet": "87ae627dd38743e28d3f5045deffb405cfb3ec3889acd26918015c0dfbebdeb8",
+    "validation_groups.parquet": "7a930288b7da737fa34b9d5db0a29988548fe2bc24ca87106bca5f0514dd0721"
+  }
+}

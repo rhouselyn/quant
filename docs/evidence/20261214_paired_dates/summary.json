@@ -1,0 +1,78 @@
+{
+  "results": {
+    "BCE_last": {
+      "constant": 0,
+      "positive": 1,
+      "equivalent": 0,
+      "noninferior": 2,
+      "supported": 1,
+      "passed": false
+    },
+    "BCE_selected": {
+      "constant": 0,
+      "positive": 0,
+      "equivalent": 0,
+      "noninferior": 0,
+      "supported": 0,
+      "passed": false
+    },
+    "ROOT_last": {
+      "constant": 0,
+      "positive": 1,
+      "equivalent": 0,
+      "noninferior": 2,
+      "supported": 1,
+      "passed": false
+    },
+    "ROOT_selected": {
+      "constant": 0,
+      "positive": 0,
+      "equivalent": 0,
+      "noninferior": 0,
+      "supported": 0,
+      "passed": false
+    },
+    "pick_BCE": {
+      "constant": 0,
+      "positive": 0,
+      "equivalent": 0,
+      "noninferior": 0,
+      "supported": 0,
+      "passed": false
+    },
+    "pick_ROOT": {
+      "constant": 0,
+      "positive": 0,
+      "equivalent": 0,
+      "noninferior": 0,
+      "supported": 0,
+      "passed": false
+    },
+    "sub_last": {
+      "constant": 0,
+      "positive": 0,
+      "equivalent": 16,
+      "noninferior": 16,
+      "supported": 0,
+      "passed": false
+    },
+    "sub_selected": {
+      "constant": 0,
+      "positive": 0,
+      "equivalent": 6,
+      "noninferior": 12,
+      "supported": 0,
+      "passed": false
+    }
+  },
+  "files": {
+    "bands.parquet": "c78661207433e990cf3a856e8a9ece2464384fe1276e22b1a0654a4c859d7ff4",
+    "ready.json": "5829091c38e4d513466612ffface6ee6175a758a9b54e88eeeed474e7097b3fa",
+    "test.json": "d826a3d7b7a3f02eb4f347c49f64ddba6d6cee91a8803e27c5f5ba185aef0dab",
+    "test_reconciliation.parquet": "a7b1c0ea51cf3f0fdd23e523c8334a058db3ef182451a80fb56b9976e5f16fc0",
+    "test_weekly.parquet": "23dde7e11766a78256321e3e37ed30b3fcda73ed11edcfb1be28705606e0ab27",
+    "validation.json": "e95a24a0d1cb0b02947016c1ff507f254b12a681e205cca454963668be13f1ac",
+    "validation_reconciliation.parquet": "9466e821c19c3301a84bdc01b800f73d405e079c7b226246c4595a798c0529fa",
+    "validation_weekly.parquet": "04ff0dad55c38a69b59d616b519294cf0bc17b2d35979ec4687fcb2f07f292e3"
+  }
+}

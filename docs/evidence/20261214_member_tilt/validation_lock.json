@@ -1,0 +1,18 @@
+{
+  "arms": [
+    "FOLLOW_W1",
+    "FOLLOW_W4",
+    "FOLLOW_W5",
+    "FOLLOW_M1",
+    "REVERSE_W1",
+    "REVERSE_W4",
+    "REVERSE_W5",
+    "REVERSE_M1"
+  ],
+  "files": {
+    "validation_allocation.parquet": "d9f8f770fe660a4b2f9eb2dfcb63289644e6d09279a81c0f6134c8d5e4b82186",
+    "validation_intents.parquet": "90e69d0550c9ad5355ded87178912ef9f02ee8400ad73b0415eadc47a5ce02e7",
+    "validation_scenarios.parquet": "f8ac92ebd9268cc6386a8a704937a4f35b98afc9def7e9689f0181c23d9d59f3",
+    "validation_shadow.parquet": "befa10deb87f7c8a235a2e0f46931db46a464257662e661aee434e394a78d9c3"
+  }
+}

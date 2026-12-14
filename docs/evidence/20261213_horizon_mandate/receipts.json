@@ -1,0 +1,42 @@
+{
+  "horizon_mandate_a001_preflight": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797096236.5285618,
+      "job_digest": "45a02b4d3a20bf3782429bcaa935c11ef60cd551e51b512dba673a7929beee55"
+    },
+    "log_hash": "58334f15b02d2ade36c612a00d7acf0b7fe5d2d2332164aa2789c1795b91029a",
+    "duration": 31.448
+  },
+  "horizon_mandate_a001_plan": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797096244.0815642,
+      "job_digest": "f8e81046837d8d184eaeb541ba76841ddf3e31219b8c41f51826a467f675125a"
+    },
+    "log_hash": "c4884899b2665a7d6bb092d80c95d21a1be65089360d65bea030ea187dad214a",
+    "duration": 5.57
+  },
+  "horizon_mandate_a001_validation": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797096253.108993,
+      "job_digest": "332710ba04803cd14c25a24ec4f67c8390d139acb912f1871bb44b9d55b6ceb2"
+    },
+    "log_hash": "d882de1a63ddd62bd9cd1db17ac151102a853e4e94944786f59e1ee8f59de158",
+    "duration": 6.235
+  },
+  "horizon_mandate_a001_report": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797096258.8256779,
+      "job_digest": "b0d5b500659e45255cfc464c38fc982e7ad14aca5eade03d7cdd1970aeb92821"
+    },
+    "log_hash": "937620cd03f593e2ef86faaaea02f917c4e3bd6801926f45c511cfb29e69f395",
+    "duration": 3.579
+  }
+}

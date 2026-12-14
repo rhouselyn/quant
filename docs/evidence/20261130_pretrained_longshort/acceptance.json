@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "heads": 48,
+  "updates": 4800,
+  "same_labels_and_augmentation": true,
+  "selections_and_logits": true,
+  "reference_weekly_equal": true,
+  "weekly_rows": 11800,
+  "validation_lock": "de2f4b986ec67a3919e23776dd2fe93b78533bee5f8579046bf06057de0179a6"
+}

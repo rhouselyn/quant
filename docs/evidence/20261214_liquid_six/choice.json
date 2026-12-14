@@ -1,0 +1,10 @@
+{
+  "selected": [
+    "FLOWSP"
+  ],
+  "files": {
+    "validation_lock.json": "246915ce513f7fcda3c8ea3ec42f872ad62aa3ec15f39f9a6cf0b37fb416658e",
+    "validation_weekly.parquet": "733be728670f6883cf74ce48138a11f02e4edce9bc8bf37474aefbdf52e89072",
+    "validation.json": "19814c9fd6c73ef1a84fb0afbb1b39ea5189b7f368b3cf0b3ac7d1811212f0fc"
+  }
+}

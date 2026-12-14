@@ -1,0 +1,19 @@
+{
+  "targets": {
+    "PLAIN6": {
+      "295": "8c1b81908d8bb46dfccbe3bef34f39b1111048fd8dfa45a7af4d54fcedd1ebc6",
+      "302": "c80a92309591a2f080c0fe9d27552830f5235111b366c2ac91501d9278be0ee2",
+      "303": "738a9209303fe40249a4b0d8c69d7d0cd9d8394065e74db9d325a1c7afbe2bc6",
+      "304": "0e96893afbfda8ed1e8faf34d3ed06c684f2147f8016792e8fdef3073318c252"
+    }
+  },
+  "created": "2026-12-14T10:39:07.964868+08:00",
+  "before_open": false,
+  "before_label": true,
+  "days": 304,
+  "prior_error": 6.938893903907228e-18,
+  "prefixes": 9,
+  "components": {
+    "sealed\\targets.parquet": "63c17833f37d60c2236f646d6d4112bc6f88cf70324cbec947a0ac087cc95df4"
+  }
+}

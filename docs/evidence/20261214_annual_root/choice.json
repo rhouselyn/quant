@@ -1,0 +1,15 @@
+{
+  "selected": [],
+  "files": {
+    "ready.json": "846dc41503b64fee9e90f117491390111f2ad64d7e78a84cd1190612e755dd9c",
+    "validation.json": "85490ab1e2343f84fed7d312da82d52ffe1689395817e764a7ddfd3b55c1fe23",
+    "validation_lock.json": "0b32224082e839142314abe3add15489efd6b284bae93adfa2b6fc744c32011f",
+    "validation_scenarios.parquet": "8c61fb69f2ff6a0350a138ed039ec832eb237fe519314ed9e16686aac4783efe",
+    "validation_allocation.parquet": "d45401727e57a45577f7b24680ede2e852b438a90de42d9b7ab467839ea0dea4",
+    "validation_intents.parquet": "7500b54578e6b9a4d86ec3a6a026d5b2d0413c0616cbe89013ad793655e01fbb",
+    "validation_weekly.parquet": "f67fec1343a7455eb9513fe62ad818815760840c469b3dbc56b1f2ff96582b04",
+    "known_validation.parquet": "ffb1fc65f54b828263a5f2acf2d3e20ab339b396c56da2009a0ddd336fdccd37",
+    "year_2019.json": "d4bff0e923e60574ad9bc8a0bee1c67efb1896feb77977b3d71be72d11df3076",
+    "year_2020.json": "fe5690816b496ae59450b2f38baa2690dee96965e3963c4a1cf15824fa292dce"
+  }
+}

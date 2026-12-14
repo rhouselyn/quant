@@ -1,0 +1,82 @@
+{
+  "bce_timing_a001_preflight": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797185663.4962695,
+      "job_digest": "f3f0fac4489a25f8835d2e08586b7e8364c372dafa0d44a779e76a715ae31dc4"
+    },
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "duration": 20.138
+  },
+  "bce_timing_a001_validation_plan": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797185684.7403526,
+      "job_digest": "a9441301f9ea2a96bcdf8c8721f38fc3f9e5559a1c5beb9ec22b4e0f151009ee"
+    },
+    "log_hash": "c168cec5f6ae73efbb54669c624be4c99a350a250e1aa3849b769abd26cdfce2",
+    "duration": 18.008
+  },
+  "bce_timing_a001_validation": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797185875.8767383,
+      "job_digest": "1145590c9f64974d8cd8cc0674dff24adbf8e526009ff583336f63c37e8dbd35"
+    },
+    "log_hash": "71099930b5ac1a38279e1c4e66c15ffcb752e2b5e4a046af3ebe36cea8c1bf2b",
+    "duration": 187.31
+  },
+  "bce_timing_a001_validation_random": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797185891.2014976,
+      "job_digest": "abf1aa32232664d773d031d967ec01c94f6d439701e476b19bddfa75ea48ab20"
+    },
+    "log_hash": "c9e504ec1d37614e7dcee64930d85afc49c9bd3840a4745e5610e23bf31f7c0d",
+    "duration": 12.494
+  },
+  "bce_timing_a001_test_plan": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797185912.1935925,
+      "job_digest": "4d7cf30868a74f29f2c0080c2b45e21fc0d4fbbd727012bdf9923d9990e74457"
+    },
+    "log_hash": "446d5335dd938c93052540607e238185bb1d194e988a1702a6a0b4f4b713627b",
+    "duration": 16.781
+  },
+  "bce_timing_a001_test": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797186226.048625,
+      "job_digest": "694c7e1e2945a745d051bf04dcfb4d3b23489ac932ef1b3d7c0f9077856ae1f5"
+    },
+    "log_hash": "62560e0df6d6715558b79b2e721a7aa3225d28ff68c396634612ec2320f9ceca",
+    "duration": 310.932
+  },
+  "bce_timing_a001_test_random": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797186256.6195376,
+      "job_digest": "fbfb57332154c9f99e7140f80ce7fd0918071b9cc16ea5b791ce219ee3864cfd"
+    },
+    "log_hash": "50095a93478f03d87a63617ff553b4a45b89b6481536d456a181c09e0e08bcae",
+    "duration": 25.872
+  },
+  "bce_timing_a001_report": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797186276.5201154,
+      "job_digest": "6520aa286c06c3059940d1faf5f4c40b59ed3fc39c736e6c91a64c0f99dbbd3b"
+    },
+    "log_hash": "4fa0b81f25b47c6aecd26a15a10a047a3bcf6acbfc972c7c53fb0b6937757ad3",
+    "duration": 16.576
+  }
+}

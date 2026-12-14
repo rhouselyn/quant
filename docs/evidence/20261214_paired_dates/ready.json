@@ -1,0 +1,18 @@
+{
+  "inputs": 154,
+  "windows": {
+    "validation": [
+      153
+    ],
+    "test": [
+      295,
+      255
+    ]
+  },
+  "columns": 16,
+  "lengths": [
+    4,
+    8,
+    13
+  ]
+}

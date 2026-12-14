@@ -1,0 +1,40 @@
+{
+  "basic": {
+    "date": "2018-01-05",
+    "active": false,
+    "arm": "SPLIT",
+    "percent": 0,
+    "mode": "basic",
+    "decision": null,
+    "facts": null,
+    "targets": [],
+    "full_long": 0.0,
+    "full_short": 0.0,
+    "long": 0.0,
+    "short": 0.0,
+    "gross": 0.0,
+    "net": 0.0,
+    "cash": 1.0,
+    "reversed": false,
+    "neutral": true
+  },
+  "reserve": {
+    "date": "2018-01-05",
+    "active": false,
+    "arm": "SPLIT",
+    "percent": 0,
+    "mode": "reserve",
+    "decision": null,
+    "facts": null,
+    "targets": [],
+    "full_long": 0.0,
+    "full_short": 0.0,
+    "long": 0.0,
+    "short": 0.0,
+    "gross": 0.0,
+    "net": 0.0,
+    "cash": 1.0,
+    "reversed": false,
+    "neutral": true
+  }
+}

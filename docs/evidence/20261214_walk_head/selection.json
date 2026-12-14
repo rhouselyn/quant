@@ -1,0 +1,59 @@
+{
+  "first": "2021-01-08T18:00:00+08:00",
+  "heads": {
+    "BCE42": {
+      "known": 123,
+      "through": "2021-01-01T18:00:00+08:00",
+      "step": 100,
+      "score": null,
+      "full": 100,
+      "changed": 96
+    },
+    "BCE43": {
+      "known": 123,
+      "through": "2021-01-01T18:00:00+08:00",
+      "step": 14,
+      "score": null,
+      "full": 14,
+      "changed": 138
+    },
+    "BCE44": {
+      "known": 123,
+      "through": "2021-01-01T18:00:00+08:00",
+      "step": 81,
+      "score": null,
+      "full": 81,
+      "changed": 140
+    },
+    "ROOT42": {
+      "known": 123,
+      "through": "2021-01-01T18:00:00+08:00",
+      "step": 100,
+      "score": null,
+      "full": 100,
+      "changed": 96
+    },
+    "ROOT43": {
+      "known": 123,
+      "through": "2021-01-01T18:00:00+08:00",
+      "step": 14,
+      "score": null,
+      "full": 14,
+      "changed": 138
+    },
+    "ROOT44": {
+      "known": 123,
+      "through": "2021-01-01T18:00:00+08:00",
+      "step": 81,
+      "score": null,
+      "full": 81,
+      "changed": 140
+    }
+  },
+  "labels": 123,
+  "all_known": true,
+  "files": {
+    "calendar.parquet": "4248eada479048f10390d3bf40ceec2e22878c972ea7d1201509305d8b70e9bc",
+    "timetable.parquet": "d0ad16cc1781c1a7c35be7c5f4193171863f47755b951d4a5506591610446ab1"
+  }
+}

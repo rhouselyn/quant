@@ -1,0 +1,34 @@
+{
+  "files": {
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_dec_history_v1\\bw\\a001\\acceptance.json": "7fb9255440ee62e8fb7dc5de17a3ef0366def3dbeae1888682adde5940f0bfdd",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_dec_history_v1\\bw\\a001\\receipts\\T2-history.json": "39a8ec678ed9de0beb0019dcff7bfe27c95c005f81da81d42b71bf0ed1ce50c1",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_dec_history_v1\\bw\\a001\\scores\\T2\\history.json": "a97911a4774122cadbad4fa426190b5ffb060eda314e11a42fa74aa17119845a",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_transfer_v1\\a001\\delivery.json": "a517b6865410a132c93c63b03ed2f97e7688270903cd873c5968b5f84aa4e514",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_transfer_v1\\a001\\returned\\accepted.json": "15c75bf4894b1de897d0a2e50533bd2a30bb14f302c4f616623269c1d90f2fa0",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_bw_followup_v1\\a004\\receipts\\T2-train.json": "99a429de62d85192d7902719944bb825315aa0fdd17f01a18e8496dce52f1f7a",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_transfer_v1\\a001\\returned\\members\\T2-43\\selection\\lock.json": "336403e8fb07179253302dff257c6a7ad0b877cfc00179302aaf89333ec8c39a",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_transfer_v1\\a001\\returned\\members\\T2-43\\history.json": "2d8764146c2a404b10bec3a8b341f33da09a8b15037960de4de5ee7314dca13e",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_transfer_v1\\a001\\returned\\members\\T2-43\\complete.json": "4489749bfc344aa06df1947aa9e040202bb6c1e476425d426c2c974da711e8ef",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_transfer_v1\\a001\\returned\\members\\T2-44\\selection\\lock.json": "b2802766d280c84e283ce2f9c9320537007a2ec2489ebe30d313e84bb3788ea3",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_transfer_v1\\a001\\returned\\members\\T2-44\\history.json": "8e0d6ffadc5c0f18c818815cf8d47949f9a6c735d9b03e8792e405fd87c3f02b",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_transfer_v1\\a001\\returned\\members\\T2-44\\complete.json": "c5ef06d447358f1d396fe21d9fc695728006b11317796589566a23db0d154d37",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_transfer_v1\\a001\\returned\\members\\T2-45\\selection\\lock.json": "0b1f0bdb58e6a3f41f25d655c1d54c45ac7ace6e39acbfafb1e6a3ffb205bef1",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_transfer_v1\\a001\\returned\\members\\T2-45\\history.json": "0c1ce14fb1dc29227e40719ac7425fb4c480e6b16316a8374f082aa228718c84",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_transfer_v1\\a001\\returned\\members\\T2-45\\complete.json": "9fdb719bcc53f700d12f0858dded38fd134945358b437daa71f6380b8399a9a6",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_transfer_v1\\a001\\returned\\members\\T2-46\\selection\\lock.json": "0fc59ac96fd3f118750a61a629903e5cee6854b5486de5b38769d592af93d002",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_transfer_v1\\a001\\returned\\members\\T2-46\\history.json": "0fda22306a2e7e301ae1342e55cb801788139da4b97405321d678033ceb6934c",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_transfer_v1\\a001\\returned\\members\\T2-46\\complete.json": "5731076570f25a6bc4132a9c7cfc7724b1cf866830feab5958ff0706a3982075",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\t2_retrieve_v1\\a001\\source\\hybrid_persistent.py": "28505a604412a38a346cd8f3e9df819d639b751c1a0e9eed85da9a159ff5564b",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\t2_retrieve_v1\\a001\\source\\research_20261213_tail_t2_extension_protocol.md": "444f971100a72634d6586443f31b15f01a3841c9fd4b247b2831f10df2de6947",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\t2_retrieve_v1\\a001\\source\\run_t2_retrieve.py": "3b6634ee9747fa3deda87ad2741b57bb8e0b252706a05b8e8c288e0f61e1c1be"
+  },
+  "attempt": "a001",
+  "python": "3.11.7 | packaged by Anaconda, Inc. | (main, Dec 15 2023, 18:05:47) [MSC v.1916 64 bit (AMD64)]",
+  "versions": {
+    "numpy": "1.26.4",
+    "torch": "2.5.1+cu121",
+    "pandas": "2.1.4",
+    "pyarrow": "23.0.1",
+    "PyYAML": "6.0.1"
+  }
+}

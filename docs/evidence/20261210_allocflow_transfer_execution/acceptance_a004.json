@@ -1,0 +1,53 @@
+{
+  "checks_passed": true,
+  "jobs": 26,
+  "heads": [
+    "L_DET_42",
+    "L_DET_43",
+    "L_GAUSS_42",
+    "L_GAUSS_43",
+    "L_FLOW_42",
+    "L_FLOW_43",
+    "S_DET_42",
+    "S_DET_43",
+    "S_GAUSS_42",
+    "S_GAUSS_43",
+    "S_FLOW_42",
+    "S_FLOW_43"
+  ],
+  "independent_books": 48,
+  "max_error": 6.661338147750939e-16,
+  "selected": {
+    "L": null,
+    "S": null
+  },
+  "report_identities": [
+    {
+      "pid": 24944,
+      "create_time": 1796925929.0437586
+    },
+    {
+      "pid": 38772,
+      "create_time": 1796925929.2972715
+    },
+    {
+      "pid": 12828,
+      "create_time": 1796925929.0232084
+    }
+  ],
+  "manifest_sha256": "bfa888ddc916d25e4b3e506e8cae7ee87b4d34a5b92f432db6e97eecd4370718",
+  "process_verification": {
+    "report_pid_matches": [],
+    "task_state": "Running",
+    "restart_interval": "PT1M",
+    "execute": "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\venv\\Scripts\\pythonw.exe",
+    "multiple_instances": "IgnoreNew",
+    "arguments": "-B -u \"C:\\Users\\14815\\Projects\\quant\\outputs\\research_worker_v1\\host_a003\\durable_research_worker.py\" --root \"C:\\Users\\14815\\Projects\\quant\\outputs\\research_worker_v1\" --gpu-lock \"C:\\Users\\14815\\Projects\\quant\\outputs\\dataset_v2\\gpu.lock\"",
+    "restart_count": 999,
+    "hidden": true,
+    "execution_limit": "PT0S"
+  },
+  "passed": true,
+  "cpu_gpu_lease": "not_applicable; central worker continues a005",
+  "reused_original_five_byte_identical": true
+}

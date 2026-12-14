@@ -1,0 +1,13 @@
+{
+  "rows": 896,
+  "summary_groups": 12,
+  "max_opportunity_error_bps": 2.8421709430404007e-13,
+  "weekly_market_identity": true,
+  "complete_sha": "f0da6b0a8af95bf53bf856826da826e76224595a6c5f6b5fd131d6babb68f76b",
+  "validation_sha": "0f434c4b27e4e889a23e7f49dc9b10bb4e44945ee526af98112403e972ad48ca",
+  "worker_states": [
+    "done",
+    "done",
+    "done"
+  ]
+}

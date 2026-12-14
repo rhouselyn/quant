@@ -1,0 +1,13 @@
+{
+  "arms": [
+    "FLAT",
+    "W4",
+    "W5",
+    "M1"
+  ],
+  "files": {
+    "test_allocation.parquet": "b3d04af965764122efbb1dbee8539e0fc9f9e70b2579cbb38fadb9af69f8f219",
+    "test_intents.parquet": "8e074e1c4ef0bc3175bd8b6608613f77a119baddf6b2d711f389eeac58b63376",
+    "test_scenarios.parquet": "80f5d1df7776692fea6e5553d2925505bdae81ee3623e429eada98c9ec780b2f"
+  }
+}

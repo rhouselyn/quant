@@ -1,0 +1,34 @@
+{
+  "parent": "cbac8c442632a5bf2a411f42990a4dd52de99f9206355a81a630b6fa4b65b752",
+  "manifest": "dc92950e7496f66fcc2cba309aea04334fffda6300c6ef185d03cd021904ffc4",
+  "complete": "58151bc58a7d9e37884c278a505b6165bc7c0c0ae2f428ba9f38645dde01271c",
+  "result": {
+    "weeks": 297,
+    "weekly_rows": 1188,
+    "max_abs_error": 2.7755575615628914e-17,
+    "prefix_checked": 295,
+    "files": {
+      "ready.json": "08370207978e90e0890b17c1d8de59bba3ba093cb511c8617856db27c75b27c0",
+      "weeks.parquet": "a98c73c5fd525d33781aaf0cdaa7bcd47bde4e35e2125c5fc2b3d01284ef279c",
+      "events.parquet": "77016b7f0c550640495ddf41a3da360e119f67c762678f444c5938a77a3624ed",
+      "two_weeks.csv": "1a7620115e272ca917957241435330c8d3987da97668f7d153d5a197c889a6b0",
+      "compounded.csv": "8e905b91db246a644433c4471806bb8bcecd5d022fea8dd3a4f33f5f9d2e7115"
+    }
+  },
+  "states": [
+    {
+      "id": "pure_short_extension_a001_preflight",
+      "exit_codes": [
+        0
+      ],
+      "finished": 1796293966.643643
+    },
+    {
+      "id": "pure_short_extension_a001_extension",
+      "exit_codes": [
+        0
+      ],
+      "finished": 1796294028.8758388
+    }
+  ]
+}

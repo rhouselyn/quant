@@ -1,0 +1,18 @@
+{
+  "rows": 1155,
+  "unique_sessions": 1153,
+  "pre2018_unique": 707,
+  "decisions": 448,
+  "duplicate_receipts": {
+    "2020-09-30": [
+      "2020-10-02",
+      "2020-10-09"
+    ],
+    "2021-09-30": [
+      "2021-10-01",
+      "2021-10-08"
+    ]
+  },
+  "matching_raw_sha": 1153,
+  "same_input_after_dedup": true
+}

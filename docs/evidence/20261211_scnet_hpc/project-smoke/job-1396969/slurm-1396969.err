@@ -1,0 +1,6 @@
+/public/home/houselyn/quant-p6-bw-a003/bundle/src/quant_mvp/model.py:220: UserWarning: 1Torch was not compiled with memory efficient attention. (Triggered internally at /home/pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:663.)
+  y = F.scaled_dot_product_attention(q, k, v, dropout_p=p, is_causal=self.causal)
+/public/home/houselyn/quant-p6-bw-a003/bundle/src/quant_mvp/model.py:220: UserWarning: 1Torch was not compiled with memory efficient attention. (Triggered internally at /home/pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:663.)
+  y = F.scaled_dot_product_attention(q, k, v, dropout_p=p, is_causal=self.causal)
+/public/home/houselyn/quant-p6-bw-a003/bundle/src/quant_mvp/model.py:220: UserWarning: 1Torch was not compiled with memory efficient attention. (Triggered internally at /home/pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:663.)
+  y = F.scaled_dot_product_attention(q, k, v, dropout_p=p, is_causal=self.causal)

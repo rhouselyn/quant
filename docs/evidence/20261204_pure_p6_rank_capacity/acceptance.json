@@ -1,0 +1,182 @@
+{
+  "source": "0dd6e3b0e747c9c2fb35160b3be78efd48a75c51d93fdfd69a760e117a7e50b0",
+  "code": "fd26bf366400915a6d699e1771ffc74fbcbbe5439b57c5c8f4cd67c4f47cea49",
+  "metrics": [
+    {
+      "phase": "validation",
+      "period": "all",
+      "fee": 10,
+      "arm": "P6",
+      "weeks": 153,
+      "net_bps": 36.12617055594179,
+      "gross_bps": 64.55790582522103,
+      "drawdown": 0.3805472036056091
+    },
+    {
+      "phase": "validation",
+      "period": "all",
+      "fee": 10,
+      "arm": "hindsight_gross",
+      "weeks": 153,
+      "net_bps": 237.63857295919672,
+      "gross_bps": 267.3825510816762,
+      "drawdown": 0.13183660384353713
+    },
+    {
+      "phase": "validation",
+      "period": "all",
+      "fee": 30,
+      "arm": "P6",
+      "weeks": 153,
+      "net_bps": 2.2723229000155825,
+      "gross_bps": 64.55790582522103,
+      "drawdown": 0.4528200815342516
+    },
+    {
+      "phase": "validation",
+      "period": "all",
+      "fee": 30,
+      "arm": "hindsight_gross",
+      "weeks": 153,
+      "net_bps": 201.16445025756428,
+      "gross_bps": 267.3825510816762,
+      "drawdown": 0.15181716018303726
+    },
+    {
+      "phase": "test",
+      "period": "all",
+      "fee": 10,
+      "arm": "P6",
+      "weeks": 295,
+      "net_bps": 25.088402485663185,
+      "gross_bps": 58.37739912463065,
+      "drawdown": 0.603115131112668
+    },
+    {
+      "phase": "test",
+      "period": "all",
+      "fee": 10,
+      "arm": "hindsight_gross",
+      "weeks": 295,
+      "net_bps": 310.2804551184891,
+      "gross_bps": 344.1751438457964,
+      "drawdown": 0.3124580542710349
+    },
+    {
+      "phase": "test",
+      "period": "2025",
+      "fee": 10,
+      "arm": "P6",
+      "weeks": 52,
+      "net_bps": -114.65572396891027,
+      "gross_bps": -81.58797166255842,
+      "drawdown": 0.5271165273692462
+    },
+    {
+      "phase": "test",
+      "period": "2025",
+      "fee": 10,
+      "arm": "hindsight_gross",
+      "weeks": 52,
+      "net_bps": 183.02611987997616,
+      "gross_bps": 216.69977030877504,
+      "drawdown": 0.15501739709887163
+    },
+    {
+      "phase": "test",
+      "period": "all",
+      "fee": 30,
+      "arm": "P6",
+      "weeks": 295,
+      "net_bps": -16.266675797009412,
+      "gross_bps": 58.37739912463065,
+      "drawdown": 0.7854915841651218
+    },
+    {
+      "phase": "test",
+      "period": "all",
+      "fee": 30,
+      "arm": "hindsight_gross",
+      "weeks": 295,
+      "net_bps": 267.72768225771114,
+      "gross_bps": 344.1751438457964,
+      "drawdown": 0.3222317662260189
+    },
+    {
+      "phase": "test",
+      "period": "2025",
+      "fee": 30,
+      "arm": "P6",
+      "weeks": 52,
+      "net_bps": -156.08093152978546,
+      "gross_bps": -81.58797166255842,
+      "drawdown": 0.618653623687812
+    },
+    {
+      "phase": "test",
+      "period": "2025",
+      "fee": 30,
+      "arm": "hindsight_gross",
+      "weeks": 52,
+      "net_bps": 140.40408757189527,
+      "gross_bps": 216.69977030877504,
+      "drawdown": 0.1635460594834377
+    }
+  ],
+  "severe_baseline_weeks": [
+    {
+      "phase": "validation",
+      "period": "all",
+      "fee": 10,
+      "weeks": 11,
+      "baseline_gross_bps": -791.0500613702163,
+      "hindsight_gross_bps": -495.48517642020204,
+      "hindsight_negative": 11
+    },
+    {
+      "phase": "validation",
+      "period": "all",
+      "fee": 30,
+      "weeks": 11,
+      "baseline_gross_bps": -791.0500613702163,
+      "hindsight_gross_bps": -495.48517642020204,
+      "hindsight_negative": 11
+    },
+    {
+      "phase": "test",
+      "period": "all",
+      "fee": 10,
+      "weeks": 28,
+      "baseline_gross_bps": -891.429007431077,
+      "hindsight_gross_bps": -488.16611914792287,
+      "hindsight_negative": 28
+    },
+    {
+      "phase": "test",
+      "period": "2025",
+      "fee": 10,
+      "weeks": 9,
+      "baseline_gross_bps": -810.01335148618,
+      "hindsight_gross_bps": -401.1634648099566,
+      "hindsight_negative": 9
+    },
+    {
+      "phase": "test",
+      "period": "all",
+      "fee": 30,
+      "weeks": 28,
+      "baseline_gross_bps": -891.429007431077,
+      "hindsight_gross_bps": -488.16611914792287,
+      "hindsight_negative": 28
+    },
+    {
+      "phase": "test",
+      "period": "2025",
+      "fee": 30,
+      "weeks": 9,
+      "baseline_gross_bps": -810.01335148618,
+      "hindsight_gross_bps": -401.1634648099566,
+      "hindsight_negative": 9
+    }
+  ]
+}

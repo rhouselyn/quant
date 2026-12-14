@@ -1,0 +1,15 @@
+{
+  "arms": [
+    "VISIBLE",
+    "BLEND",
+    "ENCODED",
+    "NOCOST",
+    "NOSTOCK",
+    "FIXED"
+  ],
+  "files": {
+    "fit.json": "cbd93a20085abb4f53d8f85e632d21f3f568bc74585e0d1c9118893846673585",
+    "validation_allocation.parquet": "cd441b9ebaaeff42aaec07cad99a683c73a88e523af7382112be5f92ca273279",
+    "validation_signals.parquet": "7eed6b8a6eb39cf788463d655fb0be37a79f4c9cae0c2e63b2f3df13a94be332"
+  }
+}

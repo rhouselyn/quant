@@ -1,0 +1,12 @@
+{
+  "validation": {
+    "n": 140,
+    "max_error": 4.470348355378739e-08,
+    "disagree": 0
+  },
+  "test": {
+    "n": 295,
+    "max_error": 1.4793014535552373e-08,
+    "disagree": 0
+  }
+}

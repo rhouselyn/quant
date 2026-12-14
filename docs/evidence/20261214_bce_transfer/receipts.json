@@ -1,0 +1,42 @@
+{
+  "bce_transfer_a001_preflight": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797192433.611977,
+      "job_digest": "2a447af9ddb863e3506f44a6128e3e8ee121a56c11f8a305679d129fbcb98ce8"
+    },
+    "log_hash": "89e4709719f40aff7ddf4ea87e67386d2cae7ed27d21b64c00f80bef1696dfd1",
+    "duration": 31.666
+  },
+  "bce_transfer_a001_validation": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797192456.792334,
+      "job_digest": "abe4951f2ef8d0f7ef992112923748688942009f871f5e9c296a76cd8beb3241"
+    },
+    "log_hash": "d59d98988f3c7034e92e102cfe714d3de584c4f86cd2216d9abb8de678170633",
+    "duration": 17.674
+  },
+  "bce_transfer_a001_test": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797192481.989812,
+      "job_digest": "105b95cd0d1df73bac17e778bca8f0fadeb39f880588fd13b915dbd4179acf46"
+    },
+    "log_hash": "fb8b95d037de04ee0a8918eca4f77f21f583f700e846540a933e4286eae92576",
+    "duration": 20.642
+  },
+  "bce_transfer_a001_report": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797192503.8132234,
+      "job_digest": "691757dc3b89c32921ae3b455cb261fc0fd6771608650ce0b01a381fbdf94b9e"
+    },
+    "log_hash": "b83372ec808c568ea6c43a454ebe09bc11d0aa041deff509be221e746a6fa26e",
+    "duration": 17.379
+  }
+}

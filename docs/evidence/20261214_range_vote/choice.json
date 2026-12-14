@@ -1,0 +1,15 @@
+{
+  "selected": [
+    "RANGE",
+    "R1",
+    "R4",
+    "R5",
+    "RM"
+  ],
+  "files": {
+    "validation_lock.json": "a2f6c1d5ab47285f7000441a6042b948277ae9374d0868230ae7b27c472683c2",
+    "validation.json": "8baaa3ceed3ffa4ae58f33693880304e75f38c5e1c81d12aef70613db3ca0958",
+    "validation_weekly.parquet": "63e1b3b365e696e907c4b7899b66b339bd6b0f1d00835e765260f8bc46f651dd",
+    "ready.json": "1f8a5ef4a7d9a1813cfcb559d9ab1b4f8c09082e46785ff738e951b5a3a9aac2"
+  }
+}

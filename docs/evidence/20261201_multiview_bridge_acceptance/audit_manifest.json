@@ -1,0 +1,11 @@
+{
+  "original": "C:\\Users\\14815\\Projects\\quant\\scripts\\audit_multiview_bridge.py",
+  "original_sha256": "2c51a0224bc456c3eef6ee8d8e7a42d6dd8bcdf7cef7328f35f1e53c348dadfb",
+  "source_sha256": "658f8164c355d0af2f63e13cafb7bbaef7877d681641a0ef77988e907d38cf86",
+  "python": "3.11.7 | packaged by Anaconda, Inc. | (main, Dec 15 2023, 18:05:47) [MSC v.1916 64 bit (AMD64)]",
+  "changes": [
+    "Bind real workspace root for isolated audit source",
+    "Accept null state child only with authoritative command wrapper/child exit verification"
+  ],
+  "first_audit_failure": "TypeError on null state child; no model or result changes"
+}

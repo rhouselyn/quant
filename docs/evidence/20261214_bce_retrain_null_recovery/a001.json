@@ -1,0 +1,371 @@
+{
+  "jobs_hash": "4fc187d9f1836ef810f3d6b6742bc59ebce8ce0a3884b4154734e4e6b98b5c03",
+  "manifest": "08b30ef89436e472b714a637b0415cbb6f8e479519621f3dbef98b8bcea51814",
+  "receipts": {
+    "bce_retrain_null_a001_preflight": {
+      "state": {
+        "id": "bce_retrain_null_a001_preflight",
+        "attempt": "bce_retrain_null-a001",
+        "job_digest": "a3ebc1eeb48dee445b9fdbdd51919d5e2f5fe2ca4e5d0a2f517ae6afd9da3e93",
+        "state": "done",
+        "worker": {
+          "pid": 15140,
+          "create_time": 1797107530.643854
+        },
+        "heartbeat": 1797188179.2150736,
+        "child": {
+          "pid": 37340,
+          "create_time": 1797188149.8633907
+        },
+        "command_index": 0,
+        "exit_codes": [
+          0
+        ],
+        "missing_outputs": [],
+        "finished_at": 1797188179.2117634
+      },
+      "log_sha256": "d196eb2d2d90466732157d7ea7cd82eba908a6e3de1bef8bac5b8c92ceedcfd1",
+      "receipt": {
+        "exit_code": 0,
+        "finished_at": 1797188179.0050843,
+        "job_digest": "a3ebc1eeb48dee445b9fdbdd51919d5e2f5fe2ca4e5d0a2f517ae6afd9da3e93"
+      },
+      "outputs": {
+        "ready.json": "8503f3952d2013807203e5ad8e0e28c1711be625cf772531d92081a219647489"
+      }
+    },
+    "bce_retrain_null_a001_original": {
+      "state": {
+        "id": "bce_retrain_null_a001_original",
+        "attempt": "bce_retrain_null-a001",
+        "job_digest": "cd216d12641ef47c57b2a19a77c02f1e9c2b85f54f3357678589d10d1879015d",
+        "state": "done",
+        "worker": {
+          "pid": 15140,
+          "create_time": 1797107530.643854
+        },
+        "heartbeat": 1797188221.6572094,
+        "child": {
+          "pid": 39688,
+          "create_time": 1797188182.9572244
+        },
+        "command_index": 0,
+        "exit_codes": [
+          0
+        ],
+        "missing_outputs": [],
+        "finished_at": 1797188221.6552126
+      },
+      "log_sha256": "9f5f99941bce9c8cb57b44722ddfb5c9efc47a5086330041204f00dc9c0f84fb",
+      "receipt": {
+        "exit_code": 0,
+        "finished_at": 1797188221.5360959,
+        "job_digest": "cd216d12641ef47c57b2a19a77c02f1e9c2b85f54f3357678589d10d1879015d"
+      },
+      "outputs": {
+        "original.json": "525dd27cad74a6a3cb684b9f41e61588123227213cba3b77735b4cfffb185cf9"
+      }
+    },
+    "bce_retrain_null_a001_permutation_0": {
+      "state": {
+        "id": "bce_retrain_null_a001_permutation_0",
+        "attempt": "bce_retrain_null-a001",
+        "job_digest": "e4d086c6021f8514c95a6470c49bf45210d763949ce34a4964996ec82a990dcc",
+        "state": "done",
+        "worker": {
+          "pid": 15140,
+          "create_time": 1797107530.643854
+        },
+        "heartbeat": 1797188837.895869,
+        "child": {
+          "pid": 20224,
+          "create_time": 1797188224.910432
+        },
+        "command_index": 0,
+        "exit_codes": [
+          0
+        ],
+        "missing_outputs": [],
+        "finished_at": 1797188837.8938677
+      },
+      "log_sha256": "8ce15e3bdd42c11958039fe8589c7e106f505327707f993364144e099b8bc987",
+      "receipt": {
+        "exit_code": 0,
+        "finished_at": 1797188837.762294,
+        "job_digest": "e4d086c6021f8514c95a6470c49bf45210d763949ce34a4964996ec82a990dcc"
+      },
+      "outputs": {
+        "permutation_0.json": "8d5c04a56e836ff8d98c605715398502bf32acc6f38fc7d2a220aa9a0796eea4"
+      }
+    },
+    "bce_retrain_null_a001_permutation_1": {
+      "state": {
+        "id": "bce_retrain_null_a001_permutation_1",
+        "attempt": "bce_retrain_null-a001",
+        "job_digest": "f2b8186d2f4204b5fcef7aa0c96f69c33ddad6f6a03cf51c5e6b4fb246075f38",
+        "state": "done",
+        "worker": {
+          "pid": 15140,
+          "create_time": 1797107530.643854
+        },
+        "heartbeat": 1797189450.196643,
+        "child": {
+          "pid": 38204,
+          "create_time": 1797188841.7387197
+        },
+        "command_index": 0,
+        "exit_codes": [
+          0
+        ],
+        "missing_outputs": [],
+        "finished_at": 1797189450.1956427
+      },
+      "log_sha256": "629114b6bd8bb6b4058b90ac251cb360ff5210dd75541e01e5776de993488989",
+      "receipt": {
+        "exit_code": 0,
+        "finished_at": 1797189450.107184,
+        "job_digest": "f2b8186d2f4204b5fcef7aa0c96f69c33ddad6f6a03cf51c5e6b4fb246075f38"
+      },
+      "outputs": {
+        "permutation_1.json": "504476545fb29e430811a8593dcc346f6330dd0643408dbdff9fa7d307dc6e92"
+      }
+    },
+    "bce_retrain_null_a001_permutation_2": {
+      "state": {
+        "id": "bce_retrain_null_a001_permutation_2",
+        "attempt": "bce_retrain_null-a001",
+        "job_digest": "e49f5002167a22dd67d12ac8e975e7bd35a2f9956da76a6cc50e3c1835e488e2",
+        "state": "done",
+        "worker": {
+          "pid": 15140,
+          "create_time": 1797107530.643854
+        },
+        "heartbeat": 1797190027.4777753,
+        "child": {
+          "pid": 42372,
+          "create_time": 1797189454.0135732
+        },
+        "command_index": 0,
+        "exit_codes": [
+          0
+        ],
+        "missing_outputs": [],
+        "finished_at": 1797190027.475778
+      },
+      "log_sha256": "cea599f429f4087a096f37ae54d5ac65b054f8b84d1a65987e2fd2595e6a8d5c",
+      "receipt": {
+        "exit_code": 0,
+        "finished_at": 1797190027.25922,
+        "job_digest": "e49f5002167a22dd67d12ac8e975e7bd35a2f9956da76a6cc50e3c1835e488e2"
+      },
+      "outputs": {
+        "permutation_2.json": "df92589fe749d29ecbbb67ba35720bdd2d4ffedd353686ce7c5c24e37fca519a"
+      }
+    },
+    "bce_retrain_null_a001_permutation_3": {
+      "state": {
+        "id": "bce_retrain_null_a001_permutation_3",
+        "attempt": "bce_retrain_null-a001",
+        "job_digest": "5308eb9ea3e8684c8f813f0e1483fdada6fcf7e314055a6c3addb78153f04a49",
+        "state": "done",
+        "worker": {
+          "pid": 15140,
+          "create_time": 1797107530.643854
+        },
+        "heartbeat": 1797190627.8660555,
+        "child": {
+          "pid": 39132,
+          "create_time": 1797190032.0072515
+        },
+        "command_index": 0,
+        "exit_codes": [
+          0
+        ],
+        "missing_outputs": [],
+        "finished_at": 1797190627.8635824
+      },
+      "log_sha256": "2d65b263872dbf2508ca13661f86ae48190157a3807a5925afc8840adbe1af68",
+      "receipt": {
+        "exit_code": 0,
+        "finished_at": 1797190627.5672112,
+        "job_digest": "5308eb9ea3e8684c8f813f0e1483fdada6fcf7e314055a6c3addb78153f04a49"
+      },
+      "outputs": {
+        "permutation_3.json": "4e81aaf3fa202ac39be31b5d5bf97f12a49d91bf2f96a90f521c64aba00a0744"
+      }
+    },
+    "bce_retrain_null_a001_permutation_4": {
+      "state": {
+        "id": "bce_retrain_null_a001_permutation_4",
+        "attempt": "bce_retrain_null-a001",
+        "job_digest": "854c93f1ca460edb63fcd4c5ece36d4634b700e7918bca15c0dfd13ad1a61850",
+        "state": "done",
+        "worker": {
+          "pid": 15140,
+          "create_time": 1797107530.643854
+        },
+        "heartbeat": 1797191185.9292014,
+        "child": null,
+        "command_index": 0,
+        "exit_codes": [
+          0
+        ],
+        "missing_outputs": [],
+        "finished_at": 1797191185.9274971
+      },
+      "log_sha256": "1526fabf3d4cc66b290e422dc4e3cd9bd9275c393d6897ceb9f89879e4fa81e7",
+      "receipt": {
+        "exit_code": 0,
+        "finished_at": 1797191185.6374812,
+        "job_digest": "854c93f1ca460edb63fcd4c5ece36d4634b700e7918bca15c0dfd13ad1a61850"
+      },
+      "outputs": {
+        "permutation_4.json": "aabd491a450de1794320f26a2344aacfbdc76d20ff6577580ddf81e24c3a82b0"
+      }
+    },
+    "bce_retrain_null_a001_restarts": {
+      "state": {
+        "id": "bce_retrain_null_a001_restarts",
+        "attempt": "bce_retrain_null-a001",
+        "job_digest": "8f045f7f052e842ec4875fa0135a222266d85c3a63be0a0887a3bcde6166d8a3",
+        "state": "done",
+        "worker": {
+          "pid": 15140,
+          "create_time": 1797107530.643854
+        },
+        "heartbeat": 1797191769.3583126,
+        "child": {
+          "pid": 14848,
+          "create_time": 1797191190.1426718
+        },
+        "command_index": 0,
+        "exit_codes": [
+          0
+        ],
+        "missing_outputs": [],
+        "finished_at": 1797191769.3553193
+      },
+      "log_sha256": "ab2188056a82fde47e3637df317ac33754e430f6d6f0746dd0db16cfe553e794",
+      "receipt": {
+        "exit_code": 0,
+        "finished_at": 1797191769.1443872,
+        "job_digest": "8f045f7f052e842ec4875fa0135a222266d85c3a63be0a0887a3bcde6166d8a3"
+      },
+      "outputs": {
+        "restarts.json": "75d1790f1f80cfaa368b46c694e24e69430290c89c2a2218226631f5efa33f44"
+      }
+    },
+    "bce_retrain_null_a001_matched": {
+      "state": {
+        "id": "bce_retrain_null_a001_matched",
+        "attempt": "bce_retrain_null-a001",
+        "job_digest": "2b10884f924180ba418275d66c7c1476114c7325571a54af16dd13ad9321e35c",
+        "state": "done",
+        "worker": {
+          "pid": 15140,
+          "create_time": 1797107530.643854
+        },
+        "heartbeat": 1797192375.1571183,
+        "child": {
+          "pid": 38872,
+          "create_time": 1797191773.7612317
+        },
+        "command_index": 0,
+        "exit_codes": [
+          0
+        ],
+        "missing_outputs": [],
+        "finished_at": 1797192375.1561193
+      },
+      "log_sha256": "60e7138802602eae36eba10052007a0088d0a814bdd050c869550bb3dfbe27de",
+      "receipt": {
+        "exit_code": 0,
+        "finished_at": 1797192374.86757,
+        "job_digest": "2b10884f924180ba418275d66c7c1476114c7325571a54af16dd13ad9321e35c"
+      },
+      "outputs": {
+        "matched.json": "b25694113502f414e89ce16dd416f557c1f2624baee53caeaa8ed39494bcbf5e"
+      }
+    },
+    "bce_retrain_null_a001_signals": {
+      "state": {
+        "id": "bce_retrain_null_a001_signals",
+        "attempt": "bce_retrain_null-a001",
+        "job_digest": "17e54743f73ed2440172dd5f4d7de96c7fd820c2f873dadabd82d12b2671c2a3",
+        "state": "failed",
+        "worker": {
+          "pid": 15140,
+          "create_time": 1797107530.643854
+        },
+        "heartbeat": 1797192396.157821,
+        "child": {
+          "pid": 37036,
+          "create_time": 1797192378.2387407
+        },
+        "command_index": 0,
+        "exit_codes": [
+          1
+        ],
+        "missing_outputs": [
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_retrain_null_v1\\a001\\signals.json",
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_retrain_null_v1\\a001\\validation_signals.parquet",
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_retrain_null_v1\\a001\\test_signals.parquet"
+        ],
+        "finished_at": 1797192396.155306
+      },
+      "log_sha256": "cff39808988eff76b63cc451f444c619e4835e341aa1bf45ea85875ddbeba8ca",
+      "exception": [
+        "validation original maximum logit error 0.0037521719932556707",
+        "Traceback (most recent call last):",
+        "  File \"C:\\Users\\14815\\Projects\\quant\\outputs\\bce_retrain_null_v1\\a001\\source\\run_bce_retrain_null.py\", line 311, in <module>",
+        "    dict(preflight=preflight,signals=signals,validation=lambda:price('validation'),",
+        "  File \"C:\\Users\\14815\\Projects\\quant\\outputs\\bce_retrain_null_v1\\a001\\source\\run_bce_retrain_null.py\", line 179, in signals",
+        "    assert diff<2.e-5",
+        "           ^^^^^^^^^^",
+        "AssertionError"
+      ]
+    },
+    "bce_retrain_null_a001_validation": {
+      "state": {
+        "id": "bce_retrain_null_a001_validation",
+        "attempt": "bce_retrain_null-a001",
+        "job_digest": "10cd0befff1179b1a462a431c9827ee7f4bc7e536c4c1e2249cbdecef7f9d417",
+        "state": "BLOCKED",
+        "worker": {
+          "pid": 15140,
+          "create_time": 1797107530.643854
+        },
+        "heartbeat": 1797192398.4274056,
+        "reason": "dependency failed"
+      }
+    },
+    "bce_retrain_null_a001_history": {
+      "state": {
+        "id": "bce_retrain_null_a001_history",
+        "attempt": "bce_retrain_null-a001",
+        "job_digest": "5177a2603c56d9027ae85d3ed95f93d6cfda459f15bc6ec9e3a0abb149104242",
+        "state": "BLOCKED",
+        "worker": {
+          "pid": 15140,
+          "create_time": 1797107530.643854
+        },
+        "heartbeat": 1797192436.402358,
+        "reason": "dependency failed"
+      }
+    },
+    "bce_retrain_null_a001_report": {
+      "state": {
+        "id": "bce_retrain_null_a001_report",
+        "attempt": "bce_retrain_null-a001",
+        "job_digest": "3d34a8125d1dd4612e53e123add41e114ab59739b420761419f3ab05d00b123c",
+        "state": "BLOCKED",
+        "worker": {
+          "pid": 15140,
+          "create_time": 1797107530.643854
+        },
+        "heartbeat": 1797192436.4233332,
+        "reason": "dependency failed"
+      }
+    }
+  }
+}

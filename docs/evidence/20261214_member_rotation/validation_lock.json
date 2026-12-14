@@ -1,0 +1,34 @@
+{
+  "arms": [
+    "H_WIN_W1",
+    "H_WIN_W4",
+    "H_WIN_W5",
+    "H_WIN_M1",
+    "H_RANK_W1",
+    "H_RANK_W4",
+    "H_RANK_W5",
+    "H_RANK_M1",
+    "E_WIN_W1",
+    "E_WIN_W4",
+    "E_WIN_W5",
+    "E_WIN_M1",
+    "E_RANK_W1",
+    "E_RANK_W4",
+    "E_RANK_W5",
+    "E_RANK_M1",
+    "S_WIN_W1",
+    "S_WIN_W4",
+    "S_WIN_W5",
+    "S_WIN_M1",
+    "S_RANK_W1",
+    "S_RANK_W4",
+    "S_RANK_W5",
+    "S_RANK_M1"
+  ],
+  "files": {
+    "validation_allocation.parquet": "799a58d51bd139d140d3ad2c2328ff71895703b37ecf219d78b436488f93b5ec",
+    "validation_intents.parquet": "e57264cf78d615fac5688bd148de0e9b1b8e32cb2c8c8e75143937edf677cb78",
+    "validation_scenarios.parquet": "d80f2f09cc43f7b83fe65c385e354ea44f0e94b43a66b7e503550e9c9976d807",
+    "validation_shadow.parquet": "befa10deb87f7c8a235a2e0f46931db46a464257662e661aee434e394a78d9c3"
+  }
+}

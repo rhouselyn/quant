@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "checked_at": "2026-12-01T22:48:47.122822+08:00",
+  "jobs": 31,
+  "heads": 24,
+  "updates": 2400,
+  "weekly_rows": 13570,
+  "metrics": 138,
+  "reference_rows": 4130,
+  "no_batch_child_or_gpu_lease": true,
+  "complete_sha256": "2955a6e2e08b617aa3a168e327a8454bc54a9e641acba8e9bd40d029f38aca34",
+  "script_sha256": "658f8164c355d0af2f63e13cafb7bbaef7877d681641a0ef77988e907d38cf86"
+}

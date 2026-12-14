@@ -1,0 +1,11 @@
+{
+  "reason": "Clear plain-attribute Kronos RoPE caches on device migration",
+  "old_manifest": "3d5cd57432fb200b4d899456eb5fbcc48f29d671ed45bfededfec633b8eae2d9",
+  "new_manifest": "033130189f161b3f34dd0f4dc47f940eb5707e84b2bdf76220c975becb3dda3c",
+  "changed": [
+    "C:\\Users\\14815\\Projects\\quant\\scripts\\run_pretrained_longshort.py"
+  ],
+  "all_window_payload_hashes_unchanged": true,
+  "bce_heads_started": 0,
+  "encoder_chunks_started": 0
+}

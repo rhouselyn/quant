@@ -1,0 +1,14 @@
+{
+  "distinct": 116,
+  "identity": {
+    "weights": 1.3877787807814457e-17,
+    "weekly": [
+      2.220446049250313e-16,
+      2.220446049250313e-16
+    ],
+    "score": 9.723822280705008e-08
+  },
+  "files": {
+    "validation_members.parquet": "6ae96d340c192174645ebd2fb093892aee164d50e52d8f0296268ba0fe0e2e9b"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "daily_marks_a001_preflight": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797105476.040009,
+      "job_digest": "bb6a4d4502c868a0ffc640f5a86c9672cfe729d43aee4fc84a0a6f5787718b34"
+    },
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "duration": 4.248
+  },
+  "daily_marks_a001_validation": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797105494.2114887,
+      "job_digest": "bd626a9629ac383d82b23d44a8e122afc0c02bbe44411692740e34f2564cd23b"
+    },
+    "log_hash": "52ff04d6389f43305cf0f5b9cfe138d4066b0bb0f0f4626b3f301e912a89d330",
+    "duration": 15.183
+  },
+  "daily_marks_a001_history": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797105520.966021,
+      "job_digest": "43afc5273794f4a2ae7122f9f1318904475574f960af0f90ab6631156df1b353"
+    },
+    "log_hash": "859546baa882cd3e9cf181980d652a97a15c4aee5bca0f687b9b05da6b7f4b39",
+    "duration": 23.456
+  },
+  "daily_marks_a001_report": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797105526.8936558,
+      "job_digest": "e5102fd66b911e410dbc55939fc700d8e661110e92d9bdabb2fd58a2ff32d60a"
+    },
+    "log_hash": "de0a553a45084af863526ec47ededaa694881f508684a58adbd8a2b6184be711",
+    "duration": 2.799
+  }
+}

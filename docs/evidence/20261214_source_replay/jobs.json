@@ -1,0 +1,263 @@
+[
+  {
+    "id": "source_replay_a002_preflight",
+    "attempt": "source_replay-a002",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\source_replay_v1\\a002\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\source_replay_v1\\a002\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\source_replay_v1\\a002\\source\\run_source_replay.py",
+        "preflight"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\source_replay_v1\\a002\\ready.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\source_replay_v1\\a002\\eligibility.parquet"
+    ],
+    "needs_states": [
+      "december_book_a002_report",
+      "bce_timing_a001_report",
+      "bce_transfer_a001_report"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "source_replay_a002_raw",
+    "attempt": "source_replay-a002",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\source_replay_v1\\a002\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\source_replay_v1\\a002\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\source_replay_v1\\a002\\source\\run_source_replay.py",
+        "raw"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\source_replay_v1\\a002\\bars.json"
+    ],
+    "needs_states": [
+      "source_replay_a002_preflight"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "source_replay_a002_features",
+    "attempt": "source_replay-a002",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\source_replay_v1\\a002\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\source_replay_v1\\a002\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\source_replay_v1\\a002\\source\\run_source_replay.py",
+        "features"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\source_replay_v1\\a002\\encoded_input.npz",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\source_replay_v1\\a002\\features.json"
+    ],
+    "needs_states": [
+      "source_replay_a002_raw"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "source_replay_a002_encode_42",
+    "attempt": "source_replay-a002",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\source_replay_v1\\a002\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\source_replay_v1\\a002\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\source_replay_v1\\a002\\source\\run_source_replay.py",
+        "encode_42"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\source_replay_v1\\a002\\s42.json"
+    ],
+    "needs_states": [
+      "source_replay_a002_features"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "source_replay_a002_encode_43",
+    "attempt": "source_replay-a002",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\source_replay_v1\\a002\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\source_replay_v1\\a002\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\source_replay_v1\\a002\\source\\run_source_replay.py",
+        "encode_43"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\source_replay_v1\\a002\\s43.json"
+    ],
+    "needs_states": [
+      "source_replay_a002_encode_42"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "source_replay_a002_encode_44",
+    "attempt": "source_replay-a002",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\source_replay_v1\\a002\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\source_replay_v1\\a002\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\source_replay_v1\\a002\\source\\run_source_replay.py",
+        "encode_44"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\source_replay_v1\\a002\\s44.json"
+    ],
+    "needs_states": [
+      "source_replay_a002_encode_43"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "source_replay_a002_rank",
+    "attempt": "source_replay-a002",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\source_replay_v1\\a002\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\source_replay_v1\\a002\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\source_replay_v1\\a002\\source\\run_source_replay.py",
+        "rank"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\source_replay_v1\\a002\\directions.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\source_replay_v1\\a002\\ranking.json"
+    ],
+    "needs_states": [
+      "source_replay_a002_encode_44"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "source_replay_a002_report",
+    "attempt": "source_replay-a002",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\source_replay_v1\\a002\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\source_replay_v1\\a002\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\source_replay_v1\\a002\\source\\run_source_replay.py",
+        "report"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\source_replay_v1\\a002\\summary.json"
+    ],
+    "needs_states": [
+      "source_replay_a002_rank"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  }
+]

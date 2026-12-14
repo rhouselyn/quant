@@ -1,0 +1,35 @@
+{
+  "accepted": true,
+  "checks": {
+    "validation": {
+      "rows": 3060,
+      "max_error": 0.0,
+      "different": 0,
+      "dates": 153,
+      "restart": 77,
+      "shifted": 152,
+      "usable": 3053,
+      "same": 1103,
+      "bounded": 22
+    },
+    "continuous": {
+      "rows": 6040,
+      "max_error": 0.0,
+      "different": 0,
+      "dates": 302,
+      "restart": 151,
+      "shifted": 301,
+      "usable": 6033,
+      "same": 2261,
+      "bounded": 64
+    }
+  },
+  "files": {
+    "calendar.parquet": "3ccc59e88cf0b4a874a7a650ae76f68962143cd790c017daeb8fe187b54484ee",
+    "continuous_long.parquet": "4673407853d08aeb021ea50173ea424862949c35accfba73f8d620b7df8deb75",
+    "lock.json": "e431956efb6e5318ab034bbd6766c07c0f6357d0941c1f2fb8ea10d3d68ec972",
+    "ready.json": "9fe5255e88c90375dfb20fcfde4453b1481f7b9899ca5e343918b7db1a157714",
+    "validation_long.parquet": "aba363fe2da0d121fdc3f48f1dca3d32aa9be9924dd8ff9678d1719389192607",
+    "calendar.npz": "43e2978ec1a24514f3ddaeb5137c5bd43ad8795c8da142934212de668945593b"
+  }
+}

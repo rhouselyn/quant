@@ -1,0 +1,72 @@
+{
+  "net_hedge_a002_preflight": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797105992.5439026,
+      "job_digest": "b80494ec7be2942bea6da5ba007b3bf473abcb864d6b94371c283ad5145710fa"
+    },
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "duration": 12.754
+  },
+  "net_hedge_a002_fit": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797105998.5546982,
+      "job_digest": "26eeb409373b74e7826fdbe6e6a73801643062bfcfc41cfd7756f4e48dc02d6a"
+    },
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "duration": 2.476
+  },
+  "net_hedge_a002_plan": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797106014.9741678,
+      "job_digest": "41e7d20dbfdc445b600bc8e46d4ff0e9a1e8df46b9e41b7254de1c695624b8f7"
+    },
+    "log_hash": "d1d29818047c3737bdc69c65d708b570adfc530abb58f5f311dabea0bf72646e",
+    "duration": 13.524
+  },
+  "net_hedge_a002_validation": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797106047.631385,
+      "job_digest": "6e5582ff75ac723f8aabcf42f0a3b9387351e4047bf1b4a9c7bf68c49991270f"
+    },
+    "log_hash": "63194634672e3247d740d89c63efa47e8d6c797386801f6baa60ab8764fdcc13",
+    "duration": 29.38
+  },
+  "net_hedge_a002_conditional": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797106069.1833518,
+      "job_digest": "0b03f6cae75c13254fd4f33c2f0b36d690fa6689145125b3c42da621c8103ad8"
+    },
+    "log_hash": "fa0d1e3bf993b478002172f4ab75001f14fbcd1c86b30d507781c8f6ec78f315",
+    "duration": 16.878
+  },
+  "net_hedge_a002_history": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797106103.3691137,
+      "job_digest": "39f630cf77064e8fd50c3c6dc48b4c719890181f826671ab812e28f49ee9d43e"
+    },
+    "log_hash": "a96c919094531f51cb7ed100f9fe7a69ec6702f34f447da38df5ce0066da7301",
+    "duration": 30.771
+  },
+  "net_hedge_a002_report": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797106111.2066426,
+      "job_digest": "77c6579f6855fcca9d899c6fcb95db04e54dd1af2ae2a8f422bbeb67f27c1deb"
+    },
+    "log_hash": "7c3a295bdda7dba85b97be8ea29c56fe5b9bb6711471f9b97ec192d6e742c35a",
+    "duration": 4.568
+  }
+}

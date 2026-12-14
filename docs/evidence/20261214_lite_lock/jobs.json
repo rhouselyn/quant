@@ -1,0 +1,102 @@
+[
+  {
+    "id": "lite_lock_a001_preflight",
+    "attempt": "lite_lock-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\lite_lock_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\lite_lock_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\lite_lock_v1\\a001\\source\\run_lite_lock.py",
+        "preflight"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\lite_lock_v1\\a001\\ready.json"
+    ],
+    "needs_states": [
+      "lite_guard_a001_report",
+      "root_kit_a001_report",
+      "dual_lock_a001_report",
+      "q1_december_a001_verify"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "lite_lock_a001_generate",
+    "attempt": "lite_lock-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\lite_lock_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\lite_lock_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\lite_lock_v1\\a001\\source\\run_lite_lock.py",
+        "generate"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\lite_lock_v1\\a001\\locked.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\lite_lock_v1\\a001\\sealed\\targets.parquet"
+    ],
+    "needs_states": [
+      "lite_lock_a001_preflight"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "lite_lock_a001_report",
+    "attempt": "lite_lock-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\lite_lock_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\lite_lock_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\lite_lock_v1\\a001\\source\\run_lite_lock.py",
+        "report"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\lite_lock_v1\\a001\\summary.json"
+    ],
+    "needs_states": [
+      "lite_lock_a001_generate"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  }
+]

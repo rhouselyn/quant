@@ -1,0 +1,19 @@
+{
+  "targets": {
+    "FLOWSP": {
+      "295": "f60ccc273f5f5968f30d6132e930a5cc9fd80c92c32f43928ba86f0a425d40e7",
+      "302": "9bfb7f8d1b166aa9201b791f708f282a55516a9994250ddba871621df146b94e",
+      "303": "808b5597795bbd85d3e63c02a0ded19b92abd25b91c76559bb466db04ca7ec05",
+      "304": "4efda89afc54079ca82edf2b9d7e2f8097754ffce5dac5f1c5e9a43466da8783"
+    }
+  },
+  "created": "2026-12-14T11:13:40.753020+08:00",
+  "before_open": false,
+  "before_label": true,
+  "days": 304,
+  "prior_error": 0.0,
+  "prefixes": 9,
+  "components": {
+    "sealed\\targets.parquet": "7bf84e14650c7fbf9e74f8c3d06662b7f5ff95ed25a7efc300b033ab10916092"
+  }
+}

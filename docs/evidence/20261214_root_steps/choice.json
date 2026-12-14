@@ -1,0 +1,18 @@
+{
+  "selected": [
+    "FLAT",
+    "W4",
+    "W5",
+    "M1"
+  ],
+  "files": {
+    "fit_42.json": "120f22cea591ae19267e9b019cf5b5121f229ba6838b465cdbd345669e5cbc95",
+    "fit_43.json": "49c54344a74b721a95b1f5722617922de42ae0e0e4c8f884145421ca121bd586",
+    "fit_44.json": "968749486036c5c394d0555ca99df903a0ee28f2f5ae28cef125b2172d738432",
+    "validation_lock.json": "7369b4603f7712dc22e220d301624ed20b0afc27b1b5051bc5353c4e333a6450",
+    "validation.json": "8991883f3dcaa0abd116693e32e170af38c34603f2536cfd633ea1f078ed81d1",
+    "validation_shadow.json": "f4659907cca2cc4265ecbb646a3a42f35673a947b431038c9d97952c1f7529cd",
+    "validation_members.parquet": "6ae96d340c192174645ebd2fb093892aee164d50e52d8f0296268ba0fe0e2e9b",
+    "validation_weekly.parquet": "5f83d01eb5ddab8a744ad4d10c949ffe252adf961ba2c041a6f2c572a9282bce"
+  }
+}

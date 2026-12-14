@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "weeks": 4,
+  "books": [
+    "L20",
+    "S10"
+  ],
+  "max_error": 0.0
+}

@@ -1,0 +1,72 @@
+{
+  "analogue_policy_a001_preflight": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797167822.4754493,
+      "job_digest": "53bd13cf46b7abf74077ab9b01732279dea5843bd15b8adb876e2f6656588f06"
+    },
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "duration": 12.426
+  },
+  "analogue_policy_a001_fit": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797167845.4190762,
+      "job_digest": "a67b25d6501f241ccc67addc8a205ab9aa8687bcb2a68949cf34eaf3aa902fd6"
+    },
+    "log_hash": "2695120d64bafb2278b03d95ce6cd65c79c6c353b6c5ea2bb8e1dd01d2a4a481",
+    "duration": 17.265
+  },
+  "analogue_policy_a001_plan": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797167872.2050216,
+      "job_digest": "93f8cae4b449abf673e5a869b89ee3c90227bd353ae59f07d423c09c97dd0d81"
+    },
+    "log_hash": "c6952db9c6f8c54df61e816549ef2ba1be2019f7861ff0fb852360c26a10c086",
+    "duration": 22.052
+  },
+  "analogue_policy_a001_validation": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797167919.347074,
+      "job_digest": "a5b8ea43309654b644bfdeec22ecff7587bf0b4c0b5995790eb79187a4bbb732"
+    },
+    "log_hash": "716f6ceb9cce64e82173ff6c8869b7088676f4d6b2f33370f339e8b48856c336",
+    "duration": 42.265
+  },
+  "analogue_policy_a001_conditional": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797167926.4030237,
+      "job_digest": "2362dc8700f99a8e029c2ca7e004f7f1977a0a35e777509a6e786977291b60fa"
+    },
+    "log_hash": "ebd8ee15b65fcd9326bd02772638c826ee75212f4a9a416f3b16da690d373e33",
+    "duration": 2.845
+  },
+  "analogue_policy_a001_history": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797167933.7351081,
+      "job_digest": "9c2571fde55707545cf192eb3f59a67438f9b8e94fc01496e5786ab7c56f382a"
+    },
+    "log_hash": "21fe085cc5eadb582b8a291eaa605e60383a04328608162ccd3f3523f419288b",
+    "duration": 2.917
+  },
+  "analogue_policy_a001_report": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797167942.0792072,
+      "job_digest": "6262342d5000da0a72b540f9d757691ea12c457fba242fc38ab171f7d1835114"
+    },
+    "log_hash": "0743adb9ecd1479b80c24b2ea7fdbbf1b1adb04ab9bd9f852a3c96de71df0b20",
+    "duration": 4.232
+  }
+}

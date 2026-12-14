@@ -1,0 +1,10 @@
+{
+  "paths": 256,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "example": 6,
+  "validation_error": 4.470348355378739e-08
+}

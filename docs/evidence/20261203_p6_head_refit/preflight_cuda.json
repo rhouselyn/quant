@@ -1,0 +1,45 @@
+{
+  "pass_all": true,
+  "checks": [
+    {
+      "arm": "M30",
+      "cutoff": 2010,
+      "anchors": 369
+    },
+    {
+      "arm": "M30",
+      "cutoff": 2014,
+      "anchors": 573
+    },
+    {
+      "arm": "SECTOR",
+      "cutoff": 2010,
+      "anchors": 369
+    },
+    {
+      "arm": "SECTOR",
+      "cutoff": 2014,
+      "anchors": 573
+    },
+    {
+      "arm": "RELATIVE",
+      "cutoff": 2010,
+      "anchors": 369
+    },
+    {
+      "arm": "RELATIVE",
+      "cutoff": 2014,
+      "anchors": 573
+    },
+    {
+      "arm": "BETA",
+      "cutoff": 2010,
+      "anchors": 369
+    },
+    {
+      "arm": "BETA",
+      "cutoff": 2014,
+      "anchors": 573
+    }
+  ]
+}

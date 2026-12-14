@@ -1,0 +1,108 @@
+{
+  "cases": 54,
+  "matched": 24,
+  "observations": 455,
+  "scenarios": {
+    "0": {
+      "full": 5,
+      "risk": 4,
+      "simple": 6,
+      "increment": 2
+    },
+    "100": {
+      "full": 6,
+      "risk": 4,
+      "simple": 6,
+      "increment": 6
+    },
+    "25": {
+      "full": 5,
+      "risk": 4,
+      "simple": 6,
+      "increment": 5
+    },
+    "50": {
+      "full": 5,
+      "risk": 4,
+      "simple": 6,
+      "increment": 6
+    },
+    "75": {
+      "full": 6,
+      "risk": 4,
+      "simple": 6,
+      "increment": 6
+    },
+    "COOL": {
+      "full": 6,
+      "risk": 4,
+      "simple": 6,
+      "increment": 2
+    },
+    "HOT": {
+      "full": 5,
+      "risk": 4,
+      "simple": 6,
+      "increment": 4
+    },
+    "LIQUID": {
+      "full": 6,
+      "risk": 4,
+      "simple": 6,
+      "increment": 6
+    },
+    "THIN": {
+      "full": 2,
+      "risk": 3,
+      "simple": 0,
+      "increment": 0
+    }
+  },
+  "verdicts": {
+    "full": false,
+    "risk": false,
+    "simple": false,
+    "increment": false
+  },
+  "examples": {
+    "cash": "2018-01-05",
+    "first": "2018-04-06",
+    "protected_short": "2019-03-15",
+    "last": "2026-11-27"
+  },
+  "decisions": 110720,
+  "max_target": 1.3877787807814457e-17,
+  "max_score": 0.0,
+  "max_book": 1.1102230246251565e-15,
+  "files": {
+    "samples\\cash.json": "fbde36ff268801a92f113fd2e75ce2f9e28c311c4b30cfe009bba429c442b5a3",
+    "samples\\cash_limit.json": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "samples\\first.json": "b0c154b779f80e9e231beaa4de36d261f09a53d4bdcf2a95dfa6149f5cc490f8",
+    "samples\\first.npz": "5113525436cb1eaaf785c8cf0bed2663debc8033c60a9fd95c42b9cd88037bc2",
+    "samples\\first_amount.npz": "338aa2e441aa1742a0fa26a5c235cbe7fe5331a9e8fc95682169073646fbc838",
+    "samples\\first_limit.json": "f030d27710b46e7a9805835dc4ef7248a7d5977c0d22d96f9ef21c422bf9f763",
+    "samples\\protected_short.json": "4032ed629a8ae9626687034f74d347592f6ce0088f69637f095adf2d6e698855",
+    "samples\\protected_short.npz": "32bd1852ea3a2f7e51b02dce2c7066ef5d332a5bc67c4d0da8dc8c34cce9a3bc",
+    "samples\\protected_short_amount.npz": "524d61b2a2357d6eedb809187b2cc741732f1864f36f3f3830b1eaa28a3c1927",
+    "samples\\protected_short_limit.json": "0ff4f550af9c34391faba1ee9aa2fe68ee2d8569f3ce1b4bb37af03980855b3d",
+    "validation_positions.parquet": "adcef20a9f7463f9aad913a767f9bbf0b6689dab05b12db288a0438189966cf7",
+    "validation_panel.parquet": "fd586bb6da3ae250127204f0021c2652268f492940d1c2754edeeeec6ae4959b",
+    "samples\\last.json": "f6cda742c92254c8b1a9d1e1f7672f7dbf414dc7366a55ac9de31c01ca48fe8d",
+    "samples\\last.npz": "c04e23ba9fb7c8b3bb15fea5f4ba8a193f319bac2e9387258e622272411d2581",
+    "samples\\last_amount.npz": "26e1889f1b332a8be8dde556106d90b91a8e2633e673f059e8866497ea22f51b",
+    "samples\\last_limit.json": "8015dafccde84cf10dcc599fe1aab0c80507239a0afcc28f3a38fcd88eec6320",
+    "continuous_positions.parquet": "456e08bfd9729c49c1cec8304f5d6a2112b32e23690dd1ae2f021b465a29cff7",
+    "continuous_panel.parquet": "ae06f3d670c9b56beebd1fdb4587f1277b2da959b71eff9fe508db5ed26fa3c7",
+    "cases.parquet": "d132a8c5c118ebf4a5562af32c2f2c1339fd2cdb17c61f56c20e7cd0d7f58a8a",
+    "continuous_cases.parquet": "13686dd108fbedb52d4542e1b83b81e2dad47e18915f0b76eeb6e7a2189567df",
+    "continuous_lock.json": "69f347204c5632907cc2876db8b6fcfa403a37b2b6229dd14071172015b9e093",
+    "continuous_values.json": "2452e3f8cd3a3181445dd952fa55a77f599367cb3e07a8505106e5d3decf89ea",
+    "continuous_weeks.parquet": "6f6b798197fc267e20cd914fdf5862bfa0f7096db48ea9b7381e26fd43e111e3",
+    "matched.parquet": "cf9c88072b0fe01ac8fa90385913e503ec54a972c27a8806a59071331d0f2ae9",
+    "ready.json": "27c4a3cf26993a391ba3be3305f047ab9d8a9fa559a0aaa612ec2620b9e3bd2b",
+    "validation_cases.parquet": "324cab9bb6b0c81032cf899e472fdc281958adaad35a2c36d315ff2be0704428",
+    "validation_lock.json": "981119eee55006f68d182fc602d6d2a11370a063ea5debd186667961d2aefcdf",
+    "validation_values.json": "997a7b36b838b530c3bc07df8476e62a7d97f365f7b35949fc1e99ee3d65db0b",
+    "validation_weeks.parquet": "4b7854bc032efcfd9e1d52a76f531ff53e80b4c95c4f5393b04b9051c9d913e1"
+  }
+}

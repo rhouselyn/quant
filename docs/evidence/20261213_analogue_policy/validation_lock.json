@@ -1,0 +1,16 @@
+{
+  "arms": [
+    "VISIBLE",
+    "MIX",
+    "VECTOR",
+    "SWITCH",
+    "PRIOR",
+    "NO_FEE",
+    "EQUAL"
+  ],
+  "files": {
+    "fit.json": "5d47363405275d14936cc14a0c1073a99f4fd7a93e992984eef2417e44ffc55f",
+    "validation_allocation.parquet": "e2b60acb0d1330cc09df869d94247bb0ca370ace3691f8fc73fed5aa837f715d",
+    "validation_signals.parquet": "aae9fd99cb43468d2936422d1d2438711566bf8921fb065c004444dedbcbbebd"
+  }
+}

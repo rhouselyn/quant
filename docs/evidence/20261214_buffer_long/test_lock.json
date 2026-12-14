@@ -1,0 +1,11 @@
+{
+  "arms": [
+    "ONBOOK",
+    "FRESH"
+  ],
+  "files": {
+    "test_allocation.parquet": "805206f24cf5d0033f4585b215472bf92dc53624ea2592ac5d79411b56853c02",
+    "test_intents.parquet": "ff969962c723ce20ea962204f90db718ce079b9cb31380dbbc119366775e7308",
+    "test_scenarios.parquet": "c80c89d3331e8afa7c3758a00f828bd0e03d9229fe31efa32e4a5efa77cea4d6"
+  }
+}

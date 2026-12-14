@@ -1,0 +1,111 @@
+{
+  "checked_at": "2026-12-04T01:36:09.269170+08:00",
+  "attempt": "a002",
+  "jobs": [
+    {
+      "id": "payoff_gate_a002_preflight",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "heartbeat": 1796319321.4194577,
+      "log_size": 127,
+      "log_modified": 1796319319.497952
+    },
+    {
+      "id": "payoff_gate_a002_export_42",
+      "state": "queued",
+      "exit_codes": null,
+      "heartbeat": null
+    },
+    {
+      "id": "payoff_gate_a002_export_43",
+      "state": "queued",
+      "exit_codes": null,
+      "heartbeat": null
+    },
+    {
+      "id": "payoff_gate_a002_export_44",
+      "state": "queued",
+      "exit_codes": null,
+      "heartbeat": null
+    },
+    {
+      "id": "payoff_gate_a002_export_45",
+      "state": "queued",
+      "exit_codes": null,
+      "heartbeat": null
+    },
+    {
+      "id": "payoff_gate_a002_export_46",
+      "state": "queued",
+      "exit_codes": null,
+      "heartbeat": null
+    },
+    {
+      "id": "payoff_gate_a002_labels",
+      "state": "queued",
+      "exit_codes": null,
+      "heartbeat": null
+    },
+    {
+      "id": "payoff_gate_a002_prepare",
+      "state": "queued",
+      "exit_codes": null,
+      "heartbeat": null
+    },
+    {
+      "id": "payoff_gate_a002_train_42",
+      "state": "queued",
+      "exit_codes": null,
+      "heartbeat": null
+    },
+    {
+      "id": "payoff_gate_a002_train_43",
+      "state": "queued",
+      "exit_codes": null,
+      "heartbeat": null
+    },
+    {
+      "id": "payoff_gate_a002_train_44",
+      "state": "queued",
+      "exit_codes": null,
+      "heartbeat": null
+    },
+    {
+      "id": "payoff_gate_a002_validation",
+      "state": "queued",
+      "exit_codes": null,
+      "heartbeat": null
+    },
+    {
+      "id": "payoff_gate_a002_history",
+      "state": "queued",
+      "exit_codes": null,
+      "heartbeat": null
+    },
+    {
+      "id": "payoff_gate_a002_report",
+      "state": "queued",
+      "exit_codes": null,
+      "heartbeat": null
+    }
+  ],
+  "preflight": {
+    "state_and_thresholds": true,
+    "netting": true,
+    "cash_exit_cost": true,
+    "head_resume_exact": true,
+    "cpu_prefix_bridge_max_errors": [
+      4.6193599700927734e-07,
+      7.152557373046875e-07
+    ],
+    "validation_features": [
+      140,
+      192
+    ],
+    "hybrid_bridge_max_error": 0.0
+  },
+  "new_financial_result_available": false,
+  "state_heads_started": false
+}

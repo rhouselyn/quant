@@ -1,0 +1,34 @@
+{
+  "files": {
+    "samples\\cash.json": "bdc5a96a2966f52c3eb3cff45170936e350cf0e269a3e4657ebdb83ea58eba5a",
+    "samples\\cash_limit.json": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "samples\\cash_six.json": "bdc5a96a2966f52c3eb3cff45170936e350cf0e269a3e4657ebdb83ea58eba5a",
+    "samples\\cash_six_limit.json": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "samples\\first_validation.json": "f2674d47293225c79b947f411fb20133b5c56428519c6d55938f79501460acda",
+    "samples\\first_validation.npz": "5113525436cb1eaaf785c8cf0bed2663debc8033c60a9fd95c42b9cd88037bc2",
+    "samples\\first_validation_limit.json": "f030d27710b46e7a9805835dc4ef7248a7d5977c0d22d96f9ef21c422bf9f763",
+    "samples\\first_validation_six.json": "9774c3f528e35add1c602eb5d5ff8be16657ca52da2448e85f770a8a8a2c78c1",
+    "samples\\first_validation_six_limit.json": "f030d27710b46e7a9805835dc4ef7248a7d5977c0d22d96f9ef21c422bf9f763",
+    "samples\\protected_short.json": "824f5f6443ecae023208c29d4ad9581471005d64f0e5b676fe1f08e3a4c51b08",
+    "samples\\protected_short.npz": "32bd1852ea3a2f7e51b02dce2c7066ef5d332a5bc67c4d0da8dc8c34cce9a3bc",
+    "samples\\protected_short_limit.json": "9f9e7948a36cb78ed2db89d0332e1c23fa8f7a22576e62621ff25152188bc225",
+    "samples\\protected_short_six.json": "be0f123931faf61d53b3f3c0b8a20b61b6e514d1c271be32e21a4b1feaa6f91c",
+    "samples\\protected_short_six_limit.json": "0ff4f550af9c34391faba1ee9aa2fe68ee2d8569f3ce1b4bb37af03980855b3d",
+    "samples\\different.json": "824f5f6443ecae023208c29d4ad9581471005d64f0e5b676fe1f08e3a4c51b08",
+    "samples\\different.npz": "32bd1852ea3a2f7e51b02dce2c7066ef5d332a5bc67c4d0da8dc8c34cce9a3bc",
+    "samples\\different_limit.json": "9f9e7948a36cb78ed2db89d0332e1c23fa8f7a22576e62621ff25152188bc225",
+    "samples\\different_six.json": "be0f123931faf61d53b3f3c0b8a20b61b6e514d1c271be32e21a4b1feaa6f91c",
+    "samples\\different_six_limit.json": "0ff4f550af9c34391faba1ee9aa2fe68ee2d8569f3ce1b4bb37af03980855b3d",
+    "validation_positions.parquet": "ec26517b3620a14de9f835a6e60397c6de1e513d3eeecccc74b2b55c23345faa",
+    "validation_panel.parquet": "7da11d9df825f851ccde59ca772cca9c5ffa9714497da2756dfbf45e1f1e8415"
+  },
+  "samples": {
+    "cash": "2018-01-05",
+    "first_validation": "2018-04-06",
+    "protected_short": "2019-03-15",
+    "different": "2019-03-15"
+  },
+  "count": 120908,
+  "head_error": 0.0,
+  "shock_error": 4.163336342344337e-17
+}

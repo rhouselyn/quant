@@ -1,0 +1,15 @@
+{
+  "selected": [
+    "SQUARE",
+    "ROOT",
+    "PROB"
+  ],
+  "files": {
+    "validation.json": "17529ccaaa04c21b156cbad286482f919a3f9c3795fd0c5e19cb8a580dcb6160",
+    "validation_lock.json": "238f72f99e3ec02c28e2ce0b4281513533ecc9aaac309ff6ee9d3979da43b1cb",
+    "validation_weekly.parquet": "957db80f3cda9dce3f742ce1f958bb52d96b3dbb078570c7721d60b802611bf5",
+    "fit_42.json": "73b6af6e7338ebd3488db6b4ec58951e2ecf0fb8d697ce7abe874dd1aabb6676",
+    "fit_43.json": "390e7dfc63ae7ca4d29117ae44190281e368de24bd5b2db34276e39585d8c440",
+    "fit_44.json": "06ca7684857d5e12fbf661b06c04ab2edb69c896deed0351c6d368c7aaa9b2df"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "inputs": 792,
+  "resume": true,
+  "arms": [
+    "LINK",
+    "ALIGN"
+  ],
+  "prior": 473,
+  "augment": 634,
+  "reference": {
+    "weeks": 355,
+    "median_abs": 0.051572314050024645,
+    "long_wins": 183,
+    "first": "2011-01-07",
+    "end": "2017-12-15",
+    "latest": "2017-12-25T18:00:00+08:00",
+    "identity": "5421ccccd3b0cbb3c484df7d071ba466e74e4a9101274a1b47533648d5558363"
+  },
+  "matched": 195,
+  "changed": 26,
+  "changed_weight": 0.053805498441732456,
+  "active_weight": 0.4019026967990222,
+  "digest": "b34deb18562dbea710ccde1ff089d1c89cb6bfb5f32cd0ad0e1be4ed0d18e66c",
+  "signatures": {
+    "42": {
+      "LINK": [
+        "bcf301bcf676ee0701ec242e56be3809ada6c1b7e1f0c1df0880c95595a25af1",
+        "18bd43ac8e3f3c3dd1fb06afb5370be91139d252d043ebf7ce40e4c36352b5b4",
+        "03ada2eef89df6fd7977a79391e738afbe15e289c6e64a91085128f98fa8c604"
+      ],
+      "ALIGN": [
+        "bcf301bcf676ee0701ec242e56be3809ada6c1b7e1f0c1df0880c95595a25af1",
+        "a0eaa7f848723c726cfb23e84750fee938f5ebc0597d77e564113eff9fe36bfb",
+        "03ada2eef89df6fd7977a79391e738afbe15e289c6e64a91085128f98fa8c604"
+      ]
+    },
+    "43": {
+      "LINK": [
+        "2acdb7a13c0c5420d92b2ce599332c978ca095ce1b293e79857f9946c6aa0e1a",
+        "18bd43ac8e3f3c3dd1fb06afb5370be91139d252d043ebf7ce40e4c36352b5b4",
+        "03ada2eef89df6fd7977a79391e738afbe15e289c6e64a91085128f98fa8c604"
+      ],
+      "ALIGN": [
+        "2acdb7a13c0c5420d92b2ce599332c978ca095ce1b293e79857f9946c6aa0e1a",
+        "a0eaa7f848723c726cfb23e84750fee938f5ebc0597d77e564113eff9fe36bfb",
+        "03ada2eef89df6fd7977a79391e738afbe15e289c6e64a91085128f98fa8c604"
+      ]
+    },
+    "44": {
+      "LINK": [
+        "edc6370b81ed509420e300d3d451a7edeb2a0df72637c07715d13af79c4d3ede",
+        "18bd43ac8e3f3c3dd1fb06afb5370be91139d252d043ebf7ce40e4c36352b5b4",
+        "03ada2eef89df6fd7977a79391e738afbe15e289c6e64a91085128f98fa8c604"
+      ],
+      "ALIGN": [
+        "edc6370b81ed509420e300d3d451a7edeb2a0df72637c07715d13af79c4d3ede",
+        "a0eaa7f848723c726cfb23e84750fee938f5ebc0597d77e564113eff9fe36bfb",
+        "03ada2eef89df6fd7977a79391e738afbe15e289c6e64a91085128f98fa8c604"
+      ]
+    }
+  }
+}

@@ -1,0 +1,527 @@
+{
+  "source": "0dd6e3b0e747c9c2fb35160b3be78efd48a75c51d93fdfd69a760e117a7e50b0",
+  "manifest": "a68ba82b90aa3e55a10ee0b19664632f694967376400a959392d3ce2a1b06697",
+  "code": "96f9bdd143697a8c832c4db2115b1bd8ca77e5d8e0eef5276a011c6a7d97cd0f",
+  "measures_bps": [
+    {
+      "phase": "validation",
+      "period": "all",
+      "group": "up",
+      "weeks": 31,
+      "market": 470.9372102791574,
+      "gross_ret": -366.76369154158243,
+      "common": -395.47200759890507,
+      "residual": 28.708316057322694
+    },
+    {
+      "phase": "validation",
+      "period": "all",
+      "group": "other",
+      "weeks": 122,
+      "market": -116.33217410993711,
+      "gross_ret": 174.15601663153996,
+      "common": 96.2216175850039,
+      "residual": 77.93439904653603
+    },
+    {
+      "phase": "validation",
+      "period": "all",
+      "group": "loss",
+      "weeks": 11,
+      "market": 502.3018862330813,
+      "gross_ret": -791.0500613702163,
+      "common": -447.2527631001567,
+      "residual": -343.7972982700598
+    },
+    {
+      "phase": "validation",
+      "period": "all",
+      "group": "loss_up",
+      "weeks": 8,
+      "market": 647.0312386312157,
+      "gross_ret": -844.0686952581211,
+      "common": -571.3386943234445,
+      "residual": -272.73000093467664
+    },
+    {
+      "phase": "validation",
+      "period": "all",
+      "group": "loss_other",
+      "weeks": 3,
+      "market": 116.35694650472239,
+      "gross_ret": -649.6670376691372,
+      "common": -116.35694650472236,
+      "residual": -533.3100911644149
+    },
+    {
+      "phase": "validation",
+      "period": "2018",
+      "group": "up",
+      "weeks": 9,
+      "market": 428.1020102093474,
+      "gross_ret": -210.35566149291162,
+      "common": -243.498223682871,
+      "residual": 33.14256218995932
+    },
+    {
+      "phase": "validation",
+      "period": "2018",
+      "group": "other",
+      "weeks": 42,
+      "market": -183.27100517260726,
+      "gross_ret": 181.4080336323141,
+      "common": 125.59225356136976,
+      "residual": 55.81578007094433
+    },
+    {
+      "phase": "validation",
+      "period": "2018",
+      "group": "loss",
+      "weeks": 1,
+      "market": 754.8533687524492,
+      "gross_ret": -897.805242146317,
+      "common": -754.853368752449,
+      "residual": -142.95187339386797
+    },
+    {
+      "phase": "validation",
+      "period": "2018",
+      "group": "loss_up",
+      "weeks": 1,
+      "market": 754.8533687524492,
+      "gross_ret": -897.805242146317,
+      "common": -754.853368752449,
+      "residual": -142.95187339386797
+    },
+    {
+      "phase": "validation",
+      "period": "2019",
+      "group": "up",
+      "weeks": 10,
+      "market": 500.62080576578364,
+      "gross_ret": -506.2772562286285,
+      "common": -496.184169431481,
+      "residual": -10.093086797147345
+    },
+    {
+      "phase": "validation",
+      "period": "2019",
+      "group": "other",
+      "weeks": 41,
+      "market": -63.98980615500873,
+      "gross_ret": 127.66121275122065,
+      "common": 64.01327217835838,
+      "residual": 63.647940572862275
+    },
+    {
+      "phase": "validation",
+      "period": "2019",
+      "group": "loss",
+      "weeks": 4,
+      "market": 490.99700070514655,
+      "gross_ret": -819.5963759238989,
+      "common": -490.99700070514655,
+      "residual": -328.5993752187524
+    },
+    {
+      "phase": "validation",
+      "period": "2019",
+      "group": "loss_up",
+      "weeks": 3,
+      "market": 589.6656281306673,
+      "gross_ret": -859.183204557104,
+      "common": -589.6656281306673,
+      "residual": -269.5175764264366
+    },
+    {
+      "phase": "validation",
+      "period": "2019",
+      "group": "loss_other",
+      "weeks": 1,
+      "market": 194.99111842858434,
+      "gross_ret": -700.8358900242843,
+      "common": -194.99111842858431,
+      "residual": -505.84477159569985
+    },
+    {
+      "phase": "validation",
+      "period": "2020",
+      "group": "up",
+      "weeks": 12,
+      "market": 478.32728075932675,
+      "gross_ret": -367.80841017221377,
+      "common": -425.52554400878404,
+      "residual": 57.71713383657025
+    },
+    {
+      "phase": "validation",
+      "period": "2020",
+      "group": "other",
+      "weeks": 39,
+      "market": -99.27079414890943,
+      "gross_ret": 215.22530496642645,
+      "common": 98.45175734564752,
+      "residual": 116.77354762077898
+    },
+    {
+      "phase": "validation",
+      "period": "2020",
+      "group": "loss",
+      "weeks": 6,
+      "market": 467.74656283180974,
+      "gross_ret": -754.2266548717447,
+      "common": -366.823170421448,
+      "residual": -387.4034844502966
+    },
+    {
+      "phase": "validation",
+      "period": "2020",
+      "group": "loss_up",
+      "weeks": 4,
+      "market": 663.0999139763189,
+      "gross_ret": -819.298676561835,
+      "common": -511.71482536077633,
+      "residual": -307.58385120105874
+    },
+    {
+      "phase": "validation",
+      "period": "2020",
+      "group": "loss_other",
+      "weeks": 2,
+      "market": 77.03986054279142,
+      "gross_ret": -624.0826114915637,
+      "common": -77.0398605427914,
+      "residual": -547.0427509487724
+    },
+    {
+      "phase": "test",
+      "period": "all",
+      "group": "up",
+      "weeks": 48,
+      "market": 450.10404224524547,
+      "gross_ret": -481.44847339775697,
+      "common": -444.05008800192513,
+      "residual": -37.39838539583182
+    },
+    {
+      "phase": "test",
+      "period": "all",
+      "group": "other",
+      "weeks": 247,
+      "market": -86.56070735782373,
+      "gross_ret": 163.28283184153193,
+      "common": 86.62962086149975,
+      "residual": 76.65321098003217
+    },
+    {
+      "phase": "test",
+      "period": "all",
+      "group": "loss",
+      "weeks": 28,
+      "market": 411.35707434327054,
+      "gross_ret": -891.429007431077,
+      "common": -406.84523412839917,
+      "residual": -484.58377330267774
+    },
+    {
+      "phase": "test",
+      "period": "all",
+      "group": "loss_up",
+      "weeks": 18,
+      "market": 581.0010683029354,
+      "gross_ret": -916.4984700340823,
+      "common": -576.0809932718321,
+      "residual": -340.41747676225003
+    },
+    {
+      "phase": "test",
+      "period": "all",
+      "group": "loss_other",
+      "weeks": 10,
+      "market": 105.99788521587384,
+      "gross_ret": -846.3039747456677,
+      "common": -102.22086767022013,
+      "residual": -744.0831070754475
+    },
+    {
+      "phase": "test",
+      "period": "2021",
+      "group": "up",
+      "weeks": 12,
+      "market": 367.43594396577697,
+      "gross_ret": -379.0076043656229,
+      "common": -364.60583515168526,
+      "residual": -14.40176921393765
+    },
+    {
+      "phase": "test",
+      "period": "2021",
+      "group": "other",
+      "weeks": 40,
+      "market": -71.69616814988332,
+      "gross_ret": 78.36471361306229,
+      "common": 72.02805930036365,
+      "residual": 6.336654312698621
+    },
+    {
+      "phase": "test",
+      "period": "2021",
+      "group": "loss",
+      "weeks": 9,
+      "market": 265.7862219186433,
+      "gross_ret": -722.6547947433853,
+      "common": -257.81605733801695,
+      "residual": -464.8387374053682
+    },
+    {
+      "phase": "test",
+      "period": "2021",
+      "group": "loss_up",
+      "weeks": 5,
+      "market": 422.74535975833214,
+      "gross_ret": -691.1655575072359,
+      "common": -415.9530986045121,
+      "residual": -275.2124589027237
+    },
+    {
+      "phase": "test",
+      "period": "2021",
+      "group": "loss_other",
+      "weeks": 4,
+      "market": 69.58729961903221,
+      "gross_ret": -762.0163412885718,
+      "common": -60.144755754898014,
+      "residual": -701.8715855336737
+    },
+    {
+      "phase": "test",
+      "period": "2022",
+      "group": "up",
+      "weeks": 7,
+      "market": 422.9025323644301,
+      "gross_ret": -295.3617487905914,
+      "common": -422.9025323644301,
+      "residual": 127.5407835738387
+    },
+    {
+      "phase": "test",
+      "period": "2022",
+      "group": "other",
+      "weeks": 43,
+      "market": -111.02635812488222,
+      "gross_ret": 171.23383626124055,
+      "common": 111.36817036384637,
+      "residual": 59.865665897394194
+    },
+    {
+      "phase": "test",
+      "period": "2022",
+      "group": "loss",
+      "weeks": 2,
+      "market": 514.752774521577,
+      "gross_ret": -564.6070202685473,
+      "common": -514.752774521577,
+      "residual": -49.85424574697032
+    },
+    {
+      "phase": "test",
+      "period": "2022",
+      "group": "loss_up",
+      "weeks": 2,
+      "market": 514.752774521577,
+      "gross_ret": -564.6070202685473,
+      "common": -514.752774521577,
+      "residual": -49.85424574697032
+    },
+    {
+      "phase": "test",
+      "period": "2023",
+      "group": "up",
+      "weeks": 3,
+      "market": 313.55231966891716,
+      "gross_ret": -483.81692114312153,
+      "common": -313.5523196689171,
+      "residual": -170.26460147420445
+    },
+    {
+      "phase": "test",
+      "period": "2023",
+      "group": "other",
+      "weeks": 47,
+      "market": -39.733802112409634,
+      "gross_ret": 135.4520027203288,
+      "common": 39.17147262235618,
+      "residual": 96.28053009797262
+    },
+    {
+      "phase": "test",
+      "period": "2023",
+      "group": "loss",
+      "weeks": 2,
+      "market": 263.7832671351477,
+      "gross_ret": -1005.0873222115023,
+      "common": -263.7832671351477,
+      "residual": -741.3040550763544
+    },
+    {
+      "phase": "test",
+      "period": "2023",
+      "group": "loss_up",
+      "weeks": 1,
+      "market": 302.6770622906904,
+      "gross_ret": -1367.3160439034352,
+      "common": -302.67706229069034,
+      "residual": -1064.6389816127448
+    },
+    {
+      "phase": "test",
+      "period": "2023",
+      "group": "loss_other",
+      "weeks": 1,
+      "market": 224.88947197960505,
+      "gross_ret": -642.8586005195692,
+      "common": -224.88947197960502,
+      "residual": -417.96912853996423
+    },
+    {
+      "phase": "test",
+      "period": "2024",
+      "group": "up",
+      "weeks": 8,
+      "market": 821.0974838913243,
+      "gross_ret": -695.0792666872294,
+      "common": -800.5449738855283,
+      "residual": 105.46570719829896
+    },
+    {
+      "phase": "test",
+      "period": "2024",
+      "group": "other",
+      "weeks": 43,
+      "market": -146.29987910639943,
+      "gross_ret": 260.1722671013079,
+      "common": 146.29987910639943,
+      "residual": 113.8723879949085
+    },
+    {
+      "phase": "test",
+      "period": "2024",
+      "group": "loss",
+      "weeks": 3,
+      "market": 1336.7252361365563,
+      "gross_ret": -1467.9949651031543,
+      "common": -1336.725236136556,
+      "residual": -131.26972896659822
+    },
+    {
+      "phase": "test",
+      "period": "2024",
+      "group": "loss_up",
+      "weeks": 2,
+      "market": 1893.0408009022026,
+      "gross_ret": -1897.2451621962439,
+      "common": -1893.0408009022024,
+      "residual": -4.204361294041364
+    },
+    {
+      "phase": "test",
+      "period": "2024",
+      "group": "loss_other",
+      "weeks": 1,
+      "market": 224.09410660526368,
+      "gross_ret": -609.4945709169755,
+      "common": -224.09410660526365,
+      "residual": -385.4004643117119
+    },
+    {
+      "phase": "test",
+      "period": "2025",
+      "group": "up",
+      "weeks": 10,
+      "market": 361.49673399325377,
+      "gross_ret": -448.2881992242009,
+      "common": -356.03672951417786,
+      "residual": -92.25146971002309
+    },
+    {
+      "phase": "test",
+      "period": "2025",
+      "group": "other",
+      "weeks": 42,
+      "market": -25.25082889955065,
+      "gross_ret": 5.721606328308845,
+      "common": 24.731312114743375,
+      "residual": -19.00970578643452
+    },
+    {
+      "phase": "test",
+      "period": "2025",
+      "group": "loss",
+      "weeks": 9,
+      "market": 246.38250512729957,
+      "gross_ret": -810.01335148618,
+      "common": -240.31583348388187,
+      "residual": -569.697518002298
+    },
+    {
+      "phase": "test",
+      "period": "2025",
+      "group": "loss_up",
+      "weeks": 5,
+      "market": 376.95929420959106,
+      "gross_ret": -625.4997905019547,
+      "common": -366.0392852514392,
+      "residual": -259.46050525051544
+    },
+    {
+      "phase": "test",
+      "period": "2025",
+      "group": "loss_other",
+      "weeks": 4,
+      "market": 83.16151877443521,
+      "gross_ret": -1040.6553027164614,
+      "common": -83.1615187744352,
+      "residual": -957.4937839420261
+    },
+    {
+      "phase": "test",
+      "period": "2026",
+      "group": "up",
+      "weeks": 8,
+      "market": 388.8801004451958,
+      "gross_ret": -624.8670425001889,
+      "common": -384.1790538110522,
+      "residual": -240.68798868913672
+    },
+    {
+      "phase": "test",
+      "period": "2026",
+      "group": "other",
+      "weeks": 32,
+      "market": -141.23738366805097,
+      "gross_ret": 376.22677756568356,
+      "common": 142.40292285891738,
+      "residual": 233.82385470676627
+    },
+    {
+      "phase": "test",
+      "period": "2026",
+      "group": "loss",
+      "weeks": 3,
+      "market": 447.07724882499076,
+      "gross_ret": -1207.5417705781697,
+      "common": -447.07724882499076,
+      "residual": -760.464521753179
+    },
+    {
+      "phase": "test",
+      "period": "2026",
+      "group": "loss_up",
+      "weeks": 3,
+      "market": 447.07724882499076,
+      "gross_ret": -1207.5417705781697,
+      "common": -447.07724882499076,
+      "residual": -760.464521753179
+    }
+  ]
+}

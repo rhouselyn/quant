@@ -1,0 +1,10 @@
+{
+  "status": "complete",
+  "attempt": "a003",
+  "heads": 24,
+  "updates": 2400,
+  "weekly_rows": 13570,
+  "metrics": 138,
+  "reference_rows_reproduced": 4130,
+  "files": {}
+}

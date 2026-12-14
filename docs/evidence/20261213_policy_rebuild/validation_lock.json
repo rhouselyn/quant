@@ -1,0 +1,38 @@
+{
+  "arms": [
+    "BASE",
+    "TAIL",
+    "TAIL_T2",
+    "BUDGET",
+    "HALVES",
+    "BOUND",
+    "JOINT",
+    "LINK"
+  ],
+  "fingerprints": {
+    "validation_observations.jsonl": "f035c7b136d8b8a4d52c54b5f80f5e83062e7a31277d208b2d5fcf5562c13461",
+    "validation_decisions.parquet": "d25d6499e9fe9436395771f3b13e83c3cd8d31c9f05b65647896f1b02330d72c",
+    "validation_intents.parquet": "eef0d97059d5bd8162974cf886f91e037cc00644179f5fb7f7ff58dada7029ce"
+  },
+  "unknown": 0,
+  "tests": {
+    "BASE": 0.0,
+    "TAIL": 0.0,
+    "TAIL_T2": 0.0,
+    "BUDGET": 0.0,
+    "HALVES": 0.0,
+    "BOUND": 0.0,
+    "JOINT": 0.0,
+    "LINK": 0.0,
+    "signal_fast": 1.6479873021779667e-17,
+    "signal_slow": 0.0,
+    "signal_worst": 1.3877787807814457e-17,
+    "signal_hedge": 0.0,
+    "signal_turn": 4.440892098500626e-16,
+    "signal_benefit": 1.3823577699190182e-18,
+    "signal_risk": 3.2526065174565133e-19,
+    "signal_fee": 1.4094628242311558e-18,
+    "signal_adverse_gain": 8.673617379884035e-19
+  },
+  "days": 153
+}

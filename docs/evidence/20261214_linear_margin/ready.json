@@ -1,0 +1,9 @@
+{
+  "arms": [
+    "LINE",
+    "CURVE"
+  ],
+  "finite_difference": 7.924938483228061e-11,
+  "resume": true,
+  "paths": 256
+}

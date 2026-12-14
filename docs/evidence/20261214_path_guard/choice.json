@@ -1,0 +1,12 @@
+{
+  "selected": [
+    "MONTH",
+    "WEEK",
+    "BOTH"
+  ],
+  "files": {
+    "validation_lock.json": "1c4c0ad24d4a0a81631bd27ab6db53f66ecdea919a35b47ae7c1a2e610761fbf",
+    "validation_weekly.parquet": "a68d70ceb550a6add66826aebdb46ee49a142a6f7af80707580ebcc2752aef3d",
+    "validation.json": "567967d5f2b970a8c038d130e10142c571ef06d2263cc6c77459702dc6791ca1"
+  }
+}

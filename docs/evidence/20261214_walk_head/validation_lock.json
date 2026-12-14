@@ -1,0 +1,11 @@
+{
+  "arms": [
+    "WALKB",
+    "WALKR",
+    "WALKS"
+  ],
+  "files": {
+    "validation_allocation.parquet": "11525b5509cfad1c7e3dadb9a2b57d3a927a3d972b011b94816e03cbf9bf4515",
+    "validation_intents.parquet": "9d51fb199c8d8392f489aaee8a079fc34e3051c3d5203ca7e27a2c5d856ffa11"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "inputs": 152,
+  "phases": {
+    "validation": 153,
+    "continuous": 302
+  },
+  "accounts": {
+    "BASE": "plain",
+    "XBUDGET": "plain",
+    "SPLIT": "plain",
+    "XBOTH": "dual",
+    "JACK": "jack"
+  },
+  "design": [
+    [
+      "HALF",
+      "uniform"
+    ],
+    [
+      "LIQUID",
+      "names"
+    ],
+    [
+      "LIQUID",
+      "uniform"
+    ],
+    [
+      "THIN",
+      "names"
+    ],
+    [
+      "THIN",
+      "uniform"
+    ],
+    [
+      "COOL",
+      "names"
+    ],
+    [
+      "COOL",
+      "uniform"
+    ],
+    [
+      "HOT",
+      "names"
+    ],
+    [
+      "HOT",
+      "uniform"
+    ]
+  ]
+}

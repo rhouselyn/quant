@@ -1,0 +1,24 @@
+{
+  "kind": "read-only diagnostic",
+  "families": [
+    "old",
+    "old_adapter",
+    "kronos",
+    "chronos"
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "heads": "fixed5 selected checkpoints only",
+  "input_phases": [
+    "train",
+    "validation"
+  ],
+  "no_training": true,
+  "no_test_predictions": true,
+  "no_threshold_search": true,
+  "source_sha256": "4241534c25cd4ceecaed2f99c13425f461d9731f8d9d8448a4eadbb01aa89ec0",
+  "parent_complete": "c06fedd1f6efb5ec8608049abec1dcd84cbd1a9dbeb5e3e8cefea575199de4c0"
+}

@@ -1,0 +1,25 @@
+The start time is: 2026-12-11 00:09:28 
+
+My job ID is: 1396804 
+
+The total cores is: 16 
+
+The hosts is: 
+
+f11r2n04:16
+
+
+SCNET_JOB_ID=1396804
+f11r2n04
+/public/home/houselyn/BASE/STDIN_1211_000549
+/dev/dri/renderD128
+/dev/dri/renderD129
+/dev/dri/renderD130
+/dev/dri/renderD131
+/dev/dri/renderD132
+/dev/dri/renderD133
+/dev/dri/renderD134
+/dev/dri/renderD135
+TORCH_DCU_CHECK_INCOMPLETE
+598fc191593d3035cc9f6d2b3f77d38cec07b31eb968f18f8d63216dd09957e5  scnet-smoke.ok
+The end time is: 2026-12-11 00:09:28

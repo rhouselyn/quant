@@ -1,0 +1,273 @@
+[
+  {
+    "id": "policy_rebuild_a001_preflight",
+    "attempt": "policy_rebuild-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\policy_rebuild_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\policy_rebuild_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\policy_rebuild_v1\\a001\\source\\run_policy_rebuild.py",
+        "preflight"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\policy_rebuild_v1\\a001\\ready.json"
+    ],
+    "needs_states": [
+      "candidate_paths_a001_report",
+      "net_hedge_a002_report",
+      "additive_weights_a001_report",
+      "daily_marks_a001_report",
+      "paired_risk_a001_report",
+      "short_disagreement_a001_report",
+      "joint_budget_a001_report",
+      "december_book_a002_report"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "policy_rebuild_a001_validation_plan",
+    "attempt": "policy_rebuild-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\policy_rebuild_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\policy_rebuild_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\policy_rebuild_v1\\a001\\source\\run_policy_rebuild.py",
+        "validation_plan"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\policy_rebuild_v1\\a001\\validation_observations.jsonl",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\policy_rebuild_v1\\a001\\validation_decisions.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\policy_rebuild_v1\\a001\\validation_intents.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\policy_rebuild_v1\\a001\\validation_lock.json"
+    ],
+    "needs_states": [
+      "policy_rebuild_a001_preflight"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "policy_rebuild_a001_continuous_plan",
+    "attempt": "policy_rebuild-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\policy_rebuild_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\policy_rebuild_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\policy_rebuild_v1\\a001\\source\\run_policy_rebuild.py",
+        "continuous_plan"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\policy_rebuild_v1\\a001\\continuous_observations.jsonl",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\policy_rebuild_v1\\a001\\continuous_decisions.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\policy_rebuild_v1\\a001\\continuous_intents.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\policy_rebuild_v1\\a001\\continuous_lock.json"
+    ],
+    "needs_states": [
+      "policy_rebuild_a001_validation_plan"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "policy_rebuild_a001_validation",
+    "attempt": "policy_rebuild-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\policy_rebuild_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\policy_rebuild_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\policy_rebuild_v1\\a001\\source\\run_policy_rebuild.py",
+        "validation"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\policy_rebuild_v1\\a001\\validation_weekly.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\policy_rebuild_v1\\a001\\validation_checks.json"
+    ],
+    "needs_states": [
+      "policy_rebuild_a001_continuous_plan"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "policy_rebuild_a001_continuous",
+    "attempt": "policy_rebuild-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\policy_rebuild_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\policy_rebuild_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\policy_rebuild_v1\\a001\\source\\run_policy_rebuild.py",
+        "continuous"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\policy_rebuild_v1\\a001\\continuous_weekly.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\policy_rebuild_v1\\a001\\continuous_checks.json"
+    ],
+    "needs_states": [
+      "policy_rebuild_a001_validation"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "policy_rebuild_a001_prices",
+    "attempt": "policy_rebuild-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\policy_rebuild_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\policy_rebuild_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\policy_rebuild_v1\\a001\\source\\run_policy_rebuild.py",
+        "prices"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\policy_rebuild_v1\\a001\\marks.json"
+    ],
+    "needs_states": [
+      "policy_rebuild_a001_continuous"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "policy_rebuild_a001_costs",
+    "attempt": "policy_rebuild-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\policy_rebuild_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\policy_rebuild_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\policy_rebuild_v1\\a001\\source\\run_policy_rebuild.py",
+        "costs"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\policy_rebuild_v1\\a001\\friction.parquet"
+    ],
+    "needs_states": [
+      "policy_rebuild_a001_prices"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "policy_rebuild_a001_report",
+    "attempt": "policy_rebuild-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\policy_rebuild_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\policy_rebuild_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\policy_rebuild_v1\\a001\\source\\run_policy_rebuild.py",
+        "report"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\policy_rebuild_v1\\a001\\summary.json"
+    ],
+    "needs_states": [
+      "policy_rebuild_a001_costs"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  }
+]

@@ -1,0 +1,62 @@
+{
+  "plain_kit_a001_preflight": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797204017.6374614,
+      "job_digest": "ec7c3d48faeded746b80614ecfad3522fa446fecbb4277020a489912a8035aee"
+    },
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "duration": 4.437
+  },
+  "plain_kit_a001_replay_validation": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797204034.3556628,
+      "job_digest": "3589a7e0a44a4ec6217dfe96732646fb6e7b8e2d6242502027c285cf4d36c73e"
+    },
+    "log_hash": "df7b4aa091b101490897ba69cbbe930858a70406f1d4294556aa25a4a8d18e54",
+    "duration": 12.686
+  },
+  "plain_kit_a001_replay_test": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797204066.067803,
+      "job_digest": "a9599217b3027922d417f848980226319688c0cbf0c82f3c24850fd8594822d3"
+    },
+    "log_hash": "a1a64941bb57404fa0c1aafed15f455a40ef080cfc46a91fe9027a35741d0797",
+    "duration": 27.975
+  },
+  "plain_kit_a001_check_validation": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797204101.3366203,
+      "job_digest": "caf3597051e08f4577350e972b4f23178c64ea0d51c58a45795b6d9552c0c31d"
+    },
+    "log_hash": "a3300d66845744a73d4085b5139d669f13d3c4a06a028c15c25ee03be82d02e7",
+    "duration": 31.158
+  },
+  "plain_kit_a001_check_test": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797204168.818298,
+      "job_digest": "a6894fdfa153c2a266cd559a57f0fd9704f2911d93340027afb808eb996cf8c2"
+    },
+    "log_hash": "5cb87a9a9435b7cac0b01bf67faa3b80a6402ddd36ede0f80e055991eaad4f5b",
+    "duration": 64.032
+  },
+  "plain_kit_a001_report": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797204176.4739206,
+      "job_digest": "4e0690bb08218fa9e09294ff43e3375be5671d4caabad59e936f8a0facecd772"
+    },
+    "log_hash": "97d4afc904a8d5964de74c4bad8a98d22b395007271704fafcce154bef04f729",
+    "duration": 4.237
+  }
+}

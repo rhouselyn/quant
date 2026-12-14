@@ -1,0 +1,14 @@
+{
+  "arms": [
+    "PANEL",
+    "CONSENSUS",
+    "AVERAGE",
+    "POOL",
+    "ONLY_YEAR"
+  ],
+  "files": {
+    "validation_allocation.parquet": "df02a153b1ffc2fb8d93a8e910cb656186e5ffe954c1870be92f4c31ae29d8d3",
+    "validation_intents.parquet": "ac620f253b37803fe5a20d07ea2fc7b846b403d43ba96d6ec27167ff0d024cb3",
+    "validation_scenarios.parquet": "e43622fe6565712593d79fc95d8597a1395c31a915ad350f815c6b305e5dc7f3"
+  }
+}

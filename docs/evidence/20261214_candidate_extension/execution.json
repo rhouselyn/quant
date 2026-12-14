@@ -1,0 +1,22 @@
+{
+  "price": "ec07849f8379df067a1c23efafb7edaebd324016407802acedd6dc31b01347dd",
+  "weeks": 302,
+  "exit": "2026-12-07",
+  "arms": [
+    "BASE",
+    "TAIL",
+    "T2",
+    "TAIL_T2",
+    "QUORUM",
+    "BUDGET",
+    "JOINT",
+    "TREND",
+    "SCALED",
+    "ROOT",
+    "XTAIL",
+    "XBUDGET",
+    "XJOINT",
+    "XVOTE"
+  ],
+  "prefix": 4640
+}

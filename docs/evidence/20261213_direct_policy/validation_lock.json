@@ -1,0 +1,16 @@
+{
+  "arms": [
+    "CDAR",
+    "SIGN",
+    "EQUAL",
+    "NO_DD",
+    "NO_TRADE",
+    "STATIC",
+    "HALF"
+  ],
+  "files": {
+    "fit.json": "96ad148ebc696c04fbec90e6e200c13ff0cfa50e3ecc77acea757fcbce4033f0",
+    "validation_allocation.parquet": "3a8d3877c032049b813cd391e009b6e44e2981f1cc2750079b141fa9d4516a50",
+    "validation_signals.parquet": "d158cdb0a32886966c7856005dcc2b05ab473b2fac106c5a0941deda8764d236"
+  }
+}

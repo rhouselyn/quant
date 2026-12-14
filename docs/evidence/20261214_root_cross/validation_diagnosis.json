@@ -1,0 +1,26 @@
+{
+  "shares": {
+    "CROSS_ROOT": {
+      "153": {
+        "n": 140,
+        "squared": {
+          "encoder": 0.5008620226635752,
+          "initial": 0.33650386059471527,
+          "interaction": 1.0993537927763404
+        },
+        "share": {
+          "encoder": 0.25861358711916094,
+          "initial": 0.17374938911329477,
+          "interaction": 0.5676370237675443
+        },
+        "unstable": 46,
+        "against_original": 4
+      }
+    }
+  },
+  "files": {
+    "validation_detail.parquet": "31f60cb016119407dab2af719154090bfcde58f9c0ee762f0a6fa23531902810",
+    "validation_permutations.parquet": "d4e163d604f5883cd9a588f9fd2d50a1d2b6de27b44c7db36a4b9d7b97a26498",
+    "validation_events.parquet": "3b1abddba0b3a006e25dae20ddf3e05ad85d63faa810e0c4f80b03621eae15d1"
+  }
+}

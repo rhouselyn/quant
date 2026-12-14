@@ -1,0 +1,10 @@
+{
+  "selected": [
+    "LAYERED"
+  ],
+  "files": {
+    "validation_lock.json": "c3f04d7bacb64aa936d72fca52ed2b1f10982377680a7a2b150f037ca221beb7",
+    "validation_weekly.parquet": "26a626dfcc52e9bf234a89e25340fff8c2d96a7a5f9e8b3cd74099652d465b5f",
+    "validation.json": "cce5e6b27395b20ac66845358a5edef71fbed4cfbb9b19ddebf9638a57a1da11"
+  }
+}

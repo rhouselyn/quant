@@ -1,0 +1,10 @@
+{
+  "arms": [
+    "REGRET"
+  ],
+  "files": {
+    "test_allocation.parquet": "4c5ecc2dec4ffb222ce0a9ca6caebe9003e316d8214dcc376b06e8adbbae7d0b",
+    "test_intents.parquet": "5fff7723103f56a6e96f12a9b5c3f82fc3569b84d32a1ed5e4a9dc9a410ce797",
+    "test_scenarios.parquet": "48cf49b3c9971d01595fdcbf88ca0e7c4fc5320372487dcddd81f3154000c280"
+  }
+}

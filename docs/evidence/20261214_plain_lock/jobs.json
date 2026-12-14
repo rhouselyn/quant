@@ -1,0 +1,104 @@
+[
+  {
+    "id": "plain_lock_a001_preflight",
+    "attempt": "plain_lock-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\plain_lock_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\plain_lock_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\plain_lock_v1\\a001\\source\\run_plain_lock.py",
+        "preflight"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\plain_lock_v1\\a001\\ready.json"
+    ],
+    "needs_states": [
+      "policy_rebuild_a001_report",
+      "matched_portfolio_a001_report",
+      "root_kit_a001_report",
+      "risk_release_a001_report",
+      "path_guard_a001_report",
+      "dual_lock_a001_report"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "plain_lock_a001_generate",
+    "attempt": "plain_lock-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\plain_lock_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\plain_lock_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\plain_lock_v1\\a001\\source\\run_plain_lock.py",
+        "generate"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\plain_lock_v1\\a001\\locked.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\plain_lock_v1\\a001\\sealed\\targets.parquet"
+    ],
+    "needs_states": [
+      "plain_lock_a001_preflight"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "plain_lock_a001_report",
+    "attempt": "plain_lock-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\plain_lock_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\plain_lock_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\plain_lock_v1\\a001\\source\\run_plain_lock.py",
+        "report"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\plain_lock_v1\\a001\\summary.json"
+    ],
+    "needs_states": [
+      "plain_lock_a001_generate"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  }
+]

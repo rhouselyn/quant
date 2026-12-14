@@ -1,0 +1,148 @@
+{
+  "rows": 1204,
+  "price_events": 160,
+  "max_abs_error": 0.0,
+  "original": {
+    "summary": [
+      {
+        "arm": "L",
+        "fee": 10,
+        "period": "all",
+        "mean_bps": 50.02794922451299,
+        "cumulative": 2.608541231636667,
+        "max_drawdown": 0.23918627458029296,
+        "sharpe": 0.9311045554858272,
+        "mean_turnover": 0.5414600489086879,
+        "cagr": 0.24372307395752058
+      },
+      {
+        "arm": "L",
+        "fee": 10,
+        "period": "new6",
+        "mean_bps": -11.947886756072101,
+        "cumulative": -0.01626913319739387,
+        "max_drawdown": 0.11953517514176237,
+        "sharpe": -0.14289977026043194,
+        "mean_turnover": 0.658959446090865,
+        "cagr": -0.13293728449680148
+      },
+      {
+        "arm": "L",
+        "fee": 10,
+        "period": "new4",
+        "mean_bps": -13.876587970437798,
+        "cumulative": -0.013557086930178763,
+        "max_drawdown": 0.11953517514176237,
+        "sharpe": -0.13740061138826476,
+        "mean_turnover": 0.6466332943766875,
+        "cagr": -0.16310228008146455
+      },
+      {
+        "arm": "L",
+        "fee": 30,
+        "period": "all",
+        "mean_bps": 39.19745291673298,
+        "cumulative": 1.607172820899477,
+        "max_drawdown": 0.25498323478441154,
+        "sharpe": 0.729547320935284,
+        "mean_turnover": 0.5415032265622295,
+        "cagr": 0.17687930061923354
+      },
+      {
+        "arm": "L",
+        "fee": 30,
+        "period": "new6",
+        "mean_bps": -25.128100133309783,
+        "cumulative": -0.023973154161866517,
+        "max_drawdown": 0.1213020961239033,
+        "sharpe": -0.3019140119584782,
+        "mean_turnover": 0.6589935946048774,
+        "cagr": -0.19023899640997438
+      },
+      {
+        "arm": "L",
+        "fee": 30,
+        "period": "new4",
+        "mean_bps": -26.810555418944528,
+        "cumulative": -0.018588488199717146,
+        "max_drawdown": 0.1213020961239033,
+        "sharpe": -0.2669727357046813,
+        "mean_turnover": 0.6466766797424539,
+        "cagr": -0.21710536469346653
+      },
+      {
+        "arm": "L_NEAR40",
+        "fee": 10,
+        "period": "all",
+        "mean_bps": 52.49825769348024,
+        "cumulative": 2.888523844449643,
+        "max_drawdown": 0.23398810727683161,
+        "sharpe": 0.9793651182876847,
+        "mean_turnover": 0.5138990430306876,
+        "cagr": 0.25961956084570603
+      },
+      {
+        "arm": "L_NEAR40",
+        "fee": 10,
+        "period": "new6",
+        "mean_bps": -15.42233156135599,
+        "cumulative": -0.019205540950178457,
+        "max_drawdown": 0.1258109932562882,
+        "sharpe": -0.17655121762424777,
+        "mean_turnover": 0.6219613236107578,
+        "cagr": -0.15518772729320343
+      },
+      {
+        "arm": "L_NEAR40",
+        "fee": 10,
+        "period": "new4",
+        "mean_bps": -32.46759410651879,
+        "cumulative": -0.021564290456145163,
+        "max_drawdown": 0.1258109932562883,
+        "sharpe": -0.3096393076516522,
+        "mean_turnover": 0.6012099077805668,
+        "cagr": -0.24751178954876485
+      },
+      {
+        "arm": "L_NEAR40",
+        "fee": 30,
+        "period": "all",
+        "mean_bps": 42.22110619629338,
+        "cumulative": 1.8566263431722678,
+        "max_drawdown": 0.2444702836008078,
+        "sharpe": 0.7875675986924742,
+        "mean_turnover": 0.5138713975831243,
+        "cagr": 0.1952989099638469
+      },
+      {
+        "arm": "L_NEAR40",
+        "fee": 30,
+        "period": "new6",
+        "mean_bps": -27.8602663819909,
+        "cumulative": -0.02646461284036572,
+        "max_drawdown": 0.12748595223842507,
+        "sharpe": -0.3201090206487866,
+        "mean_turnover": 0.6219182685580832,
+        "cagr": -0.2080389193749136
+      },
+      {
+        "arm": "L_NEAR40",
+        "fee": 30,
+        "period": "new4",
+        "mean_bps": -44.48957648312397,
+        "cumulative": -0.02621579796765472,
+        "max_drawdown": 0.12748595223842518,
+        "sharpe": -0.4263020550725816,
+        "mean_turnover": 0.6011360484803628,
+        "cagr": -0.29286317692510266
+      }
+    ],
+    "prices_bridge": 6484,
+    "orders_bridge": 5900,
+    "files": {
+      "weeks.parquet": "6a2fd3cc8cf486cf42938e47945c40b023d8ae08fc9c7b610525394492611010",
+      "events.parquet": "248f01addf1311b90394228f55da8ceca28c1fc0eb8aaaa17a0b04378c37d0b0",
+      "orders.parquet": "45435d7b823ddb647d28f146c5b09974bd7328ce3ab6b9a75da3f58aeeec2e96"
+    }
+  }
+}

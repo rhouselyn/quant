@@ -1,0 +1,42 @@
+{
+  "candidate_paths_a001_preflight": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797106652.142056,
+      "job_digest": "89b6ac4409663abd6b74af8ca629babe5a1c3ff5a95c71c1a173a7857d21fa6e"
+    },
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "duration": 5.408
+  },
+  "candidate_paths_a001_validation": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797106676.828349,
+      "job_digest": "c62dc592fcbe8cf10db4cebc21015229aabf52ac810e7beb5fc18367d6381dd0"
+    },
+    "log_hash": "b5ffd27e3ee5dfd31a4fd2c9f8d3807d8baaea1c16c73348a6230c16879b7b89",
+    "duration": 22.2
+  },
+  "candidate_paths_a001_history": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797106710.3928263,
+      "job_digest": "66743e248d29f9c80ad8606ea7336c58ead2ecc318e522526809d29d876a36e0"
+    },
+    "log_hash": "262c4921ea37547f776c92d2b1f20c96d7eb42ad8008fc1b0058a3ac59c9c710",
+    "duration": 30.306
+  },
+  "candidate_paths_a001_report": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797106715.892386,
+      "job_digest": "44e980489e55f70bbbabd69132d111e0179f3bfa1624b8026cedd154a66f2ae4"
+    },
+    "log_hash": "3c328c954d9cd1191463cea7e37de5bd4e7e17504f0b2e9758e10e33b8b9af90",
+    "duration": 2.727
+  }
+}

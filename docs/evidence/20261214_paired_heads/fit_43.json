@@ -1,0 +1,353 @@
+[
+  {
+    "init": 1,
+    "encoder": 43,
+    "seed": 120004,
+    "method": "SQUARE",
+    "step": 87,
+    "loss": 0.48601675033569336,
+    "sha": "48eb2f31e46946c5d6d1d2671128a4e3365c4d190588131bf534b91ce71cee4e"
+  },
+  {
+    "init": 2,
+    "encoder": 43,
+    "seed": 120007,
+    "method": "SQUARE",
+    "step": 34,
+    "loss": 0.4960622489452362,
+    "sha": "344b5476c6d8aa7d512d3f5c3abcca3a9fc52f2140f6652b1a606108e1b87c2f"
+  },
+  {
+    "init": 3,
+    "encoder": 43,
+    "seed": 120010,
+    "method": "SQUARE",
+    "step": 100,
+    "loss": 0.5035200715065002,
+    "sha": "ac3acd14b8c33a3ad9770a0103ff5c2c889cd54a201672d3e0d39c7cf9c67100"
+  },
+  {
+    "init": 4,
+    "encoder": 43,
+    "seed": 120013,
+    "method": "SQUARE",
+    "step": 88,
+    "loss": 0.49374333024024963,
+    "sha": "dc6e40af8eba5f9e1a9298306e5cdf1cb57f52b4c8c068a48cc7bf57cc2dbfec"
+  },
+  {
+    "init": 5,
+    "encoder": 43,
+    "seed": 120016,
+    "method": "SQUARE",
+    "step": 49,
+    "loss": 0.4936731159687042,
+    "sha": "28abdcf69a3c508c7b8d82b609e7eb9f7866711ddf20388ca8ff8d62dab79709"
+  },
+  {
+    "init": 6,
+    "encoder": 43,
+    "seed": 120019,
+    "method": "SQUARE",
+    "step": 100,
+    "loss": 0.49071013927459717,
+    "sha": "05bc013708a1bde1da3f2ba52491193320b60f1f2c184cb651585300e6c797b3"
+  },
+  {
+    "init": 7,
+    "encoder": 43,
+    "seed": 120022,
+    "method": "SQUARE",
+    "step": 100,
+    "loss": 0.495140939950943,
+    "sha": "cf692ecbc460b4c6162d1b9db8dddbfd682fb4f02234370949edc6c131b7e1f6"
+  },
+  {
+    "init": 8,
+    "encoder": 43,
+    "seed": 120025,
+    "method": "SQUARE",
+    "step": 100,
+    "loss": 0.4943482577800751,
+    "sha": "0b6a4e72180ef2d54088431eecf11b4bd37f74abe44c29550625db211968366a"
+  },
+  {
+    "init": 9,
+    "encoder": 43,
+    "seed": 120028,
+    "method": "SQUARE",
+    "step": 9,
+    "loss": 0.4971216320991516,
+    "sha": "223d785aa8681e3b1df9a807d2f76add85d6a49b07cda002db971b496851bb65"
+  },
+  {
+    "init": 10,
+    "encoder": 43,
+    "seed": 120031,
+    "method": "SQUARE",
+    "step": 39,
+    "loss": 0.49718043208122253,
+    "sha": "5b769ebba36c8e3a5f3c8d4f4a2b8f129e115b7c5cb2f770083d8864d5c5a256"
+  },
+  {
+    "init": 11,
+    "encoder": 43,
+    "seed": 120034,
+    "method": "SQUARE",
+    "step": 14,
+    "loss": 0.4912201166152954,
+    "sha": "7df705dfb7691810401c5986e2304a46103660b7a1ce047718743a5824c5bcde"
+  },
+  {
+    "init": 12,
+    "encoder": 43,
+    "seed": 120037,
+    "method": "SQUARE",
+    "step": 100,
+    "loss": 0.49155449867248535,
+    "sha": "041bcd98edbfc68b1a1b909e2914771f2fcee588b98dda59dcc0653e6c3f9a07"
+  },
+  {
+    "init": 13,
+    "encoder": 43,
+    "seed": 120040,
+    "method": "SQUARE",
+    "step": 100,
+    "loss": 0.49781399965286255,
+    "sha": "271f33053570459309c773a8ed16b7cbd070036d618ad34de07deceb1959b12b"
+  },
+  {
+    "init": 14,
+    "encoder": 43,
+    "seed": 120043,
+    "method": "SQUARE",
+    "step": 24,
+    "loss": 0.5052124857902527,
+    "sha": "207eaba44d21ee5aec9145370acc8c08939a1aec2b708f6af804d225c525df80"
+  },
+  {
+    "init": 15,
+    "encoder": 43,
+    "seed": 120046,
+    "method": "SQUARE",
+    "step": 17,
+    "loss": 0.49935564398765564,
+    "sha": "3024d48dc7c8015c0bb85e05b637e941a530d08a59692ddd36dccbfe4a22c897"
+  },
+  {
+    "init": 16,
+    "encoder": 43,
+    "seed": 120049,
+    "method": "SQUARE",
+    "step": 3,
+    "loss": 0.4898454546928406,
+    "sha": "5b5beee8fc048256ba1d5b5e0fe781bb2a8a2533946f63ce29ce69b49c7cf998"
+  },
+  {
+    "init": 17,
+    "encoder": 43,
+    "seed": 120052,
+    "method": "SQUARE",
+    "step": 100,
+    "loss": 0.49626418948173523,
+    "sha": "83e5bb54c611864582449c6ea39b3515fa26f820cadc2f62d1dc595a8ec2d0a2"
+  },
+  {
+    "init": 18,
+    "encoder": 43,
+    "seed": 120055,
+    "method": "SQUARE",
+    "step": 13,
+    "loss": 0.49095067381858826,
+    "sha": "e3133aecc6a82f86a24f16e6589744f091dc17350d48fa2f71888c6b9cd75843"
+  },
+  {
+    "init": 19,
+    "encoder": 43,
+    "seed": 120058,
+    "method": "SQUARE",
+    "step": 27,
+    "loss": 0.5011825561523438,
+    "sha": "2c8be343d8673b996bac60c9c6fda196f6b7e775db7cbe489edfbfb1930e2ebd"
+  },
+  {
+    "init": 20,
+    "encoder": 43,
+    "seed": 120061,
+    "method": "SQUARE",
+    "step": 100,
+    "loss": 0.4930436313152313,
+    "sha": "78e47bfb5549d162fe5fe92ed81ece7148f5d7704f8e89c822f38d2970e7bb5d"
+  },
+  {
+    "init": 21,
+    "encoder": 43,
+    "seed": 120064,
+    "method": "SQUARE",
+    "step": 7,
+    "loss": 0.49183088541030884,
+    "sha": "22c4f900a241b1f45c912c3307dd93e1691c5b8b42aca49e965315ce5623d38e"
+  },
+  {
+    "init": 22,
+    "encoder": 43,
+    "seed": 120067,
+    "method": "SQUARE",
+    "step": 12,
+    "loss": 0.4942016899585724,
+    "sha": "c86a9b2b1a409f08a538686e8d8e6ed7e78f84b1dc69024deda40fa404793a62"
+  },
+  {
+    "init": 23,
+    "encoder": 43,
+    "seed": 120070,
+    "method": "SQUARE",
+    "step": 18,
+    "loss": 0.491271436214447,
+    "sha": "9f27e9385b39c6fc1a1e0f3c93eb6b9c807d71053d97337b8191a50cf3d76e24"
+  },
+  {
+    "init": 24,
+    "encoder": 43,
+    "seed": 120073,
+    "method": "SQUARE",
+    "step": 100,
+    "loss": 0.4891599118709564,
+    "sha": "1c9426b390aa0e395bf0f3055b60855d7d236dc28cd234075dc3944202999945"
+  },
+  {
+    "init": 25,
+    "encoder": 43,
+    "seed": 120076,
+    "method": "SQUARE",
+    "step": 7,
+    "loss": 0.4980992376804352,
+    "sha": "b55e76b26974ad95bbc73fbfb742f6acddcafa94c720f647aeaf94b0baedd114"
+  },
+  {
+    "init": 26,
+    "encoder": 43,
+    "seed": 120079,
+    "method": "SQUARE",
+    "step": 1,
+    "loss": 0.48347800970077515,
+    "sha": "3ce7e641a583f2c98c41304f4e8111cb8f5f5dba0ded06a4c70a4a1c29bbfe80"
+  },
+  {
+    "init": 27,
+    "encoder": 43,
+    "seed": 120082,
+    "method": "SQUARE",
+    "step": 55,
+    "loss": 0.4920748472213745,
+    "sha": "3b7c84b4c319b91dca71fbfec50b03e1f0500927f85f6598f0319e2a545158c9"
+  },
+  {
+    "init": 28,
+    "encoder": 43,
+    "seed": 120085,
+    "method": "SQUARE",
+    "step": 10,
+    "loss": 0.4923516809940338,
+    "sha": "b518f536093ef5defa15f430105cc96fa616f58e1a7c7c080e6040a18c1520ac"
+  },
+  {
+    "init": 29,
+    "encoder": 43,
+    "seed": 120088,
+    "method": "SQUARE",
+    "step": 16,
+    "loss": 0.496102899312973,
+    "sha": "f997132fbce12dc27bda0f93385f1d160dee82a0b6e20cbfe30058501d819d3a"
+  },
+  {
+    "init": 30,
+    "encoder": 43,
+    "seed": 120091,
+    "method": "SQUARE",
+    "step": 29,
+    "loss": 0.4939582645893097,
+    "sha": "08bba58b207e37a8c12ac7fcf6c2c34c41e672fb6627f0ae0df3c98ebcc72509"
+  },
+  {
+    "init": 31,
+    "encoder": 43,
+    "seed": 120094,
+    "method": "SQUARE",
+    "step": 55,
+    "loss": 0.48654037714004517,
+    "sha": "7f01b3168c291c004c19f975426a38ac29e8fb358d1c624fbb08edabdc7d5ab9"
+  },
+  {
+    "init": 32,
+    "encoder": 43,
+    "seed": 120097,
+    "method": "SQUARE",
+    "step": 27,
+    "loss": 0.4931144118309021,
+    "sha": "57dabe779506889e17cadd4f44c0922dc3665289e531027f313aa5b6e0404083"
+  },
+  {
+    "init": 33,
+    "encoder": 43,
+    "seed": 120100,
+    "method": "SQUARE",
+    "step": 16,
+    "loss": 0.48928317427635193,
+    "sha": "b2c2f8a8b020895d7da5af07e927345abf9226a8efef2f24e6bd1ac8a94b3d08"
+  },
+  {
+    "init": 34,
+    "encoder": 43,
+    "seed": 120103,
+    "method": "SQUARE",
+    "step": 16,
+    "loss": 0.4953046143054962,
+    "sha": "da46c30498ed05131becf5193a9d166117fbab83ff6ae72f0d60c67d416d8274"
+  },
+  {
+    "init": 35,
+    "encoder": 43,
+    "seed": 120106,
+    "method": "SQUARE",
+    "step": 7,
+    "loss": 0.4865259826183319,
+    "sha": "4edddc103b4638a96b04b74919b81061e9169bcba7e40e177706575a73ee83be"
+  },
+  {
+    "init": 36,
+    "encoder": 43,
+    "seed": 120109,
+    "method": "SQUARE",
+    "step": 15,
+    "loss": 0.4899311363697052,
+    "sha": "071a5b3f3db410fad96d9c4c6244e5926210b253cabffc0c62b0c7e996053ad6"
+  },
+  {
+    "init": 37,
+    "encoder": 43,
+    "seed": 120112,
+    "method": "SQUARE",
+    "step": 9,
+    "loss": 0.48636549711227417,
+    "sha": "1cdd546a1f252c7c052d2092d2b20392b48bb84418532740a503f30e6106c3e5"
+  },
+  {
+    "init": 38,
+    "encoder": 43,
+    "seed": 120115,
+    "method": "SQUARE",
+    "step": 11,
+    "loss": 0.4956478476524353,
+    "sha": "bac75b99767ad55aca5272e535e933ca7299cdd06373e7e051ee10236ddebf98"
+  },
+  {
+    "init": 39,
+    "encoder": 43,
+    "seed": 120118,
+    "method": "SQUARE",
+    "step": 43,
+    "loss": 0.49567291140556335,
+    "sha": "75c21b261ebeab88fd94ed6e5871a2572b751a6af00992dcd80890d3c88e598a"
+  }
+]

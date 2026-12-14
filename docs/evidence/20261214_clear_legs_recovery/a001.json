@@ -1,0 +1,144 @@
+{
+  "jobs_hash": "8da79bc2c59c1fe39f69471310dff37c2baa855c62896e9b202b4236e9ea3a2b",
+  "manifest": "c1536dbf4e938a318c1cc771c3bfaa1d618281de30192eac677971c364995163",
+  "receipts": {
+    "clear_legs_a001_preflight": {
+      "state": {
+        "id": "clear_legs_a001_preflight",
+        "attempt": "clear_legs-a001",
+        "job_digest": "3c96d1563d6c222a1d652dc78b0ce559bcf7e8737fc99daf0129e2e87304c261",
+        "state": "done",
+        "worker": {
+          "pid": 15140,
+          "create_time": 1797107530.643854
+        },
+        "heartbeat": 1797226613.9125295,
+        "child": {
+          "pid": 14368,
+          "create_time": 1797226597.7049985
+        },
+        "command_index": 0,
+        "exit_codes": [
+          0
+        ],
+        "missing_outputs": [],
+        "finished_at": 1797226613.910511
+      },
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "receipt": {
+        "exit_code": 0,
+        "finished_at": 1797226613.611616,
+        "job_digest": "3c96d1563d6c222a1d652dc78b0ce559bcf7e8737fc99daf0129e2e87304c261"
+      },
+      "outputs": {
+        "ready.json": "d42ba3a8710931b5329b44bce04ac0b301acd6956a735efc2d310e140ccb940c"
+      }
+    },
+    "clear_legs_a001_plan_validation": {
+      "state": {
+        "id": "clear_legs_a001_plan_validation",
+        "attempt": "clear_legs-a001",
+        "job_digest": "8ea27b57b1bab2bf69ac224ef08dc01da323710f486bf5a90dc3e5cb263afaa3",
+        "state": "failed",
+        "worker": {
+          "pid": 15140,
+          "create_time": 1797107530.643854
+        },
+        "heartbeat": 1797226653.956848,
+        "child": {
+          "pid": 30084,
+          "create_time": 1797226621.8847332
+        },
+        "command_index": 0,
+        "exit_codes": [
+          1
+        ],
+        "missing_outputs": [
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\clear_legs_v1\\a001\\validation_lock.json",
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\clear_legs_v1\\a001\\validation_scenarios.parquet",
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\clear_legs_v1\\a001\\validation_intents.parquet",
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\clear_legs_v1\\a001\\validation_allocation.parquet",
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\clear_legs_v1\\a001\\validation_contributions.parquet"
+        ],
+        "finished_at": 1797226653.9548519
+      },
+      "log_sha256": "368d38021b95080a47f46005b5378068f5239a06876fd8b2c29e8b4a72d7c18c",
+      "exception": [
+        "    legs.LegTrial(PARENTS,design,REFS,('validation_contributions.parquet',)).run(cmd,summarize)",
+        "  File \"C:\\Users\\14815\\Projects\\quant\\outputs\\clear_legs_v1\\a001\\source\\direction_trial.py\", line 116, in run",
+        "    self.plan(cmd[5:])",
+        "  File \"C:\\Users\\14815\\Projects\\quant\\outputs\\clear_legs_v1\\a001\\source\\direction_trial.py\", line 79, in plan",
+        "    fixed.seal(phase,arms,self.design(phase,arms))",
+        "                          ^^^^^^^^^^^^^^^^^^^^^^^",
+        "  File \"C:\\Users\\14815\\Projects\\quant\\outputs\\clear_legs_v1\\a001\\source\\run_clear_legs.py\", line 139, in design",
+        "    parent = legs.hedge(*args,base,other)",
+        "             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+        "  File \"C:\\Users\\14815\\Projects\\quant\\outputs\\clear_legs_v1\\a001\\source\\leg_trial.py\", line 50, in hedge",
+        "    h = c.slim.guards(*args)['protect']['SPLIT']",
+        "        ^^^^^^^^^^^^^^^^^^^^",
+        "  File \"C:\\Users\\14815\\Projects\\quant\\outputs\\clear_legs_v1\\a001\\source\\root_slim.py\", line 185, in guards",
+        "    against = number(slow)<0.",
+        "              ^^^^^^^^^^^^",
+        "  File \"C:\\Users\\14815\\Projects\\quant\\outputs\\clear_legs_v1\\a001\\source\\root_slim.py\", line 63, in number",
+        "    raise ValueError(\"numeric value required\")",
+        "ValueError: numeric value required"
+      ]
+    },
+    "clear_legs_a001_settle_validation": {
+      "state": {
+        "id": "clear_legs_a001_settle_validation",
+        "attempt": "clear_legs-a001",
+        "job_digest": "4742244a2c6966d06969178d4f362653cec9bcc3aedf193d0e0b675ef654f7e5",
+        "state": "BLOCKED",
+        "worker": {
+          "pid": 15140,
+          "create_time": 1797107530.643854
+        },
+        "heartbeat": 1797226656.3028376,
+        "reason": "dependency failed"
+      }
+    },
+    "clear_legs_a001_plan_test": {
+      "state": {
+        "id": "clear_legs_a001_plan_test",
+        "attempt": "clear_legs-a001",
+        "job_digest": "7a89c7288689b9d763ecf95968ece1c50d16d4b4dfbf0289b1f96f2e966e62fd",
+        "state": "BLOCKED",
+        "worker": {
+          "pid": 15140,
+          "create_time": 1797107530.643854
+        },
+        "heartbeat": 1797226690.043404,
+        "reason": "dependency failed"
+      }
+    },
+    "clear_legs_a001_settle_test": {
+      "state": {
+        "id": "clear_legs_a001_settle_test",
+        "attempt": "clear_legs-a001",
+        "job_digest": "dbb7ac332757e3dc2491b4dbfb641e60684722165c881d85ca3f165403cc3519",
+        "state": "BLOCKED",
+        "worker": {
+          "pid": 15140,
+          "create_time": 1797107530.643854
+        },
+        "heartbeat": 1797226690.0589144,
+        "reason": "dependency failed"
+      }
+    },
+    "clear_legs_a001_report": {
+      "state": {
+        "id": "clear_legs_a001_report",
+        "attempt": "clear_legs-a001",
+        "job_digest": "bc18abed879453e7cf025ea7dde1a24229e7f7fc06c3bd149a55d7fc48a27e77",
+        "state": "BLOCKED",
+        "worker": {
+          "pid": 15140,
+          "create_time": 1797107530.643854
+        },
+        "heartbeat": 1797226717.6318834,
+        "reason": "dependency failed"
+      }
+    }
+  }
+}

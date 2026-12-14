@@ -1,0 +1,237 @@
+[
+  {
+    "id": "net_hedge_a002_preflight",
+    "attempt": "net_hedge-a002",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\net_hedge_v1\\a002\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\net_hedge_v1\\a002\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\net_hedge_v1\\a002\\source\\run_net_hedge.py",
+        "preflight"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\net_hedge_v1\\a002\\ready.json"
+    ],
+    "needs_states": [
+      "hybrid_benchmark_a001_validation",
+      "pure_hybrid_rosters_a001_history",
+      "hybrid_weight_bridge_a001_history",
+      "hybrid_independent_a001_report",
+      "sleeve_factorial_a001_report",
+      "scenario_budget_a001_report",
+      "horizon_mandate_a001_report",
+      "horizon_history_a001_report"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "net_hedge_a002_fit",
+    "attempt": "net_hedge-a002",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\net_hedge_v1\\a002\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\net_hedge_v1\\a002\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\net_hedge_v1\\a002\\source\\run_net_hedge.py",
+        "fit"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\net_hedge_v1\\a002\\fit.json"
+    ],
+    "needs_states": [
+      "net_hedge_a002_preflight"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "net_hedge_a002_plan",
+    "attempt": "net_hedge-a002",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\net_hedge_v1\\a002\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\net_hedge_v1\\a002\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\net_hedge_v1\\a002\\source\\run_net_hedge.py",
+        "plan"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\net_hedge_v1\\a002\\validation_allocation.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\net_hedge_v1\\a002\\validation_signals.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\net_hedge_v1\\a002\\validation_lock.json"
+    ],
+    "needs_states": [
+      "net_hedge_a002_fit"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "net_hedge_a002_validation",
+    "attempt": "net_hedge-a002",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\net_hedge_v1\\a002\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\net_hedge_v1\\a002\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\net_hedge_v1\\a002\\source\\run_net_hedge.py",
+        "validation"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\net_hedge_v1\\a002\\validation_weekly.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\net_hedge_v1\\a002\\validation_checks.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\net_hedge_v1\\a002\\choice.json"
+    ],
+    "needs_states": [
+      "net_hedge_a002_plan"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "net_hedge_a002_conditional",
+    "attempt": "net_hedge-a002",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\net_hedge_v1\\a002\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\net_hedge_v1\\a002\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\net_hedge_v1\\a002\\source\\run_net_hedge.py",
+        "conditional"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\net_hedge_v1\\a002\\test_lock.json"
+    ],
+    "needs_states": [
+      "net_hedge_a002_validation"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "net_hedge_a002_history",
+    "attempt": "net_hedge-a002",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\net_hedge_v1\\a002\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\net_hedge_v1\\a002\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\net_hedge_v1\\a002\\source\\run_net_hedge.py",
+        "history"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\net_hedge_v1\\a002\\test_checks.json"
+    ],
+    "needs_states": [
+      "net_hedge_a002_conditional"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "net_hedge_a002_report",
+    "attempt": "net_hedge-a002",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\net_hedge_v1\\a002\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\net_hedge_v1\\a002\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\net_hedge_v1\\a002\\source\\run_net_hedge.py",
+        "report"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\net_hedge_v1\\a002\\summary.json"
+    ],
+    "needs_states": [
+      "net_hedge_a002_history"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  }
+]

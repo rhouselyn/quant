@@ -1,0 +1,758 @@
+[
+  {
+    "id": "root_pairs_a001_preflight",
+    "attempt": "root_pairs-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\source\\run_root_pairs.py",
+        "preflight"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\ready.json"
+    ],
+    "needs_states": [
+      "candidate_paths_a001_report",
+      "net_hedge_a002_report",
+      "additive_weights_a001_report",
+      "daily_marks_a001_report",
+      "paired_risk_a001_report",
+      "matched_loss_a001_report",
+      "bce_retrain_null_a002_report"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "root_pairs_a001_fit_42_0",
+    "attempt": "root_pairs-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\source\\run_root_pairs.py",
+        "fit_42_0"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fit_42_0.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_01_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_02_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_03_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_04_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_05_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_06_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_07_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_08_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_09_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_10_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_11_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_12_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_13_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_01_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_02_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_03_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_04_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_05_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_06_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_07_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_08_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_09_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_10_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_11_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_12_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_13_42.pt"
+    ],
+    "needs_states": [
+      "root_pairs_a001_preflight"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "root_pairs_a001_fit_42_1",
+    "attempt": "root_pairs-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\source\\run_root_pairs.py",
+        "fit_42_1"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fit_42_1.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_14_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_15_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_16_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_17_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_18_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_19_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_20_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_21_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_22_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_23_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_24_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_25_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_26_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_14_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_15_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_16_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_17_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_18_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_19_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_20_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_21_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_22_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_23_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_24_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_25_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_26_42.pt"
+    ],
+    "needs_states": [
+      "root_pairs_a001_fit_42_0"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "root_pairs_a001_fit_42_2",
+    "attempt": "root_pairs-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\source\\run_root_pairs.py",
+        "fit_42_2"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fit_42_2.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_27_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_28_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_29_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_30_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_31_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_32_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_33_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_34_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_35_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_36_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_37_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_38_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_39_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_27_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_28_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_29_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_30_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_31_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_32_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_33_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_34_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_35_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_36_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_37_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_38_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_39_42.pt"
+    ],
+    "needs_states": [
+      "root_pairs_a001_fit_42_1"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "root_pairs_a001_fit_43_0",
+    "attempt": "root_pairs-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\source\\run_root_pairs.py",
+        "fit_43_0"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fit_43_0.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_01_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_02_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_03_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_04_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_05_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_06_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_07_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_08_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_09_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_10_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_11_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_12_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_13_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_01_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_02_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_03_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_04_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_05_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_06_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_07_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_08_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_09_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_10_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_11_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_12_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_13_43.pt"
+    ],
+    "needs_states": [
+      "root_pairs_a001_fit_42_2"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "root_pairs_a001_fit_43_1",
+    "attempt": "root_pairs-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\source\\run_root_pairs.py",
+        "fit_43_1"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fit_43_1.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_14_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_15_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_16_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_17_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_18_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_19_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_20_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_21_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_22_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_23_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_24_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_25_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_26_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_14_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_15_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_16_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_17_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_18_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_19_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_20_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_21_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_22_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_23_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_24_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_25_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_26_43.pt"
+    ],
+    "needs_states": [
+      "root_pairs_a001_fit_43_0"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "root_pairs_a001_fit_43_2",
+    "attempt": "root_pairs-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\source\\run_root_pairs.py",
+        "fit_43_2"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fit_43_2.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_27_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_28_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_29_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_30_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_31_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_32_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_33_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_34_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_35_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_36_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_37_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_38_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_39_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_27_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_28_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_29_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_30_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_31_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_32_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_33_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_34_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_35_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_36_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_37_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_38_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_39_43.pt"
+    ],
+    "needs_states": [
+      "root_pairs_a001_fit_43_1"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "root_pairs_a001_fit_44_0",
+    "attempt": "root_pairs-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\source\\run_root_pairs.py",
+        "fit_44_0"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fit_44_0.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_01_44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_02_44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_03_44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_04_44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_05_44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_06_44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_07_44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_08_44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_09_44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_10_44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_11_44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_12_44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_13_44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_01_44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_02_44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_03_44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_04_44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_05_44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_06_44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_07_44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_08_44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_09_44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_10_44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_11_44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_12_44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_13_44.pt"
+    ],
+    "needs_states": [
+      "root_pairs_a001_fit_43_2"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "root_pairs_a001_fit_44_1",
+    "attempt": "root_pairs-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\source\\run_root_pairs.py",
+        "fit_44_1"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fit_44_1.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_14_44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_15_44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_16_44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_17_44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_18_44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_19_44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_20_44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_21_44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_22_44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_23_44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_24_44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_25_44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_26_44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_14_44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_15_44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_16_44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_17_44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_18_44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_19_44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_20_44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_21_44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_22_44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_23_44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_24_44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_25_44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_26_44.pt"
+    ],
+    "needs_states": [
+      "root_pairs_a001_fit_44_0"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "root_pairs_a001_fit_44_2",
+    "attempt": "root_pairs-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\source\\run_root_pairs.py",
+        "fit_44_2"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fit_44_2.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_27_44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_28_44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_29_44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_30_44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_31_44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_32_44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_33_44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_34_44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_35_44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_36_44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_37_44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_38_44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\fresh_39_44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_27_44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_28_44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_29_44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_30_44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_31_44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_32_44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_33_44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_34_44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_35_44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_36_44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_37_44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_38_44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\fits\\paired_39_44.pt"
+    ],
+    "needs_states": [
+      "root_pairs_a001_fit_44_1"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "root_pairs_a001_predict",
+    "attempt": "root_pairs-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\source\\run_root_pairs.py",
+        "predict"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\frozen.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\validation_scores.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\test_scores.parquet"
+    ],
+    "needs_states": [
+      "root_pairs_a001_fit_44_2"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "root_pairs_a001_price_validation_selected",
+    "attempt": "root_pairs-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\source\\run_root_pairs.py",
+        "price_validation_selected"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\validation_selected.parquet"
+    ],
+    "needs_states": [
+      "root_pairs_a001_predict"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "root_pairs_a001_price_validation_last",
+    "attempt": "root_pairs-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\source\\run_root_pairs.py",
+        "price_validation_last"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\validation_last.parquet"
+    ],
+    "needs_states": [
+      "root_pairs_a001_price_validation_selected"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "root_pairs_a001_price_test_selected",
+    "attempt": "root_pairs-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\source\\run_root_pairs.py",
+        "price_test_selected"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\test_selected.parquet"
+    ],
+    "needs_states": [
+      "root_pairs_a001_price_validation_last"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "root_pairs_a001_price_test_last",
+    "attempt": "root_pairs-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\source\\run_root_pairs.py",
+        "price_test_last"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\test_last.parquet"
+    ],
+    "needs_states": [
+      "root_pairs_a001_price_test_selected"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "root_pairs_a001_report",
+    "attempt": "root_pairs-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\source\\run_root_pairs.py",
+        "report"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\summary.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\selection.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\root_pairs_v1\\a001\\comparisons.parquet"
+    ],
+    "needs_states": [
+      "root_pairs_a001_price_test_last"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  }
+]

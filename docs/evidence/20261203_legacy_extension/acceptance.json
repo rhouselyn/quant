@@ -1,0 +1,59 @@
+{
+  "new_stock_weeks": 2320,
+  "packet_count": 1160,
+  "fields": [
+    "open",
+    "high",
+    "low",
+    "close",
+    "volume",
+    "amount",
+    "d_on",
+    "d_in",
+    "dfront",
+    "d_onn",
+    "d_back",
+    "d_mon"
+  ],
+  "maximum_absolute_errors": {
+    "open": 0.0,
+    "high": 0.0,
+    "low": 0.0,
+    "close": 0.0,
+    "volume": 0.0,
+    "amount": 0.0,
+    "d_on": 0.0,
+    "d_in": 0.0,
+    "dfront": 0.0,
+    "d_onn": 0.0,
+    "d_back": 0.0,
+    "d_mon": 0.0
+  },
+  "source": "2850f6a397ddddcc9dc8907c2483be733f0ef830b7bc92bc650fe364d15c8022",
+  "complete": "3d418689de67232fb22e7e9ff84120715cdf6bcd9952db232b1dabbc0fad2377",
+  "bridges": [
+    {
+      "seed": 42,
+      "errors": {
+        "z": 1.9371509552001953e-07,
+        "score": 3.2782554626464844e-07
+      }
+    },
+    {
+      "seed": 43,
+      "errors": {
+        "z": 1.7881393432617188e-07,
+        "score": 2.086162567138672e-07
+      }
+    },
+    {
+      "seed": 44,
+      "errors": {
+        "z": 3.0547380447387695e-07,
+        "score": 8.344650268554688e-07
+      }
+    }
+  ],
+  "old_stock_weeks": 811420,
+  "old_market_weeks": 1399
+}

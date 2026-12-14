@@ -1,0 +1,66 @@
+{
+  "passed": false,
+  "validation_passed": true,
+  "history_ready": false,
+  "records": [
+    {
+      "side": "L",
+      "phase": "validation",
+      "family": "B0",
+      "seed": 42,
+      "epoch": 8,
+      "fit_cutoff": "2018-01-01T00:00:00+08:00",
+      "cache": "C:\\Users\\14815\\Projects\\quant\\outputs\\dataset_v2\\standard_v1\\scores\\research_B0_F0_s42_a1\\validation.parquet",
+      "cache_sha256": "850a3603d0f16724d92268a155465613ed8a25ee17f29687cd2c40faa840b3f0",
+      "checkpoint_sha256": "dae6fd9ea63cc38f49d1cf3221deaf60a0acbf939bed38cb6b9ceb8371147124",
+      "snapshot_id": "02931f77689a050fe607dd7fd863bc671ded9245a66d2b72cc7612d00093ef89"
+    },
+    {
+      "side": "L",
+      "phase": "test",
+      "family": "B0",
+      "seed": 42,
+      "epoch": 8,
+      "fit_cutoff": "2018-01-01T00:00:00+08:00",
+      "cache": "C:\\Users\\14815\\Projects\\quant\\outputs\\dataset_v2\\standard_v1\\scores\\research_B0_F0_s42_a1\\test.parquet",
+      "cache_sha256": "5a62434d6e93995a67ae76da661734a2fb2aa35d8e28233e1ba76c3bd93304d6",
+      "checkpoint_sha256": "dae6fd9ea63cc38f49d1cf3221deaf60a0acbf939bed38cb6b9ceb8371147124",
+      "snapshot_id": "bd0ef4341f880a1c46d8d8d9376db896eaab3dc31c0f3428d8242c3ed24088ca"
+    },
+    {
+      "side": "S",
+      "phase": "validation",
+      "family": "P6_MUON_SQRELU",
+      "seed": 42,
+      "epoch": 8,
+      "fit_cutoff": "2018-01-01T00:00:00+08:00",
+      "cache": "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_muon_seeds_v1\\seed42\\scores\\P6_MUON_SQRELU\\validation.parquet",
+      "cache_sha256": "a4967127d87bb283093bcf225c06e49eeb4c9a30d6b7cb1b3032b6a7ab44f96a",
+      "checkpoint_sha256": "1627e9612b5e1b3500934205cca2494e34e944ed930453305357b84f8f3967f3",
+      "snapshot_id": "02931f77689a050fe607dd7fd863bc671ded9245a66d2b72cc7612d00093ef89"
+    }
+  ],
+  "pending_restores": [
+    {
+      "side": "S",
+      "phase": "test",
+      "reason": "fixed epoch8 missing from native S/test cache; restore the same asset"
+    }
+  ],
+  "inputs": {
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\dataset_v2\\standard_v1\\scores\\research_B0_F0_s42_a1\\validation.parquet": "850a3603d0f16724d92268a155465613ed8a25ee17f29687cd2c40faa840b3f0",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\dataset_v2\\exploratory_F0\\runs\\research_B0_F0_s42_a1\\config.yaml": "bd57708c8ae8d950f290be47ff1129483fba910434ae6153d4aac588f81c71a0",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\dataset_v2\\exploratory_F0\\runs\\research_B0_F0_s42_a1\\preprocessing.json": "3c2a1e8d598eaff924ad3398a4cce63966b8a14ca580592e76e47715c259203e",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\dataset_v2\\exploratory_F0\\runs\\research_B0_F0_s42_a1\\epoch_8.pt": "dae6fd9ea63cc38f49d1cf3221deaf60a0acbf939bed38cb6b9ceb8371147124",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\dataset_v2\\standard_v1\\scores\\research_B0_F0_s42_a1\\validation.json": "c957d099a145256259538f39827b14337f2cc695e7e11db6d71615df34880d10",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\dataset_v2\\standard_v1\\snapshots\\validation\\manifest.json": "2b202e2fd1df0fd9ae0976b40d9970e3193236360ca27a016c39bea6c9a14cb2",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\dataset_v2\\standard_v1\\scores\\research_B0_F0_s42_a1\\test.parquet": "5a62434d6e93995a67ae76da661734a2fb2aa35d8e28233e1ba76c3bd93304d6",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\dataset_v2\\standard_v1\\scores\\research_B0_F0_s42_a1\\test.json": "b7321b4e57f35fffa9685e438cd9a232a28e4a9371a4f208672ec5a22913e4c3",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\dataset_v2\\standard_v1\\snapshots\\history\\manifest.json": "11c9622d5219aa5401924601162f55ba92d811d6e5e44108a34cb37e11968f5b",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_muon_seeds_v1\\seed42\\scores\\P6_MUON_SQRELU\\validation.parquet": "a4967127d87bb283093bcf225c06e49eeb4c9a30d6b7cb1b3032b6a7ab44f96a",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_muon_seeds_v1\\seed42\\runs\\research_P6_MUON_SQRELU_F0_s42_a1\\config.yaml": "e626b7fdb03600d48e19e28ab24c2ad85bc089e3802723e5007d0938c6fe154d",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_muon_seeds_v1\\seed42\\runs\\research_P6_MUON_SQRELU_F0_s42_a1\\preprocessing.json": "2fe766b7f0a9b0bb115954955837f8b1f7a5c0fbc7ccce1a4b95f90d5a921b94",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_muon_seeds_v1\\seed42\\runs\\research_P6_MUON_SQRELU_F0_s42_a1\\epoch_8.pt": "1627e9612b5e1b3500934205cca2494e34e944ed930453305357b84f8f3967f3",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_muon_seeds_v1\\seed42\\scores\\P6_MUON_SQRELU\\validation.json": "9060c7a1cdbfa91fc2cc26b05c1460eff18056ea0f7d47775118e7a84dccf7ce"
+  }
+}

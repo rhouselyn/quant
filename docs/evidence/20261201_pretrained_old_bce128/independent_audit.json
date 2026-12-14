@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "heads": 24,
+  "training_updates": 2400,
+  "old_heads": 6,
+  "old_max_parameter_error": 0.0,
+  "stock_weeks": 48971,
+  "reused_per_encoder": 19235,
+  "encoded_total": 59472,
+  "weekly_rows": 10030,
+  "independently_checked_metrics": 102,
+  "reference_weekly_rows_reproduced": 1770,
+  "input_manifest": "c8998eb068352ab4b27ebbaf66f343bb68e99dcfd7292c6185007ddcfa164ee7",
+  "validation_lock": "94b12b58080159542a9a8e57ec080411a5da57b186d04c2b7f4857a97d4af953",
+  "completed_at": "2026-12-01T13:10:18.566968+08:00"
+}

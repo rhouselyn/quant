@@ -1,0 +1,277 @@
+{
+  "stock": {
+    "open": {
+      "errors": 0,
+      "max_abs": 0.0,
+      "finite": 580338,
+      "missing": 229922
+    },
+    "high": {
+      "errors": 0,
+      "max_abs": 0.0,
+      "finite": 580338,
+      "missing": 229922
+    },
+    "low": {
+      "errors": 0,
+      "max_abs": 0.0,
+      "finite": 580338,
+      "missing": 229922
+    },
+    "close": {
+      "errors": 0,
+      "max_abs": 0.0,
+      "finite": 580338,
+      "missing": 229922
+    },
+    "volume": {
+      "errors": 0,
+      "max_abs": 0.0,
+      "finite": 580338,
+      "missing": 229922
+    },
+    "amount": {
+      "errors": 0,
+      "max_abs": 0.0,
+      "finite": 580338,
+      "missing": 229922
+    },
+    "ret1": {
+      "errors": 0,
+      "max_abs": 0.0,
+      "finite": 609780,
+      "missing": 200480
+    },
+    "ret2": {
+      "errors": 0,
+      "max_abs": 0.0,
+      "finite": 609185,
+      "missing": 201075
+    },
+    "ret5": {
+      "errors": 0,
+      "max_abs": 0.0,
+      "finite": 607079,
+      "missing": 203181
+    },
+    "ret10": {
+      "errors": 0,
+      "max_abs": 0.0,
+      "finite": 604083,
+      "missing": 206177
+    },
+    "ret20": {
+      "errors": 0,
+      "max_abs": 0.0,
+      "finite": 597910,
+      "missing": 212350
+    },
+    "ret60": {
+      "errors": 0,
+      "max_abs": 0.0,
+      "finite": 573337,
+      "missing": 236923
+    },
+    "oc": {
+      "errors": 0,
+      "max_abs": 0.0,
+      "finite": 610389,
+      "missing": 199871
+    },
+    "hl": {
+      "errors": 0,
+      "max_abs": 0.0,
+      "finite": 610389,
+      "missing": 199871
+    },
+    "close_pos": {
+      "errors": 0,
+      "max_abs": 0.0,
+      "finite": 610389,
+      "missing": 199871
+    },
+    "vol5": {
+      "errors": 0,
+      "max_abs": 0.0,
+      "finite": 607079,
+      "missing": 203181
+    },
+    "vol20": {
+      "errors": 0,
+      "max_abs": 0.0,
+      "finite": 597910,
+      "missing": 212350
+    },
+    "vol60": {
+      "errors": 0,
+      "max_abs": 0.0,
+      "finite": 573337,
+      "missing": 236923
+    },
+    "mom5": {
+      "errors": 0,
+      "max_abs": 0.0,
+      "finite": 607671,
+      "missing": 202589
+    },
+    "mom20": {
+      "errors": 0,
+      "max_abs": 0.0,
+      "finite": 598517,
+      "missing": 211743
+    },
+    "mom60": {
+      "errors": 0,
+      "max_abs": 0.0,
+      "finite": 573924,
+      "missing": 236336
+    },
+    "vlog": {
+      "errors": 0,
+      "max_abs": 0.0,
+      "finite": 610389,
+      "missing": 199871
+    },
+    "vchg": {
+      "errors": 0,
+      "max_abs": 0.0,
+      "finite": 609780,
+      "missing": 200480
+    },
+    "volume_z5": {
+      "errors": 0,
+      "max_abs": 0.0,
+      "finite": 607671,
+      "missing": 202589
+    },
+    "volume_z20": {
+      "errors": 0,
+      "max_abs": 0.0,
+      "finite": 598517,
+      "missing": 211743
+    },
+    "volume_z60": {
+      "errors": 0,
+      "max_abs": 0.0,
+      "finite": 573924,
+      "missing": 236336
+    },
+    "range5": {
+      "errors": 0,
+      "max_abs": 0.0,
+      "finite": 607671,
+      "missing": 202589
+    },
+    "range20": {
+      "errors": 0,
+      "max_abs": 0.0,
+      "finite": 598517,
+      "missing": 211743
+    },
+    "range60": {
+      "errors": 0,
+      "max_abs": 0.0,
+      "finite": 573924,
+      "missing": 236336
+    },
+    "amount_z20": {
+      "errors": 0,
+      "max_abs": 0.0,
+      "finite": 598517,
+      "missing": 211743
+    },
+    "d_on": {
+      "errors": 0,
+      "max_abs": 0.0,
+      "finite": 610267,
+      "missing": 199993
+    },
+    "d_in": {
+      "errors": 0,
+      "max_abs": 0.0,
+      "finite": 610267,
+      "missing": 199993
+    },
+    "dfront": {
+      "errors": 0,
+      "max_abs": 0.0,
+      "finite": 610267,
+      "missing": 199993
+    },
+    "d_onn": {
+      "errors": 0,
+      "max_abs": 0.0,
+      "finite": 610267,
+      "missing": 199993
+    },
+    "d_back": {
+      "errors": 0,
+      "max_abs": 0.0,
+      "finite": 610267,
+      "missing": 199993
+    },
+    "d_mon": {
+      "errors": 0,
+      "max_abs": 0.0,
+      "finite": 610267,
+      "missing": 199993
+    }
+  },
+  "market": {
+    "market_ret1": {
+      "errors": 0,
+      "max_abs": 9.974659986866641e-17,
+      "finite": 1396,
+      "missing": 1
+    },
+    "market_ret4": {
+      "errors": 0,
+      "max_abs": 9.8879238130678e-17,
+      "finite": 1391,
+      "missing": 6
+    },
+    "market_ret12": {
+      "errors": 0,
+      "max_abs": 9.8879238130678e-17,
+      "finite": 1383,
+      "missing": 14
+    },
+    "market_vol20": {
+      "errors": 0,
+      "max_abs": 9.71445146547012e-17,
+      "finite": 1378,
+      "missing": 19
+    },
+    "breadth": {
+      "errors": 0,
+      "max_abs": 1.1102230246251565e-16,
+      "finite": 1396,
+      "missing": 1
+    },
+    "activity": {
+      "errors": 0,
+      "max_abs": 2.220446049250313e-16,
+      "finite": 1379,
+      "missing": 18
+    }
+  },
+  "normal": {
+    "stock": {
+      "errors": 0,
+      "max_abs": 0.0,
+      "finite": 24307800,
+      "missing": 0
+    },
+    "market": {
+      "errors": 0,
+      "max_abs": 0.0,
+      "finite": 8382,
+      "missing": 0
+    }
+  },
+  "records": 810260,
+  "observed": 580336,
+  "weeks": 1397,
+  "cut": "2017-12-29",
+  "array": "9fdccb8acfa0f140f1160db953a26d3cb79dfb499236b8122fab62c3d1729282"
+}

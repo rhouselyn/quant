@@ -1,0 +1,35 @@
+{
+  "spec": {
+    "group": "range",
+    "study": "range_vote",
+    "source": "range_extension",
+    "added": [
+      "RANGE",
+      "R1",
+      "R4",
+      "R5",
+      "RM"
+    ],
+    "arms": [
+      "BASE",
+      "XBUDGET",
+      "RANGE",
+      "R1",
+      "R4",
+      "R5",
+      "RM"
+    ],
+    "cash": [
+      "CASH_RANGE",
+      "CASH_R1",
+      "CASH_R4",
+      "CASH_R5",
+      "CASH_RM"
+    ]
+  },
+  "inputs": 59,
+  "counts": {
+    "validation": 18907,
+    "continuous": 42721
+  }
+}

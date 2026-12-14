@@ -1,0 +1,16 @@
+{
+  "arms": [
+    "PREFIX",
+    "W5",
+    "M1",
+    "W4",
+    "W1",
+    "AVG"
+  ],
+  "files": {
+    "validation_allocation.parquet": "9e1ea173bb5dd196987225b74268d2384fc834998d5a6a450e7be7f0abc70ff0",
+    "validation_intents.parquet": "a71b4c735a953afabe04b85bc8b627ff01bcac5ca839d86be326f492220b97a1",
+    "validation_scenarios.parquet": "8d87e0d4a0a377acf437444c62e688abb577646d4b7d29ea474e7822de7e5f4d",
+    "validation_evidence.parquet": "383b43ce7df32ed00e81701a585813607c3046f8934aaa1a970b75beddf1ec09"
+  }
+}

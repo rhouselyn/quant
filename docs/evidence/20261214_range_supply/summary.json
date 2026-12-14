@@ -1,0 +1,487 @@
+{
+  "design": {
+    "group": "range",
+    "study": "range_vote",
+    "source": "range_extension",
+    "added": [
+      "RANGE",
+      "R1",
+      "R4",
+      "R5",
+      "RM"
+    ],
+    "arms": [
+      "BASE",
+      "XBUDGET",
+      "RANGE",
+      "R1",
+      "R4",
+      "R5",
+      "RM"
+    ],
+    "cash": [
+      "CASH_RANGE",
+      "CASH_R1",
+      "CASH_R4",
+      "CASH_R5",
+      "CASH_RM"
+    ]
+  },
+  "accounts": 12,
+  "cases": 360,
+  "checks": {
+    "validation": 8.881784197001252e-16,
+    "continuous": 8.881784197001252e-16
+  },
+  "files": {
+    "ledger\\validation_BASE_100.parquet": "ef1b26f494b535994700c91a115ee231306d511c349a5a9e768c3775226e79aa",
+    "ledger\\validation_BASE_75.parquet": "f4fff038cc3d7fa63cfe2fb810db3c17a2a93db6ea62ef48828c755f2f2a8866",
+    "ledger\\validation_BASE_50.parquet": "4135daf2ab0edfc2b33f4f2f40ac6fc4b5f77850e5ab2dfd544b5c7389657b87",
+    "ledger\\validation_BASE_25.parquet": "b42eb1b958c5a757dee86cadea29d4b58cfb6de8ed9bc2f619b5dee0c2d6107a",
+    "ledger\\validation_BASE_0.parquet": "feaac4e0032f70a02c42ca6dcc8ede9e7ae8e14a54be9d51d4931cdc57a73373",
+    "ledger\\validation_XBUDGET_100.parquet": "e68edd22cf9f4009a9d029ace6c7440420a510e9aa51ba5058c52a32209c4cc5",
+    "ledger\\validation_XBUDGET_75.parquet": "2811ada71e8cf7a6506325bf0ff73edc41380912780562325ce5e702ee5ba4a0",
+    "ledger\\validation_XBUDGET_50.parquet": "d5670453209f0764df840485d1f7e2a63aa6401baeef4356697d3513f6d4ff05",
+    "ledger\\validation_XBUDGET_25.parquet": "7952220cb7329b341014e0f15389a00543f8b7273c8c67b5f8df8a6f600fabaf",
+    "ledger\\validation_XBUDGET_0.parquet": "05cc06cda6a282ded388c886b14b6e35a0cd2c520742757e63ac60ba994636bb",
+    "ledger\\validation_RANGE_100.parquet": "5fa5c8cfd616b9f9fa7c311f358dd30161039e7528e4c6ebd0d35a5d5c12cbf5",
+    "ledger\\validation_RANGE_75.parquet": "815def42de00e9e0eaf74d2a0e227b9b3cd87fa60870572385814228f05f4ccc",
+    "ledger\\validation_RANGE_50.parquet": "f0bed28c1a9a8d0fcd7feb51f7ea8afe6dbfa3ad09664b0cc384205d1abb9964",
+    "ledger\\validation_RANGE_25.parquet": "21cd4d4242278815478a406b1a803aabff307dd4e4b5f1686d690bb77c76a72e",
+    "ledger\\validation_RANGE_0.parquet": "d4158ce1f4b01a40685b5cabd545965172ce9dbf096a880c830f624dba88f4a3",
+    "ledger\\validation_R1_100.parquet": "457ee9a18d6fcb9595f1f0ef8c7f95406f12069128bcb0a8d02d001a4aaf717e",
+    "ledger\\validation_R1_75.parquet": "0eeded14a19066e50b852791320ef1ab409d019604bfa9c04b676bd9bc33ab69",
+    "ledger\\validation_R1_50.parquet": "57b35e7bd887df91474b0dad2d84fe48142dca7d054b46a28579d13d5c69248a",
+    "ledger\\validation_R1_25.parquet": "38f3c883cb59eb3756b5ca055c606a49076b6edfc55ee0cf663854460c4bcc7f",
+    "ledger\\validation_R1_0.parquet": "d5923adaaceed4afad9c3d927655e9ab5d0b286a6df43c9916683b5bf2669019",
+    "ledger\\validation_R4_100.parquet": "d365d8c7974afa3d07801fa3f70f9feffc1355a2aa7f35bb7e11c6fa4a72b83e",
+    "ledger\\validation_R4_75.parquet": "875666b6db846f36f6076c0fd3305287a8e7b71c7b25dffa7e8d15f6968d8149",
+    "ledger\\validation_R4_50.parquet": "fec777df02f1cf7dd2730d075ea06c899af385673f17284952431c6cb5ac85bb",
+    "ledger\\validation_R4_25.parquet": "787efdd34820b416f2fed3b22fa3afe18a71bf8d98cdd072a3466920f15910e7",
+    "ledger\\validation_R4_0.parquet": "2ba3e70a8f7af0de407eb2c72f1f103eb5cff443402d57c857c086075ba2a22b",
+    "ledger\\validation_R5_100.parquet": "40d00b8bde36ff627311764ecd06ef2fd995bb151e1211a30ef27c4b7125f269",
+    "ledger\\validation_R5_75.parquet": "c6fdec606a970e771141cda27b09c5a85a3959b8894be0e6e2d388e8b0c95c46",
+    "ledger\\validation_R5_50.parquet": "60056f3f18061c328ee5aa774a22b6d160dfb8dc18fb81727d6e33beb481bdc8",
+    "ledger\\validation_R5_25.parquet": "9deb811572b2e24bd0e9e3debc32e8143f99ada09f4e153d2c41240976f75036",
+    "ledger\\validation_R5_0.parquet": "8c86dc74d9167293bb34cee4590fcece8a846ba3c1f3f5cefa8f377bed902b81",
+    "ledger\\validation_RM_100.parquet": "8b73348656426eddf99e93c39cc15274d2514588196d8672ca7cdf8fe8aedf39",
+    "ledger\\validation_RM_75.parquet": "269ae18863a1b11452c6ca4f5c804d5c407d419921aefa03de9e8512c5cc6e38",
+    "ledger\\validation_RM_50.parquet": "3560400b6a062546ee2ab8e7a3fd85eddc1d6e45c1ad09762dfc86c4c706f974",
+    "ledger\\validation_RM_25.parquet": "5b907c43ac279fb26ef7689cdf8ae08699bdb176e1044ddf99dd77a9621b9b39",
+    "ledger\\validation_RM_0.parquet": "bd31273c95dd9f55d0d3f6946d98bab0ebecaef71c129a8e8b622472054c8037",
+    "ledger\\validation_CASH_RANGE_100.parquet": "70c0e92ebb516bbaa374745f34a9126ab4318e12843499b358bf2e98d4d5bddd",
+    "ledger\\validation_CASH_RANGE_75.parquet": "a1bd97ef9398099ec006adf17470a9e9c4214648ccfad8c5a1a6bcaf430e92bf",
+    "ledger\\validation_CASH_RANGE_50.parquet": "0e14e9e113beec6c8f92c9a0a0ed5f343357047cb96bec743f972e9990562c19",
+    "ledger\\validation_CASH_RANGE_25.parquet": "f2c4d3033b3b5b40d23aa4b55a50354af199298475c67350850d86e268ae56f8",
+    "ledger\\validation_CASH_RANGE_0.parquet": "ce03a5a07d660f948c545434e689d49b1e3a814ae84526d30987e61ae0089e1e",
+    "ledger\\validation_CASH_R1_100.parquet": "88fcb78f8d0521e1fdfabd37ba5ea0e344fd80cb48899b177bac094d418a9c49",
+    "ledger\\validation_CASH_R1_75.parquet": "01858f917a153a65f9d6c008eac478ecb6ff0a21a2ae7356d371afcc9aa6d5ec",
+    "ledger\\validation_CASH_R1_50.parquet": "70b7a8348d333ab0bdb7a2b0ff8c1e15a944e396e82b25525447e5ef3ad2360d",
+    "ledger\\validation_CASH_R1_25.parquet": "6531deffdf305812daa6fc3c3c68b11bcb8efc50f4be80ca3e9241ffa058c114",
+    "ledger\\validation_CASH_R1_0.parquet": "cb3575b29d33fa5fe0c970a308c6429177efc23c2a3254649fe5787074727190",
+    "ledger\\validation_CASH_R4_100.parquet": "eab110bbc52076c248a157104b8e97f0c528fbfc1a43b78045939779dbd67443",
+    "ledger\\validation_CASH_R4_75.parquet": "01592add4daca0517e0490f06da59a3b8a47826fc3e6145efdff82a4e88aaf2f",
+    "ledger\\validation_CASH_R4_50.parquet": "80a4481cdc313c506edf967e87f6abf5490ad116a6237cd0fe1739506c37af39",
+    "ledger\\validation_CASH_R4_25.parquet": "5a29deb39dc23b88efb4c3fd908513ec00e4214b99248499be8212c2da39b326",
+    "ledger\\validation_CASH_R4_0.parquet": "6f93a5ba45cea05077d534c2c80592bb5e554184735b604d53092cd879645e36",
+    "ledger\\validation_CASH_R5_100.parquet": "e731dc8abc016ad4c92855a04ccb9d5c56a4bba25a98fb9ccc63ca94686e5eca",
+    "ledger\\validation_CASH_R5_75.parquet": "b77cc372c76d176651f1838c058b95ac2a95cf6f60b82ebc8d9cd5c77aa5e5ea",
+    "ledger\\validation_CASH_R5_50.parquet": "dc4f30377e1985934b229da7fac807467a5130969b3c366cca13c6b0fcc5594a",
+    "ledger\\validation_CASH_R5_25.parquet": "9d805243b2ba83990cdc42cf301d9e075224753f43fc40951317eba7f17b7e3a",
+    "ledger\\validation_CASH_R5_0.parquet": "ad636ca7155cae8bd451cf543638fb48f7a9e371bfa57bb0cd880b13e9af0514",
+    "ledger\\validation_CASH_RM_100.parquet": "41ab7ab2b9d975607a024f4a5f020b3a1e4551906e07940dcaa206810a458525",
+    "ledger\\validation_CASH_RM_75.parquet": "e3196bf9592a3461eafd75d04f66441a8d42dc851afa8f0b3f391b6531ac2312",
+    "ledger\\validation_CASH_RM_50.parquet": "6e099dac162f72bb28dd99c28936ff4f06041292bcd7dfd29a417b94464cff89",
+    "ledger\\validation_CASH_RM_25.parquet": "83eb980a7700f2cb964517f753d3a4520ebd5a19f1602220a3cd01ccfbc4f7e4",
+    "ledger\\validation_CASH_RM_0.parquet": "c4a9c459fd67d52804d018da3e8e66168aa6d0da4fcb3f3cb7995d86c7d16f76",
+    "ledger\\continuous_BASE_100.parquet": "f6e752f57a800d3a7d3b84aac4c20c8a6642ca4f3cfe9dd5624b9ae9a407f4fa",
+    "ledger\\continuous_BASE_75.parquet": "1bf4390cdbd587ef808a5b139b03c3c8531c5e418b3807f28950ad75750e48e4",
+    "ledger\\continuous_BASE_50.parquet": "f449c9d5f6f1e6964f42d13dcc4b46c654c2574fc69c8ecc9ce1446d09657ed2",
+    "ledger\\continuous_BASE_25.parquet": "46730edf93641a00001b16fb14e9bc1ad5c1dd5dd52e4215d2d72e89878feea2",
+    "ledger\\continuous_BASE_0.parquet": "d97974dbde0f3d6df43e5aa46057890a79b0ad6ddf0ac7dd0960370a3a5aa8cd",
+    "ledger\\continuous_XBUDGET_100.parquet": "fb12fddffd3488fa54d8a23c984adf6503b378055aab3ca7170683ec0fe7140e",
+    "ledger\\continuous_XBUDGET_75.parquet": "48aad026a5dede9a99060b57dcaec59a141ef9b9fa936b5ea215a69d5c500b79",
+    "ledger\\continuous_XBUDGET_50.parquet": "60cb3734f1ec31b9685fb00b118080a951947d3778a7b274f78d3a0b745d510f",
+    "ledger\\continuous_XBUDGET_25.parquet": "3087723fe265ec8bed11c01b0271bdd76f227978cc4596fbbdad13a3ea3ab51e",
+    "ledger\\continuous_XBUDGET_0.parquet": "810cd8445e7342ef7ee7858386f6039d9b19d1b0f5c51c1ad9659e62821b1658",
+    "ledger\\continuous_RANGE_100.parquet": "e80e2e9005e9e961c1fcb3960f595454f1168ad25ecf3e88221bc8172d435c79",
+    "ledger\\continuous_RANGE_75.parquet": "98099d2cb1cd3b717fc7cd1be793e70e3fc27cff45947e6ff11fc77265051ae8",
+    "ledger\\continuous_RANGE_50.parquet": "80960ea4d1de9594eb412c1979bc69b771dd349dd8d30694149b2147613f1d8b",
+    "ledger\\continuous_RANGE_25.parquet": "847af9fb65e36ceed0547aa5a7ce61ddaef6ea60afda68410f6b0b8beca8bd30",
+    "ledger\\continuous_RANGE_0.parquet": "d9de9666afa6d8997be9e526661d2416372a351fc55dc26897f460e74489ea2b",
+    "ledger\\continuous_R1_100.parquet": "c693078e1f3052025b4186eb6c9a7317a47741670be3b5000bd9bb7e3993ab45",
+    "ledger\\continuous_R1_75.parquet": "b91669953122f0abbbba1ca1be989eee5a95f84ec941dfc57c8fb768d8b776ed",
+    "ledger\\continuous_R1_50.parquet": "efa9d9b3c19a6d7142ada39ca3e54b725d881097e06887f046353c75fe487c81",
+    "ledger\\continuous_R1_25.parquet": "44bbd72b2ddbbefd84348358d63ea23cd4a631ad151a59f1985f789aa489fd7b",
+    "ledger\\continuous_R1_0.parquet": "e6bac8359d70d89f2a62ddc85bbdc820a20be1e45b842d011572b222351e31c3",
+    "ledger\\continuous_R4_100.parquet": "6fb2f7e9220693f195ac29129c033864f5504c639342df0c0b361b50bc2fe348",
+    "ledger\\continuous_R4_75.parquet": "f9c24babff37ef3e1d1f0c099c6b16de09deffa77098ab360da6f8310c598da3",
+    "ledger\\continuous_R4_50.parquet": "8f4849ac86fabca8f455fff0d08a20b10c44f6ed88bc94eaca5fc14a56fcc505",
+    "ledger\\continuous_R4_25.parquet": "ac7ecd66f6dc8cf92943966fedd3cf67504da51fb330fc30fd1906a9ec6d1ee4",
+    "ledger\\continuous_R4_0.parquet": "1edbb2be029dd6894f194b1b477ec7c3d32716d64e1af82964305172947dc029",
+    "ledger\\continuous_R5_100.parquet": "90e49bcb0d9d63e3ab84e3d440a15e78b9d98ead274ba560d228ec601f5c43e8",
+    "ledger\\continuous_R5_75.parquet": "810c00c89d2377002b4e80e701a17be1f0333bacfaa9091e1517541306b0667d",
+    "ledger\\continuous_R5_50.parquet": "e6700549baff46fcf792f8f46b96dde121d1d466af5bacc72a24332b9a94b425",
+    "ledger\\continuous_R5_25.parquet": "08ba9629f4cbbfbfd0a4897af461ed44d03d2c0675577890b913d10c23449e40",
+    "ledger\\continuous_R5_0.parquet": "9657bda5f98ae69ee95603bb8cd8deeae7c89201ecf70c431aae1332319e9dbe",
+    "ledger\\continuous_RM_100.parquet": "25679fcffa6d02c9458185525bb3584e4a73727722a1bef6af95b708d65c7729",
+    "ledger\\continuous_RM_75.parquet": "c52094e3755ff1d78de881044bad25f61cfa07b169d004d48fc0e5150d7e6876",
+    "ledger\\continuous_RM_50.parquet": "ca4c4ec83e659f456a3110ded129b3346fdd47fe29416ad0a36c0c635cef86da",
+    "ledger\\continuous_RM_25.parquet": "e74b15ec063ac5b45f871e5af7c59a08e1df6394da6713b338ccffc10156d1ca",
+    "ledger\\continuous_RM_0.parquet": "be011f428e689d3931e3f0bde790ba5653794c7ab77735edf8ed286d2ab9cadf",
+    "ledger\\continuous_CASH_RANGE_100.parquet": "71510613f5fa67dcdc58d1a3d336f9d551a4902b340bc0a1b415dc698f52e944",
+    "ledger\\continuous_CASH_RANGE_75.parquet": "6da0f0c2e0a4f51a1f0559f966a1ea4d28a36e4368bdc76fa7c97430b9a3caa7",
+    "ledger\\continuous_CASH_RANGE_50.parquet": "c46c606981a73894aa874f48b34cba3e934fa1a2e9c529f05553276f126686cd",
+    "ledger\\continuous_CASH_RANGE_25.parquet": "0e75a1fed1883a8f5d891079d850af9f71405f0bf38f6824f69591b850968f7e",
+    "ledger\\continuous_CASH_RANGE_0.parquet": "b65dcaf3b926b584c7b4202d73d9c3c160e6cc246cc397610d92899c9a83a23a",
+    "ledger\\continuous_CASH_R1_100.parquet": "ca7dc37abfed2d1450c3db9fd2fe21edcee0175a164d24d895ab417d0c6953fd",
+    "ledger\\continuous_CASH_R1_75.parquet": "67d4d4e74bef447a7703874b09c78b83e76872bd281cd0eecc073f4dcfe4a9ea",
+    "ledger\\continuous_CASH_R1_50.parquet": "8da21c97531b02720727b515c04274a3d832c91c711dead7f097acfee8bc0914",
+    "ledger\\continuous_CASH_R1_25.parquet": "4355b4e04ae7da3113b94ff3a0d9cc28db42517c42d9ab7a41bf93212fb8f109",
+    "ledger\\continuous_CASH_R1_0.parquet": "875571cd05f7bcd5de054993c8d6f1558c937452f54c707c35edcad97b188556",
+    "ledger\\continuous_CASH_R4_100.parquet": "a6e11e88c4a08a511b7d8b1a0f06c50e92dd944f373f8263f505ed185314a692",
+    "ledger\\continuous_CASH_R4_75.parquet": "8f091ae7ebc7bc403f50b0c5603374a6f62d81ec91a63b54240e222b83f33e2e",
+    "ledger\\continuous_CASH_R4_50.parquet": "43c192675db8fb8009bd534990664bc8114db32f4d87d2d0c25d2c3f4dbe94b8",
+    "ledger\\continuous_CASH_R4_25.parquet": "fdb0e24487a75922fc35f1cbe02705bc2f5bee8aa14760004cc5bd859380c255",
+    "ledger\\continuous_CASH_R4_0.parquet": "9d8b8db4df22d4003ac88e1721935a488064881057e177daac3ad32918515e22",
+    "ledger\\continuous_CASH_R5_100.parquet": "0032c18f2fd97fe13bbdaf0198ea26484a3825f5012f76d88518d748de92c2bf",
+    "ledger\\continuous_CASH_R5_75.parquet": "8c69e740f5c7adab1fd210749e7d7c83261bee6427758050fd68051883f5cb7f",
+    "ledger\\continuous_CASH_R5_50.parquet": "d145e918f0adfcae2e62289dcf2bb516ba65adb2243e802d69e0524169bbbe49",
+    "ledger\\continuous_CASH_R5_25.parquet": "9b6fec75afadf5f549bdba9e7565b7aa1808c79df19598b148e318b54ea08f72",
+    "ledger\\continuous_CASH_R5_0.parquet": "480c2a68fd3f2473dc4242278b4561937b3e33ec0e454868d18991ba34b4b927",
+    "ledger\\continuous_CASH_RM_100.parquet": "01cde125b3d2a7d75a0da77642102c42db4ca16303702f372e5612b88958397b",
+    "ledger\\continuous_CASH_RM_75.parquet": "61e8c958a7b41d9757cb03291e673f4b3762945027e61d3c694f1fbc0fe864b3",
+    "ledger\\continuous_CASH_RM_50.parquet": "067bb47927189b3a09cae811865beba93c57f26ceff802e0567f077a27ca16fb",
+    "ledger\\continuous_CASH_RM_25.parquet": "b06a2b9af5f5063ebd12172f16bc8367aa40b10d9a647d6bb91e2c5901c29632",
+    "ledger\\continuous_CASH_RM_0.parquet": "6950eef207531dfb55bb7833724bb33e8600aacf82c2140ccb99b22c211327fb",
+    "cases.parquet": "13740c35def542adce5bce1a8c1a88f15d568c1b8660b7c2412e5f4f582a12fd",
+    "validation.json": "65d70b926307ea55ac5adf53ac5364e7d98a0de8b8522a043a3b10b1c46c2247",
+    "continuous.json": "b2d4c11108f5a80a876a502bff57b4e7d84d12161d60ad1213e70760fc453b0d",
+    "ready.json": "8dc6a64a818defc5dfca30737ab9328e6f516b67554f3a93b52d2aba07596591"
+  },
+  "judgments": {
+    "CASH_R1": {
+      "schedule": {
+        "100": {
+          "full": true,
+          "risk": false
+        },
+        "75": {
+          "full": true,
+          "risk": false
+        },
+        "50": {
+          "full": true,
+          "risk": false
+        },
+        "25": {
+          "full": true,
+          "risk": false
+        },
+        "0": {
+          "full": true,
+          "risk": false
+        }
+      },
+      "full": true,
+      "risk": false
+    },
+    "CASH_R4": {
+      "schedule": {
+        "100": {
+          "full": true,
+          "risk": false
+        },
+        "75": {
+          "full": true,
+          "risk": false
+        },
+        "50": {
+          "full": true,
+          "risk": false
+        },
+        "25": {
+          "full": true,
+          "risk": false
+        },
+        "0": {
+          "full": true,
+          "risk": false
+        }
+      },
+      "full": true,
+      "risk": false
+    },
+    "CASH_R5": {
+      "schedule": {
+        "100": {
+          "full": true,
+          "risk": false
+        },
+        "75": {
+          "full": true,
+          "risk": false
+        },
+        "50": {
+          "full": true,
+          "risk": false
+        },
+        "25": {
+          "full": true,
+          "risk": false
+        },
+        "0": {
+          "full": true,
+          "risk": false
+        }
+      },
+      "full": true,
+      "risk": false
+    },
+    "CASH_RANGE": {
+      "schedule": {
+        "100": {
+          "full": true,
+          "risk": false
+        },
+        "75": {
+          "full": true,
+          "risk": false
+        },
+        "50": {
+          "full": true,
+          "risk": false
+        },
+        "25": {
+          "full": true,
+          "risk": false
+        },
+        "0": {
+          "full": true,
+          "risk": false
+        }
+      },
+      "full": true,
+      "risk": false
+    },
+    "CASH_RM": {
+      "schedule": {
+        "100": {
+          "full": true,
+          "risk": false
+        },
+        "75": {
+          "full": true,
+          "risk": false
+        },
+        "50": {
+          "full": true,
+          "risk": false
+        },
+        "25": {
+          "full": true,
+          "risk": false
+        },
+        "0": {
+          "full": true,
+          "risk": false
+        }
+      },
+      "full": true,
+      "risk": false
+    },
+    "R1": {
+      "schedule": {
+        "100": {
+          "full": true,
+          "risk": false
+        },
+        "75": {
+          "full": true,
+          "risk": false
+        },
+        "50": {
+          "full": true,
+          "risk": false
+        },
+        "25": {
+          "full": true,
+          "risk": false
+        },
+        "0": {
+          "full": true,
+          "risk": false
+        }
+      },
+      "full": true,
+      "risk": false
+    },
+    "R4": {
+      "schedule": {
+        "100": {
+          "full": true,
+          "risk": false
+        },
+        "75": {
+          "full": true,
+          "risk": false
+        },
+        "50": {
+          "full": true,
+          "risk": false
+        },
+        "25": {
+          "full": true,
+          "risk": false
+        },
+        "0": {
+          "full": true,
+          "risk": false
+        }
+      },
+      "full": true,
+      "risk": false
+    },
+    "R5": {
+      "schedule": {
+        "100": {
+          "full": true,
+          "risk": false
+        },
+        "75": {
+          "full": true,
+          "risk": false
+        },
+        "50": {
+          "full": true,
+          "risk": false
+        },
+        "25": {
+          "full": true,
+          "risk": false
+        },
+        "0": {
+          "full": true,
+          "risk": false
+        }
+      },
+      "full": true,
+      "risk": false
+    },
+    "RANGE": {
+      "schedule": {
+        "100": {
+          "full": true,
+          "risk": false
+        },
+        "75": {
+          "full": true,
+          "risk": false
+        },
+        "50": {
+          "full": true,
+          "risk": false
+        },
+        "25": {
+          "full": true,
+          "risk": false
+        },
+        "0": {
+          "full": true,
+          "risk": false
+        }
+      },
+      "full": true,
+      "risk": false
+    },
+    "RM": {
+      "schedule": {
+        "100": {
+          "full": true,
+          "risk": false
+        },
+        "75": {
+          "full": true,
+          "risk": false
+        },
+        "50": {
+          "full": true,
+          "risk": false
+        },
+        "25": {
+          "full": true,
+          "risk": false
+        },
+        "0": {
+          "full": true,
+          "risk": false
+        }
+      },
+      "full": true,
+      "risk": false
+    },
+    "XBUDGET": {
+      "schedule": {
+        "100": {
+          "full": false,
+          "risk": false
+        },
+        "75": {
+          "full": false,
+          "risk": false
+        },
+        "50": {
+          "full": false,
+          "risk": false
+        },
+        "25": {
+          "full": false,
+          "risk": false
+        },
+        "0": {
+          "full": false,
+          "risk": false
+        }
+      },
+      "full": false,
+      "risk": false
+    }
+  },
+  "reserve": {
+    "CASH_RANGE": {
+      "scored": {
+        "50": false,
+        "0": false
+      },
+      "passed": false
+    },
+    "CASH_R1": {
+      "scored": {
+        "50": false,
+        "0": false
+      },
+      "passed": false
+    },
+    "CASH_R4": {
+      "scored": {
+        "50": false,
+        "0": false
+      },
+      "passed": false
+    },
+    "CASH_R5": {
+      "scored": {
+        "50": false,
+        "0": false
+      },
+      "passed": false
+    },
+    "CASH_RM": {
+      "scored": {
+        "50": false,
+        "0": false
+      },
+      "passed": false
+    }
+  }
+}

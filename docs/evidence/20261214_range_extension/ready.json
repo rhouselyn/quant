@@ -1,0 +1,58 @@
+{
+  "arms": [
+    "BASE",
+    "TAIL",
+    "ROOT",
+    "XBUDGET",
+    "XJOINT",
+    "TREND",
+    "RANGE",
+    "R1",
+    "R4",
+    "R5",
+    "RM"
+  ],
+  "spec": {
+    "arms": [
+      "BASE",
+      "TAIL",
+      "ROOT",
+      "XBUDGET",
+      "XJOINT",
+      "TREND",
+      "RANGE",
+      "R1",
+      "R4",
+      "R5",
+      "RM"
+    ],
+    "head": "ROOT",
+    "extra": [],
+    "supplement": [
+      "RANGE",
+      "R1",
+      "R4",
+      "R5",
+      "RM"
+    ],
+    "group": "range",
+    "study": "range_vote"
+  },
+  "n": 302,
+  "checks": {
+    "BASE": "cdbad487269319c441c52128cfdfe1426f805a3e390d4b94c167b6c7a5312f7d",
+    "ROOT": "13d394ea5ba3c6d44d3c50773b812f453a812ba39725261b578cf3291bcb10dd",
+    "TAIL": "17dc1fd14829f23836ef81792968fe988609d8df62eb1bcf0bd475d9419805fa",
+    "TREND": "1d18735cf9a3b6b1239ab1838b76af063796d86d0df5d4c00659f3cc4821fc29",
+    "XBUDGET": "b8f3cdbd708e742f2af228a377f8ea91a1f40a82ad2305574199c53b71b920fd",
+    "XJOINT": "6aee7d68cfc4d4c7153cd58550890a54fa1bc6dcd37db8c3d9558922a004c2a3",
+    "R1": "a98ec29640f728d5652ac015b0bd3a8c5c8f169fa098ab9545b9ac9628c2165b",
+    "R4": "afda197ccb1b89b1b2f26f040b2efe4eeafef061d26928ccb32f2d6e78b2569c",
+    "R5": "ac75de9eca0fef03fded408eba4abd4a2eb259f1b825447cfdf8b5f2e6ba1258",
+    "RANGE": "7112bfb85d55894a48f707a17fa69bd5609daf6f92e43f03ebc4b5b5366d8416",
+    "RM": "6c324bb14737a28163aae0994d3cf4db489957ccb72703f6d71c27644d99e7c7"
+  },
+  "panel": "ec07849f8379df067a1c23efafb7edaebd324016407802acedd6dc31b01347dd",
+  "positions": "eeb60b698d6b57838600952ef81a530c4a1df1f7da9ba5f73afb686721bb2f93",
+  "path_test": 256
+}

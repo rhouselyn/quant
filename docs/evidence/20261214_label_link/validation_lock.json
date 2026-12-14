@@ -1,0 +1,11 @@
+{
+  "arms": [
+    "LINK",
+    "ALIGN"
+  ],
+  "files": {
+    "validation_allocation.parquet": "9f367cfec61db06696bfd3ff82904077178195892db2ca7f013e71286daab412",
+    "validation_intents.parquet": "e15404c4b7188b71e53bd22d0657895b4c906abc554d99baf6b655e27e471279",
+    "validation_scenarios.parquet": "1471582978a13c44f3bdec68763c83eb413d6e3607ae3f4431388682ec280caf"
+  }
+}

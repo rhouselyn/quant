@@ -1,0 +1,48 @@
+{
+  "kind": "metadata_reason_correction_only",
+  "actual_reason": "L outside preregistered short-only a005 scope; a004 L did not pass",
+  "original_receipts_preserved": true,
+  "mathematics_changed": false,
+  "parent_long_passed": false,
+  "receipts": [
+    {
+      "file": "C:\\Users\\14815\\Projects\\quant\\outputs\\allocflow_transfer_small_v1\\a005\\L_DET_42.json",
+      "sha256": "0adebec85c77468898458b2999b82d1586eabb8a448ead196b2ffd22469f1b98",
+      "original_reason": "parent side passed business gates"
+    },
+    {
+      "file": "C:\\Users\\14815\\Projects\\quant\\outputs\\allocflow_transfer_small_v1\\a005\\L_DET_43.json",
+      "sha256": "0adebec85c77468898458b2999b82d1586eabb8a448ead196b2ffd22469f1b98",
+      "original_reason": "parent side passed business gates"
+    },
+    {
+      "file": "C:\\Users\\14815\\Projects\\quant\\outputs\\allocflow_transfer_small_v1\\a005\\L_GAUSS_42.json",
+      "sha256": "0adebec85c77468898458b2999b82d1586eabb8a448ead196b2ffd22469f1b98",
+      "original_reason": "parent side passed business gates"
+    },
+    {
+      "file": "C:\\Users\\14815\\Projects\\quant\\outputs\\allocflow_transfer_small_v1\\a005\\L_GAUSS_43.json",
+      "sha256": "0adebec85c77468898458b2999b82d1586eabb8a448ead196b2ffd22469f1b98",
+      "original_reason": "parent side passed business gates"
+    },
+    {
+      "file": "C:\\Users\\14815\\Projects\\quant\\outputs\\allocflow_transfer_small_v1\\a005\\L_FLOW_42.json",
+      "sha256": "0adebec85c77468898458b2999b82d1586eabb8a448ead196b2ffd22469f1b98",
+      "original_reason": "parent side passed business gates"
+    },
+    {
+      "file": "C:\\Users\\14815\\Projects\\quant\\outputs\\allocflow_transfer_small_v1\\a005\\L_FLOW_43.json",
+      "sha256": "0adebec85c77468898458b2999b82d1586eabb8a448ead196b2ffd22469f1b98",
+      "original_reason": "parent side passed business gates"
+    }
+  ],
+  "source_condition": {
+    "failed_sides": [
+      "S"
+    ],
+    "parent_report_sha256": "e6e4ddb58f7af8b0a42be2e0f954316fe26457294bcb1e8229fdb8fe29526b33",
+    "parent_manifest_sha256": "bfa888ddc916d25e4b3e506e8cae7ee87b4d34a5b92f432db6e97eecd4370718",
+    "rule": "only parent short business failure; fixed-gross action-box trial",
+    "hypothesis_registered_before_parent_candidate_validation": true
+  }
+}

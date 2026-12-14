@@ -1,0 +1,16 @@
+{
+  "arms": [
+    "BOUND",
+    "LIMIT",
+    "COSTLESS",
+    "RISKLESS",
+    "EQUAL_EST",
+    "MATCH",
+    "OLD_CAP"
+  ],
+  "files": {
+    "fit.json": "f010d798286e2cb49b3d140c5daabb50acf6497fceaf1ecc29debff9f88397e2",
+    "validation_allocation.parquet": "273eafb468f86152f1cae6b21fffa0f8116f4c00c72d7688003f8842ef0596a1",
+    "validation_signals.parquet": "1f06208c22ae72f408c2bb2a249fab65d183c1c34b7503cc069b2aebfbd42e1f"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "choice.json": "4ba00fe8b2bbc1bc8924d8fab5c5043aec20404679095b06ca88fe21b6973b6d",
+  "jobs.json": "0c03069648c6a846843cd6b84d600df852e834e8beb274efe53359e2f52877f3",
+  "manifest.json": "fca5e469f9bf6f883fa1c405a6053a5412cd9aabf0e5b9779de95cc33a959bcd",
+  "ready.json": "0c352208a99f3eca34e3ceb6621fa78ce0703731df5081ef23a8c453b94dd34e",
+  "receipts.json": "e453f6fb9102b433403321e4c2c562bb34c8173aff89f8f7d42b3e2d580f321f",
+  "summary.json": "add7d5b474294e1720c983a0cfe71ef582dbf5969e6a2337641199ea4879015d",
+  "test_checks.json": "596d4baa24de24daa872964ce83db106364e36246ed6d3f0c014fed684cff3ff",
+  "test_lock.json": "596d4baa24de24daa872964ce83db106364e36246ed6d3f0c014fed684cff3ff",
+  "validation_allocation.csv": "eababfe78398edf55d80072ff961bc52982a564dd700b53805ba8fe9314d1267",
+  "validation_checks.json": "0f4a365797c30b7cc7d81e0d8bd2e129c5ed2b182e76dbc21cc4436cfdc350bd",
+  "validation_lock.json": "6c47581cf81811d729d9ab59dc49ea386378807190015d2039e4d394ec5108a1",
+  "validation_signals.csv": "9bd3229879e6a41d7391a18eb06e99faa007e3c4876d5812a349fc3414d41145",
+  "validation_weekly.csv": "115f0d6a3f80c3daf318a1bc99f9d22bf3f09516fb2dbd0e87ca697396545720"
+}

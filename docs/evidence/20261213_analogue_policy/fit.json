@@ -1,0 +1,35 @@
+{
+  "clock": {
+    "start": "2011-01-07",
+    "end": "2017-12-15",
+    "days": 356,
+    "valid": 355,
+    "latest": "2017-12-25T18:00:00+08:00"
+  },
+  "training": 355,
+  "scale": 52,
+  "channels": [
+    "bar_ret1",
+    "bar_ret5",
+    "bar_ret20",
+    "bar_ret60",
+    "bar_close_pos",
+    "bar_amount_z20",
+    "vol_gap",
+    "breadth",
+    "dispersion",
+    "L_ret1",
+    "L_ret20",
+    "L_range5",
+    "L_amount_z20",
+    "S_ret1",
+    "S_ret20",
+    "S_range5",
+    "S_amount_z20"
+  ],
+  "missing_slots": 0,
+  "inputs": {
+    "scenarios.parquet": "1832f0635a2c8569fa4c2747e3ffeaa4a64ac1c14df3fc81d1485da8aeed4584",
+    "memory.parquet": "2d28d4bb7cfb79fb8b1fbd11c23862a0fae8fe5b8c5274e20e6695c29d99b9e4"
+  }
+}

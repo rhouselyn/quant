@@ -1,0 +1,82 @@
+{
+  "policy_rebuild_a001_preflight": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797170150.0825782,
+      "job_digest": "99e1d0c0914d8d139b30ebd5cac73a5cc2267ae1449c3ed8c68c12bf1500a3ab"
+    },
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "duration": 6.391
+  },
+  "policy_rebuild_a001_validation_plan": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797170170.424451,
+      "job_digest": "03c3d972cc655784c6a63bdd4babe7be9ddb72a234cbb8951fa08fc7449c030b"
+    },
+    "log_hash": "389179a19d7d8bde638fbbc21ed69891c41251b6bafd1870ad8071def39988ef",
+    "duration": 14.84
+  },
+  "policy_rebuild_a001_continuous_plan": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797170194.391761,
+      "job_digest": "7ec531ae3f0b22061fc4a557446c7abc27a537cedaa04d2ed30a1508de81142b"
+    },
+    "log_hash": "804aed36ca6cee4b781523c9dd7eaae811a589b69e26dd183ac55dca70d284ba",
+    "duration": 20.207
+  },
+  "policy_rebuild_a001_validation": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797170207.7077734,
+      "job_digest": "2701e82c442cdf32c3b86a6f6b417b4c7a41c8c0cac370c2bde806c0d3b71b9d"
+    },
+    "log_hash": "9d5c16aebbd11d3fb6b79f935e84d2d2cd8199af8d658d2103b6b2bb5d923218",
+    "duration": 8.185
+  },
+  "policy_rebuild_a001_continuous": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797170223.1139452,
+      "job_digest": "f1a331db791cc9ac518816d32e885e3e6cea95ac02ff55c0fdea9098c7bd67a6"
+    },
+    "log_hash": "ecfc95192bba0c5a537f93c281c04b41bc4b801029c7c44c43538b4b36fb7959",
+    "duration": 10.863
+  },
+  "policy_rebuild_a001_prices": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797170265.3515549,
+      "job_digest": "1c441bb7bb2a28456dd8456431db99b23ab1a72915573f57fba0f87fb80348a9"
+    },
+    "log_hash": "1f49b5b5ebbfdd31a695ea39955ca8d7f4ce5a5c741e91acefe012afc09063b6",
+    "duration": 34.388
+  },
+  "policy_rebuild_a001_costs": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797170297.8188858,
+      "job_digest": "9b70f5136ad105ba0e00a42a576c3edcca975da54e54d196ab3668dfe6d65d8e"
+    },
+    "log_hash": "40b08eb88d0074f60110f62c6f96ea5e0c8fa14f48fca4600c1ef7f5fb6270e6",
+    "duration": 27.867
+  },
+  "policy_rebuild_a001_report": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797170312.208074,
+      "job_digest": "03a0c2f34a9a99fcf3529729c378c8c4d44a04b021b17b808b66e4dd3a933141"
+    },
+    "log_hash": "029189da98cf04e2ad0fef71945fd14096f1a329505faa8ca005c20259c53de7",
+    "duration": 7.935
+  }
+}

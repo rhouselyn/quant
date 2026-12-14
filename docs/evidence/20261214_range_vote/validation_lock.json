@@ -1,0 +1,14 @@
+{
+  "arms": [
+    "RANGE",
+    "R1",
+    "R4",
+    "R5",
+    "RM"
+  ],
+  "files": {
+    "validation_allocation.parquet": "6e338e79c5ea672e8cc53d397305c626642ee1fa73cd78de5e659529718c4d3d",
+    "validation_intents.parquet": "5bb456bb9b38457f101ed1d5443edc8a3a6cadee6afc46529c5080319d9ed73f",
+    "validation_scenarios.parquet": "fbd2330980ed26d8edbb7d0c598fb443aa522adb645c0174ab6692e26e199b10"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "inputs": "1153859abc7b27cf4520b44c8ceb893469e257b1869f597dfbf6a462fb3ddc8c",
+  "calendar": "71a7901fc21b10a756c8d7913a66830db77d35931430d06fb8bec82ac6da957e",
+  "days": 1397,
+  "stocks": 580,
+  "coverage": [
+    {
+      "phase": "validation",
+      "active": 140,
+      "long_min": 487,
+      "long_max": 580,
+      "short_min": 49,
+      "short_max": 194,
+      "mean_long": 553.7357142857143,
+      "mean_short": 99.47857142857143
+    },
+    {
+      "phase": "test",
+      "active": 295,
+      "long_min": 577,
+      "long_max": 580,
+      "short_min": 162,
+      "short_max": 220,
+      "mean_long": 579.522033898305,
+      "mean_short": 194.4508474576271
+    }
+  ],
+  "overlap": true,
+  "prefix": 3
+}

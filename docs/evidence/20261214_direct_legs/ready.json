@@ -1,0 +1,13 @@
+{
+  "data": {
+    "weeks": 355,
+    "median_abs": 0.051572314050024645,
+    "long_wins": 183,
+    "first": "2011-01-07",
+    "end": "2017-12-15",
+    "latest": "2017-12-25T18:00:00+08:00",
+    "identity": "5421ccccd3b0cbb3c484df7d071ba466e74e4a9101274a1b47533648d5558363"
+  },
+  "sources": 123,
+  "resume": true
+}

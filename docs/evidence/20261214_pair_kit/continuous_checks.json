@@ -1,0 +1,59 @@
+{
+  "weekly_error": 1.3322676295501878e-15,
+  "targets": [
+    {
+      "phase": "continuous",
+      "scenario": "100",
+      "positions": 37878,
+      "error": 1.3877787807814457e-17
+    },
+    {
+      "phase": "continuous",
+      "scenario": "75",
+      "positions": 37878,
+      "error": 2.0816681711721685e-17
+    },
+    {
+      "phase": "continuous",
+      "scenario": "50",
+      "positions": 37878,
+      "error": 2.0816681711721685e-17
+    },
+    {
+      "phase": "continuous",
+      "scenario": "25",
+      "positions": 37878,
+      "error": 2.0816681711721685e-17
+    },
+    {
+      "phase": "continuous",
+      "scenario": "0",
+      "positions": 27600,
+      "error": 3.469446951953614e-17
+    },
+    {
+      "phase": "continuous",
+      "scenario": "LIQUID",
+      "positions": 22806,
+      "error": 3.469446951953614e-17
+    },
+    {
+      "phase": "continuous",
+      "scenario": "THIN",
+      "positions": 22860,
+      "error": 3.469446951953614e-17
+    },
+    {
+      "phase": "continuous",
+      "scenario": "COOL",
+      "positions": 22856,
+      "error": 3.469446951953614e-17
+    },
+    {
+      "phase": "continuous",
+      "scenario": "HOT",
+      "positions": 22810,
+      "error": 3.469446951953614e-17
+    }
+  ]
+}

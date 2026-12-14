@@ -1,0 +1,20 @@
+{
+  "state_before_cut": true,
+  "estimated_on_prefix": true,
+  "linear_solution": true,
+  "lengths": {
+    "visible": 834,
+    "s42": 803,
+    "s43": 803,
+    "s44": 803
+  },
+  "dates": 806,
+  "arms": [
+    "VISIBLE",
+    "BLEND",
+    "ENCODED",
+    "NOCOST",
+    "NOSTOCK",
+    "FIXED"
+  ]
+}

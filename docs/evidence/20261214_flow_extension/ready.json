@@ -1,0 +1,42 @@
+{
+  "arms": [
+    "BASE",
+    "TAIL",
+    "ROOT",
+    "XBUDGET",
+    "XJOINT",
+    "TREND",
+    "FLOWSP"
+  ],
+  "spec": {
+    "arms": [
+      "BASE",
+      "TAIL",
+      "ROOT",
+      "XBUDGET",
+      "XJOINT",
+      "TREND",
+      "FLOWSP"
+    ],
+    "head": "ROOT",
+    "extra": [],
+    "supplement": [
+      "FLOWSP"
+    ],
+    "group": "flow",
+    "study": "liquid_six"
+  },
+  "n": 302,
+  "checks": {
+    "BASE": "cdbad487269319c441c52128cfdfe1426f805a3e390d4b94c167b6c7a5312f7d",
+    "ROOT": "13d394ea5ba3c6d44d3c50773b812f453a812ba39725261b578cf3291bcb10dd",
+    "TAIL": "17dc1fd14829f23836ef81792968fe988609d8df62eb1bcf0bd475d9419805fa",
+    "TREND": "1d18735cf9a3b6b1239ab1838b76af063796d86d0df5d4c00659f3cc4821fc29",
+    "XBUDGET": "b8f3cdbd708e742f2af228a377f8ea91a1f40a82ad2305574199c53b71b920fd",
+    "XJOINT": "6aee7d68cfc4d4c7153cd58550890a54fa1bc6dcd37db8c3d9558922a004c2a3",
+    "FLOWSP": "9bfb7f8d1b166aa9201b791f708f282a55516a9994250ddba871621df146b94e"
+  },
+  "panel": "ec07849f8379df067a1c23efafb7edaebd324016407802acedd6dc31b01347dd",
+  "positions": "f68a8624e6e4abfdee730889528e46dd9312238f335f4f3c32414de6518153b5",
+  "path_test": 256
+}

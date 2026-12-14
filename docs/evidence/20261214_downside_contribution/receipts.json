@@ -1,0 +1,62 @@
+{
+  "downside_contribution_a001_preflight": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797197832.475148,
+      "job_digest": "4393dd38e6a7e0334df8e4dd05df3d3ec693fea7b3839d4cb712f226e3f55c0e"
+    },
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "duration": 10.957
+  },
+  "downside_contribution_a001_plan": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797197844.6740549,
+      "job_digest": "1db9e15226803f28004e023ae75573c446c8a4b37c67a9bf9337b308ed7c7030"
+    },
+    "log_hash": "25655dc33f3bfb7dd402be845c815db92dc6ad9abae1128cffcb102de3e2b804",
+    "duration": 9.493
+  },
+  "downside_contribution_a001_validation": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797197897.1315596,
+      "job_digest": "229bac72ded9f6329fcb732d3aabb0fdc5a61585af4c55a0109b2a5282a980c8"
+    },
+    "log_hash": "216986b5396563cb08fc92cbbbda9e004948f6779587458ec6ab3707f955c69f",
+    "duration": 48.673
+  },
+  "downside_contribution_a001_conditional": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797197904.520118,
+      "job_digest": "221b053532ecc9dfaf888877aed952bea849946461508955c0e6d64ea3138aab"
+    },
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "duration": 2.997
+  },
+  "downside_contribution_a001_history": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797197911.4064054,
+      "job_digest": "8ea8937e2d35dc2c838cefa27012191dd37956d716d201294c2812f5047f2098"
+    },
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "duration": 3.148
+  },
+  "downside_contribution_a001_report": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797197920.221376,
+      "job_digest": "1e213f1a0bf66afc8cc22463479f2013123da83d5e8d17810d2e5e456e1a63e1"
+    },
+    "log_hash": "5a074d46f77b7285184ae5d01938f2efccbe88cbc710a1d6b96048fda35f576a",
+    "duration": 5.669
+  }
+}

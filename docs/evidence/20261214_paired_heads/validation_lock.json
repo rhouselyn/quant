@@ -1,0 +1,12 @@
+{
+  "arms": [
+    "MEAN",
+    "MAJ",
+    "SHARE"
+  ],
+  "files": {
+    "validation_allocation.parquet": "315e1559d940fef1ca0bccd960f66e5d1048f17fd85182d22e2938d557fbccc7",
+    "validation_intents.parquet": "31193c78cff3c1887718a46fd7ee215a297768dbdb18af091e50435995c3c44f",
+    "validation_scenarios.parquet": "92669049e04ed762b4721ec10e7b70cbfbc2d1e074242d32e24f939f1f7630aa"
+  }
+}

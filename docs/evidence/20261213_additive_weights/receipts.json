@@ -1,0 +1,72 @@
+{
+  "additive_weights_a001_preflight": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797105281.000123,
+      "job_digest": "336cdde60e1d3b5804974ceb8badf40c556878cc89bd86ac8928b8ccb2eb6eeb"
+    },
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "duration": 22.501
+  },
+  "additive_weights_a001_fit": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797105305.8565793,
+      "job_digest": "25f82191004020a84a74897f3293ac9b170195bfbd90fc67dea6716a19d223b1"
+    },
+    "log_hash": "816c530b4ee8a8c473f255daf8531e505b0b325378187d1be86559631c5a4e7d",
+    "duration": 22.994
+  },
+  "additive_weights_a001_plan": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797105335.650204,
+      "job_digest": "d4d18e0e0edfcf654521c226927e48bf451aade517fbf4f9ab21f0740f175a71"
+    },
+    "log_hash": "7434a3cb809ef59064b1052f9f8a3ad8968d8a02db8ecb0f51a0fde246a3f190",
+    "duration": 27.535
+  },
+  "additive_weights_a001_validation": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797105375.1844733,
+      "job_digest": "b992e24bc3348ccdb91a149f850ca6b656f37e7f5afb5c1d17e6b38acce2bbd3"
+    },
+    "log_hash": "9d24fe5fab32f1eaf7c820880e392bf4fe34cb4f1b1c81228354cf4f134a7ed0",
+    "duration": 37.356
+  },
+  "additive_weights_a001_conditional": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797105407.5475242,
+      "job_digest": "f13d97e1be56e948e4e4159d9078661d1c838d21065ad1822a2bd3e7225d8865"
+    },
+    "log_hash": "1b7cd6f8e78c493bd1b75ba24da56e43361de7939954bf8b4c7d19e9fee347c0",
+    "duration": 30.151
+  },
+  "additive_weights_a001_history": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797105447.8903034,
+      "job_digest": "1617973907d3605ad26ca76437c2effe2c4f7b4aae5d5f5705d3fc150d874224"
+    },
+    "log_hash": "c7d1946306b33b77300aadeac1f3df6f11cb5232ed9451afe1b4b7217b819d9f",
+    "duration": 38.193
+  },
+  "additive_weights_a001_report": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797105466.7572882,
+      "job_digest": "33e9aae1685a7e75d4eaf6397470add273f3db2c324d645e25de5ae87ace48ce"
+    },
+    "log_hash": "7eabd2acec315206c795efe1774c2898ec36078b9ce73e4b2245bc976c729279",
+    "duration": 16.223
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "arms": [
+    "NET",
+    "SCALED"
+  ],
+  "files": {
+    "test_allocation.parquet": "5d3698c25b8f12ab56ff118d658c7204ec60745f373cbcf0f6a84a4a0a2aff9c",
+    "test_intents.parquet": "79b00c184e01e549c1c2c5fd49d74f390a988201f8a5e5bb50989cf5cec0b221",
+    "test_scenarios.parquet": "c7ddb68505ae4f135aa2bda039c5758840ed102fd1949cb4c44b1f663adcd810"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "brier_switch_a001_preflight": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797192532.9749901,
+      "job_digest": "6e9f4b160a11f8c3ebe31bef0d1a5cfe2b994f81483161d8f0f3e92fc2273ab3"
+    },
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "duration": 25.847
+  },
+  "brier_switch_a001_fit_42": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797192564.3533943,
+      "job_digest": "cb26a1336acaff5370a18e22c53dced337fc18f70de68df074d32702ab467f45"
+    },
+    "log_hash": "bf51e2e3bb4fa737b9fc120100470489f414d3e1d648ff43c6310651f310c772",
+    "duration": 28.182
+  },
+  "brier_switch_a001_fit_43": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797192593.73149,
+      "job_digest": "3a4c7fd5e1d49b04904ab0e108ad5be60d4d53a3f6ffbf6b4cfc71639b6505b3"
+    },
+    "log_hash": "9ebd1023d56fcf0410994bf5e88d5bb7c87eb2eb314cf23a3201006aea14ada3",
+    "duration": 25.741
+  },
+  "brier_switch_a001_fit_44": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797192627.1040614,
+      "job_digest": "a3f00c212c0422e03ea4de07ad3979e5a4f6d26ee20a2ceb471bb5ef93118fd8"
+    },
+    "log_hash": "5d4d6c25c5203e4d26686249797afadc1bca4eee11f04969cca2e87a3be0155d",
+    "duration": 29.867
+  },
+  "brier_switch_a001_plan": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797192648.7165854,
+      "job_digest": "ab45b0a87db8ac455f7f2c4a1f03395fa29428ecda406513b93fe56d43c72a04"
+    },
+    "log_hash": "9db434c4b5988d639004eb191b87a0b4b5915dbe5a797162197c321af59f249a",
+    "duration": 18.465
+  },
+  "brier_switch_a001_validation": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797192690.2562501,
+      "job_digest": "17771b7c1f481893309770aceb0cb5cc20cafb77f14530c38b52b1a541eff550"
+    },
+    "log_hash": "4c4487e3f3c8fba4896674543e465d11e4f8e248a4e6cc20a51fd6b27c81b9a4",
+    "duration": 37.882
+  },
+  "brier_switch_a001_conditional": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797192709.0387404,
+      "job_digest": "133701ed314358db2d9e5bc57ccf8f000d6dab27530f5595959edf37bd5485f5"
+    },
+    "log_hash": "ee3c87026c9fd8ab4e519b98da7fba5301a9b0287e5343c716a231bd08bda348",
+    "duration": 15.214
+  },
+  "brier_switch_a001_history": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797192753.7427113,
+      "job_digest": "6c9319e807863381297e38a106e2a2db7654330c8069c495a01a7c75a8b7f26e"
+    },
+    "log_hash": "b59ca88859ec6eaa46e4ef6c2282a09c39db79915b0074bb14f5b591a5a98fc6",
+    "duration": 41.464
+  },
+  "brier_switch_a001_report": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797192776.5719886,
+      "job_digest": "c18673857955c6afa967e024b39f3532be2af77eda7f21cdfcd22a4cd04682d1"
+    },
+    "log_hash": "8a3084806d3d32acd51eed2cf10f6eb1eb7fc8d8712c3402fe1957f0888c2a35",
+    "duration": 18.782
+  }
+}

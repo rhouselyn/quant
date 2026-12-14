@@ -1,0 +1,47 @@
+[
+  {
+    "draw": 0,
+    "group": "actual",
+    "shuffle": 0,
+    "init": 0,
+    "encoder": 42,
+    "seed": 42,
+    "errors": {
+      "parameter": 0.0,
+      "trace": 0.0
+    },
+    "step": 100,
+    "bce": 0.6888822317123413,
+    "file": "47374be07b63e04f91720751794951c14c753a3e0ab830d2f8dca1c7d5dbbe3e"
+  },
+  {
+    "draw": 0,
+    "group": "actual",
+    "shuffle": 0,
+    "init": 0,
+    "encoder": 43,
+    "seed": 43,
+    "errors": {
+      "parameter": 0.0,
+      "trace": 0.0
+    },
+    "step": 14,
+    "bce": 0.688285231590271,
+    "file": "9a945b14ce3319c90d4fecde854e44db8c76937f5bad50ab247fbad5128bde5d"
+  },
+  {
+    "draw": 0,
+    "group": "actual",
+    "shuffle": 0,
+    "init": 0,
+    "encoder": 44,
+    "seed": 44,
+    "errors": {
+      "parameter": 0.0,
+      "trace": 0.0
+    },
+    "step": 81,
+    "bce": 0.6830843687057495,
+    "file": "9d7c0665ec21d477001263c27fead5425c34d0643c3afb95f5d03fc2fdbddd5a"
+  }
+]

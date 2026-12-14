@@ -1,0 +1,42 @@
+{
+  "status": "PASS",
+  "device": "BW",
+  "torch": "2.5.1+das.opt1.dtk25042",
+  "hip": "6.3.25405",
+  "python": "3.11.5 (main, Sep 11 2023, 13:54:46) [GCC 11.2.0]",
+  "visible_cards": 1,
+  "seed": 42,
+  "batch_anchors": 16,
+  "stock_universe": 580,
+  "losses": {
+    "continuous": [
+      1.896064043045044,
+      0.624828577041626
+    ],
+    "resumed": [
+      1.896064043045044,
+      0.624828577041626
+    ]
+  },
+  "updates_per_run": 2,
+  "resume_from_epoch": 1,
+  "exactly_equal": [
+    "identity",
+    "model",
+    "optimizer",
+    "teacher",
+    "best_model",
+    "best_epoch",
+    "requires_grad",
+    "python_rng",
+    "numpy_rng",
+    "torch_rng",
+    "cuda_rng",
+    "augmentation_rng"
+  ],
+  "state_sha256": {
+    "continuous": "60b0260102d0b558fbbe0ffa3367580dfb2cf7087f0f9ac24b2d03b5be0aa82a",
+    "interrupted": "fe93d8188705bd9e752e737f37b706f141190a108afaf88390c286b215303080",
+    "resumed": "722327b9deb188670d8dc94b7d05cb4a9b6518d3a24aceb3db9260c787d3bb69"
+  }
+}

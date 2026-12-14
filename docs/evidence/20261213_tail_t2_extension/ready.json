@@ -1,0 +1,8 @@
+{
+  "supersedes": "tail_t2_extension_a001_replay",
+  "overlap": {
+    "positions": 40,
+    "changed_rank_sums": 0
+  },
+  "receipt": "e017e2524ec0904ce7b12ccb54ef1b6e591a428557ed9c806fc089dec0a099d6"
+}

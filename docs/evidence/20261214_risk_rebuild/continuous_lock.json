@@ -1,0 +1,16 @@
+{
+  "files": {
+    "continuous_decisions.parquet": "00766a84e0e48d42fb6cff00da87a00f8b13c6b3fde78bc046b0e831cb51caa6",
+    "continuous_intents.parquet": "23dc731cfa586962f054550eeb2f5febf1290aa7bc069276eea790caa3a1a6a9",
+    "continuous_shocks.parquet": "f2292ebd331f73d8f740929fa2410669e7406814beba4f67f3a01fecef5b53a4"
+  },
+  "checks": {
+    "TREND": 1.3877787807814457e-17,
+    "SCALED": 3.469446951953614e-17
+  },
+  "selected": [
+    "TREND",
+    "SCALED"
+  ],
+  "days": 302
+}

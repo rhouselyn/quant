@@ -1,0 +1,11 @@
+{
+  "records": 815480,
+  "checks": {
+    "stock": 0.0,
+    "market": 0.0,
+    "available": 0.0
+  },
+  "weekly_prefixes": 4,
+  "observed": 585556,
+  "sha": "bc7e61bb3dbb54c3f4bfb4063273f7abbe0601da77de6dc6aeeb78e94d13e8c7"
+}

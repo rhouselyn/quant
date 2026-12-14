@@ -1,0 +1,12 @@
+{
+  "paths": 726,
+  "arms": [
+    "LEGPAIR",
+    "LEGL",
+    "LEGS",
+    "UNITPAIR",
+    "BROADPAIR"
+  ],
+  "identity": 0.0,
+  "primary": "LEGPAIR"
+}

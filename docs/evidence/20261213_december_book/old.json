@@ -1,0 +1,15 @@
+{
+  "bridge": {
+    "42_score": 0.0,
+    "42_z": 0.0,
+    "43_score": 0.0,
+    "43_z": 0.0,
+    "44_score": 0.0,
+    "44_z": 0.0
+  },
+  "files": {
+    "s42.npz": "e4b2d89c31786fa979accd9d199c654383dd6daf7f5ecd4724689549ab395028",
+    "s43.npz": "4e2c7d4774876184ad881e08b7d50dfbe3ebe398388fb794f640cf9dec41c73d",
+    "s44.npz": "7780ad23c43755968243b0c094547a4c0d3f12401dfa016aaf7176b09ce491fb"
+  }
+}

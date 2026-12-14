@@ -1,0 +1,16 @@
+{
+  "input_manifest": "033130189f161b3f34dd0f4dc47f940eb5707e84b2bdf76220c975becb3dda3c",
+  "stock_weeks": 47194,
+  "files": {
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\windows.npy": "0915a0843593a8075c50f45c36789893df23eb5662def737aca66897eecfd0a7",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\observed.npy": "4d163559e6d428f389ceed8766e4dbbbed42eed3ccf0cf36b222b7b170de85db",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\stamps.npy": "7fd31a3607e6f908db4f5ba62dec103c0c3c4c9ea22266a244f2ebbffa8ca178",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\scales.npy": "8341f328b313c0f7394877e5c85465b0248b873a329b283471f018951b8c812d",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\simple.npy": "631c5d019ee3a645c122a50874e7933445b8ea0923c9c0ec76d148c7067b2020",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\coverage.csv": "6d281dc25ce64252cd7250278aca40bb8ad2cba2ae2610e6ba462c5c2189a9a9",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\window_keys.csv": "8b7b81d8389a1454110f913a97ee5d86862367ebb2ba88af07aa4f1b7a81eaee"
+  },
+  "min_observed": 171,
+  "max_stale": 4,
+  "recovery_from_manifest": "3d5cd57432fb200b4d899456eb5fbcc48f29d671ed45bfededfec633b8eae2d9"
+}

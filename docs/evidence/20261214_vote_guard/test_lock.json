@@ -1,0 +1,14 @@
+{
+  "arms": [
+    "EQUAL",
+    "W5",
+    "M1",
+    "W4",
+    "W1"
+  ],
+  "files": {
+    "test_scenarios.parquet": "c49c0c687f5255f367c32df094eed850a24b5fb43785356c948d82a3f8d137d8",
+    "test_allocation.parquet": "834547b0853a8ef4a780a497e37ba312f461ce4ff1537bcd8d6ac23eb840c66f",
+    "test_intents.parquet": "0cf0612c47034e470e588cfb401039a68e7268f67b8e9424fa7d02639c4f0520"
+  }
+}

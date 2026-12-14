@@ -1,0 +1,22 @@
+{
+  "sources": 866,
+  "scenarios": [
+    "100",
+    "75",
+    "50",
+    "25",
+    "0",
+    "LIQUID",
+    "THIN",
+    "COOL",
+    "HOT",
+    "MATCH_LIQUID",
+    "MATCH_THIN",
+    "MATCH_COOL",
+    "MATCH_HOT"
+  ],
+  "phases": {
+    "validation": 153,
+    "continuous": 302
+  }
+}

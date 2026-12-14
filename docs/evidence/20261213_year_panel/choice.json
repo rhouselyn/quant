@@ -1,0 +1,8 @@
+{
+  "selected": [],
+  "files": {
+    "validation_lock.json": "2b9f7aee51089d7c6051312a5784f5bf0f112a999c31738b45935e7b94222909",
+    "validation_weekly.parquet": "529e854c29533ac988e2ef1dd9111bbd1c55b228112827b492ad3358356bc400",
+    "validation.json": "df19b92b0e35aa44274895969e915878aa4151519884d7a5122724ef0a8a8968"
+  }
+}

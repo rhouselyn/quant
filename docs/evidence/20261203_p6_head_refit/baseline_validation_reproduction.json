@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "weeks": 123,
+  "extra_decision_weeks": 17,
+  "max_logit_error": 5.837066652247813e-08,
+  "direction_changes": 0
+}

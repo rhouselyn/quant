@@ -1,0 +1,241 @@
+{
+  "design": {
+    "group": "dual",
+    "study": "sync_guard",
+    "source": "dual_extension",
+    "added": [
+      "XBOTH",
+      "XSYNC"
+    ],
+    "arms": [
+      "BASE",
+      "XBUDGET",
+      "XBOTH",
+      "XSYNC"
+    ],
+    "cash": [
+      "CASH_XBOTH",
+      "CASH_XSYNC"
+    ]
+  },
+  "accounts": 6,
+  "cases": 180,
+  "checks": {
+    "validation": 8.881784197001252e-16,
+    "continuous": 8.881784197001252e-16
+  },
+  "files": {
+    "ledger\\validation_BASE_100.parquet": "ef1b26f494b535994700c91a115ee231306d511c349a5a9e768c3775226e79aa",
+    "ledger\\validation_BASE_75.parquet": "f4fff038cc3d7fa63cfe2fb810db3c17a2a93db6ea62ef48828c755f2f2a8866",
+    "ledger\\validation_BASE_50.parquet": "4135daf2ab0edfc2b33f4f2f40ac6fc4b5f77850e5ab2dfd544b5c7389657b87",
+    "ledger\\validation_BASE_25.parquet": "b42eb1b958c5a757dee86cadea29d4b58cfb6de8ed9bc2f619b5dee0c2d6107a",
+    "ledger\\validation_BASE_0.parquet": "feaac4e0032f70a02c42ca6dcc8ede9e7ae8e14a54be9d51d4931cdc57a73373",
+    "ledger\\validation_XBUDGET_100.parquet": "e68edd22cf9f4009a9d029ace6c7440420a510e9aa51ba5058c52a32209c4cc5",
+    "ledger\\validation_XBUDGET_75.parquet": "2811ada71e8cf7a6506325bf0ff73edc41380912780562325ce5e702ee5ba4a0",
+    "ledger\\validation_XBUDGET_50.parquet": "d5670453209f0764df840485d1f7e2a63aa6401baeef4356697d3513f6d4ff05",
+    "ledger\\validation_XBUDGET_25.parquet": "7952220cb7329b341014e0f15389a00543f8b7273c8c67b5f8df8a6f600fabaf",
+    "ledger\\validation_XBUDGET_0.parquet": "05cc06cda6a282ded388c886b14b6e35a0cd2c520742757e63ac60ba994636bb",
+    "ledger\\validation_XBOTH_100.parquet": "9b84b53ef59019ec3680bf684013565ae7c546a7ed370c983cc8ed9074bf174b",
+    "ledger\\validation_XBOTH_75.parquet": "4f93c666204bf3692544decbacc42090823ba2e84d7553b55457a79991e3aa82",
+    "ledger\\validation_XBOTH_50.parquet": "617b49926f81e1c5215b607518f28b39fb216c4f03ef44fe0151e17e230bcb19",
+    "ledger\\validation_XBOTH_25.parquet": "67c6c77b4d113b3920fdc81918b637b9320433fe1a641a6edda6cdbda99cca3b",
+    "ledger\\validation_XBOTH_0.parquet": "a73ad2e6e5eebbc705eec3ba4d34bfa38af0078b55dc157b2af84ae498b5aedf",
+    "ledger\\validation_XSYNC_100.parquet": "b760ae611f5a112f84986c42d71232a8b71c8725dc81c339e5ced01451904281",
+    "ledger\\validation_XSYNC_75.parquet": "dbcd206ea67b890c1f143e662d4f94dc922a0cc6dfdc8b2eb1eb2a85cc1b2246",
+    "ledger\\validation_XSYNC_50.parquet": "4dcb9a951178812cc341479041e062b1b6f2c6b08d5afffe7be4ead67a7ff68a",
+    "ledger\\validation_XSYNC_25.parquet": "649b6e9c65e7dec2508717b2eb57f51fb42673aa5843cc1e265e675de1a65924",
+    "ledger\\validation_XSYNC_0.parquet": "0713556bcad4e531e6a71488b38f9c28b8b4bda5f3b8eaec667ae49fd73c29c8",
+    "ledger\\validation_CASH_XBOTH_100.parquet": "0fb1480339d04ad5d78bba3c02bd29e5535672fd54c9fcbe9c911678161dddc3",
+    "ledger\\validation_CASH_XBOTH_75.parquet": "bbe3dfa78b4ff45cb546e8c344c81c1409a64ea510b390328570f4992dbe314f",
+    "ledger\\validation_CASH_XBOTH_50.parquet": "ddccdb1044015a5a49ca7641a23f8bbd60724a22462aa486a078790d2f0114f1",
+    "ledger\\validation_CASH_XBOTH_25.parquet": "6b554c0a885aa5345848802281b9bf59f6e661e00a657acfd851d5ad204558e1",
+    "ledger\\validation_CASH_XBOTH_0.parquet": "fc347144275e7a145c1aa08169789be149dc435ed393c9eca82a608e24afff34",
+    "ledger\\validation_CASH_XSYNC_100.parquet": "9da06d46127aabe47dfffb137a9012a6dd407e735334d585a53a872183f50af8",
+    "ledger\\validation_CASH_XSYNC_75.parquet": "c56408e060248ecb4ec666fcbc3e95de24c7fc51df8b7a6d70b7f7b2640cd5fb",
+    "ledger\\validation_CASH_XSYNC_50.parquet": "4e0c34046980346f2b200dcab0bc2d7066eeb0e31d641b4669f766d96be69094",
+    "ledger\\validation_CASH_XSYNC_25.parquet": "0542b361510b3464f91d3268cc12d36f0565da03faec892778a50f49aafbd44e",
+    "ledger\\validation_CASH_XSYNC_0.parquet": "32602ae07e488d66e02e11764458ce14ea5fbd500692f4b8b20bede7a67ccba6",
+    "ledger\\continuous_BASE_100.parquet": "f6e752f57a800d3a7d3b84aac4c20c8a6642ca4f3cfe9dd5624b9ae9a407f4fa",
+    "ledger\\continuous_BASE_75.parquet": "1bf4390cdbd587ef808a5b139b03c3c8531c5e418b3807f28950ad75750e48e4",
+    "ledger\\continuous_BASE_50.parquet": "f449c9d5f6f1e6964f42d13dcc4b46c654c2574fc69c8ecc9ce1446d09657ed2",
+    "ledger\\continuous_BASE_25.parquet": "46730edf93641a00001b16fb14e9bc1ad5c1dd5dd52e4215d2d72e89878feea2",
+    "ledger\\continuous_BASE_0.parquet": "d97974dbde0f3d6df43e5aa46057890a79b0ad6ddf0ac7dd0960370a3a5aa8cd",
+    "ledger\\continuous_XBUDGET_100.parquet": "fb12fddffd3488fa54d8a23c984adf6503b378055aab3ca7170683ec0fe7140e",
+    "ledger\\continuous_XBUDGET_75.parquet": "48aad026a5dede9a99060b57dcaec59a141ef9b9fa936b5ea215a69d5c500b79",
+    "ledger\\continuous_XBUDGET_50.parquet": "60cb3734f1ec31b9685fb00b118080a951947d3778a7b274f78d3a0b745d510f",
+    "ledger\\continuous_XBUDGET_25.parquet": "3087723fe265ec8bed11c01b0271bdd76f227978cc4596fbbdad13a3ea3ab51e",
+    "ledger\\continuous_XBUDGET_0.parquet": "810cd8445e7342ef7ee7858386f6039d9b19d1b0f5c51c1ad9659e62821b1658",
+    "ledger\\continuous_XBOTH_100.parquet": "4b37ba628b01b94c1b9533d902ef6bc934efb1fe66401043638cb1a8b532ba61",
+    "ledger\\continuous_XBOTH_75.parquet": "1dd663f027ef021f53808ad8fd1eb1bfbd26fde2a160407641090a5289dae341",
+    "ledger\\continuous_XBOTH_50.parquet": "7154ad19168641cd719cdf69720f8c15f8f80d6b028b065d8f1cf318d6f6107d",
+    "ledger\\continuous_XBOTH_25.parquet": "e322b278a41e389904bdd577eae639413ee53e61f858bb02ca83fcdc1a46efdb",
+    "ledger\\continuous_XBOTH_0.parquet": "e54614c48eff461312160f9d1147bd3ebfbbddc60e9ae71b1220a23aa0c30235",
+    "ledger\\continuous_XSYNC_100.parquet": "077f0a792cd03c66ee34162da6288de88af48f18a35dc5307971a07ba2870a02",
+    "ledger\\continuous_XSYNC_75.parquet": "577765b328466c05f5d328b2a48058c1f4460ee1c3d072c1060d79fa96672636",
+    "ledger\\continuous_XSYNC_50.parquet": "d5354c2d24d3dc768ae48b6d82c6d1f29144e77139e2cec0476cd4dbd96829b8",
+    "ledger\\continuous_XSYNC_25.parquet": "70228154336be479a850e15ce4c159479a5f641ccb98e66c16e4ea07f1307f58",
+    "ledger\\continuous_XSYNC_0.parquet": "b4ee489c9d7e16155ad405972fb7ec8ce6b29b1f84807d2875e98a1662497949",
+    "ledger\\continuous_CASH_XBOTH_100.parquet": "87ed96fa4c2bea181104d0cc796c3a4d64231624907bdef1e8fab6607c22968c",
+    "ledger\\continuous_CASH_XBOTH_75.parquet": "8230e812035e5834972b6a90d279f9b2a573a0802d579ebfe120cfd8947dbbb5",
+    "ledger\\continuous_CASH_XBOTH_50.parquet": "cbb450b3cac0f1b9dcb1ffd503979ddd984ec8c9c456b0beae55cdcc983b8232",
+    "ledger\\continuous_CASH_XBOTH_25.parquet": "8788476e19b122b4541743e70abf3880f7ce0aa12c91b650307dc6eff7fa8ed3",
+    "ledger\\continuous_CASH_XBOTH_0.parquet": "884bab5d7635761484a7cd2503b0bafcf30232d6c44611177be7c9d6c8de699a",
+    "ledger\\continuous_CASH_XSYNC_100.parquet": "f3e980cc5e7af109608f764447e66924a61dea65551154771276cf7e8a03fd86",
+    "ledger\\continuous_CASH_XSYNC_75.parquet": "751cac8abbea64bf5dd512f1a54dfdc48337ab8b8852da929f9f811420c2a207",
+    "ledger\\continuous_CASH_XSYNC_50.parquet": "34fff22684ab0034a85d14bedec79289d8f5bc3ec1af8f6d08ed901478c54855",
+    "ledger\\continuous_CASH_XSYNC_25.parquet": "72557c332fb12f20fdfc27d017e7d208163e386297ff7ff7c4532eddb731bc26",
+    "ledger\\continuous_CASH_XSYNC_0.parquet": "ad2cf38782b789bc7fd6e2d1a91b1b4eb9ff183c50a0c280e4891962a220546a",
+    "cases.parquet": "7f9f778b6532b582168a564c1fe9aef928451e3c769055279ec06d68aeb7e8c7",
+    "validation.json": "87723964409c3373b228eb48dab406bd44fb38c39ebde2d86eac515276629069",
+    "continuous.json": "380ca8ecb7b2b3fce5f9fd07522ce50e1e0356cc9fa04015d426d0368e564e95",
+    "ready.json": "8b638379559ea1818503b262a9c7122a34239c93868c7d227278512ad561b3e3"
+  },
+  "judgments": {
+    "CASH_XBOTH": {
+      "schedule": {
+        "100": {
+          "full": true,
+          "risk": false
+        },
+        "75": {
+          "full": true,
+          "risk": false
+        },
+        "50": {
+          "full": true,
+          "risk": false
+        },
+        "25": {
+          "full": true,
+          "risk": false
+        },
+        "0": {
+          "full": true,
+          "risk": false
+        }
+      },
+      "full": true,
+      "risk": false
+    },
+    "CASH_XSYNC": {
+      "schedule": {
+        "100": {
+          "full": false,
+          "risk": false
+        },
+        "75": {
+          "full": false,
+          "risk": false
+        },
+        "50": {
+          "full": false,
+          "risk": false
+        },
+        "25": {
+          "full": false,
+          "risk": false
+        },
+        "0": {
+          "full": false,
+          "risk": false
+        }
+      },
+      "full": false,
+      "risk": false
+    },
+    "XBOTH": {
+      "schedule": {
+        "100": {
+          "full": true,
+          "risk": false
+        },
+        "75": {
+          "full": true,
+          "risk": false
+        },
+        "50": {
+          "full": true,
+          "risk": false
+        },
+        "25": {
+          "full": true,
+          "risk": false
+        },
+        "0": {
+          "full": true,
+          "risk": false
+        }
+      },
+      "full": true,
+      "risk": false
+    },
+    "XBUDGET": {
+      "schedule": {
+        "100": {
+          "full": false,
+          "risk": false
+        },
+        "75": {
+          "full": false,
+          "risk": false
+        },
+        "50": {
+          "full": false,
+          "risk": false
+        },
+        "25": {
+          "full": false,
+          "risk": false
+        },
+        "0": {
+          "full": false,
+          "risk": false
+        }
+      },
+      "full": false,
+      "risk": false
+    },
+    "XSYNC": {
+      "schedule": {
+        "100": {
+          "full": false,
+          "risk": false
+        },
+        "75": {
+          "full": false,
+          "risk": false
+        },
+        "50": {
+          "full": true,
+          "risk": false
+        },
+        "25": {
+          "full": true,
+          "risk": false
+        },
+        "0": {
+          "full": true,
+          "risk": false
+        }
+      },
+      "full": false,
+      "risk": false
+    }
+  },
+  "reserve": {
+    "CASH_XBOTH": {
+      "scored": {
+        "50": false,
+        "0": false
+      },
+      "passed": false
+    },
+    "CASH_XSYNC": {
+      "scored": {
+        "50": false,
+        "0": false
+      },
+      "passed": false
+    }
+  }
+}

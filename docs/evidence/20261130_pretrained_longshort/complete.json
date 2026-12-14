@@ -1,0 +1,20 @@
+{
+  "status": "complete",
+  "heads": 48,
+  "steps": 4800,
+  "weekly_rows": 11800,
+  "input_manifest": "033130189f161b3f34dd0f4dc47f940eb5707e84b2bdf76220c975becb3dda3c",
+  "files": {
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\signals.csv": "3c4b3403ee46e24089132854ba36da82f825c38da96970e00e5351636b581573",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\member_logits.csv": "81d17e42c6e6211ff5e6cb777bf4c69cbd6de60aed154289970962540f30c61e",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\quality.csv": "36bcb2faba7b2f62fdb7df4ccc8e065a00e4dbe652d12ddbb6d56a1313160fb7",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\training_loss.csv": "46cd0e828a517f1133375cd46eff657b77d9583f9033749e90be14eb3ab1d6dd",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\metrics.csv": "88b24d5434a2a4f03305a21156ce57f57af25d51d544fa05582576a669e6df09",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\yearly.csv": "9287ed44273ffe6b85623a26c1a654d29be776cca9973be648ecf12c0147aade",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\paired.csv": "cc2550ce0c44b4d86b318bb6ba096ef4add776b457f84d589c8c6237738b67c2",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\cuts.csv": "8f6b064060ad675b1c28aff2755f138c2e9a02150bfa41061ea6470f1c765352",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\weekly.parquet": "1add3e93f343ee592af0d180d40c7be61fb266c4b677e7cbc8e3c7b69d26aab4",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\validation_lock.json": "de2f4b986ec67a3919e23776dd2fe93b78533bee5f8579046bf06057de0179a6",
+    "C:\\Users\\14815\\Projects\\quant\\docs\\research_20261130_pretrained_longshort_results.md": "3a4fc0ae22f36b9d0a77047c5278f1a05d9330b11f736d3d57eb3ee4385272e0"
+  }
+}

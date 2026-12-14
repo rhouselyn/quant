@@ -1,0 +1,31 @@
+# AllocFlow a003控制面恢复：a004
+
+日期：2026-12-11，Asia/Shanghai。状态：登记，等待修复版系统worker。父协议：[a003同源分数修订](research_20261210_allocflow_transfer_a003_protocol.md)。原始方案、a002名单纠正、a003科学假设及金融门继续有效；本页只替换执行恢复方式。
+
+用户授权：效果好继续推进，效果差找原因修改后继续训练。a002是第一轮金融尝试，双侧失败。a003是第二轮，只有同源原生标量输入这一项科学修订；a004延续第二轮，不增加科学参数、不重复拟合已完成成员。
+
+## 事故及接受边界
+
+a003五个多头成员实际完成500步：DET42/43、GAUSS42/43、FLOW42。FLOW42在完成前被旧队列记为PermissionError失败，但原命令随后exit0，checkpoint和完成回执均完整。保留a003全部原state、manifest、日志和权重，不能把失败state手工改成done。
+
+独立恢复生产者`allocflow_transfer_recovery_a001_accept`必须在修复版系统宿主host_a003运行，先核对旧进程PID和启动时间均已退出，原输入/源代码/环境manifest、真实命令摘要及exit0、500步完整模型/优化器/RNG、面板SHA、教师激活条件和账本桥。通过后原子发布`outputs/allocflow_transfer_recovery_v1/a001/accepted`。该生产者done后才放行a004。恢复接受有独立测试；不能单凭旧模型文件存在放行。
+
+验收目录复制13份共同文件及五头各自pt/json，共23份逐字节原件；独立recovery.json保存输入SHA和控制面差异。a004复制原面板NPZ及回执，不能重新压缩导致checkpoint绑定SHA变化。原condition与a004新condition逐字段核对；新condition仍绑定a002报告。
+
+## 保持不变
+
+410个OOF训练日期、六周路径、2018—2020固定153周验证、名单和原资金预算不变；295周2021+已读历史只有原验证通过者可进入。编码器继续冻结B0 seed43、128锚点表示，标量继续a003的原生B0/P6 seed42固定e8。手续费10/30bp、融券8.35%/12%、DET/GAUSS/FLOW结构、seed42/43、300步IL加200步奖励优化、4步FLOW和全部超参数不变。
+
+五个已完成头核对SHA后保留原完成回执，不再执行优化器更新。剩余L_FLOW43和S的六个头仍从原方案初始化训练，每头500步。每个训练任务只有一套完整最终模型；中断从最后原子完整checkpoint恢复。条件S-CASH80四头、双费验证、选择、原生历史恢复和结果阶段仍按a003的原触发规则。所有六类比较、bootstrap/Holm家族和探索性限制保持。
+
+## 耐久接续
+
+沿用唯一隐藏计划任务QuantResearchWorker。修复版host_a003只增加Windows原子JSON短读锁有限重试及异常现场信息，见[基础设施修复](research_20261211_worker_atomic_io_recovery.md)。等待现有研究自然结束；维护空任务占用worker并给出ready后，才切换同一任务action、停止并重启维护空任务。不得为此打断其它训练，不另启第二worker。
+
+恢复生产者从冻结source bundle发布a004，发布中断后验证同一manifest并幂等补齐同一jobs。a004首任务同时依赖恢复生产者和a002报告done，后续串联独立训练/验收/验证/报告。接受目录及源码均成为a004冻结输入。
+
+切换后的独立确认任务`worker_atomic_upgrade_a003_confirm`优先级44，在新宿主验证PID/启动时间、实际命令和宿主manifest后给出done，恢复生产者依赖此确认任务。旧维护任务的中断可能留下非零receipt；resume_safe并不覆盖已有非零退出码，因此不把旧维护任务done作为唯一依赖，不改写其终态。它若无receipt可按原恢复契约接续，若失败则保留。
+
+旧宿主第一次维护等待期间再次因同类PermissionError提前标失败，随后调度下一项P6；其维护子进程仍可活跃，不能凭队列失败判定退出。追加`worker_atomic_upgrade_a004_boundary`在下一自然边界执行同一冻结维护命令，根操作员在其ready且实际持有worker时立即切换。独立confirm另有`needs`指向切换后才创建的`atomic_upgrade_a004/host_switch_committed.json`，防止它提前占用旧宿主。该文件只放行确认命令；实际宿主身份和哈希仍由确认命令及恢复生产者核验。
+
+预计余七头约一小时到数小时CPU时间，以实际日志为准；单一worker前序耗时另计。观察mutable队列用允许FILE_SHARE_DELETE的读句柄。最终完成仍须真实exit0、done、产物/哈希可读、日志停止、子进程退出和锁核验；仅登记或修复通过不算恢复训练成功。数据和产物目前仅本机、未异地归档。

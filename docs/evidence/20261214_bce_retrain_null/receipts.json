@@ -1,0 +1,132 @@
+{
+  "bce_retrain_null_a002_preflight": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797193304.627054,
+      "job_digest": "cab30c16b1ae36208d00c08e3cb8c89b78eef22dfa76453c46120c2b265fface"
+    },
+    "log_hash": "d196eb2d2d90466732157d7ea7cd82eba908a6e3de1bef8bac5b8c92ceedcfd1",
+    "duration": 25.165
+  },
+  "bce_retrain_null_a002_original": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797193347.2725112,
+      "job_digest": "9116977a4af161178d6fa89c63848f3cbe189187b931e72eca6746d47c00747d"
+    },
+    "log_hash": "79abe5ee1b05e6091e4b76f423269129cb7f042b2f843256bf1f765ceeae337c",
+    "duration": 39.031
+  },
+  "bce_retrain_null_a002_permutation_0": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797193947.6483824,
+      "job_digest": "3470b42cfb14d3c356aa6fd24e52b2672b07c62291cf4bb87547cf406c7d8e53"
+    },
+    "log_hash": "0c7fa21a4a5f998bc8c6823677448ec4b53b2405413249c6ec68869e0db625d6",
+    "duration": 596.475
+  },
+  "bce_retrain_null_a002_permutation_1": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797194550.518104,
+      "job_digest": "23b8550ebbd2f6382753cd960f6e0dc05bb51180d14cec5f4344a02023e51e55"
+    },
+    "log_hash": "fc860c2e8cf18cda27daf477f0206e7c76e279c27536953b1c15a5ec2c7055f6",
+    "duration": 597.781
+  },
+  "bce_retrain_null_a002_permutation_2": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797195122.4084933,
+      "job_digest": "36a131823b8104c81152f6a04af732475b4a0de31be1c453d64f1390f1a47efe"
+    },
+    "log_hash": "89e9df5e4004f9eaa08808c212f1911992e8398182aae8903cb46f4d279f0ee3",
+    "duration": 568.053
+  },
+  "bce_retrain_null_a002_permutation_3": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797195728.6377842,
+      "job_digest": "85951f731571428428456f0242d3ed305a1db6eef4ae6abe3804a5a262479a35"
+    },
+    "log_hash": "9bd32adacb7618f151287201fa4630767a4d753e79bbf6e01c7caf8d4aa0dc36",
+    "duration": 600.272
+  },
+  "bce_retrain_null_a002_permutation_4": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797196326.624562,
+      "job_digest": "25632832a9637596ac1f73f2a6d655d8be451f2812558f486bb78194fc3edf5d"
+    },
+    "log_hash": "a4e167073e771997f07a332397f772b38b223f1e84bd5a50e1951b3baf7cf6c7",
+    "duration": 593.207
+  },
+  "bce_retrain_null_a002_restarts": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797196959.6077964,
+      "job_digest": "0d7f250bd4089a92c945153cc0b04fa61606e725f0aed812618d43a604597964"
+    },
+    "log_hash": "7c4eb90c07b19f7a6b43fe914fe463b7487d18af83c0eab22b6e2f92c55ddd97",
+    "duration": 627.671
+  },
+  "bce_retrain_null_a002_matched": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797197547.2436078,
+      "job_digest": "d33c8bf4d26c50934db6540f0230a43c2a96213df245f573eff6276337c32bc3"
+    },
+    "log_hash": "0e06f5ddde9f9b97b0444697efb682fd83a1ff664e324f79531e6cbeeef08767",
+    "duration": 583.723
+  },
+  "bce_retrain_null_a002_signals": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797197667.1629632,
+      "job_digest": "c5cec926251a7cb98399dcc4a9c12c81d580258140b69f770f2dedf3ff208fdc"
+    },
+    "log_hash": "cf416dbf292b6b7ab947825c3712f646d04c2d4dba21654c0aa2be0c0ce76b71",
+    "duration": 116.078
+  },
+  "bce_retrain_null_a002_validation": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797197689.5695205,
+      "job_digest": "3175c27272e2ce0097682eb2e607104d039d42ce2ffbe6f0e131ff7b1edcadec"
+    },
+    "log_hash": "863dcc6ff1e45a136099d1f7e5f2aa45a4ab06cb8621ef75eed6a69bf2173307",
+    "duration": 18.582
+  },
+  "bce_retrain_null_a002_history": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797197712.236413,
+      "job_digest": "5edff19896410fc0b2a371e2f86dc69ca6146540c7135a2913196b215b63afb4"
+    },
+    "log_hash": "e34ad75bfb96f871bca6eb3d58a2ab03bdab99f5c29149c1e026b14d6d9187d2",
+    "duration": 19.288
+  },
+  "bce_retrain_null_a002_report": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797197729.2643042,
+      "job_digest": "d217b4a63432c7d95fe42a32e06a8a31aad0ef6201459d228fe4ba7c83ae5ecb"
+    },
+    "log_hash": "405f090ce51c2259e84000e842d63309aa28b9109fd2993b59b6599b0743106d",
+    "duration": 13.109
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "arms": [
+    "CROSS_BCE",
+    "CROSS_ALT"
+  ],
+  "files": {
+    "validation_allocation.parquet": "2c2d17257852a903967f001e0412623fa42238336fb64a9fe224e01edcf85f5e",
+    "validation_intents.parquet": "4c04075501fc206d87e3b02370d0379de785ce745edbd7b6e7aab4c901b4d325",
+    "validation_scenarios.parquet": "0809f70887f473ea88af1086f6c4c7f44be6a85a9602c8b0b032bed08e1ae05d"
+  }
+}

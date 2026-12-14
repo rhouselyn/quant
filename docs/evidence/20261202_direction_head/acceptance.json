@@ -1,0 +1,106 @@
+{
+  "metrics": 106,
+  "max_abs_error": 1.5543122344752192e-15,
+  "direction_changes": {
+    "ORIGINAL": 0,
+    "LN": 0,
+    "DERF": 25,
+    "MIL": 0,
+    "BRIER": 0
+  },
+  "heads": [
+    {
+      "kind": "LN",
+      "seed": 42,
+      "step": 100,
+      "bce": 0.6889578104019165,
+      "sha": "880d5a020131f57337c2d79ec4f1fb06481faf3ba52e9eef380422f6bd287562"
+    },
+    {
+      "kind": "DERF",
+      "seed": 42,
+      "step": 83,
+      "bce": 0.6933807134628296,
+      "sha": "133151b57755cd376fc5b0640722c44cf48c4d2d03c52e6941c632b0a57e31e4"
+    },
+    {
+      "kind": "MIL",
+      "seed": 42,
+      "step": 100,
+      "bce": 0.6889472603797913,
+      "sha": "0c53a4ad2e076dd51b08b4d2e6be77f6a884c0771944823040aaec7e00bf7bee"
+    },
+    {
+      "kind": "BRIER",
+      "seed": 42,
+      "step": 100,
+      "bce": 0.6889922618865967,
+      "sha": "46f5b700d08d6ad0dde4a7df9c1be4cc4108ac6f84f7971fbf9ccb9bd959d4ac"
+    },
+    {
+      "kind": "LN",
+      "seed": 43,
+      "step": 14,
+      "bce": 0.6883860230445862,
+      "sha": "db6305788c97f75d2353bc8536a48c9d8f0ee719d844197ec3235882f838a184"
+    },
+    {
+      "kind": "DERF",
+      "seed": 43,
+      "step": 100,
+      "bce": 0.6917744874954224,
+      "sha": "bdb28ddb67a31c482daec7f61fcaad001f7a6c0c37470fdb2e6e0ab57fb98973"
+    },
+    {
+      "kind": "MIL",
+      "seed": 43,
+      "step": 14,
+      "bce": 0.6883929967880249,
+      "sha": "4be7f2140141aca0c1422704c576b49de1d130e5e8f979c65f401c72e9218414"
+    },
+    {
+      "kind": "BRIER",
+      "seed": 43,
+      "step": 14,
+      "bce": 0.6882524490356445,
+      "sha": "d76e4997135c606054ce64a3b64777f31d0d19dcfdb4a1abc44bbf87a7086f9d"
+    },
+    {
+      "kind": "LN",
+      "seed": 44,
+      "step": 81,
+      "bce": 0.6830939054489136,
+      "sha": "b7d7f4ff0448b24411743f49cfb2ba9337315bbd4350c62d6b3e6df858d1ed71"
+    },
+    {
+      "kind": "DERF",
+      "seed": 44,
+      "step": 1,
+      "bce": 0.6914544105529785,
+      "sha": "2f0a9a542880a628e771250bc0099c7e530acc026b6223dbac222b0663dc8495"
+    },
+    {
+      "kind": "MIL",
+      "seed": 44,
+      "step": 82,
+      "bce": 0.6830185055732727,
+      "sha": "d2d0974a86a962e336ca366528f40aefa66d160a14aae1df23b39b4f5f847f1c"
+    },
+    {
+      "kind": "BRIER",
+      "seed": 44,
+      "step": 69,
+      "bce": 0.6831801533699036,
+      "sha": "3fb7b24c8b37f45c167dbbea0583a4f41738a12a70fb0e57bfc19a25724de248"
+    }
+  ],
+  "manifest_sha": "6222366dbcb9f35dad0e082bb3f39b508dc9456bc7398c7fc5384753c955c125",
+  "complete": {
+    "selected": "ORIGINAL",
+    "historical_gate": false,
+    "rows": 590,
+    "metrics_sha": "14c6971a17d4d8326c05574dd65664177a95211919803280a6c4c1f1323dc9bf",
+    "ledger_sha": "cafcf258829fab961a02ba5847f4eef6e807fca8ea5afff5a447232c85a7066f",
+    "selection_sha": "20756ab2ffb84bfa71a72ad5e6236c6f269524a4d25f9229b576ac54defe91f9"
+  }
+}

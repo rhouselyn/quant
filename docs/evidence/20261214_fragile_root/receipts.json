@@ -1,0 +1,82 @@
+{
+  "fragile_root_a001_preflight": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797205668.8641431,
+      "job_digest": "08299acf5aba87141222f1e7ee27763a53b34750b899cd8982bbd0d29f88354e"
+    },
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "duration": 19.678
+  },
+  "fragile_root_a001_plan_validation": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797205691.227965,
+      "job_digest": "fb5e88ad568fefdae866a8114fac285452655ea94e69c26c2e663507b4da288f"
+    },
+    "log_hash": "44e092d409d43b48969eb34427757bae9d2aceaa90dc76adb8ecc1920a6e1ccf",
+    "duration": 18.761
+  },
+  "fragile_root_a001_settle_validation": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797205738.9676898,
+      "job_digest": "dc7abcebcf5d73d7918ef555f5df16c4a3e3ed9d6dfb46d16e7dfc784840b6de"
+    },
+    "log_hash": "117d71cf75a73c2586653e8c8e314a38e93a13e6d21819c8c6351ad963c0e72a",
+    "duration": 43.381
+  },
+  "fragile_root_a001_plan_test": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797205759.5119781,
+      "job_digest": "6647fd6bec0ec52d90b5a6728e8175db88e1ec9bedb57789957519119502e9aa"
+    },
+    "log_hash": "ec70290838ac5e6a31aaa054a940ef95e642bb7c1c50e719e9776b44289df1e4",
+    "duration": 15.788
+  },
+  "fragile_root_a001_settle_test": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797205821.1996522,
+      "job_digest": "382d2e811212abe017f2a87427e8dc08c41d3363b51dddced9114857b0310224"
+    },
+    "log_hash": "2f50da00f42da1d4a7a966c9d30a1f73bae9bee8a48f18ba6096bbf35ce6fd9c",
+    "duration": 58.52
+  },
+  "fragile_root_a001_audit_validation": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797205841.2303553,
+      "job_digest": "e3d41d2919b54086f55866b920ac9f708669f76304759a8d9302a5cd1d1ffb41"
+    },
+    "log_hash": "6732dc208b515d2e0d80071dc7cfae8101eb5717b33e3e7cc7270fa58c3602bd",
+    "duration": 15.542
+  },
+  "fragile_root_a001_audit_test": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797205866.6989915,
+      "job_digest": "82bfa28c3f733425aebaa411d9840f78f254da19d768cc8faddf1a0888ce7394"
+    },
+    "log_hash": "7abb12f07b0b885bdee25757193edac4db5a2330a11b9c055487661f686c991a",
+    "duration": 20.913
+  },
+  "fragile_root_a001_report": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797205884.9763935,
+      "job_digest": "72718e942268ab28fc9f136d911078d506b35e7472d717d2f0d4ccd0d551eb79"
+    },
+    "log_hash": "1ce446230ff34c7cde862fde12dba67bca38663ea095d2feb95bf8c4b0bc79c3",
+    "duration": 14.76
+  }
+}

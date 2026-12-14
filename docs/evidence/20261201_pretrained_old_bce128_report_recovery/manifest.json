@@ -1,0 +1,13 @@
+{
+  "files": {
+    "report_frozen_recovery_manifest.json": "4127bf4c6ae1e67438b0446e9deb42c32d8ccef2f534f4dc611b110bec015762",
+    "report_complete.json": "b1b91ec6a92ed20e7fa109aed16e9c3f006274e4c1097e7a9aaa95fb024d665c",
+    "report_pretrained_old_bce128_frozen.py": "dcdf03945c5a3b5f9a152873b5e34f6a50d72042a521c05d7e282f785f1a5c91",
+    "resume_pretrained_old_bce128_frozen.py": "3dbec5f74e55b8e30e420267347ee2b4963f56ad8266fd0b778e6dcf448fe968",
+    "report_pretrained_old_bce128.py": "a3130425127cd63a447abe55895cb46af3c1fe169bf05e743f2579292976924b",
+    "financial_return.py": "ee896ab1ca65bc45472395c510995a809841c8f28d70308e50290042c47828bc",
+    "report_failed.json": "2a208ef75d231e28a01469356ffb904ce2519b1fef2d42419f0e581c9be1dd69",
+    "report.err.log": "2b1db2b87cd5c219503bf3bd94b4497e24bd12a7518f1fc93a84be5105b9defe",
+    "README.md": "cca86126c6721e08c0880d0a4a8328bc8c483086b0ab5841404bec6ee318692b"
+  }
+}

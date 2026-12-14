@@ -1,0 +1,13 @@
+{
+  "arms": [
+    "PULSE",
+    "DEPTH",
+    "UNION",
+    "SPLIT"
+  ],
+  "files": {
+    "test_scenarios.parquet": "32eb99ca14fa8a5f0a064d9e068e2b167b3e8fbd42c95b549c45a112bb2e5803",
+    "test_allocation.parquet": "e27bc0efa123e15c87324efbceb5c4f8d713663c65a01fab165fb2371812c862",
+    "test_intents.parquet": "301bebd5879b11bc33e02d8caa7c6360221e51785e1bfb0a4ef6494444ee5a8a"
+  }
+}

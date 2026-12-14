@@ -1,0 +1,34 @@
+{
+  "status": "passed",
+  "families": [
+    {
+      "family": "kronos",
+      "shape": [
+        48971,
+        2,
+        512
+      ],
+      "chunks": 192,
+      "all_chunk_rows_equal": true,
+      "finite": true,
+      "varying_coordinates": 1024,
+      "tokens_sha256": "6cf50e4d1733d8accb4a49c5304af1dc9079a5ee242a501a0dc371909386be7f"
+    },
+    {
+      "family": "chronos",
+      "shape": [
+        48971,
+        6,
+        2,
+        768
+      ],
+      "chunks": 192,
+      "all_chunk_rows_equal": true,
+      "finite": true,
+      "varying_coordinates": 9216,
+      "tokens_sha256": "0c3e58770808e00752aa5a84aedfe6df3d133fa1f77e73d1a3b523141efb0774"
+    }
+  ],
+  "new_predictions": 0,
+  "completed_at": "2026-12-01T16:35:03.413982+08:00"
+}

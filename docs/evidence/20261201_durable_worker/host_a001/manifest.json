@@ -1,0 +1,10 @@
+{
+  "files": {
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\research_worker_v1\\host_a001\\durable_research_worker.py": "5bede46882e64c1bd7646715b7c45b2fc0d268ec08ae329152bfff020b191e46",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\research_worker_v1\\host_a001\\weekly_followup_queue.py": "cebdc547d85c2b8a55627c452502f6d2dd9af64a6b7438bbcacd6210c4f852ce"
+  },
+  "python": "3.11.7 | packaged by Anaconda, Inc. | (main, Dec 15 2023, 18:05:47) [MSC v.1916 64 bit (AMD64)]",
+  "versions": {
+    "psutil": "5.9.0"
+  }
+}

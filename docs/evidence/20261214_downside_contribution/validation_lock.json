@@ -1,0 +1,14 @@
+{
+  "arms": [
+    "LONG",
+    "SHORT",
+    "BOTH",
+    "TAIL_SHORT"
+  ],
+  "files": {
+    "validation_allocation.parquet": "da99a784a3a7eee858e61f1a3245d55d302ef71287a01ad1371b6d93f4b9a25d",
+    "validation_intents.parquet": "cab780554dfb0057fb0578cc804e63e9b465f2959bc159ce1c25e94af92b0365",
+    "validation_scenarios.parquet": "e621f6577afb24df8c1c6014768bbbeec2a2abd2d0f4bfd0ef8f909c19820849",
+    "validation_weights.parquet": "36ad00a8363fa3e8bca44bb64383b5d275cb9a42b2dbc900abb70e04de8bdc6f"
+  }
+}

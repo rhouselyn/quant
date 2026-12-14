@@ -1,0 +1,35 @@
+{
+  "files": {
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_muon_linear_seeds_v1\\input_manifest.json": "3ba3ab04a42f64a61557fadf008b6d7c0533d087b3b289b0753c0c88df2ad9ec",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_muon_linear_seeds_v1\\rule_lock.json": "4bc24bc62e4804811efe3ed5d469cd07e5281b8a30ac280e89fbaf1949395d4a",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\hybrid_oof_v1\\a001\\manifest.json": "452a37c15a726514f7c47c02fee31b0e4d37a4d03ea48bb303d2699a44d12612",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_muon_linear_seeds_v1\\P6_MUON_SQRELU\\seed42\\oof_source.parquet": "32344163ce575e062ab72051c9bab6830331d0185c736fe44be233fac774a1ff",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_muon_linear_seeds_v1\\P6_MUON_SQRELU\\seed43\\oof_source.parquet": "004c200df51a4a9c30b48e42e5aaab1a9311ddc9d1b51934ab6a870dffcfe72b",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_muon_linear_seeds_v1\\P6_MUON_SQRELU\\seed44\\oof_source.parquet": "c09e8f3882afead8ff021c673a33a23bbbf6df690201bbe3370d7011273fe3d5",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_muon_linear_seeds_v1\\P6_MUON_SQRELU\\seed45\\oof_source.parquet": "29f153254ba21845d7fff1d6ccb73e253cb2b138b89b51839d3216bc3a658017",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_muon_linear_seeds_v1\\P6_MUON_SQRELU\\seed46\\oof_source.parquet": "1b8bba10480a318d60c69b830f2bf7c84bd91f99376be574a26b69e1790bf1da",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\hybrid_independent_v1\\a001\\summary.json": "da3813fbd69ceda10c01bdde572663f90a9ef4e35dca13eb26139aaed9eb3385",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\hybrid_independent_v1\\a001\\proxy_orders.parquet": "8754babba4e42189f0fe8bf742126f74c6d03084c2873d5e3d01319a875aae84",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_muon_linear_seeds_v1\\P6_MUON_SQRELU\\seed42\\input_manifest.json": "b47a6d68b50831adbabbbbdf520e0628d740d61476218850f6a29e1f9a3ea1e5",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_muon_linear_seeds_v1\\P6_MUON_SQRELU\\seed43\\input_manifest.json": "3cdd38616d12e28cac9c474d4e900457d9f554a978e90e56959e2c4d5000e478",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_muon_linear_seeds_v1\\P6_MUON_SQRELU\\seed44\\input_manifest.json": "e4b2f071b1afbf5fd9c0b5d253522d4427531ffc7f0d3d36750924f82cd5793e",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_muon_linear_seeds_v1\\P6_MUON_SQRELU\\seed45\\input_manifest.json": "b7aad6344e8bd0561855f02cdceba7c50aab4c0f8d93cacb0f464ec48e61fb96",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_muon_linear_seeds_v1\\P6_MUON_SQRELU\\seed46\\input_manifest.json": "bf584c776b8756c7ec5071c3965f846427c85ee44f8c73677d0da928343c9960",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\rolling_short_v1\\a001\\source\\hybrid_persistent.py": "28505a604412a38a346cd8f3e9df819d639b751c1a0e9eed85da9a159ff5564b",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\rolling_short_v1\\a001\\source\\hybrid_portfolio.py": "e1e13d4fe707fc84580da148070c4fc660e08703e3394f53444d81900bdd8a86",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\rolling_short_v1\\a001\\source\\replay_rank_ensemble.py": "107172cf9cb39e88044686d0fb5c8313fa665c650d6649e1b2a0b3d16045a3e2",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\rolling_short_v1\\a001\\source\\replay_tail_rerank.py": "d41aaf7ec1655725037573feb13eaee4e61939f221f19141d82037d58694b0b3",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\rolling_short_v1\\a001\\source\\research_20261213_rolling_short_protocol.md": "0d513a4743a11afda9671ff6413e6cadcde8889c1f3d9a722a9b3bab30e4bffb",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\rolling_short_v1\\a001\\source\\rolling_short_reference.py": "4f32219509301284825b3bf6b43ae9a4c98793b16349cebcf8eed0f01627303f",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\rolling_short_v1\\a001\\source\\run_rolling_short.py": "2fef4e1779bd1eb7a0d28a00f8375854073ed2aa2974651ac9b0f0a0ee58e681"
+  },
+  "attempt": "a001",
+  "python": "3.11.7 | packaged by Anaconda, Inc. | (main, Dec 15 2023, 18:05:47) [MSC v.1916 64 bit (AMD64)]",
+  "versions": {
+    "numpy": "1.26.4",
+    "torch": "2.5.1+cu121",
+    "pandas": "2.1.4",
+    "pyarrow": "23.0.1",
+    "PyYAML": "6.0.1"
+  }
+}

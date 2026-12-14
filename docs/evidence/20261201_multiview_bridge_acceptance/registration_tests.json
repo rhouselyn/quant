@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "passed": 33,
+  "elapsed_s": 38.07,
+  "command": "venv/python -m pytest tests/test_multiview_bridge.py tests/test_multiview_pipeline.py tests/test_durable_research_worker.py tests/test_followup_queue.py -q",
+  "files": {
+    "src/quant_mvp/multiview_bridge.py": "2126a2fd984de5ca2f7ad5f7848496b59e40dc043b5e69ddc1b1f605d2d176ab",
+    "scripts/durable_research_worker.py": "5bede46882e64c1bd7646715b7c45b2fc0d268ec08ae329152bfff020b191e46",
+    "tests/test_multiview_bridge.py": "f43c73fee7aec460c5cbfbd059c0c8a570b55d66cce820c9e02ba133854f51fc",
+    "tests/test_multiview_pipeline.py": "135d814777335c5047944d2dd9898a8c08023eebebe38c28fc6d094a33f39610",
+    "tests/test_durable_research_worker.py": "5c0087aefb871ec772a7499d93ec71e4c498948af89dbecc5801c6d1a8a0c8df",
+    "tests/test_followup_queue.py": "7108b5fd57e483fd673f9d8fec2120ccfa7de42f116671df095a7749954cb7ad"
+  }
+}

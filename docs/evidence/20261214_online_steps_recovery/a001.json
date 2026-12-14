@@ -1,0 +1,259 @@
+{
+  "jobs_hash": "f3961729b017fcff051e0a9da7e1bd9844772935cdebf075cebebe92258f050f",
+  "manifest": "10df0333b9913d9795d105925467fd8e43da70a9e55cdf19628b4769f34fe52b",
+  "receipts": {
+    "online_steps_a001_preflight": {
+      "state": {
+        "id": "online_steps_a001_preflight",
+        "attempt": "online_steps-a001",
+        "job_digest": "9e40a7c63082e86a7f89cb12907a0b9202ec0d7241068c163a54950052cc9c4c",
+        "state": "done",
+        "worker": {
+          "pid": 15140,
+          "create_time": 1797107530.643854
+        },
+        "heartbeat": 1797198988.4638064,
+        "child": {
+          "pid": 20812,
+          "create_time": 1797198959.0805275
+        },
+        "command_index": 0,
+        "exit_codes": [
+          0
+        ],
+        "missing_outputs": [],
+        "finished_at": 1797198988.4572449
+      },
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "receipt": {
+        "exit_code": 0,
+        "finished_at": 1797198988.3810308,
+        "job_digest": "9e40a7c63082e86a7f89cb12907a0b9202ec0d7241068c163a54950052cc9c4c"
+      },
+      "outputs": {
+        "ready.json": "92dd86d796ac118649289921833952f448f96eefda4aac15c981617b4ea2f1a8"
+      }
+    },
+    "online_steps_a001_fit_42": {
+      "state": {
+        "id": "online_steps_a001_fit_42",
+        "attempt": "online_steps-a001",
+        "job_digest": "be37fafdf415808c49d64518a84ae050db95d6525c8c54c29104c386826596e0",
+        "state": "done",
+        "worker": {
+          "pid": 15140,
+          "create_time": 1797107530.643854
+        },
+        "heartbeat": 1797199025.5782435,
+        "child": {
+          "pid": 34252,
+          "create_time": 1797198993.741315
+        },
+        "command_index": 0,
+        "exit_codes": [
+          0
+        ],
+        "missing_outputs": [],
+        "finished_at": 1797199025.5758462
+      },
+      "log_sha256": "2d46c6276d6be6e437749d28ff137854d85052c2f51cb57b3e0a7fe8bd9df038",
+      "receipt": {
+        "exit_code": 0,
+        "finished_at": 1797199025.3644674,
+        "job_digest": "be37fafdf415808c49d64518a84ae050db95d6525c8c54c29104c386826596e0"
+      },
+      "outputs": {
+        "fit_42.json": "85a389b9ab2bd53a6b055e7dd6e3b6695e3d852f61db13699dfb3d7afa011ab4"
+      }
+    },
+    "online_steps_a001_fit_43": {
+      "state": {
+        "id": "online_steps_a001_fit_43",
+        "attempt": "online_steps-a001",
+        "job_digest": "62e20a5b6e0843bf4e1a1ecf92998d373c93f3b7ab372c6bdb74d8c59c38669b",
+        "state": "done",
+        "worker": {
+          "pid": 15140,
+          "create_time": 1797107530.643854
+        },
+        "heartbeat": 1797199058.9178503,
+        "child": {
+          "pid": 40036,
+          "create_time": 1797199030.3156042
+        },
+        "command_index": 0,
+        "exit_codes": [
+          0
+        ],
+        "missing_outputs": [],
+        "finished_at": 1797199058.9158409
+      },
+      "log_sha256": "b51547c4fc5e099da83c22f99d2bbdc1b4deedb33055c27495cb425907214700",
+      "receipt": {
+        "exit_code": 0,
+        "finished_at": 1797199058.735721,
+        "job_digest": "62e20a5b6e0843bf4e1a1ecf92998d373c93f3b7ab372c6bdb74d8c59c38669b"
+      },
+      "outputs": {
+        "fit_43.json": "a9ced31eb4c6cd9e4185a9fcea5b2ced2bdab31d43b32e09bcf400f4b73e96be"
+      }
+    },
+    "online_steps_a001_fit_44": {
+      "state": {
+        "id": "online_steps_a001_fit_44",
+        "attempt": "online_steps-a001",
+        "job_digest": "c65ab29a88a56d8abf4413f4e838b57c965ceb29d50f3fbc88133398dece0d7d",
+        "state": "done",
+        "worker": {
+          "pid": 15140,
+          "create_time": 1797107530.643854
+        },
+        "heartbeat": 1797199092.136072,
+        "child": {
+          "pid": 38784,
+          "create_time": 1797199063.7889357
+        },
+        "command_index": 0,
+        "exit_codes": [
+          0
+        ],
+        "missing_outputs": [],
+        "finished_at": 1797199092.1340606
+      },
+      "log_sha256": "d7dae388e0a8f2eef2e123e1d9a394aa044a6a771c7b51588d49125f3122e277",
+      "receipt": {
+        "exit_code": 0,
+        "finished_at": 1797199091.9166918,
+        "job_digest": "c65ab29a88a56d8abf4413f4e838b57c965ceb29d50f3fbc88133398dece0d7d"
+      },
+      "outputs": {
+        "fit_44.json": "51972feef4be36020f30450edc6a5b321fc36db3431aa4fb5b4d51260858bf63"
+      }
+    },
+    "online_steps_a001_plan": {
+      "state": {
+        "id": "online_steps_a001_plan",
+        "attempt": "online_steps-a001",
+        "job_digest": "a84a2ba9411837f6be1a62e528aeebb5d3065e9e1efeb6e2a004e5f168a29b34",
+        "state": "done",
+        "worker": {
+          "pid": 15140,
+          "create_time": 1797107530.643854
+        },
+        "heartbeat": 1797199126.1043358,
+        "child": {
+          "pid": 18252,
+          "create_time": 1797199096.1816425
+        },
+        "command_index": 0,
+        "exit_codes": [
+          0
+        ],
+        "missing_outputs": [],
+        "finished_at": 1797199126.1005952
+      },
+      "log_sha256": "cd9f9fe08829d0fb6c00271b6142ecf6c912be6fc411e7cfafbf0c0b4cc4f797",
+      "receipt": {
+        "exit_code": 0,
+        "finished_at": 1797199126.001872,
+        "job_digest": "a84a2ba9411837f6be1a62e528aeebb5d3065e9e1efeb6e2a004e5f168a29b34"
+      },
+      "outputs": {
+        "validation_lock.json": "47d591e8ec4714caa13f78e55c63c604c326e55b3947664ed944485040c446bb",
+        "validation_allocation.parquet": "9e1ea173bb5dd196987225b74268d2384fc834998d5a6a450e7be7f0abc70ff0",
+        "validation_intents.parquet": "a71b4c735a953afabe04b85bc8b627ff01bcac5ca839d86be326f492220b97a1",
+        "validation_scenarios.parquet": "936859f964dae18d80f183e84dab04c49b137b064c27fedfc0023d2d5c91c601",
+        "validation_evidence.parquet": "383b43ce7df32ed00e81701a585813607c3046f8934aaa1a970b75beddf1ec09"
+      }
+    },
+    "online_steps_a001_validation": {
+      "state": {
+        "id": "online_steps_a001_validation",
+        "attempt": "online_steps-a001",
+        "job_digest": "4d87b555e0ced6d55ec03819fbdcb0f7da20e6a066807c1ec5dddbc89fda9d83",
+        "state": "failed",
+        "worker": {
+          "pid": 15140,
+          "create_time": 1797107530.643854
+        },
+        "heartbeat": 1797199166.6532292,
+        "child": null,
+        "command_index": 0,
+        "exit_codes": [
+          1
+        ],
+        "missing_outputs": [
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\online_steps_v1\\a001\\validation.json",
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\online_steps_v1\\a001\\choice.json",
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\online_steps_v1\\a001\\validation_weekly.parquet",
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\online_steps_v1\\a001\\validation_intervals.parquet",
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\online_steps_v1\\a001\\validation_years.parquet"
+        ],
+        "finished_at": 1797199166.6516964
+      },
+      "log_sha256": "1ecf4c3766397806233731437a9ebfd6e2ef666735169074e98809030440fef9",
+      "exception": [
+        "  File \"C:\\Users\\14815\\Projects\\quant\\outputs\\online_steps_v1\\a001\\source\\run_online_steps.py\", line 141, in settle",
+        "    arms,data = fixed.check_lock(phase,design)",
+        "                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+        "  File \"C:\\Users\\14815\\Projects\\quant\\outputs\\online_steps_v1\\a001\\source\\hybrid_scenarios.py\", line 83, in check_lock",
+        "    pd.testing.assert_frame_equal(v,pd.read_parquet(OUT/f'{phase}_{k}.parquet'),check_exact=True)",
+        "  File \"C:\\Users\\14815\\anaconda3\\Lib\\site-packages\\pandas\\_testing\\asserters.py\", line 1209, in assert_frame_equal",
+        "    assert_series_equal(",
+        "  File \"C:\\Users\\14815\\anaconda3\\Lib\\site-packages\\pandas\\_testing\\asserters.py\", line 918, in assert_series_equal",
+        "    assert_attr_equal(\"dtype\", left, right, obj=f\"Attributes of {obj}\")",
+        "  File \"C:\\Users\\14815\\anaconda3\\Lib\\site-packages\\pandas\\_testing\\asserters.py\", line 414, in assert_attr_equal",
+        "    raise_assert_detail(obj, msg, left_attr, right_attr)",
+        "  File \"C:\\Users\\14815\\anaconda3\\Lib\\site-packages\\pandas\\_testing\\asserters.py\", line 598, in raise_assert_detail",
+        "    raise AssertionError(msg)",
+        "AssertionError: Attributes of DataFrame.iloc[:, 4] (column name=\"earliest\") are different",
+        "",
+        "Attribute \"dtype\" are different",
+        "[left]:  object",
+        "[right]: datetime64[us, Asia/Shanghai]"
+      ]
+    },
+    "online_steps_a001_conditional": {
+      "state": {
+        "id": "online_steps_a001_conditional",
+        "attempt": "online_steps-a001",
+        "job_digest": "d556c4731d59476297476d61f608e6b22d822e17e9b557c67589c6ff81ee2c9b",
+        "state": "BLOCKED",
+        "worker": {
+          "pid": 15140,
+          "create_time": 1797107530.643854
+        },
+        "heartbeat": 1797199487.0926085,
+        "reason": "dependency failed"
+      }
+    },
+    "online_steps_a001_history": {
+      "state": {
+        "id": "online_steps_a001_history",
+        "attempt": "online_steps-a001",
+        "job_digest": "e03336322e6b635891da747c6832f8c16f82e51eb8381f4f0541069ed6fd3221",
+        "state": "BLOCKED",
+        "worker": {
+          "pid": 15140,
+          "create_time": 1797107530.643854
+        },
+        "heartbeat": 1797199487.1061594,
+        "reason": "dependency failed"
+      }
+    },
+    "online_steps_a001_report": {
+      "state": {
+        "id": "online_steps_a001_report",
+        "attempt": "online_steps-a001",
+        "job_digest": "6d684d84234ebd798cc4c86194243926590f21cdb120ad67ad9a5b7547ea10ca",
+        "state": "BLOCKED",
+        "worker": {
+          "pid": 15140,
+          "create_time": 1797107530.643854
+        },
+        "heartbeat": 1797199487.1184,
+        "reason": "dependency failed"
+      }
+    }
+  }
+}

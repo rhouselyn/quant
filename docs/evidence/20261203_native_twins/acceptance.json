@@ -1,0 +1,30 @@
+{
+  "weekly_rows": 2120,
+  "max_abs_error": 2.6645352591003757e-15,
+  "manifest_sha": "a8e6907944cb01d56496a3f84d881ea5483feb6bbf953aa45a1c763ac7c28a7e",
+  "complete_sha": "a4c0cb5acd9f3f00ea88cdaab4534e48c4713bf22338302f26e1d5f170844411",
+  "selection": {
+    "selected": "BASE",
+    "eligible": [],
+    "metrics": "978071ff5e4ef32085b6bf33bde4d3e36a6a773a699b8916ea00ba458da54a1a",
+    "fit": "409e019b7a76c0f0a582580ae89819dc991014befb58e5b0ecf1707dd23d0cbc"
+  },
+  "result": {
+    "selected": "BASE",
+    "historical_gate": false,
+    "files": {
+      "fit.json": "409e019b7a76c0f0a582580ae89819dc991014befb58e5b0ecf1707dd23d0cbc",
+      "selection.json": "058ba161539a208b9dadf4c45a16138458d1600ac01a3421c999d941712d9412",
+      "test_events.parquet": "9df9aaad30f998bf220c1cb37225a59530cc967cc92a05838769517f8b86b729",
+      "test_metrics.csv": "477dcb5d12a1b25e9153661710749d2bb97541ba6ce032efc3d56793e0d4d344",
+      "test_payoffs.csv": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "test_stocks.parquet": "40dd1a977fd104c4ea897cccfc08164945fc48eec7e6c8fe4595606d43421b83",
+      "test_weeks.parquet": "31af15cde26e67f94032c7099c3ebe042219eeb153555107e4207e825684fa90",
+      "validation_events.parquet": "61118149bb767f4efdde6f3b036fc5218cbc9d3a6db28e3ac10fb89c0c6ba472",
+      "validation_metrics.csv": "978071ff5e4ef32085b6bf33bde4d3e36a6a773a699b8916ea00ba458da54a1a",
+      "validation_payoffs.csv": "f656eef4dc211139d46ca2f85db6cfbcc33d4048905782cbd068c2890ffdae53",
+      "validation_stocks.parquet": "843d07ccde94da12f887989a5d2fa1365727c386a1d06aa0f95d8a85bbbca14a",
+      "validation_weeks.parquet": "dd80cb9eff24eec1020a3040a443f396dd1b33240f24abb44127b9b9f9326f4d"
+    }
+  }
+}

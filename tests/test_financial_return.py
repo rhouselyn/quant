@@ -55,6 +55,12 @@ def test_exact_parameter_budget(variant, expected):
                if not n.startswith(('encoder.', 'final_norm.'))) == expected
 
 
+def test_attention_sink_config_reaches_financial_encoder():
+    cfg = config(attention_sink_token=True)
+    model = build_model(cfg, np.arange(12)//6, prep(cfg))
+    assert model.encoder.sink_token.shape == (1, 1, cfg['d_model'])
+
+
 def test_market_history_causal_batch_and_frozen_adaln(tmp_path):
     t = 10
     cfg = config()

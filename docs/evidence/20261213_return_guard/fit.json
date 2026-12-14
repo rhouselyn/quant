@@ -1,0 +1,27 @@
+{
+  "training": 355,
+  "last": "2017-12-15",
+  "readout": "public_only",
+  "slots": 52,
+  "memory": "2d28d4bb7cfb79fb8b1fbd11c23862a0fae8fe5b8c5274e20e6695c29d99b9e4",
+  "cost": 0.003,
+  "columns": [
+    "bar_ret1",
+    "bar_ret5",
+    "bar_ret20",
+    "bar_ret60",
+    "bar_close_pos",
+    "bar_amount_z20",
+    "vol_gap",
+    "breadth",
+    "dispersion",
+    "L_ret1",
+    "L_ret20",
+    "L_range5",
+    "L_amount_z20",
+    "S_ret1",
+    "S_ret20",
+    "S_range5",
+    "S_amount_z20"
+  ]
+}

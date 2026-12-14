@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "record_id": "safe-residual-gate-v1",
+  "attempt": "a003",
+  "created_at": "2026-12-01T22:44:22+08:00",
+  "status": "complete",
+  "decision": {
+    "gate_pass": false,
+    "locked_lambda": 0.0,
+    "qualified_lambdas": [],
+    "fold_best_by_sharpe": {
+      "2019": 0.25,
+      "2020": 0.0
+    },
+    "test_ls50_10bp": {
+      "cagr": 0.18446651282710197,
+      "max_drawdown": 0.14082336626969327,
+      "sharpe": 1.2610128278760724,
+      "mean_net_bps": 35.162658157753974,
+      "safe_equals_base_atol": 1e-12
+    }
+  },
+  "versioned_files": [
+    {
+      "path": "docs/research_20261201_safe_residual_gate_protocol.md",
+      "bytes": 2023,
+      "sha256": "840e6d8793d8f1f41ba85c7527c89cd21e9c03cf98bc763e2c716d2e8d574cc8"
+    },
+    {
+      "path": "docs/research_20261201_safe_residual_gate_results.md",
+      "bytes": 5130,
+      "sha256": "0065cef7810664e306fd8ed923683b76db32e8e81c92b5af13f20c84822c64f8"
+    },
+    {
+      "path": "scripts/run_surrogate_residual_suite.py",
+      "bytes": 50074,
+      "sha256": "2b62214a4f4e1885b979facceda7c7bb9393db1b3e49944bfe3867fb5cb8d2ca"
+    },
+    {
+      "path": "tests/test_surrogate_residual_suite.py",
+      "bytes": 3074,
+      "sha256": "4be33f32a3544e8557c7c560a2a39273581d41c3bf6daf0a0f95296fb63e0b34"
+    }
+  ],
+  "local_machine_files": [
+    {
+      "path": "outputs/surrogate_residual_suite_v1/attempts/a003/input_manifest.json",
+      "bytes": 17918,
+      "sha256": "63f8564fc40ff276f5f7ead7f8f62df6cc77047e7725ee5394e09513ba17574f"
+    },
+    {
+      "path": "outputs/surrogate_residual_suite_v1/attempts/a003/rule_lock.json",
+      "bytes": 478,
+      "sha256": "c57d61e188b2fced03f75ae699c2524a407317f304d6dc4e2cf33a10177ec6c1"
+    },
+    {
+      "path": "outputs/surrogate_residual_suite_v1/attempts/a003/jobs.json",
+      "bytes": 2364,
+      "sha256": "079c1feaf0fffc5fc2c5b3788874f6b1fa10a846f6ae4c771103717f7aece27e"
+    },
+    {
+      "path": "outputs/surrogate_residual_suite_v1/safe_gate/preflight.json",
+      "bytes": 355,
+      "sha256": "3707c497fb3f02ad98cd082083e41de1ff6ad12e39f9075c6ec6b582b8f28a26"
+    },
+    {
+      "path": "outputs/surrogate_residual_suite_v1/safe_gate/lock.json",
+      "bytes": 218,
+      "sha256": "a5266e46a0c463863c890df7de8232576742f5196a98da238353e9b165ec965a"
+    },
+    {
+      "path": "outputs/surrogate_residual_suite_v1/safe_gate/fold_metrics.csv",
+      "bytes": 2379,
+      "sha256": "ed4053209ac437cf2429fa98aea6a872614943aea34dbb40a9ba8d691a2f3cda"
+    },
+    {
+      "path": "outputs/surrogate_residual_suite_v1/safe_gate/test_metrics.csv",
+      "bytes": 1542,
+      "sha256": "a307b1f4ea886b8a8461246216d63491955a70204513101c5f24877b7a27bbf7"
+    },
+    {
+      "path": "outputs/surrogate_residual_suite_v1/safe_gate/test_paired.csv",
+      "bytes": 263,
+      "sha256": "4d9301441b0c15536c01976ae58a8887c69727254558e5affef4e2ec4a6fa33e"
+    },
+    {
+      "path": "outputs/surrogate_residual_suite_v1/safe_gate/projection_folds.json",
+      "bytes": 1452,
+      "sha256": "e9bda4c9254a33f668a7944304af9fa1204017e5d2c8eec7537250803aa31075"
+    },
+    {
+      "path": "outputs/surrogate_residual_suite_v1/safe_gate/complete.json",
+      "bytes": 1560,
+      "sha256": "4d05fe986f21b2bb2391c887cebedb394b6fd9f96f60b3206a369796a9b3d363"
+    },
+    {
+      "path": "outputs/research_worker_v1/queue/state/safe_residual_a003_preflight.json",
+      "bytes": 497,
+      "sha256": "33d2b5d7d61ddaf94170e4226a764b4bd17380a97e47c0262f4213ee145b407c"
+    },
+    {
+      "path": "outputs/research_worker_v1/queue/state/safe_residual_a003_evaluate.json",
+      "bytes": 496,
+      "sha256": "fcd0adc6a0254f291ab7ad81e3d13d6c883293f52d9637e5c39ec6fcdfeaeff3"
+    }
+  ],
+  "verification": {
+    "pytest": "16 passed",
+    "worker_states": {
+      "safe_residual_a003_preflight": "done/exit0/no-missing-output",
+      "safe_residual_a003_evaluate": "done/exit0/no-missing-output"
+    },
+    "experiment_tree": "209 nodes, 355 links, render check passed",
+    "working_script_matches_frozen": true,
+    "protocol_matches_input_manifest": true
+  },
+  "backup": {
+    "full_outputs": "local-only, not copied into Git",
+    "cross_machine": false,
+    "reproducibility": "decision and hashes are archived; full rerun requires the ignored local inputs listed by input_manifest.json"
+  }
+}

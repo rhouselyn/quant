@@ -1,0 +1,47 @@
+{
+  "tokens": {
+    "42": {
+      "raw": {
+        "errors": 0,
+        "max_abs": 2.086162567138672e-07,
+        "finite": 2805750,
+        "missing": 0
+      },
+      "original": {
+        "errors": 0,
+        "max_abs": 2.086162567138672e-07,
+        "finite": 2805750,
+        "missing": 0
+      }
+    },
+    "43": {
+      "raw": {
+        "errors": 0,
+        "max_abs": 1.9371509552001953e-07,
+        "finite": 2805750,
+        "missing": 0
+      },
+      "original": {
+        "errors": 0,
+        "max_abs": 1.9371509552001953e-07,
+        "finite": 2805750,
+        "missing": 0
+      }
+    },
+    "44": {
+      "raw": {
+        "errors": 0,
+        "max_abs": 5.457550287246704e-07,
+        "finite": 2805750,
+        "missing": 0
+      },
+      "original": {
+        "errors": 0,
+        "max_abs": 5.457550287246704e-07,
+        "finite": 2805750,
+        "missing": 0
+      }
+    }
+  },
+  "file": "30549a86fa633817189dcec125be80fc5979bdcf2013cf649c194fffcf49a774"
+}

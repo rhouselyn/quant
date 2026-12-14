@@ -1,0 +1,10 @@
+{
+  "selected": [
+    "REGRET"
+  ],
+  "files": {
+    "validation_lock.json": "f930918c65ee88fb9d597d9bc2eacb21c4116271cf9bb82f2a0513fa2258c91d",
+    "validation_weekly.parquet": "1ab368a102475fbce41378a23d558d455aa56f85d58eb425e07e84cf5d502084",
+    "validation.json": "40a48b1f35f86deaaac28ea1c813beaceeeb5d110b8acecc5b06f2830d1833c7"
+  }
+}

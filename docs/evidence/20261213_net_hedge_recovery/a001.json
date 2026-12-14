@@ -1,0 +1,125 @@
+{
+  "jobs_hash": "fe755df7b73be846b0d6a8fa1d407a52cd46813c1f33ac3551547e025828fed6",
+  "manifest": "52b497e2f2afe1d7c5eeef26abb53436ed48594ddb9eb70cbd3ad2027e414ef9",
+  "receipts": {
+    "net_hedge_a001_preflight": {
+      "state": {
+        "id": "net_hedge_a001_preflight",
+        "attempt": "net_hedge-a001",
+        "job_digest": "9d2e48faef976c27ca5b4b2148397af6dece1189ad3c0b9861f83947d1cc2375",
+        "state": "failed",
+        "worker": {
+          "pid": 34100,
+          "create_time": 1796923018.2761765
+        },
+        "heartbeat": 1797105884.8720787,
+        "child": {
+          "pid": 45972,
+          "create_time": 1797105882.4272006
+        },
+        "command_index": 0,
+        "exit_codes": [
+          1
+        ],
+        "missing_outputs": [
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\net_hedge_v1\\a001\\ready.json"
+        ],
+        "finished_at": 1797105884.8700788
+      },
+      "log_sha256": "96e1bed6dbf2328604f518e6c7fff27f44a84a3448a27efec775badf4a9dacb4",
+      "exception": [
+        "Traceback (most recent call last):",
+        "  File \"C:\\Users\\14815\\Projects\\quant\\outputs\\net_hedge_v1\\a001\\source\\run_net_hedge.py\", line 147, in <module>",
+        "    hybrid_trial.run(sys.modules[__name__])",
+        "  File \"C:\\Users\\14815\\Projects\\quant\\outputs\\net_hedge_v1\\a001\\source\\hybrid_trial.py\", line 147, in run",
+        "    {'preflight':model.preflight,'fit':model.fit,'plan':lambda:commit('validation',model,model.ARMS),",
+        "                                       ^^^^^^^^^",
+        "AttributeError: module '__main__' has no attribute 'fit'"
+      ]
+    },
+    "net_hedge_a001_fit": {
+      "state": {
+        "id": "net_hedge_a001_fit",
+        "attempt": "net_hedge-a001",
+        "job_digest": "ebdf24d1c0c84ac242390e98cdbea75aea896bcc157fc184dcc0f87b10e4322a",
+        "state": "BLOCKED",
+        "worker": {
+          "pid": 34100,
+          "create_time": 1796923018.2761765
+        },
+        "heartbeat": 1797105886.7488983,
+        "reason": "dependency failed"
+      }
+    },
+    "net_hedge_a001_plan": {
+      "state": {
+        "id": "net_hedge_a001_plan",
+        "attempt": "net_hedge-a001",
+        "job_digest": "3239b4f2494c53bb305325a4a6cffccff6b911bdbaba3451334a5e92c08bd7c7",
+        "state": "BLOCKED",
+        "worker": {
+          "pid": 34100,
+          "create_time": 1796923018.2761765
+        },
+        "heartbeat": 1797105886.7572212,
+        "reason": "dependency failed"
+      }
+    },
+    "net_hedge_a001_validation": {
+      "state": {
+        "id": "net_hedge_a001_validation",
+        "attempt": "net_hedge-a001",
+        "job_digest": "01a7ccc66dc312f2c6adcaf8c82f2308ed601f09f6cbb4befaf030b3b916b34e",
+        "state": "BLOCKED",
+        "worker": {
+          "pid": 34100,
+          "create_time": 1796923018.2761765
+        },
+        "heartbeat": 1797105886.7695365,
+        "reason": "dependency failed"
+      }
+    },
+    "net_hedge_a001_conditional": {
+      "state": {
+        "id": "net_hedge_a001_conditional",
+        "attempt": "net_hedge-a001",
+        "job_digest": "63ee18f0c3d036daa23d3fe82253c721a005ff8d6fdbfe3671f8e3be8d0a2e3c",
+        "state": "BLOCKED",
+        "worker": {
+          "pid": 34100,
+          "create_time": 1796923018.2761765
+        },
+        "heartbeat": 1797105893.0612266,
+        "reason": "dependency failed"
+      }
+    },
+    "net_hedge_a001_history": {
+      "state": {
+        "id": "net_hedge_a001_history",
+        "attempt": "net_hedge-a001",
+        "job_digest": "7b381b966b21248f99d7b39ae82e8fd255ca421a2a4ad69acf3ef188378ab012",
+        "state": "BLOCKED",
+        "worker": {
+          "pid": 34100,
+          "create_time": 1796923018.2761765
+        },
+        "heartbeat": 1797105893.0752308,
+        "reason": "dependency failed"
+      }
+    },
+    "net_hedge_a001_report": {
+      "state": {
+        "id": "net_hedge_a001_report",
+        "attempt": "net_hedge-a001",
+        "job_digest": "0623edb752ce2b4555287598050910a25e6c32cf50b1a7fdae925888c46c70b8",
+        "state": "BLOCKED",
+        "worker": {
+          "pid": 34100,
+          "create_time": 1796923018.2761765
+        },
+        "heartbeat": 1797105893.0890617,
+        "reason": "dependency failed"
+      }
+    }
+  }
+}

@@ -1,0 +1,240 @@
+[
+  {
+    "id": "family_review_a001_preflight",
+    "attempt": "family_review-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\family_review_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\family_review_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\family_review_v1\\a001\\source\\run_family_review.py",
+        "preflight"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\family_review_v1\\a001\\ready.json"
+    ],
+    "needs_states": [
+      "additive_weights_a001_report",
+      "analogue_policy_a001_report",
+      "angular_head_a001_report",
+      "bce_timing_a001_report",
+      "brier_switch_a001_report",
+      "candidate_paths_a001_report",
+      "conflict_cash_a001_report",
+      "daily_edge_a001_report",
+      "daily_marks_a001_report",
+      "december_book_a002_report",
+      "direct_policy_a001_report",
+      "downside_guard_a001_report",
+      "equity_guard_a001_report",
+      "head_rotation_a001_report",
+      "horizon_mandate_a001_report",
+      "hybrid_independent_a001_report",
+      "joint_budget_a001_report",
+      "linear_margin_a001_report",
+      "market_state_a002_report",
+      "matched_value_a001_report",
+      "mean_policy_a001_report",
+      "member_rotation_a001_report",
+      "net_exposure_a001_report",
+      "net_hedge_a002_report",
+      "next_value_a001_report",
+      "paired_risk_a001_report",
+      "policy_rebuild_a001_report",
+      "regret_hedge_a001_report",
+      "return_guard_a001_report",
+      "risk_rebuild_a002_report",
+      "scenario_budget_a001_report",
+      "short_disagreement_a001_report",
+      "sleeve_factorial_a001_report",
+      "stress_budget_a001_report",
+      "year_panel_a001_report"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "family_review_a001_w295",
+    "attempt": "family_review-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\family_review_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\family_review_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\family_review_v1\\a001\\source\\run_family_review.py",
+        "w295"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\family_review_v1\\a001\\w295.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\family_review_v1\\a001\\bands_295_8.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\family_review_v1\\a001\\bands_295_4.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\family_review_v1\\a001\\bands_295_13.parquet"
+    ],
+    "needs_states": [
+      "family_review_a001_preflight"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "family_review_a001_w153",
+    "attempt": "family_review-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\family_review_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\family_review_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\family_review_v1\\a001\\source\\run_family_review.py",
+        "w153"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\family_review_v1\\a001\\w153.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\family_review_v1\\a001\\bands_153_8.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\family_review_v1\\a001\\bands_153_4.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\family_review_v1\\a001\\bands_153_13.parquet"
+    ],
+    "needs_states": [
+      "family_review_a001_w295"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "family_review_a001_w255",
+    "attempt": "family_review-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\family_review_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\family_review_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\family_review_v1\\a001\\source\\run_family_review.py",
+        "w255"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\family_review_v1\\a001\\w255.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\family_review_v1\\a001\\bands_255_8.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\family_review_v1\\a001\\bands_255_4.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\family_review_v1\\a001\\bands_255_13.parquet"
+    ],
+    "needs_states": [
+      "family_review_a001_w153"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "family_review_a001_w302",
+    "attempt": "family_review-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\family_review_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\family_review_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\family_review_v1\\a001\\source\\run_family_review.py",
+        "w302"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\family_review_v1\\a001\\w302.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\family_review_v1\\a001\\bands_302_8.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\family_review_v1\\a001\\bands_302_4.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\family_review_v1\\a001\\bands_302_13.parquet"
+    ],
+    "needs_states": [
+      "family_review_a001_w255"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "family_review_a001_report",
+    "attempt": "family_review-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\family_review_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\family_review_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\family_review_v1\\a001\\source\\run_family_review.py",
+        "report"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\family_review_v1\\a001\\summary.json"
+    ],
+    "needs_states": [
+      "family_review_a001_w302"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  }
+]

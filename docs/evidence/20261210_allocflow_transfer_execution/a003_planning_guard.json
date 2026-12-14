@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "checked_paths": [
+    "docs/research_20261210_allocflow_transfer_a003_protocol.md",
+    "docs/research_20261210_allocflow_transfer_execution.md",
+    "docs/experiment_tree.json",
+    "docs/experiment_tree.html",
+    "docs/experiment_ledger.md",
+    "docs/evidence/20261210_allocflow_transfer_execution/a003_planning_guard.json"
+  ],
+  "manifests_examined": 7,
+  "hits": []
+}

@@ -1,0 +1,12 @@
+{
+  "arms": [
+    "MONTH",
+    "WEEK",
+    "BOTH"
+  ],
+  "files": {
+    "test_scenarios.parquet": "55a989cd5e3f81282643158143bcb3be00c3cdf81b1c76d8fd5efaca2e483d5b",
+    "test_allocation.parquet": "9e80752216bff1e6ac6b154a6043cad57b86594506354f8a1f94685d2deeedff",
+    "test_intents.parquet": "d13193b269bba802af3e9760b9b44d453e6985e4fb432a9bf1e111feb3e77ecf"
+  }
+}

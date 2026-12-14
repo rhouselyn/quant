@@ -1,0 +1,79 @@
+{
+  "checked_at": "2026-12-04T03:12:50.829448+08:00",
+  "execution_complete": true,
+  "economic_gate_passed": false,
+  "jobs": [
+    {
+      "id": "payoff_argmax_a001_preflight",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796324846.7786043
+    },
+    {
+      "id": "payoff_argmax_a001_validation",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796324880.6156108
+    },
+    {
+      "id": "payoff_argmax_a001_history",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796324909.4485264
+    },
+    {
+      "id": "payoff_argmax_a001_report",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796324924.0336185
+    }
+  ],
+  "input_files_verified": 142,
+  "published_hashes_verified": 15,
+  "manifest_sha256": "982bfa573a9e80c2654a3a446fb888a026eb8bb2a70ec9fe2c3fdb33d7150617",
+  "complete_sha256": "a995dcca8d82711e29a1962fc2a00ef499de3dd66cb326027cb7824fdd645e6f",
+  "summary_sha256": "7381bee59497411d929d27acc9cacccbbb5c6611d5c35b7e9cc11e6b338b1a1d",
+  "argmax_action_checks": 612,
+  "fee_week_rows_independently_rebuilt": 918,
+  "max_ledger_error": 1.3322676295501878e-15,
+  "parent_probabilities_exact": true,
+  "parent_weights_exact": true,
+  "base_both_phases_exact": true,
+  "gates": {
+    "CASH": {
+      "cagr": false,
+      "weekly_net": false,
+      "sharpe": false,
+      "drawdown": false,
+      "both_validation_periods": false
+    },
+    "CASH_HALF": {
+      "cagr": false,
+      "weekly_net": false,
+      "sharpe": false,
+      "drawdown": false,
+      "both_validation_periods": false
+    }
+  },
+  "candidate_history_not_generated": true,
+  "logs_stable": true,
+  "live_processes": [],
+  "active_manifest_count": 10,
+  "write_hits": {
+    "C:\\Users\\14815\\Projects\\quant\\docs\\INDEX.md": [],
+    "C:\\Users\\14815\\Projects\\quant\\docs\\experiment_ledger.md": [],
+    "C:\\Users\\14815\\Projects\\quant\\docs\\experiment_tree.json": [],
+    "C:\\Users\\14815\\Projects\\quant\\docs\\experiment_tree.html": [],
+    "C:\\Users\\14815\\Projects\\quant\\docs\\research_20261204_payoff_argmax_results.md": [],
+    "C:\\Users\\14815\\Projects\\quant\\docs\\evidence\\20261204_payoff_argmax\\acceptance.json": []
+  },
+  "tests": "11 passed in 20.06s"
+}

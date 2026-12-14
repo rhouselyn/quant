@@ -1,0 +1,11 @@
+{
+  "arms": [
+    "AVGD",
+    "AVGS"
+  ],
+  "files": {
+    "validation_allocation.parquet": "471a0f26de84a808ed886388737b6913968e3688a9ca7c86ae19a19db12c107a",
+    "validation_intents.parquet": "ac67aed78d9e63e84fde74772a91b3988417496fa3fa5412bdfb89fa6c480d35",
+    "validation_scenarios.parquet": "eb6810f6d59c65d429ec8b3b8bf3453d5655621b151336d4327523ea49f861ff"
+  }
+}

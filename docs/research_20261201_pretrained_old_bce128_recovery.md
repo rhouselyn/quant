@@ -1,0 +1,9 @@
+# 本批执行修复01：恢复调用者的CUDA可见性
+
+2026-12-01 Asia/Shanghai。冻结训练协议不变；在CPU十二头和窗口准备完成、GPU编码与本批测试评分前发现。
+
+旧回放依赖replay_industry_allocation在模块导入时将CUDA_VISIBLE_DEVICES设为空，影响同进程后续GPU编码。调用方在导入旧助手前保存该环境变量，导入后恢复原值。只修改本批runner，不改旧助手、不改BCE、训练/验证/历史、名单、标签、权重、窗口、随机数、优化器或选步。
+
+仅停止了本批等待进程40356及其包装器36364；DyT持有的gpu.lock未动。原input_manifest、源码、task_audit、windows、状态和日志保存在outputs/pretrained_old_bce128_v1/recovery_01。新prepare检查旧身份清单中仅本批runner源码变化，所有旧数据/依赖必须同SHA；新清单引用旧清单。原十二个CPU头和窗口在新身份下继续逐文件验证复用；窗口原身份保留，window_reuse.json记录跨版本复用。task_audit在新身份下重新核对，不重新训练已完成的相同CPU头。额外增加环境副作用回归测试；尚未生成或读取本批新测试logit。
+
+附加独立验收/报告进程只读取完成产物，源码另由report_manifest.json冻结。完整新流程仍为24头2400步、双book9440周，不扩大实验集合。

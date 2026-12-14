@@ -1,0 +1,25 @@
+{
+  "inputs": 778,
+  "history": false,
+  "clock": "ffb1fc65f54b828263a5f2acf2d3e20ab339b396c56da2009a0ddd336fdccd37",
+  "resume": true,
+  "arms": [
+    "PROXYROLL",
+    "LEGROLL"
+  ],
+  "years": {
+    "validation": [
+      2018,
+      2019,
+      2020
+    ],
+    "test": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ]
+  }
+}

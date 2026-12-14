@@ -1,0 +1,14 @@
+{
+  "selected": [
+    "LINE",
+    "CURVE"
+  ],
+  "files": {
+    "validation.json": "50e11936f0413c65c4080e4ea1975ef561f52cf17be7e6072b578004d591fa17",
+    "validation_lock.json": "ce2d35a4b2b0f0207715f7302222cc99bf023bea317a648785e744a5dfc43151",
+    "validation_weekly.parquet": "41ddcbad3588fcf5cb5a829708538ee5cdb40b88c44c879b0f0eebacbe2e1244",
+    "fit_42.json": "391302477901d25bd99718d909f2ce4c00e82da74007ae47ea044cf9239a4c64",
+    "fit_43.json": "6be1c5c2b0112463fc3bb4bfa72cceb32f0fd9d630aad6b9fa0c424eb7993cfe",
+    "fit_44.json": "813fdefc2aa8c923640f5ae94dcacb46eff4674cfde7b4be361171119a967505"
+  }
+}

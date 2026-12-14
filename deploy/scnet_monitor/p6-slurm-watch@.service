@@ -1,0 +1,27 @@
+[Unit]
+Description=SCNet Slurm terminal state and release receipts for %i
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=scnet-monitor
+Group=scnet-monitor
+WorkingDirectory=/opt/scnet-monitor
+Environment=HOME=/opt/scnet-monitor
+Environment=PYTHONDONTWRITEBYTECODE=1
+ExecStart=/usr/bin/python3 /opt/scnet-monitor/p6_slurm_watch.py /opt/scnet-monitor/slurm-watch/%i
+Restart=on-failure
+RestartSec=45
+UMask=0077
+Nice=10
+CPUQuota=50%
+MemoryMax=900M
+TasksMax=192
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectHome=true
+ProtectSystem=strict
+ReadWritePaths=/opt/scnet-monitor
+
+[Install]
+WantedBy=multi-user.target

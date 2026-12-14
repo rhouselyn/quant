@@ -1,0 +1,42 @@
+{
+  "paired_risk_a001_preflight": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797105890.5629222,
+      "job_digest": "7ad8ce067b92e76cb3120f830a84c3adcfbdf5c1ed2d560ac75fafdab3f6894b"
+    },
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "duration": 3.677
+  },
+  "paired_risk_a001_validation": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797105901.7334642,
+      "job_digest": "043357bea00e639ebd66ac6979d4feaa346118c5ef9498c57d8a9904396d8a18"
+    },
+    "log_hash": "b6299c9f7509087c16ddc414ad69b914b27fd08ee7a6c813d98025a650fbbb30",
+    "duration": 8.675
+  },
+  "paired_risk_a001_history": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797105916.6168368,
+      "job_digest": "d07b76d147b68b9e4237e691365b8953481d9356d7e2c281ebd84a5d7ec91534"
+    },
+    "log_hash": "44e7bd1e81dfd29779a5f94aa79d58a3057f731ec425a44b9329f11b0a8920c0",
+    "duration": 12.357
+  },
+  "paired_risk_a001_report": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797105922.4642353,
+      "job_digest": "295ec2512a192ac64e823be427d0fa9724c79eed1b710456dd0b9e375cf89527"
+    },
+    "log_hash": "c789b0ac7e129f9f4739a208799d1329dc95792b8fec58da3d8a39400263e7e3",
+    "duration": 2.706
+  }
+}

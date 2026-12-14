@@ -1,0 +1,39 @@
+{
+  "scores": "CONV_LIST",
+  "orders": "3bd575661d1f855cb8502f3e12a83b81b21a924127309589f973b1d7e1091e05",
+  "weekly": "f9695b7832b8fe7c9caa418ea5ffd4668884f1449d5997af41408b0517808b9b",
+  "results": [
+    {
+      "side": "L",
+      "group": "incumbent",
+      "weeks": 153,
+      "stocks": 19.9281045751634,
+      "tercile_gap_bps": 51.99163812791468,
+      "spearman": 0.026887495593353964
+    },
+    {
+      "side": "L",
+      "group": "other",
+      "weeks": 153,
+      "stocks": 525.6013071895425,
+      "tercile_gap_bps": 26.401414019541185,
+      "spearman": 0.026159724748589932
+    },
+    {
+      "side": "S",
+      "group": "incumbent",
+      "weeks": 140,
+      "stocks": 13.4,
+      "tercile_gap_bps": 123.4546532483145,
+      "spearman": 0.09101394861551378
+    },
+    {
+      "side": "S",
+      "group": "other",
+      "weeks": 140,
+      "stocks": 85.58571428571429,
+      "tercile_gap_bps": -2.0510182850949645,
+      "spearman": 0.03537634908147978
+    }
+  ]
+}

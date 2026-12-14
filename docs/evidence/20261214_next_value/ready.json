@@ -1,0 +1,14 @@
+{
+  "clock": {
+    "start": "2011-01-07",
+    "end": "2017-12-15",
+    "days": 356,
+    "valid": 355,
+    "latest": "2017-12-25T18:00:00+08:00"
+  },
+  "rows": 355,
+  "usable": 340,
+  "file": "15031925b1fdedc8643973be33134419be47e01990598a719d00263ca8dc23e1",
+  "memory": "2d28d4bb7cfb79fb8b1fbd11c23862a0fae8fe5b8c5274e20e6695c29d99b9e4",
+  "path_tests": 256
+}

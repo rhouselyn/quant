@@ -1,0 +1,1089 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>组合研究 · 同窗比较</title>
+<style>
+:root{color-scheme:light;--ink:#172e37;--dim:#53666c;--line:#d2dddf;--g:#056c57;--a:#974328}
+*{box-sizing:border-box}body{margin:0;background:#f4f6f4;color:var(--ink);font:14px/1.6 "Microsoft YaHei UI",system-ui,sans-serif;font-variant-numeric:tabular-nums}main{max-width:1600px;padding:24px clamp(12px,3vw,52px) 40px;margin:auto}header,nav,.tools,.heading{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header{border-top:3px solid #17454a;padding-top:13px}h1,h2,p{margin:0}h1{font-size:clamp(23px,2.4vw,35px);font-weight:700;letter-spacing:1px}h2{font-size:16px}p,.sub,footer{color:var(--dim)}a{color:#145e76;text-underline-offset:3px}.tools{justify-content:flex-start;padding:16px 0 8px;gap:8px}.tools label{font-weight:bold}select,button,input{font:inherit;color:inherit;max-width:100%;background:white;border:1px solid #b6c7ca;border-radius:5px;padding:6px 9px;cursor:pointer}input{width:160px;cursor:text}button:hover,select:hover{border-color:#166862}button[aria-pressed=true]{color:white;background:#194649;border-color:#194649}
+.panels{display:grid;grid-template-columns:1.1fr 1fr;gap:14px;margin:12px 0 18px}section{background:white;border:1px solid var(--line);border-radius:10px;min-width:0;padding:15px 18px}
+#plot{display:block;width:100%;height:270px;overflow:visible}#near{font-size:12px;padding:4px 8px}#plot circle{cursor:pointer}.tip{font-size:12px;color:var(--dim)}.teal,.pos{color:var(--g)}.neg{color:var(--a)}.gold{color:#a95b14}.sub{font-size:13px}#focus{font-size:19px}.key{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:12px 0}.key>div{padding:5px 8px;border-top:2px solid #bed8d1;background:#f6f9f8}.key strong{font-size:clamp(16px,1.45vw,22px);display:block;white-space:nowrap}
+#proof{padding:9px 0 6px;border-top:1px solid var(--line)}#origin{font-size:12px;overflow-wrap:anywhere}.scroll{overflow:auto;max-height:65vh;border:1px solid var(--line);border-radius:8px;background:white;margin-top:8px}
+table{width:100%;border-spacing:0;text-align:right;white-space:nowrap;font-size:13px}th,td{padding:9px 10px;border-bottom:1px solid #e5ebec}th{position:sticky;top:0;z-index:2;background:#1e3d47;color:white;font-weight:500}th button{border:0;font-size:13px;padding:0;background:transparent}td{background:white}tr{cursor:pointer}tr>:first-child{position:sticky;left:0;text-align:left;z-index:1;max-width:320px;white-space:normal;min-width:155px}thead tr>:first-child{z-index:3}tr>:nth-child(2){text-align:left}.base td{background:#eaf0f8;color:#254268}.picked td{background:#def1ea;font-weight:600}tr:hover td{background:#eef6f4}td button{font-weight:600;text-align:left;background:none;border:0;padding:0}td small{color:#62717a;font-weight:400}.sep{border-left:2px solid var(--line)}footer{font-size:13px;margin-top:12px}svg text{font-size:12px;fill:#53666c}svg circle{cursor:pointer}.pill{font-weight:600;color:#28545c}
+@media(max-width:850px){.panels{grid-template-columns:1fr}section{padding:12px}.key{gap:4px}.key>div{padding:4px}.key strong{font-size:16px}#plot{height:195px}.tools{gap:5px}nav{font-size:12px}td,th{padding:7px 8px}tr>:first-child{min-width:132px}.scroll{max-height:75vh}}
+@media(max-width:460px){.key{grid-template-columns:repeat(2,1fr)}#focus{font-size:17px}select,input{font-size:13px}}
+
+#comparison,#inspection{margin-bottom:16px;padding:12px 16px}
+#inspection summary{cursor:pointer}#rule>summary{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+#rule>summary::before{content:'▸';color:#1a6660}#rule[open]>summary::before{content:'▾'}
+#costSummary{margin-left:auto}#costGrid,#inspectTools{margin-top:12px}#components{margin:10px 0}
+#components .scroll{max-height:310px;margin:8px 0}#dCost{margin:6px 0}#inspection[hidden]{display:none}
+#comparison summary{display:flex;align-items:center;justify-content:space-between;gap:10px;cursor:pointer;flex-wrap:wrap;list-style:none}
+#comparison summary::-webkit-details-marker{display:none}
+#comparison summary::before{content:'▸';color:#1a6660}
+#comparison details[open] summary::before{content:'▾'}
+#comparison summary b{margin-right:auto;color:#21414a}
+#comparison .scroll{margin-top:10px}
+#history tr>:first-child{min-width:114px}
+#history td,#history th{padding:6px 8px}
+#history tr>:nth-child(2){text-align:right}
+#history tr.here td{background:#e2f3eb}
+#curve{width:100%;height:168px;display:block}
+#trajectory{margin-top:12px}
+#curveinfo{min-height:21px;display:block}
+#status{padding:4px 0;font-size:12px;min-height:18px}
+#origin{overflow-wrap:anywhere}
+#curve path{vector-effect:non-scaling-stroke}
+#curve .cursor{stroke:#93a2a2;stroke-dasharray:2 2}
+#curve:focus-visible{outline:2px solid #126d66;outline-offset:2px}
+#origin a{display:inline-block}
+#comparison summary > .tip{overflow-wrap:anywhere}
+@media(max-width:640px){#comparison{padding:10px}#comparison summary>.tip{width:100%}#history tr>:first-child{min-width:85px}#curve{height:144px}}
+#original{margin:18px 0 8px;padding:13px 17px}#original summary{cursor:pointer;color:#244649}#rawSource{overflow-wrap:anywhere;margin-top:6px}#rawSearch{width:213px}#rawTable td:first-child{overflow-wrap:anywhere;min-width:210px}#rawTable td:nth-child(2){text-align:left}#originalRows{height:auto;max-height:56vh;margin-top:9px}#original button:disabled{cursor:default;opacity:.45}#rawTable button{overflow-wrap:anywhere}
+@media(max-width:650px){#rawTable td:first-child{min-width:122px;max-width:145px}#original{padding:11px}}
+#display{display:flex;flex-wrap:wrap;gap:4px}#risk:disabled{color:#5d7176;background:#e6eeec}
+#wrap th,#wrap td{padding:8px}#wrap th button{font-size:12px}
+#more{line-height:1.55}
+@media(max-width:600px){#display{width:100%}#display select{flex:1}#wrap td:first-child{white-space:normal;min-width:110px;max-width:130px}#wrap td:first-child button{white-space:normal}}
+.research{margin-top:14px;padding:12px 17px}.research summary{cursor:pointer}.research .tools{margin:14px 0}.research tr{cursor:default}.research .scroll{margin:10px 0}.research td:nth-child(n+2){text-align:right}.research th{text-align:right}.research th:first-child{text-align:left}
+#eTracks{display:grid;gap:16px;margin:18px 0}.trackRow{display:grid;grid-template-columns:110px minmax(140px,1fr) 220px;gap:14px;align-items:center}.eTrack{height:16px;position:relative;background:#eff3f2;border-radius:10px}.eTrack span{position:absolute;display:block}.eBand{top:0;bottom:0;background:#bfded8;border-radius:8px}.eMed{top:-3px;bottom:-3px;width:2px;background:#185b57}.ePoint{width:17px;height:17px;top:0;border-radius:50%;background:#ae570a;box-shadow:0 0 0 2px white;transform:translateX(-50%)}
+@media(max-width:650px){.trackRow{grid-template-columns:86px minmax(140px,1fr);gap:6px}.trackRow .eValue{grid-column:2}.research{padding:10px}.research select{max-width:100%}.research .tools{gap:6px}.research tr>:first-child{min-width:88px}.research input{max-width:100%}}
+#fixedView{margin:10px 0;padding:10px 15px 8px}
+#pinBody .alias{font:11px/1.2 Consolas,monospace;color:#4d6674;letter-spacing:.1px}#pinPresets{display:flex;align-items:center;gap:5px;flex-wrap:wrap;margin:10px 0 7px}#pinExplain{margin-left:6px;flex:1;min-width:235px;line-height:1.5}
+#pinLatest{color:#115d56;border-color:#669d94}#fixedView summary{cursor:pointer}#pinInfo{margin-left:14px}#fixedView th,#fixedView td{padding:5px 7px}
+#fixedView .scroll{max-height:365px}#pinActions{margin-top:7px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}#pinActions span{margin-right:auto}
+#fixedView button:not(td button),#pinAccount{font-size:12px;padding:3px 8px}
+#borrowStress,#multiplicity{margin-bottom:12px;padding:12px 16px}#borrowStress summary,#multiplicity summary{cursor:pointer}
+@media(max-width:760px){#fixedView{padding:9px}#pinInfo{display:block;margin-left:0}#fixedView tr>:first-child{min-width:115px;max-width:128px}#fixedView .scroll{max-height:268px}}
+.bookColumns{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}.bookColumns>div{min-width:0}
+#bookMeter{display:flex;height:18px;overflow:hidden;border-radius:5px;max-width:830px;background:#e7ebed}
+#bookMeter span:first-child{background:#12745c}#bookMeter span+span{background:#a45236}
+#bookLegs{max-height:340px}#bookMore{margin:16px 0}#bookMore summary{color:var(--g)}
+#voteShape{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:18px 0 6px}
+#voteShape>div{padding:10px 12px 3px;background:#f3f7f6;border-radius:7px;min-width:0}
+#voteShape svg{display:block;width:100%;height:90px;cursor:crosshair;touch-action:pan-y}
+#voteShape span{float:right;color:var(--dim)}#rootPanel h3,#votePanel h3{margin:12px 0 6px}
+.research[hidden]{display:none}#borrowMode{margin:8px 0}#bookPrev,#bookNext{white-space:nowrap}
+@media(max-width:920px){.bookColumns,#voteShape{grid-template-columns:1fr;gap:5px}#voteShape svg{height:62px}#rootDetail .tools{align-items:stretch}}
+</style>
+<main>
+<header><div><h1>组合策略同窗比较</h1><p>混合基准为 B0 多头前 20、P6 线性空头后 10、旧 fixed_5 三头择向。</p></div>
+<nav><a href="#rootPanel" id="bookLink">逐周仓位</a><a href="#votePanel" id="voteLink">三百票调权</a><a href="#evidencePanel" id="evidenceLink">旧头检验</a><a href="#replacementPanel" id="newLink">替代头</a><a href="#rotationPanel" id="rotationLink">轮换明细</a><a href="#original" id="rawLink">查原表</a><a href="improvement_candidates.md">改进合集</a><a href="experiment_tree.html">实验树</a><a href="baseline_review_20261212.html">原始全量清单</a><a href="evidence/20261213_strategy_view/comparison.csv">下载 CSV</a></nav></header>
+<div class="tools"><select id="window" aria-label="研究窗口">
+<option value="295">历史 · 295 周</option><option value="153">验证 · 153 周</option><option value="255">截至 2025 · 255 周</option><option value="6">延伸 · 6 周</option><option value="301">连续 · 301 周</option><option value="1">11-27 · 单周</option><option value="7">延伸 · 7 周</option><option value="302">连续 · 302 周</option><option value="8">延伸 · 8 周</option><option value="303">连续 · 303 周</option><option value="191">后段 · 191 周</option><option value="297">单独评分 · 297 周</option></select>
+<select id="group" aria-label="范围"></select>
+<select id="head" aria-label="旧头依赖"><option value="">全部方向来源</option><option>无旧头</option><option>旧头限额</option><option>旧头</option><option>另训方向</option><option>单边</option><option>固定各半</option><option>固定配比</option><option>事后参照</option><option>见原批次</option></select>
+<select id="screen" aria-label="同窗比较条件"><option value="">全部表现</option><option value="wins">双费四项改善</option><option value="five">双费五项均改善</option><option value="triple">三窗五项均改善</option><option value="strong">五项均优且联合回撤少 1 pp</option><option value="dd">双费回撤更低</option><option value="growth">双费收益更高</option></select>
+<input type="search"  id="search" placeholder="筛选名称或实验" aria-label="筛选名称或实验">
+<button id="reset">重置</button></div>
+<div class="heading"><span id="period" class="sub"></span><div id="display"><select id="risk" aria-label="回撤口径"><option value="dd">周结回撤</option><option value="mark">周结＋每日收盘</option></select> <button id="mainfee">主费 · 10 bp</button> <button id="stress">压力 · 30 bp</button></div></div>
+<section id="fixedView"><details id="fixedPanel" open><summary><b>固定对照</b><span class="tip" id="pinInfo"></span></summary>
+<div id="pinPresets"><button id="pinLead" data-preset="lead">首选复验</button><button id="pinHeads" data-preset="heads">替代旧头</button><button id="pinRisk" data-preset="risk">保护仓位</button><button id="pinVote" data-preset="vote">近期调权</button><button id="pinSeeds" data-preset="seeds">跨初值分仓</button><button id="pinLabel" data-preset="label">按胜负调权</button><button id="pinClock" data-preset="clock">按时选步</button><button id="pinCash" data-preset="cash">同净仓留现</button><button id="pinTraining" data-preset="training">监督与重训</button><button id="pinDelay" data-preset="delay">敏感时换边</button><button id="pinInput" data-preset="inputs">换择向名单</button><button id="pinShort" data-preset="short">空头逐轮调权</button><button id="pinLong" data-preset="memory">多头记忆</button><button id="pinClear" data-preset="clear">日线可加</button><button id="pinLatest"></button><span class="tip" id="pinExplain"></span></div>
+<div class="scroll"><table aria-label="固定账户同窗比较"><thead id="pinTop"></thead><tbody id="pinBody"></tbody></table></div>
+<div id="pinActions"><span class="tip">从下方选取其他方案，点击“固定比较”加入此表。</span><button id="pinDelta">对基准差</button><button id="pinReset">恢复默认名单</button></div></details></section>
+<div class="panels">
+<section><div class="heading"><h2 id="plotheading">收益与回撤</h2><button id="near" aria-pressed="false">放大基准附近</button><span class="tip"><span class="gold">● 混合基准</span>　<span class="teal">● 选中账户</span>　点图或表格切换</span></div>
+<svg id="plot" role="img" aria-label="回撤横轴、收益纵轴的散点图"></svg><div id="legend" class="tip"></div></section>
+<section><div class="heading"><h2 id="focus"></h2><button id="pinAccount">固定比较</button><span class="pill" id="dep"></span></div>
+<div id="keys" class="key"></div><p id="proof"></p><p class="tip" id="more"></p><p id="notes"></p><div id="status"></div><div id="origin"></div></section>
+</div>
+<section id="comparison"><details id="expansion"><summary><b id="profile">跨窗口核验</b><span class="tip" id="verdict"></span></summary>
+<div class="scroll"><table id="history"></table></div>
+<div id="trajectory"><div class="heading"><b id="chartname"></b><div><button id="underwater">回撤</button> <button id="wealth">净值</button></div></div>
+<svg id="curve" role="img" tabindex="0" aria-label="选中账户与混合基准的逐周净值或回撤曲线，可用左右方向键查看"></svg>
+<span class="tip" id="curveinfo"></span></div>
+<p class="tip" id="boundary"></p></details></section>
+<section id="borrowStress" hidden><details id="borrowDetail"><summary><b>券源受限时的表现</b>　<span class="tip" id="borrowNote"></span></summary>
+<div id="borrowMode" hidden><label>缺券处理 <select id="borrowHow"><option value="basic">只缩空头</option><option value="reserve">多头同步调整，保持方向</option></select></label></div><div id="borrowGrid" class="scroll"></div><p class="tip"><span id="borrowRule"></span>逐股重算漂移、换手和借券费用。区间按 8 周配对块计算。名单不等于有券可借，比例为压力假设。</p>
+<a id="borrowOrigin" href="research_20261214_borrow_stress_results.md">查看假设和核对结果</a></details></section>
+<section id="locateStress" class="research" hidden><details id="locateDetail"><summary><b>逐只可借时的表现</b>　<span id="locateNote" class="tip"></span></summary>
+<p class="tip">假设 P6 里仅五只有券。按近 20 个交易日的成交额中位数或累计涨幅分组，其他股票共用分界。借不到的部分不转借，同步减少多头以保持目标方向。对照基准受同一限制。区间按 8 周循环块计算。</p>
+<div class="scroll" id="locateGrid"></div><p class="tip" id="locateRead"></p><div class="scroll" id="liteSupply"></div>
+<p class="tip"><a href="research_20261214_name_supply_results.md">四类逐券压力</a>　<a href="research_20261214_pair_kit_results.md">纯 P6 复核</a>　<a href="research_20261214_flow_supply_results.md">成交额调权复核</a>　模拟供给不代表真实库存。</p>
+</details></section>
+<section id="multiplicity" hidden><details id="familyDetail"><summary><b>多方案一起比较</b>　<span class="tip" id="familyNote"></span></summary>
+<div id="familyGrid" class="scroll"></div><p id="familyWhy" class="tip"></p>
+<a href="research_20261214_family_review_results.md">抽样方法与适用范围</a></details></section>
+<section id="inspection" hidden><details id="rule"><summary><b id="ruleTitle">逐周决策</b><span class="tip" id="costSummary"></span></summary>
+<div id="costGrid"></div><div class="tools" id="inspectTools">
+<button id="dPrev" aria-label="上一个决策周">上一周</button>
+<select id="dWhen" aria-label="决策日期"></select><button id="dNext">下一周</button>
+<button id="dHedge">找保护周</button><button id="dShort">找做空周</button></div>
+<div class="key" id="dKeys"></div><p id="dWhy"></p><p class="sub" id="dCost"></p>
+<details id="components"><summary>查看多空股票和下单权重</summary>
+<div class="scroll"><table><thead><tr><th>股票</th><th>方向</th><th>名单依据</th><th>占单腿</th><th>占总资金</th></tr></thead><tbody id="dWeights"></tbody></table></div></details>
+<p id="dFoot" class="tip"></p></details></section>
+<div class="heading"><h2 id="count"></h2><span class="tip">主费与压力费并列，联合回撤含每日收盘。点列头排序。混合基准固定在首行。</span></div>
+<div class="scroll" id="wrap"><table><thead id="cols"></thead><tbody id="table"></tbody></table></div>
+<section id="rootPanel" class="research" hidden><details id="rootDetail">
+<summary><b>ROOT 怎样决定多空与保护仓位</b>　<span class="tip">455 周逐股复核 · 442 次有效决策</span></summary>
+<div class="tools">
+<label>规则 <select id="bookArm"></select></label><label>日期范围 <select id="bookFilter">
+<option value="all">全部决策</option><option value="hedge">本规则有保护</option>
+<option value="flip">删一只可能翻向</option><option value="short">主空</option>
+<option value="two">两警报同时有保护</option><option value="one">只有一项有保护</option><option value="cash">无信号现金周</option></select></label>
+<button id="bookPrev" aria-label="上一个决策">上一周</button><select id="bookDay" aria-label="选中决策日期"></select><button id="bookNext" aria-label="下一个决策">下一周</button>
+<span id="bookPos" class="tip"></span><button id="bookJump">对照同窗业绩</button></div>
+<p class="tip"><a href="evidence/20261214_flow_portable/ROOT_flow.zip" download>下载 FLOWSP 单周工具</a>　<a href="evidence/20261214_pair_portable/ROOT_pair.zip" download>下载六种规则的价格与逐只券量工具</a>　<a href="research_20261214_pair_kit_results.md">逐股验收与限制</a>　<a href="research_20261214_name_supply_results.md">逐只可借压力检验</a></p>
+<div id="bookClock" class="tip"></div><h3 id="bookTitle"></h3>
+<div id="bookMeter" role="img"></div><p id="bookLogic"></p>
+<div id="bookActive">
+<div class="bookColumns">
+<div><b>三份方向分差</b><div class="scroll" id="bookHeads"></div></div>
+<div><b>保护信号</b><div class="scroll" id="bookRisk"></div></div>
+</div>
+<div class="scroll" id="bookRules"></div>
+<details id="bookMore"><summary>查看逐股目标和删股影响</summary>
+<div class="tools"><label>模拟券源 <select id="bookLocate"><option value="1">足额</option><option value=".75">各借 75%</option><option value=".5">各借 50%</option><option value=".25">各借 25%</option><option value="0">全部无券</option><option value="LIQUID">仅较高成交额</option><option value="THIN">仅较低成交额</option><option value="COOL">仅较低涨幅</option><option value="HOT">仅较高涨幅</option></select></label><b id="bookAfter"></b></div>
+<p class="tip">空侧逐只限制，不转借。主多时同步减去等额多头，主空时两侧按剩余空头总额等比例缩减。分组按 P6 近 20 个交易日成交额中位数或涨跌幅排名，其他证券用同一分界。这里演示目标变化，下方收益来自原足额账户。</p>
+<div class="bookColumns"><div><h3>交易篮子</h3><div id="bookLegs" class="scroll"></div></div>
+<div><h3>方向输入中影响最大的五只</h3><div class="scroll" id="bookDrops"></div><p class="tip" id="bookFlag"></p>
+<p class="tip">40 只多侧输入和 10 只空侧输入用来算方向。模拟持仓按 B0 与 P6 或 P6 / T2 名单分配，表内是交易前目标。相同证券在两侧分别列示。</p></div></div></details>
+</div>
+<h3>按原足额目标回放的成交与净收益</h3><div id="bookNet" class="scroll"></div>
+<p class="tip">历史回放沿用固定训练步。原验证段用过整段选步结果，只适合开发比较。成交与费用只用于事后核账。持有金额受开盘成交限制，券费随持有日数变化。无券情景见主表账户的券量面板。</p>
+<p><a href="evidence/20261214_plain_portable/ROOT_slim.zip" download>下载 ROOT 四规则和实例</a>　<a href="research_20261214_plain_kit_results.md">输入校验</a>　<a href="research_20261214_fragile_root_results.md">JACK 与 49 个敏感周</a>　<a href="research_20261214_many_root_results.md">跨 39 组初值</a></p>
+</details></section>
+<section id="evidencePanel" class="research"><details id="evidenceDetail">
+<summary><b>旧 BCE 的择时证据</b>　<span class="tip">同频率错位与训练标签对照</span></summary>
+<div class="tools"><label>名单 <select id="eRoster" aria-label="择时证据名单"><option value="BASE">原混合</option><option value="TAIL">B0 尾损调权</option><option value="T2">仅换空侧</option><option value="TAIL_T2">调权和换空</option><option value="P6_CHECK">P6 双腿</option></select></label>
+<label>费用 <select id="eFee" aria-label="择时证据费用"><option value="10">主费 10 bp</option><option value="30">压力费 30 bp</option></select></label><a href="research_20261214_bce_timing_results.md">协议和结论</a></div>
+<p>在同一批股票上保留每年多空次数、首尾方向和切换次数。改变做多做空的周次，逐条重算一万条路径的成交和借券费用。</p>
+<div id="eTracks"></div>
+<p class="tip">浅色带是打乱后净周均的 5% 至 95% 分位。竖线为中位数，圆点为原三头。上尾比例经过一次计数修正，只对这里的打乱方式成立。</p>
+<div id="eBody" class="scroll"></div>
+<div id="transferBlock" hidden><div class="tools"><b>原始任务和实际交易的差别</b>
+<select id="bridgeSeed" aria-label="跨名单方向来源"><option value="average">三头平均</option><option value="z42">Seed 42</option><option value="z43">Seed 43</option><option value="z44">Seed 44</option></select>
+<a href="research_20261214_bce_transfer_results.md">逐周拆解</a></div><p id="bridgeOverlap"></p><div class="scroll" id="bridgeQuality"></div>
+<b>三头平均相对同年固定配比的净增量 · bp/周</b><div class="scroll" id="bridgeTerms"></div><p class="tip">共同涨跌取两套名单以外的等权股票，实际两侧扣除共同成分后分别列示。分解保留券费与逐股换手。年内相同配比仅供事后归因。255 周包含在 295 周内。</p></div>
+<div id="fitExperiment" hidden><div class="tools"><b>重新训练原混合账户的方向头</b>
+<select id="fitStep" aria-label="训练检查点"><option value="selected">按验证选步</option><option value="initial">训练前</option><option value="early">固定第 10 步</option><option value="last">固定第 100 步</option></select>
+<a href="research_20261214_bce_retrain_null_results.md">训练核验</a></div>
+<div class="scroll" id="fitTable"></div><p class="tip" id="fitNote"></p>
+<div id="pairedBlock" hidden><b>新头与 BCE · 同初始化的配对差</b>
+<div id="pairedGrid" class="scroll"></div><p id="pairedNote" class="tip"></p>
+<a href="research_20261214_paired_heads_results.md">逐组核对与全体投票</a></div>
+<div id="robustInfo" hidden><h3>ROOT 与原 BCE 的同初始化比较</h3>
+<p class="tip"><a href="research_20261214_source_replay_results.md">原始日线重建</a>中 435 个有效周的代理名单、顺序和旧 BCE 方向均一致。初值敏感性和交易时点价值分别检验。</p>
+<p class="tip" id="rootPairHint"></p><div class="scroll" id="rootPairGrid"></div>
+<p class="tip">同一初值下先比较替换后落后是否超过容差，再比较各自真标签训练能否胜过整周打乱。分期成绩均基于同一组合的重放，39 组共享日期，不能当成 39 次市场试验。</p>
+<div id="pairedWeeks" hidden><div class="heading"><h3>先合并同一周的 39 个配对差，再检验市场日期</h3>
+<label>循环块 <select id="pairedLength"><option value="4">4 周</option><option value="8" selected>8 周</option><option value="13">13 周</option></select></label></div>
+<p id="pairedInterval" class="tip"></p><div class="scroll" id="pairedDayGrid"></div>
+<p class="tip">所有数字为净 bp/周。每种选步和费用都保留原 39 组，区间来自 5000 次共同日期重采样。单项区间按分位数。同步区间控制同一窗口内 16 项比较，未覆盖跨批次的反复试验。选步用过验证标签。<a href="research_20261214_paired_dates_results.md">方法与删年复核</a></p></div>
+<div id="restartMechanism" hidden><h3>固定方向后，仓位和保护各贡献什么</h3><div class="scroll" id="restartGrid"></div>
+<p class="tip">比较各组自己的等权方向、仓内调权和含保护的完整账户。表内为 39 组中两档费用下都改善的组数，降险要求提高 Sharpe 且两种回撤都变浅。没有从 39 组挑选账户。</p></div>
+<div id="sideTable" hidden><div class="heading"><h3>同方向下的多头、空头与保护贡献</h3>
+<select id="sideWindow" aria-label="仓位归因时间窗"><option value="295">历史 · 295 周</option><option value="153">验证 · 153 周</option><option value="255">历史前段 · 255 周</option></select></div>
+<p class="tip" id="sideSplit" aria-live="polite"></p><div id="sideData" class="scroll"></div>
+<p class="tip">每列先在同一组内做差，再取 39 组中位数。三项计数均须同一组在两档费用下通过。风险项是 Sharpe 提升、周结和联合回撤缩小。“等量”仅用于事后比较，各方向分别固定平均保护比例。</p>
+<a href="research_20261214_sleeve_attribution_results.md">逐组拆分与完整检验</a>　<a href="evidence/20261214_sleeve_attribution/changes.csv" download>下载 9,360 条配对差</a></div>
+<h3>只互换三个初值与三个股票编码器</h3><div id="crossDiag" class="scroll"></div>
+<p class="tip">每行把另外五种搭配和原来的配对比较，离散度取九个分差的方差分解。原搭配 42 对 42、43 对 43、44 对 44。</p>
+<p id="robustLinks"></p></div></div>
+</details></section>
+<section id="replacementPanel" class="research"><details id="replacementDetail"><summary><b>不读旧 BCE 的替代头</b>　<span class="tip">核对每周分数、输入股票与实际目标</span></summary>
+<div class="tools"><label>模型 <select id="newHead" aria-label="替代头"></select></label><label>周次 <select id="newDate" aria-label="替代头决策周"></select></label>
+<button id="newChange">下次方向不同</button><button id="newJump">在主表对比</button><a id="newSource" href="research_20261214_brier_switch_results.md">替换条件与结果</a></div>
+<p id="newGate"></p><div class="key" id="newKeys"></div>
+<div class="scroll" id="newScores"></div>
+<p class="tip"><a href="evidence/20261214_reserve_portable/ROOT_offline.zip" download>统一券量离线包</a>　<a href="research_20261214_day_root_results.md">从日线重算决策</a>　<a href="research_20261214_walk_head_results.md">实时选步的验证偏差</a></p>
+<p class="tip"><a href="evidence/20261214_root_portable/ROOT_strategy.zip" download>下载 ROOT 六账户离线包</a>　<a href="research_20261214_root_kit_results.md">复算与输入说明</a></p>
+<p class="tip">以三头平均分正负选方向。每头分数为多侧、空侧与截距之和。这里的两侧是训练任务的 40 和 10 只股票，空侧贡献已含符号。分数没有做概率校准。</p>
+<div class="tools"><label>显示 <select id="tokenCount" aria-label="输入股数量"><option value="6">贡献绝对值前六</option><option value="50">全部五十只</option></select></label><span id="newSum"></span></div>
+<div class="scroll" id="newTerms"></div>
+<p id="newTarget" style="overflow-wrap:anywhere"></p>
+<p class="tip">分摊按直线路径积分计算。将每只股票的表示从训练均值逐渐移到当周值，保留多空标签。贡献解释分数如何形成，不能直接当作个股收益预测。交易名单固定为 B0 多侧 20 只、P6 空侧 10 只，按方向只持一侧。两份名单都沿用原有的上游模型。</p>
+</details></section>
+<section id="votePanel" class="research" hidden><details id="voteExplorer">
+<summary><b>ROOT 三百票怎样按已结算表现调权</b>　<span class="tip">按 seed 与 epoch 查看影子账户、窗口和实际改向</span></summary>
+<div class="tools"><label>窗口 <select id="voteRule"></select></label>
+<label>决策日 <select id="voteDay"></select></label><button id="voteChange">下一次偏离等权</button><button id="voteJump">对照同窗业绩</button></div>
+<h3 id="voteOverall"></h3><p id="voteWhen"></p>
+<div id="voteShape"></div><div class="tools">
+<label>训练步 <input type="range" id="voteEpoch" min="1" max="100" value="14"></label>
+<b id="voteEpochTag"></b><span class="tip">每条线按第 1 到 100 步排序，虚线为 1/300。点线条或用方向键逐步查看。</span>
+</div><div id="voteBySeed" class="scroll"></div><div class="scroll" id="voteScore"></div>
+<p class="tip" id="voteWhat"></p><p class="tip">每票用自己方向下 SPLIT 的主费净收益统计过去表现。计分截止到决策前已能看到的收益，不含决策当日才到期的记录。上个自然月按成熟日期分组。实际组合重新成交与扣费。有效票数衡量权重分散，模型间相关性仍高。</p>
+<a href="research_20261214_root_steps_results.md">调权协议和两档费用证据</a>　<a href="evidence/20261214_root_steps/validation_scenarios.csv">验证权重</a>　<a href="evidence/20261214_root_steps/test_scenarios.csv">历史权重</a>
+</details></section>
+<section id="rotationPanel" class="research"><details id="rotationDetail"><summary><b>轮换与调权记录</b>　<span class="tip">选股层和方向层 · 153 周验证中的 140 个有效决策</span></summary>
+<div class="tools"><select id="rotArm" aria-label="轮换方案"></select><select id="rotDate" aria-label="轮换日期"></select>
+<button id="rotChange">下一次持仓变化</button><button id="rotJump">在主表对比</button></div>
+<div class="key" id="rotKeys"></div><p id="rotTiming"></p>
+<div class="scroll" id="voteTable" hidden></div><div class="scroll" id="rotTable"></div>
+<p class="tip" id="rotNote"></p>
+<div id="stepVotes" hidden><h3>Brier 概率误差 · 300 个训练步投票</h3>
+<div class="tools"><select id="stepGroup" aria-label="已结算窗口"></select><select id="stepDate" aria-label="逐步投票日期"></select><button id="stepJump">在主表对比</button>
+<a href="research_20261214_online_steps_results.md">验证与判决</a></div>
+<p id="stepTime"></p>
+<div id="stepFig"></div>
+<div class="tools"><label>训练步 <input type="range" id="stepPick" min="1" max="100" value="10" aria-label="训练步"></label><b id="stepNumber"></b></div>
+<div class="scroll" id="stepStats"></div>
+<p class="tip">每条曲线从第 1 步到第 100 步，纵轴为该步在全部 300 票中的份额。点击图形或拖动滑块，查看同一步的模型输出。逐票的权重随已兑现方向的概率平方误差增加而降低。等效票数按权重平方和的倒数计算，预测器之间有相关性。</p></div>
+</details></section>
+<section id="original">
+<details id="archivePanel"><summary><b>首版原表索引</b>　<span class="tip" id="rawLabel"></span></summary>
+<p class="tip">包含单腿、各半、消融、上界、重复对照以及事后配平。按批次、阶段、周数、实验臂、原分组与来源配对，只有费率能唯一对应时并列，其余保留单费行。原表可能采用不同券费，点击行查看原分组。周数相同也可能存在日期和账户差异。这里只展示原批次数据，不按总榜排名。</p>
+<div class="tools"><input id="rawSearch" type="search" placeholder="批次、实验臂或来源" aria-label="查找原始指标">
+<select id="rawN" aria-label="原始周数"></select><select id="rawStage" aria-label="原阶段"></select>
+<select id="rawPair" aria-label="原表配对"><option value="">全部记录</option><option value="yes">双费唯一对应</option><option value="no">保留单费行</option></select>
+<select id="rawBase" aria-label="同批原始基准"><option value="">全部对照</option><option>混合基准</option><option>P6 基准</option><option>分档识别不同</option><option value="none">未识别</option></select>
+<button id="rawReset">清空</button><a href="evidence/20261212_baseline_review/inventory.csv">下载原表 CSV</a></div>
+<div class="heading"><span id="rawCount" class="sub"></span><div><button id="rawBack">上一页</button> <button id="rawNext">下一页</button></div></div>
+<div class="scroll" id="originalRows"><table><thead id="rawColumns"></thead><tbody id="rawTable"></tbody></table></div>
+<div id="rawSource" class="tip" aria-live="polite"></div>
+</details></section>
+<footer>交易费单边 10 / 30 bp，年券费 8.35% / 12%。年化按净复利和实际持有日历，周均为算术基点，周 Sharpe 乘 √52，默认最大回撤按周结的正损失表示。选“周结＋每日收盘”后仅展示有完整联合路径的账户，散点、四项判断、对照和曲线同步切换。缺失价格沿用持有期最近有效价，仍可能遗漏日内极端风险。不超过八周的区间不年化，空白证据用 — 显示。原批次的可借代理、是否留现、总敞口和训练数据各有差异。同窗描述不等于因果归因。既有验证和历史都已读，回测不代表未来收益。新结果均未替换部署。<a href="evidence/20261213_strategy_view/README.md">口径与来源</a></footer>
+</main>
+<script>
+const {accounts,focus,dates,dailyDates,inventory,decisions,policyNames,timing,training,paired,rotations,transfer,replacement,stepVotes,decisionsRoot,robustness,rootVotes}=/*PAYLOAD*/;
+const $=id=>document.getElementById(id),esc=x=>String(x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const cohorts={8:'2026-10-16 至 12-04，接续前 295 周',303:'2021-01-08 至 2026-12-04，持有至 12-14',1:'2026-11-27 决策，11-30 至 12-07 持有',7:'2026-10-16 至 2026-11-27，接续前 295 周',302:'2021-01-08 至 2026-11-27，持有至 12-07',295:'2021-01-08 至 2026-10-09',153:'2018–2020 年，原混合有 13 个现金周',255:'2021–2025 年',191:'2023-01-20 至 2026-10-09',6:'2026-10-16 至 11-20，接续前 295 周',301:'2021-01-08 至 2026-11-20',297:'2021-01-08 至 2026-10-23，独立账户口径'};
+const names={cagr:'年化',bp:'周均 bp',sharpe:'Sharpe',dd:'周回撤',mark:'联合回撤',compound:'累计',turn:'周换手'};
+const valid=x=>x!==null&&x!==undefined&&Number.isFinite(x),num=(x,n=2)=>valid(x)?x.toFixed(n):'—',pct=x=>valid(x)?num(100*x)+'%':'—',sign=(x,n=2)=>valid(x)?(x>0?'+':'')+num(x,n):'—';
+function fmt(k,v){return k==='bp'?num(v):k==='sharpe'?num(v,3):pct(v)}
+let fee='10',picked='简化保护 · 两者各半',key='cagr',order=-1,sortFee='10',shown=[],base=null,windowN=295;
+function riskKey(){return $('risk').value}
+function full(a){return riskKey()==='mark'?a.wins_daily:a.wins}
+function columns(){return dailyDates[windowN]?['cagr','bp','sharpe','dd','mark']:metrics()}
+const lead='简化保护 · 两者各半',rootName='原样本 · 有界分差';
+const initialPins=[rootName,lead,'单空侧 · 成交额与各半','简化保护 · 只用 P6 空侧','ROOT · 双窗异常','简化保护 · 单股敏感周','简化保护 · 取较大值','ROOT · 双窗解除','新头 · 空头分歧限额','新头 · 分歧限额与重估','B0 尾损调权'];
+const ranges=['票数等权','近一周','近四周','近五周','上个自然月'].map(t=>'保护区间 · '+t);
+const mixNames=['等权','近一周','近四周','近五周','上个自然月'].map(t=>'ROOT 三百票 · '+t);
+const poolLabels=['等权','近一周','近四周','近五周','上个自然月'].map(t=>'39 组分仓 · '+t);
+const shortLabels=['空侧两层票','空侧逐轮票'].flatMap(t=>['近五周','近一周','近四周','上个自然月'].map(w=>t+' · '+w));
+const inputLabels=['交易两侧','只换多侧','只换空侧','两侧单位权重','全市场均值'].map(v=>'方向输入 · '+v);
+const pinGroups={
+  clear:[[lead,'日线可加 · 双空侧','单空侧 · 成交额与各半','日线可加 · 单空侧'],'每对账户只替换多侧权重。直接用六项日线指标在三个时段的均值和绝对均值，保留投影与保护。'],
+  inputs:[[lead,...inputLabels],'交易端使用相同的两只篮子，只替换 ROOT 计算方向时看到的股票。'],
+  short:[['简化保护 · 只用 P6 空侧',...shortLabels],'逐轮票只调整每个种子内的 3 个 epoch。两层票再调整 5 个种子。只读已结算净收益。'],
+  memory:[[lead,'多头记忆 · 上周计划','多头记忆 · 无记忆'],'固定多头入选 20 只，对比延续整条虚拟多腿、上一周整户计划中的多单及清零上周记忆。'],
+  training:[[mixNames[0],'共同训练周 · 胜负均值','共同训练周 · 换用交易胜负','逐年重训 · 旧代理','逐年重训 · 等权交易腿',lead],'先比较只换共同训练周的标签，再看每个元旦只追加已经结算样本的结果。'],
+  delay:[[lead,'三步 · 推迟换边','三步 · 只换一半',mixNames[0],'全票 · 推迟换边','全票 · 只换一半'],'删去一只输入股票就可能换方向，且与最近稳定周不同，才按本周名单调整。'],
+  label:[['新头 · 分歧限额与重估','新头 · 慢趋势确认','新头 · 分歧调节保护',...['全体等权','近一周','近四周','近五周','上个自然月'].map(t=>'投票保护 · '+t)],'只用已知的胜负标签更新票权。反对主方向的票数只改变保护额。'],
+  clock:[[rootName,'逐周选步 · BCE','逐周选步 · ROOT',lead,'逐周选步 · SPLIT'],'看验证期每周只使用已知的选步标签会损失多少。原股票编码与选股仍用过验证。'],
+  cash:[[lead,'同净方向 · 单侧留现','同净方向 · 条件配对'],'每周名义净方向不变。比较持有配对、减少主仓和有条件配对。'],
+  seeds:[[lead,...poolLabels,'ROOT 集成 · 末步 39 组','ROOT 集成 · 选步 39 组','ROOT 集成 · 原始三头末步'],'比较按组出资和合并分差。每组使用同一市场样本。'],
+  lead:[initialPins,'先看 ROOT 能否复现基准，再看 SPLIT 如何分配保护仓位。'],
+  heads:[[rootName,'逐周选步 · BCE','逐周选步 · ROOT','交易名单 · 方向胜负','交易名单 · 机会大小','原样本 · 平方分差','原样本 · 概率平方差','概率平方差 · 残差层','胜负分差 · 逐股线性','ROOT · 九项等权','凸方向头 · ROOT','凸方向头 · 平方'],'这些方向账户使用相同交易名单。未过验证的分支只在 153 周列出。'],
+  risk:[[rootName,'多头记忆 · 上周计划','多头记忆 · 无记忆','新头 · 空头分歧限额','ROOT · 双窗异常','简化保护 · 仅未收复跌幅',lead,'简化保护 · 只用 P6 空侧','单空侧 · 成交额与各半','单空侧 · 成交额与双窗','单空侧 · 等权与双窗','简化保护 · 单股敏感周','简化保护 · 取较大值','ROOT · 双窗解除','新头 · 慢趋势确认'],'同一主方向，直接比较保护仓位的代价。双窗异常与简化保护 PULSE 为同一规则。'],
+  vote:[[lead,'参数均值 · 等权两腿','参数均值 · SPLIT','共同训练周 · 胜负均值','共同训练周 · 换用交易胜负',...mixNames,...ranges],'三百票可直接改变方向，也可仅在两种保护金额间调节。调权只看决策前已结算的净收益。']
+};
+let pinMode='lead';
+function preset(key,n=windowN){
+ const list=pinGroups[key][0];
+ if(!list.some(k=>accounts.some(a=>a.n===n&&a.name===k)))n=295;
+ pins=new Set(list);pinMode=key;
+ $('window').value=String(n);$('search').value=$('head').value=$('screen').value='';
+ $('risk').value='dd';options();$('group').value='all';
+ picked=(key==='lead'?lead:list.find(k=>accounts.some(a=>a.n===n&&a.name===k)))||rootName;
+ render();
+ $('pinBody').closest('.scroll').scrollTo(0,0);
+}
+let pins=new Set(initialPins),relative=false;
+function pinnedComparison(current){
+ const here=accounts.filter(a=>a.n===windowN),b=here.find(a=>a.name==='混合基准');
+ const rows=[b,...[...pins].map(n=>here.find(a=>a.name===n))].filter(a=>a);
+ const latest=accounts.some(a=>a.n===303&&a.name===lead)?303:302;
+ $('pinLatest').textContent=windowN===latest?'返回 295 周':'最新连续 '+latest+' 周';
+ $('pinLatest').onclick=()=>preset('lead',windowN===latest?295:latest);
+ for(const el of $('pinPresets').querySelectorAll('[data-preset]')){
+  const mode=el.dataset.preset;
+  el.setAttribute('aria-pressed',String(mode===pinMode));
+  el.onclick=()=>preset(mode,['heads','vote','seeds','label','clock','cash','training','delay','inputs','short','memory','clear'].includes(mode)?153:windowN);
+ }
+ $('pinExplain').textContent=pinGroups[pinMode]?.[1]||'自定名单。可切换窗口，保留已固定的账户。';
+ $('fixedView').hidden=!b;
+ $('pinAccount').hidden=!current||!b||current===b;
+ if(!b)return;
+ const btn=$('pinAccount'),on=pins.has(current?.name);
+ btn.textContent=on?'取消固定':'固定比较';
+ btn.setAttribute('aria-pressed',String(on));
+ btn.onclick=()=>{
+  if(!current||current===b)return;
+  pinMode='manual';if(on)pins.delete(current.name);else pins.add(current.name);
+  $('fixedPanel').open=true;pinnedComparison(current);
+ };
+ $('pinReset').onclick=()=>{pinMode='lead';pins=new Set(initialPins);relative=false;pinnedComparison(current)};
+ $('pinDelta').textContent=relative?'显示原值':'对基准差';
+ $('pinDelta').setAttribute('aria-pressed',String(relative));
+ $('pinDelta').onclick=()=>{relative=!relative;pinnedComparison(current)};
+ const keys=windowN<=8?['compound','bp','dd','turn']:['cagr','bp','sharpe','dd','mark'];
+ const caption=k=>relative&&['dd','mark'].includes(k)?(k==='dd'?'周回撤省':'联合省'):names[k];
+ const labels=['10','30'].map(f=>keys.map((k,j)=>'<th class="'+(!j?'sep':'')+'">'+(f==='10'?'主':'压')+' · '+caption(k)+'</th>').join('')).join('');
+ $('pinTop').innerHTML='<tr><th>策略</th><th>方向来源</th>'+labels+'</tr>';
+ const cell=(a,k,f,j)=>{
+  const x=a.v[f][k],y=b.v[f][k],diff=valid(x)&&valid(y)?x-y:null;
+  const delta=relative&&a!==b,isSmall=['dd','mark'].includes(k),qual=k==='bp'||k==='sharpe';
+  const v=valid(diff)?(isSmall?-diff:diff)*(qual?1:100):null;
+  const cls=delta&&valid(v)&&Math.abs(v)>1e-8&&k!=='turn'?(v>0?' pos':' neg'):'';
+  return '<td class="'+(j?'':'sep')+cls+'">'+(delta?(valid(v)?sign(Math.abs(v)<1e-8?0:v,k==='sharpe'||isSmall?3:2):'—'):fmt(k,x))+'</td>';
+ };
+ $('pinBody').innerHTML=rows.map((a,i)=>'<tr class="'+(i===0?'base':a===current?'picked':'')+'"><td><button>'+esc(a.name)+'</button> <small class="alias">'+esc(a.arm)+'</small></td><td><small>'+esc(a.dependency)+'</small></td>'+['10','30'].map(f=>keys.map((k,j)=>cell(a,k,f,j)).join('')).join('')+'</tr>').join('');
+ $('pinBody').querySelectorAll('tr').forEach((tr,i)=>tr.onclick=()=>{
+  const a=rows[i];
+  if(!shown.includes(a)){
+   $('risk').value='dd';$('group').value='all';$('screen').value='';$('search').value='';$('head').value='';
+  }
+  picked=a.name;render();
+  if(innerWidth<760)$('focus').scrollIntoView({block:'start'});
+ });
+ $('pinInfo').textContent=windowN+' 周 · 固定行不随筛选改变，未核算窗口不列。'+(relative?'首行原值，其余相减。年化、累计、换手和回撤用百分点，回撤节省为正表示更浅。':'点行查看。主费 10 bp，压力费 30 bp。联合回撤包含每日收盘。');
+}
+function options(){
+ windowN=+$('window').value;
+ $('risk').disabled=!dailyDates[windowN];if($('risk').disabled)$('risk').value='dd';
+ const groups=[...new Set(accounts.filter(a=>a.n===windowN).map(a=>a.group))].sort();
+ const list=[['focus','重点方案'],['all','全部账户'],...groups.map(g=>[g,g])];
+ $('group').innerHTML=list.map(([id,n])=>'<option value="'+esc(id)+'">'+esc(n)+'</option>').join('');
+ $('group').value=[297,191].includes(windowN)?'all':'focus';
+ key=windowN<=8?'compound':'cagr';
+}
+function metrics(){return windowN<=8?['compound','bp','dd','turn']:['cagr','bp','sharpe',riskKey()]}
+function delta(a,k,which){const v=a.v[which][k],w=base?.v[which][k];return valid(v)&&valid(w)?v-w:null}
+function render(){
+ const q=$('search').value.trim().toLowerCase(),group=$('group').value,dep=$('head').value;
+ let pool=accounts.filter(a=>a.n===windowN&&(riskKey()==='dd'||valid(a.v[fee].mark)));base=pool.find(a=>a.name==='混合基准');
+ shown=pool.filter(a=>a!==base&&screen(a)&&(!dep||a.dependency===dep)&&(group==='all'||(group==='focus'?(q||dep||focus.includes(a.name)):group===a.group))&&[a.name,a.arm,a.source].join(' ').toLowerCase().includes(q));
+ shown.sort((a,b)=>{let x=a.v[sortFee][key],y=b.v[sortFee][key];return valid(x)&&valid(y)?(x-y)*order:valid(x)?-1:valid(y)?1:0});
+ if(base)shown.unshift(base);
+ let current=shown.find(a=>a.name===picked)||shown[base?1:0]||shown[0];picked=current?.name;
+ $('mainfee').setAttribute('aria-pressed',fee==='10');$('stress').setAttribute('aria-pressed',fee==='30');
+ $('period').textContent=cohorts[windowN]+'　·　图和详情按'+(fee==='10'?'主费':'压力费')+'展示'+(riskKey()==='mark'?'　·　仅含可核验每日收盘的账户':'');
+ if(['five','triple','strong'].includes($('screen').value)){
+  $('period').textContent+='　·　两费年化、周均、夏普均高，周结与联合回撤均低，排除事后配平。'+($('screen').value==='triple'?'还须在 153、295、255 周均成立。':'');
+ }
+ $('count').textContent=base&&shown.length===1?'当前筛选只保留了混合基准':shown.length+' 个账户'+(base?'（含对照）':'');
+ $('cols').innerHTML='<tr><th>方案</th><th>依赖</th>'+['10','30'].map(f=>columns().map((k,j)=>'<th class="'+(!j?'sep':'')+'"><button data-field="'+k+'" data-fee="'+f+'">'+(f==='10'?'主':'压')+' · '+names[k]+(key===k&&f===sortFee?(order===-1?' ↓':' ↑'):'')+'</button></th>').join('')).join('')+'</tr>';
+ $('cols').querySelectorAll('button').forEach(b=>b.onclick=()=>{const k=b.dataset.field,f=b.dataset.fee; order=(k===key&&sortFee===f)?-order:(k==='dd'||k==='mark'||k==='turn'?1:-1);key=k;sortFee=fee=f;render()});
+ $('table').innerHTML=shown.map((a,i)=>'<tr data-index="'+i+'" class="'+(a===base?'base':a===current?'picked':'')+'"><td><button>'+esc(a.name)+'</button></td><td><small>'+esc(a.dependency)+'</small></td>'+['10','30'].map(f=>columns().map((k,j)=>'<td class="'+(!j?'sep':'')+'">'+fmt(k,a.v[f][k])+'</td>').join('')).join('')+'</tr>').join('');
+ $('table').querySelectorAll('tr').forEach(tr=>tr.onclick=()=>{picked=shown[+tr.dataset.index].name;render()});
+ pinnedComparison(current);
+ if(!current){$('borrowStress').hidden=true;$('locateStress').hidden=true;$('multiplicity').hidden=true;$('inspection').hidden=true;$('comparison').hidden=true;chartAccount=null;['status','more','plot','focus','keys','proof','notes','origin','dep','legend'].forEach(k=>$(k).textContent='');$('focus').textContent='没有匹配账户';return}
+ detail(current);plot();profile(current);refreshPolicy(current);familyDetails(current);borrowDetails(current);locateDetails(current);
+}
+function locateDetails(a){
+ const v=a.v[fee],rows=v.byName;
+ $('locateStress').hidden=!rows;
+ if(!rows)return;
+ const axis=['高成交额','低成交额','涨幅较低','涨幅较高'],simple=!!v.sixSupply,flow=!!rows[0].lite;
+ const fmt=x=>sign(x[0])+' ['+sign(x[1])+', '+sign(x[2])+']';
+ const table=(data,labels)=>comparisonGrid(['可借情景','可借空额比例','净年化','净 bp/周','Sharpe','周回撤','联合回撤','周换手','成交后翻向周','对基准 bp/周 [95%]',simple?'对 SPLIT bp/周 [95%]':'对同总量均摊 bp/周 [95%]',...(flow?['对 PLAIN6 bp/周 [95%]','对同总量均摊 bp/周 [95%]']:[]),'缺估不利 bp/周'],data.map((z,i)=>[
+  labels[i],pct(z.fraction),pct(z.cagr),num(z.bp),num(z.sharpe,3),pct(z.dd),pct(z.mark),pct(z.turn),z.filled_flips,fmt(z.base),fmt(simple?z.split:z.volume),...(flow?[fmt(z.lite),z.volume?fmt(z.volume):'—']:[]),num(z.missing20_bp)
+ ]));
+ const pt=rows.map(r=>r.base[0]);
+ $('locateNote').textContent=(fee==='10'?'主费':'压力费')+' · 四档相对基准周差 '+sign(Math.min(...pt))+' 至 '+sign(Math.max(...pt))+' bp';
+ $('locateGrid').innerHTML=table(rows,axis);
+ $('locateRead').textContent=flow?'FLOWSP 可借总量会随股票分组而变。对同总量均摊时，把受限后的空头金额按原来的 12% / 8% 分给十只。下表另列统一比例。':simple?'另列全部证券按相同比例可借的五种情形，仍然同步减多。':'同总量均摊把受限后的空头总金额按原比例分给整组证券，用于区分股票选择与借到的总量。';
+ $('liteSupply').innerHTML=simple?table(v.sixSupply,['足额','75%','50%','25%','无券']):'';
+}
+function borrowDetails(a){
+ const value=a.v[fee],hasReserve=!!value.reserve;
+ $('borrowStress').hidden=!value.availability;
+ if(!value.availability)return;
+ $('borrowMode').hidden=!hasReserve;
+ const reserve=hasReserve&&$('borrowHow').value==='reserve',rows=reserve?value.reserve:value.availability;
+ const charge=fee==='10'?'主费':'压力费';
+ $('borrowNote').textContent=charge+' · 仅能借到一半时，净年化 '+pct(rows[2].cagr)+'，联合回撤 '+pct(rows[2].mark);
+ const interval=z=>sign(z[0])+' ['+sign(z[1])+', '+sign(z[2])+']',info=valid(rows[0].target_flips);
+ const fields=['可借比例','平均空头权重','净年化','净 bp/周','Sharpe','周回撤','联合回撤','周换手','交易费 bp','券费 bp','对同限制基准 bp/周 [95%]','对自身足额 bp/周 [95%]'];
+ if(info)fields.splice(7,0,'目标翻向周','成交后翻向周','平均现金');
+ if(reserve)fields.push('对只缩空头 bp/周 [95%]');
+ $('borrowGrid').innerHTML=comparisonGrid(fields,rows.map((v,i)=>{
+  const r=[(100-25*i)+'%',pct(v.short),pct(v.cagr),num(v.bp),num(v.sharpe,3),pct(v.dd),pct(v.mark),pct(v.turn),num(v.trade_bp),num(v.borrow_bp),interval(v.base),interval(v.own)];
+  if(info)r.splice(7,0,v.target_flips,v.filled_flips,pct(v.cash));
+  if(reserve)r.push(interval(v.passive));return r;
+ }));
+ $('borrowRule').textContent=reserve?'主空时按可借比例同步缩小多头，主多时减少等额多头以保持净额。多余资金留现。':'空侧每只按同一比例减少，多头不变，未用资金留现。主空时若仍持有保护多头，缺券可能使账户翻成净多。';
+ $('borrowOrigin').href='research_20261214_'+rows[0].tag+'_results.md';
+ $('borrowHow').onchange=()=>borrowDetails(a)
+}
+function familyDetails(a){
+ const v=a.v[fee];$('multiplicity').hidden=!v.family_all;
+ if(!v.family_all)return;
+ const pair=v.family_bp, positive=['10','30'].every(k=>a.v[k].family_bp?.[0]>1e-10);
+ $('familyNote').textContent=a.family_count+' 个账户对基准，'+(positive?'周均净差两档下沿均为正':'周均净差两档下沿未能同时为正');
+ const band=(b,d=2)=>b?'['+sign(b[0],d)+', '+sign(b[1],d)+']':'—';
+ const specs=[['annual_pp','年化差 · pp','cagr',100],['bp','周均差 · bp','bp',1],['sharpe','Sharpe 差','sharpe',1],['dd_saved_pp','周回撤节省 · pp','dd',-100],['mark_saved_pp','联合回撤节省 · pp','mark',-100]];
+ $('familyGrid').innerHTML=comparisonGrid(['相对基准','点估计','逐项分位区间','跨方案周均差带','跨方案全指标带'],specs.filter(s=>s[0] in v.family_all).map(([id,title,k,m])=>{
+  const d=k==='sharpe'?3:2;
+  return [title,sign(delta(a,k,fee)*m,d),band(v.family_point[id],d),id==='bp'?band(pair):'—',band(v.family_all[id],d)]
+ }));
+ $('familyWhy').textContent=(fee==='10'?'主费':'压力费')+' · 8 周配对块，5,000 次。周均差带同时考虑两档费用和入选窗口内的可复算账户，全指标带还覆盖年化、夏普、周结与已知的联合回撤。只覆盖固化时的比较范围，按窗口分别计算。常量项不给带。属于历史敏感性检查。';
+}
+function detail(a){
+ const v=a.v[fee],other=a.v[fee==='10'?'30':'10'];$('focus').textContent=a.name;$('dep').textContent=a.dependency;
+ $('keys').innerHTML=metrics().map(k=>{const d=delta(a,k,fee),pp=['cagr','dd','mark','compound','turn'].includes(k),up=k==='dd'||k==='mark'||k==='turn'?d<0:d>0;
+ let label=!base?'无同窗基准':a===base?'基准':valid(d)?sign(d*(pp?100:1),k==='sharpe'?3:2)+(pp?' pp':''):'—';
+ return '<div><span class="tip">'+names[k]+'</span><strong>'+fmt(k,v[k])+'</strong><span class="'+(!valid(d)||Math.abs(d)<1e-9?'tip':up?'pos':'neg')+'">'+label+'</span></div>'}).join('');
+ let evidence=[];if(a!==base&&v.ci)evidence.push('净周均差 95% 配对区间（8 周循环块）['+v.ci.map(d=>sign(d)).join(', ')+'] bp');
+ if(a!==base&&valid(v.trim?.['10']))evidence.push('去掉最有利十周后 '+sign(v.trim['10'])+' bp/周');
+ if(valid(v.turn))evidence.push('平均换手 '+pct(v.turn));
+ if(valid(v.gross_bp))evidence.push('每周毛收益 '+num(v.gross_bp)+' bp，交易费 '+num(v.trade_bp)+' bp，券费 '+num(v.borrow_bp)+' bp');
+ if(valid(v.long)&&valid(v.short))evidence.push('平均实仓多 '+pct(v.long)+'、空 '+pct(v.short));
+ $('proof').textContent=evidence.join('。')+(evidence.length?'。':'');
+ const notes={'日线可加 · 单空侧':'多侧按 36 项可观察量调权，空侧按成交额排序，重算双保护。不使用第二套空头。','日线可加 · 双空侧':'只把 SPLIT 两个尾损网络换为可加的 36 项系数，保持空侧不变。',...Object.fromEntries(shortLabels.map(t=>[t,t.includes('两层')?'过去净收益排名决定各期票和种子票，分别保留一半等权，再按新名单重算保护。':'只在同一个种子内按近期表现给三轮投票，保留一半等权，五种子仍等权。'])),'方向输入 · 交易两侧':'将两个代理集合替换为 B0 前 20 和 P6 后 10，各自取均值。','方向输入 · 只换多侧':'多侧看 B0 原 20 只，空侧仍看旧 10 只代理。','方向输入 · 只换空侧':'空侧看 P6 原 10 只，多侧仍看旧 40 只代理。','方向输入 · 全市场均值':'多空各用同一个可见股票池的平均表示，保留侧标记。','方向输入 · 两侧单位权重':'在决定哪侧为主之前，取已按多侧尾损和空侧分歧加权的两条腿作为输入。','多头记忆 · 上周计划':'按上一次整户计划中多仓的实际份额限制 B0 调整，只投影当前仍在名单中的股票。','多头记忆 · 无记忆':'删除投影中的虚拟上期持仓，只约束权重和及单只范围，再按本周篮子计算保护。','逐年重训 · 旧代理':'在每年元旦前追加已经结算的 40/10 标签，重训三个头，300 个分差等权。','逐年重训 · 等权交易腿':'追加已经结算的 20/10 模拟成交两侧毛收益差，计入借券费，保留原股票表示。','参数均值 · 等权两腿':'AVGD 对每套训练的 100 份参数求平均，再给两份等权名单选方向。','参数均值 · SPLIT':'AVGS 把 300 个网络压成 3 个，与分差等权仅一个历史周不同，仍然超出净收益容差。','共同训练周 · 胜负均值':'LINK 在 195 个共同训练周对 40/10 和 20/10 两种胜负各取一半。','共同训练周 · 换用交易胜负':'ALIGN 将 195 个共同周的原样本监督改为 20/10 胜负。','单空侧 · 成交额与各半':'FLOWSP 用 ROOT 择向。P6 中近 20 日成交额较大五只各 12%，其余各 8%。用新篮子重算 SPLIT 保护。','单空侧 · 成交额与双窗':'FLOWPU 将 12% / 8% 的空头权重配双窗保护，在验证期落后同平均保护预算。','单空侧 · 等权与双窗':'PULSE6 只用 P6，双窗都超限才保护，验证期未过同额对照。','简化保护 · 只用 P6 空侧':'PLAIN6 保留 ROOT 与多头尾损调权，空头仅用 10 只 P6，按同一组股票重算保护。',...Object.fromEntries(poolLabels.map(n=>[n,'取 39 组新初始化的末步，每组独立形成 SPLIT 目标，再按资金份额汇总仓位。'])),...Object.fromEntries(ranges.map(n=>[n,'保留 ROOT 主方向，用反向票权在 PULSE 与 DEPTH 之间调整保护额。近期调权没有通过相对等权和 SPLIT 的增量检验。'])),"凸方向头 · ROOT":"直接用胜负标签求有界梯度的凸目标，不选步。逐股贡献可加。","凸方向头 · 平方":"胜负记作正负一，求带二次惩罚的最小二乘解，无随机头初值。","ROOT · 九项等权":"编码器和初值交叉九次，全部分差等权。验证年化不足，未重放历史账户。","简化保护 · 单股敏感周":"JACK 在慢趋势反对时，以单只删股翻向比例为额外保护下限，保持原方向。相对 SPLIT 历史回撤更浅，但年化和周均更低。","ROOT 三百票 · 等权":"FLAT 全部训练步等权，不读验证选轮。历史回撤较小，压力费周均未过容差。","ROOT 集成 · 原始三头末步":"原三个方向层都固定到第 100 步，仍按 SPLIT 定保护。未过验证。","ROOT 集成 · 选步 39 组":"先按每份模型自己的验证损失选步，再给 39 组原分差等权。未过验证。","ROOT 集成 · 末步 39 组":"固定 39 组三头各自最后一步再平均，仍用原三份股票编码。未过验证。","ROOT 三百票 · 近一周":"独立 ROOT 300 个训练步各自有完整影子账户。只用决策之前可见的主费净收益调节分差权重。未达到替换条件。","ROOT 三百票 · 近四周":"独立 ROOT 300 个训练步各自有完整影子账户。只用决策之前可见的主费净收益调节分差权重。未达到替换条件。","ROOT 三百票 · 近五周":"独立 ROOT 300 个训练步各自有完整影子账户。只用决策之前可见的主费净收益调节分差权重。未达到替换条件。","ROOT 三百票 · 上个自然月":"独立 ROOT 300 个训练步各自有完整影子账户。只用决策之前可见的主费净收益调节分差权重。未达到替换条件。","简化保护 · 双窗复刻":"PULSE 以独立 ROOT 重算五日与二十日共同异常。同 XBOTH 对应旧头的 BOTH，只算一条经济路径。","简化保护 · 两者各半":"SPLIT 在 ROOT 主方向之外，对下行冲击和未收复跌幅给出的反侧仓位各取一半。只用慢趋势与截至决策日的损失序列。","简化保护 · 取较大值":"UNION 应用 ROOT 主方向，两种风险信号取较大保护。295 周联合回撤明显减少，接至 302 周主费周均低于 BASE，列为降险备选。","简化保护 · 仅未收复跌幅":"DEPTH 在慢趋势反对 ROOT 且近二十日未收复跌幅超出历史预算时加保护。接至 302 周主费周均低于 BASE，列为降险备选。","ROOT · 双窗异常":"XBOTH 在近五日和二十日均有异常、慢趋势反对 ROOT 时按较小份额保护。不用旧方向权重或分数。","ROOT · 双窗解除":"XSYNC 在常规保护上，分别按五日及二十日风险测算反侧比例，取较小者。","五日解除 · 双窗":"BOTH 用旧方向，五日和二十日必须同时支持追加保护。独立实现见 PULSE 与 XBOTH。","未收复跌幅 · 二十日":"MONTH 是降险对照。验证与历史通过不同门，主费净周均在历史低于混合基准。",'两步配置 · 续持估值':'完全不读旧方向的独立决策。过验证后在 295 周历史回落，放弃替换。','下行异常 · 慢趋势确认':'风险优先。保留旧头，慢趋势反对且近期下行波动越界时加保护。302 周降险保留，主费年化小幅落后。','净敞口 · 保留常规保护':'常规保护叠加按风险比例的净敞口限制。保留降险观察。','方向择边 · 择优 · 上个自然月':'仅为验证线索。8 周改变方向，压力费联合回撤加大，2020 年无增量。','条件收益差 · 跨年风险':'使用旧股票编码器估值，线性收益差和删年敏感性决定多空配比。','市场状态 · 旧股票表示':'使用旧股票表示，不读取旧方向头。','直接配置 · 回撤损失':'基于可观测价量及名单训练，按资金比例执行。','保守对冲 · 逐股定仓':'快慢信号均反对旧方向时，按自身换手与风险分配最多 25% 反向仓位。历史主费联合回撤只改善 0.007 pp。','B0 调权 + T2 换空':'保留旧头。验证及历史双费的周指标均改善，历史删五周后超额转负。','快慢冲突限额 + B0 调权':'趋势与短期信号共同反对旧头并跨过费用门时，25% 资金转向另一侧。风险候选。','B0 尾损调权':'原方向和名单不变。295 周按周四项改善，加入每日收盘后回撤略深。','混合基准':'同窗差值均以本账户计算。','事后同平均目标':'按验证期 COST 的平均占比配平，只作事后归因。'};
+ const description=['angular-head-v1','brier-switch-v1','brier-portfolio-v1','online-steps-v1','linear-margin-v1','matched-loss-v1','roster-stability-v1','matched-portfolio-v1','paired-heads-v1','candidate-extension-v1','close-ledger-v1'].includes(a.source)&&a.dependency==='无旧头'?'不用原 BCE 的权重或预测，仍用旧股票编码器和 40/10 训练代理。':a.dependency==='事后参照'?'全段事后配平，只能用于归因。':'';
+ $('notes').textContent=notes[a.name]||description||a.note|| (a.dependency==='无旧头'?'方向决策不使用旧 BCE。仅在对应窗口内解读。':'请按原批次的交易约束和样本边界解读。');
+ const status=$('status');
+ status.className=full(a)?'pos':'tip';
+ status.textContent=typeof full(a)==='boolean'?names[riskKey()]+'口径下，'+(full(a)?'双费四项点估计均改善。':'未同时改善两档的全部四项。'):(windowN<=8?'短期仅观察，不参与年化判断。':'');
+ if(valid(a.joint_floor)){
+  status.textContent+=' 双费中较小的联合回撤节省为 '+sign(a.joint_floor,3)+' pp。';
+  if(a.confirmed===true)status.textContent+=' 在验证 153 周、历史 295 周及其中前 255 周，五项点估计均优于同窗基准。';
+ }
+ $('origin').innerHTML='<a href="'+esc(a.url)+'">查看证据</a>　'+esc(a.arm)+' · '+esc(a.source);
+ const extra=[];
+ if(valid(v.last_dec04))extra.push('12-04 决策周净收益 '+pct(v.last_dec04)+'，12-14 退出。该周目标'+v.dec04_lock+'，仅作历史补账。'+(valid(v.extra_8)?'接续 8 周累计 '+pct(v.extra_8)+'。':'')+'12-11 决策周未结算。');
+ if(valid(v.mark))extra.push('周结与日收盘联合最大回撤 '+pct(v.mark)+'，峰值 '+v.peak.slice(0,10)+'，谷值 '+v.trough.slice(0,10)+'。'+(v.recovery?'至 '+v.recovery.slice(0,10)+' 回到前高。':'窗内尚未恢复。')+'缺退出收益扣 20% 时为 '+pct(v.adverse_mark)+'。');
+ if(valid(v.mark)&&a!==base&&valid(base?.v[fee].mark)){
+  const diff=(base.v[fee].mark-v.mark)*100;
+  extra.push('联合回撤比基准'+(diff>1e-10?'浅 '+num(diff,3)+' pp':diff<-1e-10?'深 '+num(-diff,3)+' pp':'持平')+'。');
+ }
+ if(v.band){
+  const ci=(k,n=2)=>'['+v.band[k].map(x=>sign(x,n)).join(', ')+']';
+  extra.push('8 周块 95% 分位区间　年化差 '+ci('cagr')+' pp，Sharpe 差 '+ci('sharpe',3)+'，周回撤节省 '+ci('dd')+' pp。两费四项同时改善的重采样路径占 '+pct(v.joint)+'，不能解作未来胜率。');
+  if(v.band.mark)extra.push('联合回撤节省 '+ci('mark')+' pp。若周结与联合风险均须改善，路径占 '+pct(v.joint_daily)+'。');
+ }
+ $('more').textContent=extra.join(' ');
+ if(valid(v.mark))$('origin').innerHTML+='　<a href="'+esc(v.mark_url)+'">日收盘核验</a>';
+ if(v.band)$('origin').innerHTML+='　<a href="'+esc(v.band_url)+'">区间方法</a>';
+}
+let closeUp=false;
+$('near').onclick=()=>{closeUp=!closeUp;plot()};
+function plot(){
+ const rk=riskKey();
+ const svg=$('plot'),w=Math.max(280,svg.clientWidth),h=svg.clientHeight,ret=windowN<=8?'compound':'cagr';
+ const points=shown.filter(a=>valid(a.v[fee][ret])&&valid(a.v[fee][rk]));
+ const anchor=base?.v[fee],enabled=valid(anchor?.[ret])&&valid(anchor?.[rk])&&windowN>8;
+ const zoom=enabled&&closeUp;
+ $('near').hidden=!enabled;$('near').setAttribute('aria-pressed',!!zoom);$('near').textContent=zoom?'显示全部点':'放大基准附近';
+ const data=zoom?points.filter(a=>Math.abs(a.v[fee][rk]-anchor[rk])<=.03&&Math.abs(a.v[fee][ret]-anchor[ret])<=.06):points;
+ const xmin=zoom?Math.max(0,anchor[rk]-.03):0,xmax=zoom?anchor[rk]+.03:Math.max(.01,...data.map(a=>a.v[fee][rk]))*1.08;
+ const ymin=zoom?anchor[ret]-.06:Math.min(0,...data.map(a=>a.v[fee][ret])),ymax=zoom?anchor[ret]+.06:Math.max(.01,...data.map(a=>a.v[fee][ret]));
+ const X=x=>50+(x-xmin)/(xmax-xmin)*(w-75),Y=y=>h-31-(y-ymin)/(ymax-ymin)*(h-51);
+ const shade=enabled?'<rect x="50" y="20" width="'+Math.max(0,X(anchor[rk])-50)+'" height="'+Math.max(0,Y(anchor[ret])-20)+'" fill="#e7f5ef"/>':'';
+ let str=shade;for(let i=0;i<5;i++){let y=ymin+(ymax-ymin)*i/4,x=xmin+(xmax-xmin)*i/4;str+='<path d="M50 '+Y(y)+'H'+(w-25)+'" stroke="#dbe4e6"/><text x="43" text-anchor="end" y="'+(Y(y)+4)+'">'+num(y*100,zoom||ymax-ymin<.06?1:0)+'%</text><text x="'+X(x)+'" y="'+(h-8)+'" text-anchor="middle">'+num(x*100,zoom||xmax-xmin<.06?1:0)+'%</text>'}
+ if(base&&valid(base.v[fee][ret])&&valid(base.v[fee][rk])){let b=base.v[fee];str+='<path d="M50 '+Y(b[ret])+'H'+(w-10)+' M'+X(b[rk])+' 14V'+(h-31)+'" stroke="#ad7425" stroke-dasharray="4 4" opacity=".6"/>'}
+ const priority=a=>a.name===picked?2:a===base?1:0;
+ data.sort((a,b)=>priority(a)-priority(b)).forEach(a=>{const v=a.v[fee],selected=a.name===picked;
+ str+='<circle cx="'+X(v[rk])+'" cy="'+Y(v[ret])+'" r="'+(selected?7:a===base?6:data.length>40?3.5:5)+'" fill="'+(a===base?'#bd721d':selected?'#007860':'#547997')+'" stroke="white" opacity="'+(selected||a===base?1:.76)+'" data-index="'+shown.indexOf(a)+'"><title>'+esc(a.name)+'　'+pct(v[ret])+' / '+pct(v[rk])+'</title></circle>'});
+ svg.innerHTML=str;svg.querySelectorAll('circle').forEach(c=>c.onclick=()=>{picked=shown[+c.dataset.index].name;render()});
+ $('legend').textContent='横轴为'+names[rk]+'，纵轴为'+(ret==='cagr'?'净年化':windowN+' 周累计')+'。越靠左上越好。'+(enabled?'浅绿区域表示该费档收益较高且回撤较低。':'')+(zoom?'显示基准回撤 ±3、年化 ±6 个百分点内的 '+data.length+' / '+points.length+' 个点。下表不变。':'差值 pp 表示百分点。');
+}
+$('mainfee').onclick=()=>{fee=sortFee='10';render()};$('stress').onclick=()=>{fee=sortFee='30';render()};
+$('risk').onchange=()=>{if(key==='dd'||key==='mark')key=riskKey();render()};
+$('reset').onclick=()=>{closeUp=false;$('risk').value='dd';fee=sortFee='10';picked=lead;pins=new Set(initialPins);relative=false;pinMode='lead';$('window').value='295';$('search').value=$('head').value=$('screen').value='';order=-1;options();render()};
+$('window').onchange=()=>{options();render()};$('search').oninput=render;$('group').onchange=render;$('head').onchange=()=>{if($('group').value==='focus')$('group').value='all';render()};
+const chronology=[153,255,295,191,297,6,301,1,7,302,8,303];
+const label={153:'验证',255:'截至 2025',295:'历史',191:'后段',297:'另行评分',6:'接续',301:'连续',1:'11-27',7:'接续',302:'连续',8:'接续',303:'连续'};
+let graphMode='dd',chartAccount=null;
+function available(){
+ const seen=new Set(accounts.map(a=>a.n));
+ [...$('window').options].forEach(o=>{if(!seen.has(+o.value))o.remove()});
+}
+function screen(a){
+ const mode=$('screen').value;
+ if(!mode)return true;
+ if(!base)return false;
+ if(mode==='wins')return full(a)===true;
+ if(['five','triple','strong'].includes(mode)){
+  if(a.dependency==='事后参照'||a.five!==true)return false;
+  if(mode==='triple')return a.confirmed===true;
+  return mode==='five'||a.joint_floor>=1;
+ }
+ return ['10','30'].every(f=>{
+  const v=a.v[f],b=base.v[f];
+  if(mode==='dd')return valid(v[riskKey()])&&valid(b[riskKey()])&&v[riskKey()]<b[riskKey()]-1e-12;
+  const k=windowN<=8?'compound':'cagr';
+  return valid(v[k])&&valid(b[k])&&v[k]>b[k]+1e-12&&valid(v.bp)&&valid(b.bp)&&v.bp>b.bp+1e-12;
+ });
+}
+let tapeDates=[],inspectAccount=null;
+function refreshPolicy(a){
+ const n=a.n,k=a.arm;
+ const match=decisions&&policyNames[k]===a.name&&dates[n]?.every(d=>decisions.day[d]?.policy[k]);
+ $('inspection').hidden=!match;
+ if(!match){inspectAccount=null;return}
+ inspectAccount=a;
+ const old=$('dWhen').value;
+ tapeDates=dates[n];
+ $('ruleTitle').textContent='逐周决策 · '+a.name;
+ $('dWhen').innerHTML=tapeDates.map(d=>'<option>'+d+'</option>').join('');
+ $('dWhen').value=tapeDates.includes(old)?old:tapeDates.at(-1);
+ const expense=decisions.cost[[n,k,fee].join('|')];
+ const threshold=expense?.threshold;
+ const show=!!expense&&k!=='BASE';
+ $('costSummary').textContent=show?'周均可承受额外单边成本 '+(valid(threshold)?num(threshold,3)+' bp':'超过 50 bp')+('growth_threshold' in expense?' · 年化 '+(valid(expense.growth_threshold)?num(expense.growth_threshold,3)+' bp':'超过 50 bp'):''):'查看当周目标、费用和收益';
+ $('costGrid').hidden=!show;
+ if(show){
+  const html=[2,5].map(x=>'<tr><td>多 '+x+' bp</td>'+['solo','both'].map(m=>'<td>'+sign(expense[x][m+'_bp'])+'</td><td>'+sign(expense[x][m+'_cagr']*100)+' pp</td>').join('')+'</tr>');
+  $('costGrid').innerHTML='<div class="scroll"><table><thead><tr><th>额外单边费用</th><th>仅本账户 · 周差 bp</th><th>年化差</th><th>双方 · 周差 bp</th><th>年化差</th></tr></thead><tbody>'+html.join('')+'</tbody></table></div><p class="tip">相对混合基准，按所选费档重算漂移与换手。余量按仅本账户加费测算，分别看净周均或复合年化何时不再领先。原已落后时记零。</p>';
+ }
+ inspectDate();
+}
+function inspectDate(){
+ const i=$('dWhen').selectedIndex;
+ if(!inspectAccount||i<0)return;
+ const k=inspectAccount.arm,day=decisions.day[tapeDates[i]],z=day.policy[k],f=inspectAccount.v[fee];
+ $('dPrev').disabled=i===0;$('dNext').disabled=i===tapeDates.length-1;
+ $('dHedge').disabled=!tapeDates.some(d=>decisions.day[d].policy[k].hedge>0);
+ $('dShort').disabled=!tapeDates.some(d=>decisions.day[d].primary===false);
+ const current=f.net[i],gap=base?.v[fee]?.net?.[i];
+ $('dKeys').innerHTML=[['多头目标',pct(z.long)],['空头目标',pct(z.short)],['周净收益',pct(current)],['相对基准 bp',valid(gap)?sign((current-gap)*10000):'—']].map(([a,b])=>'<div>'+a+'<strong>'+b+'</strong></div>').join('');
+ $('components').hidden=!z.active;
+ $('dFoot').innerHTML='仅回看已结账的历史目标。旧 fixed_5 决定主方向，B0、P6、T2 和尾损模型提供名单或权重。独立模块只复现资金分配。<a href="research_20261213_policy_rebuild_results.md">研究记录及复算</a>';
+ if(!z.active){$('dWhy').textContent='空侧资格池不足，按原协议留现。';$('dCost').textContent='';$('dWeights').innerHTML='';return}
+ const hedge=['BOUND','JOINT','LINK'].includes(k),protectedRule=['TREND','SCALED'].includes(k);
+ const text=['旧方向为'+(day.primary?'多':'空')+'，多侧采用 B0 前 20 名'+(k==='BASE'?'等权。':'的尾损权重。')];
+ if(protectedRule||['BUDGET','HALVES','JOINT','LINK'].includes(k))text.push('空侧两张名单有 '+z.k+' 只不同。T2 混合比例 '+pct(z.ratio)+'，由 P6 转出的实际目标占总权益 '+pct(z.short_replaced)+'。');
+ else text.push('空侧按 '+(k==='TAIL_T2'?'T2':'P6')+' 十股等权。');
+ if(hedge){
+  text.push('多空预估差分别为快估计 '+sign(z.fast*10000)+' bp、慢趋势 '+sign(z.slow*10000)+' bp。');
+  text.push(({covered:'两项均支持反向，按净效益选择 '+pct(z.hedge)+' 保护。',cost:'反向优势不足以覆盖换手及风险扣分。',no_consensus:'快慢估计未同时反对旧方向，保持主方向。',inherited:'沿用原名单 BOUND 的 '+pct(z.hedge)+' 保护比例，重估值只作参照。'})[z.reason]);
+ }
+ if(protectedRule){
+  const reason={normal:'下行波动在历史范围内',trend_agrees:'慢趋势支持主方向',already_full:'原保护已到上限',scale_net:'按风险比缩小净敞口',first_feasible:'选取第一个能达标的保护比例',least_bad:'未达限值，取风险最低的可用比例'};
+  text.push('常规保护 '+pct(z.floor)+'。按主方向计算的慢趋势 '+sign(z.signed_slow*10000)+' bp。');
+  text.push('截至 '+z.through+'，20 日下行波动 '+num(z.observed*100,3)+'%，历史九成分位 '+num(z.ceiling*100,3)+'%。'+reason[z.reason]+'。');
+  text.push('增加保护 '+num(z.extra*100)+' 个百分点，合计 '+pct(z.hedge)+'，重估下行波动 '+num(z.after*100,3)+'%。');
+  $('dFoot').innerHTML='主方向仍由旧头给出。常规保护使用独立的 JOINT 持仓记录，额外保护取决于当前篮子的历史冲击。风险估计不能保证实际损失上限。<a href="research_20261214_risk_rebuild_results.md">复算与删年检验</a>';
+ }
+ $('dWhy').textContent=text.join(' ');
+ $('dCost').textContent=(hedge?'保护毛估值 '+sign(z.adverse_gain*10000)+' − 交易费差 ('+sign(z.fee*10000)+') − 风险扣分 '+num(z.risk*10000)+' = '+sign(z.benefit*10000)+' bp。按压力费决策。':'')+'相对上次目标双向换手 '+pct(z.turn)+'。实际结账另按持仓漂移、成交和券费计算。';
+ const a=new Set(day.p6),b=new Set(day.t2),ls=Object.entries(day.weights).map(([s,w])=>[s,'多',k==='BASE'?'B0 等权':'B0 尾损',k==='BASE' ? .05 : w,z.long]);
+ const ss=[...new Set([...a,...b])].map(s=>[s,'空',a.has(s)&&b.has(s)?'P6 和 T2':a.has(s)?'P6':'T2',((a.has(s)?1-z.ratio:0)+(b.has(s)?z.ratio:0))/10,z.short]);
+ const rows=[...ls,...ss].filter(r=>r[3]*r[4]>1e-12).sort((x,y)=>y[3]*y[4]-x[3]*x[4]||x[0].localeCompare(y[0]));
+ if(Math.abs(rows.reduce((v,r)=>v+r[3]*r[4],0)-1)>1e-8)throw Error('target sum');
+ $('dWeights').innerHTML=rows.map(([s,d,t,v,g])=>'<tr><td>'+esc(s)+'</td><td>'+d+'</td><td>'+t+'</td><td>'+pct(v)+'</td><td class="'+(d==='多'?'pos':'neg')+'">'+num(v*g*100,3)+'%</td></tr>').join('');
+}
+function seekDecision(which){
+ if(!inspectAccount)return;
+ const node=$('dWhen'),n=tapeDates.length;
+ for(let j=1;j<=n;j++){
+  const i=(node.selectedIndex-j+n)%n,d=decisions.day[tapeDates[i]];
+  if(which==='hedge'?d.policy[inspectAccount.arm].hedge>0:d.primary===false){node.selectedIndex=i;inspectDate();break}
+ }
+}
+$('dWhen').onchange=inspectDate;
+$('dPrev').onclick=()=>{$('dWhen').selectedIndex--;inspectDate()};
+$('dNext').onclick=()=>{$('dWhen').selectedIndex++;inspectDate()};
+$('dHedge').onclick=()=>seekDecision('hedge');
+$('dShort').onclick=()=>seekDecision('short');
+function profile(a){
+ chartAccount=a;
+ const series=accounts.filter(b=>b.name===a.name).sort((x,y)=>chronology.indexOf(x.n)-chronology.indexOf(y.n));
+ $('comparison').hidden=false;
+ $('profile').textContent='跨窗口核验 · '+a.name;
+ const count=series.filter(r=>full(r)===true).length, tested=series.filter(r=>typeof full(r)==='boolean').length;
+ $('verdict').textContent=(tested?count+' / '+tested+' 个可比窗口双费四项改善 · ':'')+'查看分窗指标与走势';
+ const cols=['cagr','bp','sharpe','dd','mark','compound'];
+ let str='<thead><tr><th>窗口</th>'+['10','30'].map(f=>cols.map((k,i)=>'<th class="'+(i?'':'sep')+'">'+(f==='10'?'主':'压')+' · '+names[k]+'</th>').join('')).join('')+'<th>'+names[riskKey()]+'口径四项</th></tr></thead><tbody>';
+ series.forEach(r=>{
+  str+='<tr data-win="'+r.n+'" class="'+(r.n===windowN?'here':'')+'"><td><button>'+esc(label[r.n])+' '+r.n+' 周</button></td>';
+  str+=['10','30'].map(f=>cols.map((k,i)=>'<td class="'+(i?'':'sep')+'">'+fmt(k,r.v[f][k])+'</td>').join('')).join('');
+  str+='<td class="'+(full(r)?'pos':'tip')+'">'+(typeof full(r)==='boolean'?(full(r)?'改善':'未全胜'):'—')+'</td></tr>';
+ });
+ $('history').innerHTML=str+'</tbody>';
+ $('history').querySelectorAll('tr[data-win]').forEach(tr=>tr.onclick=()=>{
+  $('window').value=tr.dataset.win;
+  options();$('group').value='all';$('head').value=$('search').value=$('screen').value='';
+  picked=a.name;render();
+ });
+ $('boundary').textContent='点击窗口可切换上方对比。四项改善要求主费和压力费的年化、周均与 Sharpe 均高于同窗混合基准，选定口径下最大回撤更低。未复核的口径标为 —。窗口重叠，不能算作多次独立验证。短期段沿用前期持仓，图内净值从 1 起算。';
+ drawCurve();
+}
+function drawCurve(){
+ const a=chartAccount,svg=$('curve');
+ const daily=riskKey()==='mark',field=daily?'mark_net':'net',axis=daily?dailyDates[windowN]:dates[windowN];
+ const here=a?.v?.[fee]?.[field],other=base?.v?.[fee]?.[field];
+ const enough=here&&axis&&here.length>1;
+ $('trajectory').hidden=!enough;
+ if(!enough||!$('expansion').open)return;
+ const w=Math.max(255,svg.clientWidth),h=svg.clientHeight;
+ const ret=graphMode==='nav';
+ function path(vals){
+  let nav=1,high=1,arr=[ret?1:0];
+  vals.forEach(r=>{nav*=1+r;high=Math.max(high,nav);arr.push(ret?nav:nav/high-1)});
+  return arr;
+ }
+ const z=path(here),bench=other&&a!==base?path(other):[];
+ const lo=Math.min(0,...z,...bench),hi=Math.max(ret?1:0,...z,...bench);
+ const X=i=>53+i*(w-67)/here.length,Y=v=>10+(hi-v)*(h-36)/Math.max(hi-lo,1e-10);
+ const asText=v=>ret?num(v):num(v*100,1)+'%';
+ let str='';
+ for(let i=0;i<=4;i++){
+  const y=lo+(hi-lo)*i/4;
+  str+='<path d="M53 '+Y(y)+'H'+(w-14)+'" stroke="#e0e7e6"/><text x="46" text-anchor="end" y="'+(Y(y)+4)+'">'+asText(y)+'</text>';
+ }
+ const n=here.length,step=Math.max(1,Math.ceil(n/Math.max(1,Math.floor((w-65)/118))));
+ const marks=n>4?[1]:[];
+ for(let k=step;k<n-step*.55;k+=step)if(k>1)marks.push(k);
+ marks.push(n);
+ marks.forEach(i=>{
+  const anchor=i===1?'start':i===n?'end':'middle';
+  str+='<text x="'+X(i)+'" text-anchor="'+anchor+'" y="'+(h-4)+'">'+axis[i-1].slice(0,10)+'</text>';
+ });
+ function line(arr,color){
+  return '<path d="'+arr.map((v,i)=>(i?'L':'M')+X(i).toFixed(2)+' '+Y(v).toFixed(2)).join('')+'" fill="none" stroke="'+color+'" stroke-width="1.8"/>';
+ }
+ if(bench.length)str+=line(bench,'#bf791c');
+ str+=line(z,'#007667')+'<path id="cursor" class="cursor"/>';
+ svg.innerHTML=str;
+ $('chartname').textContent=(fee==='10'?'主费':'压力费')+' · '+windowN+' 周 · '+(daily?'周结与收盘':'周结')+(ret?'净值':'回撤')+(bench.length?'　金色为混合基准':'');
+ $('wealth').setAttribute('aria-pressed',ret);
+ $('underwater').setAttribute('aria-pressed',!ret);
+ let cursor=n;
+ function seek(index){
+  cursor=Math.min(n,Math.max(1,index));
+  $('cursor').setAttribute('d','M'+X(cursor)+' 9V'+(h-24));
+  $('curveinfo').textContent=(daily?'估值时点 ':'决策周 ')+axis[cursor-1]+'　选中账户 '+asText(z[cursor])+
+   (bench.length?'　基准 '+asText(bench[cursor]):'')+(daily?'　上次估值以来 ':'　当周净收益 ')+pct(here[cursor-1]);
+ }
+ svg.onpointermove=e=>seek(Math.round((e.clientX-svg.getBoundingClientRect().left-53)*n/(w-67)));
+ svg.onkeydown=e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();seek(cursor+(e.key==='ArrowLeft'?-1:1))}};
+ seek(ret?n:z.indexOf(Math.min(...z))||n);
+}
+$('expansion').ontoggle=drawCurve;
+$('wealth').onclick=()=>{graphMode='nav';drawCurve()};
+$('underwater').onclick=()=>{graphMode='dd';drawCurve()};
+$('screen').onchange=()=>{if($('group').value==='focus')$('group').value='all';render()};
+window.addEventListener('resize',drawCurve);
+available();
+window.addEventListener('resize',plot);
+const rawFields=['cagr','bp','sharpe','dd','turn'];
+const archived=$('archivePanel'),pagesize=40;
+let rawPage=0,rawSort=null,rawTier='10',rawOrder=-1,rawRows=[];
+function rawInit(){
+ const batches=new Set(inventory.map(a=>a[0])),count=inventory.reduce((s,a)=>s+Object.keys(a[7]).length,0);
+ $('rawLabel').textContent=batches.size+' 个批次或尝试 · '+count.toLocaleString('en-US')+' 行单费记录 · 点击展开';
+ for(const [id,label,i] of [['rawN','全部周数',3],['rawStage','全部阶段',2]]){
+  const values=[...new Set(inventory.map(r=>r[i]))].sort((a,b)=>i===3?b-a:String(a).localeCompare(b));
+  $(id).innerHTML='<option value="">'+label+'</option>'+values.map(n=>'<option value="'+esc(n)+'">'+esc(n)+(i===3?' 周':'')+'</option>').join('');
+ }
+ $('rawLink').onclick=()=>{archived.open=true};
+ archived.ontoggle=()=>{if(archived.open)rawList()};
+ const reset=()=>{rawPage=0;rawList()};
+ $('rawSearch').oninput=reset;
+ for(const id of ['rawN','rawStage','rawPair','rawBase'])$(id).onchange=reset;
+ $('rawBack').onclick=()=>{rawPage--;rawList()};
+ $('rawNext').onclick=()=>{rawPage++;rawList()};
+ $('rawReset').onclick=()=>{
+  for(const id of ['rawSearch','rawN','rawStage','rawPair','rawBase'])$(id).value='';
+  rawSort=null;reset();
+ };
+}
+function rawList(){
+ const q=$('rawSearch').value.toLowerCase().trim(),n=$('rawN').value,s=$('rawStage').value,p=$('rawPair').value,b=$('rawBase').value;
+ rawRows=inventory.filter(a=>(!q||a.slice(0,7).join(' ').toLowerCase().includes(q))&&(!n||a[3]===Number(n))&&(!s||a[2]===s)&&(!b||a[5]===(b==='none'?'':b))&&(!p||((Object.keys(a[7]).length===2)===(p==='yes'))));
+ if(rawSort)rawRows.sort((a,b)=>{
+  const x=a[7][rawTier]?.[rawSort],y=b[7][rawTier]?.[rawSort];
+  return valid(x)&&valid(y)?(x-y)*rawOrder:valid(x)?-1:valid(y)?1:0;
+ });
+ const total=rawRows.length,end=Math.max(0,Math.ceil(total/pagesize)-1);
+ rawPage=Math.max(0,Math.min(rawPage,end));
+ $('rawCount').textContent=total.toLocaleString('en-US')+' 项　·　第 '+(rawPage+1)+' / '+(end+1)+' 页　·　点行核对原表行号及来源';
+ $('rawBack').disabled=rawPage===0;
+ $('rawNext').disabled=rawPage===end;
+ $('rawColumns').innerHTML='<tr><th>批次 / 臂</th><th>阶段 / 分组</th><th>同批对照</th>'+['10','30'].map(f=>rawFields.map((k,i)=>'<th class="'+(i?'':'sep')+'"><button data-fee="'+f+'" data-field="'+k+'">'+f+' bp · '+names[k]+(k===rawSort&&f===rawTier?(rawOrder===-1?' ↓':' ↑'):'')+'</button></th>').join('')).join('')+'</tr>';
+ $('rawColumns').querySelectorAll('button').forEach(btn=>btn.onclick=()=>{
+  const {fee,field}=btn.dataset;
+  rawOrder=fee===rawTier&&field===rawSort?-rawOrder:(['dd','turn'].includes(field)?1:-1);rawSort=field;rawTier=fee;rawPage=0;rawList();
+ });
+ $('rawTable').innerHTML=rawRows.slice(rawPage*pagesize,(rawPage+1)*pagesize).map((a,i)=>{
+  return '<tr data-raw="'+(i+rawPage*pagesize)+'"><td><button>'+esc(a[1])+'</button><br><small>'+esc(a[0])+'</small></td><td>'+esc(a[2])+' · '+a[3]+' 周<br><small>'+esc(a[4])+'</small></td><td>'+esc(a[5]||'—')+'</td>'+
+   ['10','30'].map(f=>rawFields.map((k,j)=>'<td class="'+(j?'':'sep')+'">'+fmt(k,a[7][f]?.[k])+'</td>').join('')).join('')+'</tr>';
+ }).join('');
+ $('rawSource').textContent=total?'':'没有匹配的原始记录。';
+ $('rawTable').querySelectorAll('tr').forEach(tr=>tr.onclick=()=>{
+  const a=rawRows[+tr.dataset.raw];
+  $('rawTable').querySelectorAll('tr').forEach(row=>row.classList.toggle('picked',row===tr));
+  const refs=Object.entries(a[7]).map(([f,v])=>f+' bp 在 CSV 第 '+v.line+' 行'+(v.group?'（'+v.group+'）':'')+'，同批对照 '+(v.reference||'未识别')).join('，');
+  let note='对照识别沿用首版原表，具体样本须按原协议复核。';
+  if(a[0]==='gross_long_dynamic')note='F 和 H 用全段均值事后配平，不能用于事前下单。可执行对照另查 gross_train_lock。';
+  $('rawSource').textContent=refs+'。'+note+'　原路径 '+a[6];
+ });
+ $('originalRows').scrollTop=0;
+}
+function comparisonGrid(labels,rows){
+ return '<table><thead><tr>'+labels.map(t=>'<th>'+esc(t)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(row=>'<tr>'+row.map(t=>'<td>'+esc(t)+'</td>').join('')+'</tr>').join('')+'</tbody></table>';
+}
+function transferDetails(fee,roster){
+ $('transferBlock').hidden=!transfer.length||roster!=='BASE';
+ if(!transfer.length||roster!=='BASE')return;
+ const rows=transfer.filter(q=>q.fee===fee).sort((a,b)=>a.n-b.n);
+ $('bridgeTerms').innerHTML=comparisonGrid(['周数','共同涨跌','多侧剩余','空侧剩余','借券差','交易费差','净增量','共同成分 95% 区间'],rows.map(q=>[q.n,...q.components.map(v=>sign(v)),q.ci.map(v=>sign(v)).join(' 至 ')]));
+ const member=$('bridgeSeed').value,labels={proxy:'原 40/10 代理',old_exec:'原 40/10 重估',real:'实际 20/10'};
+ $('bridgeQuality').innerHTML=comparisonGrid(['周数','目标','有效周','命中率','平衡命中率','按腿差加权','判空正确率','概率平方误差'],rows.flatMap(q=>q.quality.filter(v=>v[1]===member).map(v=>[q.n,labels[v[0]],q.active,...v.slice(2,6).map(pct),num(v[6],4)])));
+ $('bridgeOverlap').textContent=rows.filter(q=>q.n!==255).map(q=>q.n+' 周内，交易名单与原名单同侧平均重合 '+num(q.long)+' / 20 只多头、'+num(q.short)+' / 10 只空头。原代理与实际腿差的胜负一致率 '+pct(q.agree)+'。').join(' ');
+}
+function replacementDetails(){
+ const k=$('newHead').value,arr=replacement.arms[k],item=arr[$('newDate').selectedIndex];
+ const annual=item.n,signLong=item.score[3]>0,changed=(r)=>r.old!==Number(r.score[3]>0);
+ const covered=arr.filter(r=>r.n===annual);
+ const count=covered.filter(changed).length;
+ $('newChange').disabled=!arr.some(changed);
+ const status=replacement.improved.includes(k)?'通过两段改善门':replacement.compatible.includes(k)?'通过两段替换容差，未通过完整改善门':replacement.selected.includes(k)?'验证满足容差，历史未通过':'验证未通过替换门，未进入历史';
+ $('newSource').href='research_20261214_'+replacement.source[k]+'_results.md';
+ const samples=replacement.source[k]==='matched_loss'?'原版 634 条有效增强':'后续 708 条增强';
+ $('newGate').textContent=samples+'。'+status+'。当前 '+annual+' 周有 '+covered.length+' 个有效决策，其中 '+count+' 周和旧方向不同。';
+ $('newKeys').innerHTML=[['交易周',item.day],['新头选择',signLong?'做多':'做空'],['旧头选择',item.old?'做多':'做空'],['新头平均分',sign(item.score[3],6)]].map(([label,v])=>'<div>'+label+'<strong>'+v+'</strong></div>').join('');
+ $('newScores').innerHTML=comparisonGrid(['多侧贡献','空侧贡献','截距','平均分','Seed 42','Seed 43','Seed 44'],[[...item.score,...item.seeds].map(v=>sign(v,6))]);
+ const terms=item.terms.map((v,i)=>[item.basket[i],i<40?'多 '+(1+i):'空 '+(i-39),v,item.trade.includes(item.basket[i])?'是':'否']).sort((a,b)=>Math.abs(b[2])-Math.abs(a[2]));
+ $('newTerms').innerHTML=comparisonGrid(['原始输入','侧别及排名','对方向分数的贡献','本周实际持有'],terms.slice(0,+$('tokenCount').value).map(([s,rank,v,t])=>[s,rank,sign(v,7),t]));
+ $('newSum').textContent='参考分 '+sign(item.reference,6)+'，全部输入合计 '+sign(item.terms.reduce((a,b)=>a+b,0),6)+'。';
+ $('newTarget').textContent=(signLong?'做多':'做空')+'，每只目标 '+pct(1/item.trade.length)+'。'+item.trade.join(' · ');
+}
+function replacementInit(){
+ $('replacementPanel').hidden=$('newLink').hidden=!replacement;
+ if(!replacement)return;
+ $('newLink').onclick=()=>{$('replacementDetail').open=true};
+ $('newHead').innerHTML=Object.keys(replacement.arms).map(k=>'<option value="'+esc(k)+'">'+esc(replacement.labels[k])+'</option>').join('');
+ $('newHead').value=replacement.compatible[0]||replacement.selected[0]||Object.keys(replacement.arms)[0];
+ $('newHead').onchange=()=>{
+  const arr=replacement.arms[$('newHead').value];
+  $('newDate').innerHTML=arr.map(q=>'<option>'+q.day+'</option>').join('');
+  const idx=arr.findIndex(r=>r.n===295);
+  $('newDate').selectedIndex=idx<0?0:idx;
+  replacementDetails();
+ };
+ $('newDate').onchange=$('tokenCount').onchange=replacementDetails;
+ $('newChange').onclick=()=>{
+  const a=replacement.arms[$('newHead').value],s=$('newDate');
+  for(let j=1;j<=a.length;j++){
+   const i=(j+s.selectedIndex)%a.length;
+   if(a[i].old!==Number(a[i].score[3]>0)){s.selectedIndex=i;replacementDetails();break}
+  }
+ };
+ $('newJump').onclick=()=>{
+  const k=$('newHead').value,row=replacement.arms[k][$('newDate').selectedIndex];
+  $('window').value=String(row.n);options();$('head').value='';$('screen').value='';$('search').value='';$('group').value='独立择向';
+  picked=replacement.labels[k];render();$('period').scrollIntoView();
+ };
+ $('newHead').onchange();
+}
+function evidenceDetails(){
+ const fee=+$('eFee').value, roster=$('eRoster').value;
+ const sims=timing.filter(r=>r.fee===fee&&r.family===roster);
+ if(!sims.length){$('evidencePanel').hidden=true;return}
+ const low=Math.min(0,...sims.map(r=>r.low))-5,high=Math.max(...sims.map(r=>Math.max(r.q95,r.bps)))+5;
+ const pos=x=>100*(x-low)/(high-low);
+ $('eTracks').innerHTML=sims.map(r=>'<div class="trackRow"><b>'+(r.weeks===153?'验证':'历史')+' '+r.weeks+' 周</b><div class="eTrack" aria-hidden="true"><span class="eBand" style="left:'+pos(r.low)+'%;width:'+(pos(r.q95)-pos(r.low))+'%"></span><span class="eMed" style="left:'+pos(r.median)+'%"></span><span class="ePoint" style="left:'+pos(r.bps)+'%"></span></div><div class="eValue">'+num(r.bps)+' bp/周　上尾 '+pct(r.upper)+'</div></div>').join('');
+ $('eBody').innerHTML=comparisonGrid(['周数','原头 bp/周','打乱中位','打乱 95%','超出中位数','上尾比例','最弱删年差','删十周差'],sims.map(r=>[r.weeks,num(r.bps),num(r.median),num(r.q95),sign(r.bps-r.median),pct(r.upper),sign(r.delete),sign(r.trim10)]));
+ transferDetails(fee,roster);
+ $('fitExperiment').hidden=!training||roster!=='BASE';
+ if(!training||roster!=='BASE')return;
+ robustTables(String(fee));
+ $('pairedBlock').hidden=!paired||$('fitStep').value!=='selected';
+ if(paired&&$('fitStep').value==='selected'){
+  $('pairedGrid').innerHTML=comparisonGrid(['周数','方向分歧周数','年化差 pp','周均差 bp','Sharpe 差','周回撤节省 pp','联合节省 pp','两档均过'],[153,255,295].map(n=>{
+   const w=paired.periods[n],v=w.groups[fee].median;
+   return [n,v.changes,sign(v.annual_pp),sign(v.bp),sign(v.sharpe,3),sign(v.week_saved_pp),sign(v.mark_saved_pp),w.same.length+' / 39']
+  }));
+  $('pairedNote').textContent=paired.method+' 与相同初始化 BCE 的各项差值中位数。每组均独立按验证目标选步。三个窗口都达到替换容差的同一批有 '+paired.all_windows.length+' 组。换初值不会增加市场样本。';
+ }
+ const selected=training.rows.filter(r=>r.fee===fee&&r.slot===$('fitStep').value).sort((a,b)=>a.weeks-b.weeks);
+ $('fitTable').innerHTML=comparisonGrid(['周数','原初始化 bp/周','打乱训练中位','打乱训练 95%','上尾比例','换初始化中位','配对差中位','真实标签胜出'],selected.map(r=>[r.weeks,num(r.actual.bp),num(r.randomized.bp.median),num(r.randomized.bp.q95),pct(r.upper),num(r.restarts.bp.median),sign(r.paired.median),r.paired_wins+' / 39']));
+ $('fitNote').textContent='复现原 473 周、634 条有效增强。固定三个头的初始化，按年份和有效变体位置打乱训练标签 199 次。另换 39 组初始化，各自比较真实训练和打乱监督。'+($('fitStep').value==='initial'?'未训练时，每对权重完全相同，不计算为胜出。':$('fitStep').value==='selected'?'按 123 周验证损失独立选步，验证期也用于选模型。':'固定步数，未根据交易表现挑选。')+' 255 周包含在 295 周内，两个窗口不能当作独立样本。';
+}
+function rotationDetails(){
+ const k=$('rotArm').value,i=$('rotDate').selectedIndex,day=rotations.days[i],row=rotations.records[k][i];
+ const m=accounts.find(a=>a.n===153&&a.name===rotations.labels[k]),base=accounts.find(a=>a.n===153&&a.name==='混合基准');
+ const j=dates[153].indexOf(day),r=m.v['10'].net[j],b=base.v['10'].net[j],isHead=k==='UNIFORM'||k.startsWith('LOG_')||k.startsWith('MIX_');
+ const changed=rotations.records[k].filter(v=>v[2]).length;
+ $('rotChange').disabled=!changed;
+ const tilt=k.startsWith('FOLLOW_')||k.startsWith('REVERSE_');
+ $('voteTable').hidden=!tilt;
+ if(tilt){
+  const tail=accounts.find(a=>a.n===153&&a.name==='B0 尾损调权'),weights=row[6];
+  $('rotTiming').textContent=day+' 18 时决策。'+(row[0]?'使用已结算的 '+row[0]+' 周，最晚可用日 '+row[1]+'。':'样本不足，沿用尾损调权。')+'固定名单，'+changed+' 个有效周调整了持有股票的份额。';
+  $('rotKeys').innerHTML=[['主方向',row[3]===1?'多':'空'],['调动份额',pct(row[4])],['本周净收益 · 主费',pct(r)],['较尾损调权 bp',sign(10000*(r-tail.v['10'].net[j]))]].map(([label,v])=>'<div>'+label+'<strong>'+v+'</strong></div>').join('');
+  $('voteTable').innerHTML=comparisonGrid(['种子','多侧每轮最终票权','空侧票权'],[0,1,2,3,4].map(i=>['Seed '+(42+i),[0,1,2].map(j=>'E'+rotations.epochs[3*i+j].split('_')[1]+' · '+pct(weights[3*i+j])).join('　'),pct(weights[15+i])]));
+  $('rotTable').innerHTML=comparisonGrid(['原持仓','原份额','入选票差','新份额','权重变化 pp'],row[5].map(([s,w,delta,newW])=>[s,pct(w),pct(delta),pct(newW),sign((newW-w)*100,3)]));
+  $('rotNote').innerHTML='票差为加权支持率减等票支持率。每只股票原份额乘以一加票差，再归一到满仓。<a href="research_20261214_member_tilt_results.md">名单内调权</a>';
+  return;
+ }
+ $('rotTiming').textContent=day+' 18 时决策。'+(k==='UNIFORM'?'静态等票。':row[0]?'只用已结算的 '+row[0]+' 周，最晚可用日 '+row[1]+'。':'上期样本不足，按等权。')+'本方案改变了 '+changed+' 个有效决策周的'+(isHead?'多空配置。':'主方向名单。');
+ $('rotKeys').innerHTML=[[isHead?'原多仓':'主方向',isHead?pct(row[3]):row[3]===1?'多':'空'],[isHead?'新多仓':'替换股票',isHead?pct(row[4]):row[2]+' 只'],['本周净收益 · 主费',pct(r)],['较基准 bp',sign(10000*(r-b))]].map(([label,v])=>'<div>'+label+'<strong>'+v+'</strong></div>').join('');
+ if(isHead){
+  $('rotTable').innerHTML=comparisonGrid(['方向头','过往累计净收益','本周分数','支持方向','权重'],[0,1,2].map(i=>['Seed '+(42+i),row[0]?pct(Math.expm1(row[11+i])):'—',num(row[8+i],5),row[8+i]>0?'多':'空',pct(row[5+i])]));
+  $('rotNote').innerHTML=(k.startsWith('LOG_')?'先将分数按权重合成，正值做多，其余做空。':'按支持多侧的票数权重做多，其余配空。')+' 本周净收益仅供事后核对。<a href="research_20261214_head_rotation_results.md">方向头试验</a>';
+ }else{
+  const weights=row.slice(6);
+  $('rotTable').innerHTML=comparisonGrid(['选股种子','轮次及组内权重','多侧种子权重','空侧种子权重'],[0,1,2,3,4].map(i=>['Seed '+(42+i),[0,1,2].map(j=>'E'+rotations.epochs[3*i+j].split('_')[1]+' · '+pct(weights[3*i+j])).join('　'),pct(weights[15+i]),pct(weights[20+i])]));
+  $('rotNote').innerHTML='多侧在每个种子内部合成三个 epoch，再按种子合成排名。空侧使用单独的五个 P6 模型。多侧换 '+row[4]+' 只，空侧换 '+row[5]+' 只。实际交易由旧方向决定。<a href="research_20261214_member_rotation_results.md">选股层试验</a>';
+ }
+}
+function rotationStart(){
+ const k=$('rotArm').value;
+ const i=rotations.records[k].findIndex(row=>row[2]);
+ $('rotDate').selectedIndex=i===-1?rotations.days.length-1:i;
+ rotationDetails();
+}
+function stepsRender(){
+ const arm=$('stepGroup').value,a=stepVotes.arms[arm][$('stepDate').selectedIndex],w=a.w.map(q=>q/1e8);
+ const step=+$('stepPick').value,p=stepVotes.predictions[a.day];
+ const high=Math.max(...w)*1.04;
+ $('stepTime').textContent=(arm==='AVG'?'固定等权。':a.count?'最近可用数据至 '+a.latest+'，共 '+a.count+' 个有效周。':'没有完整窗口，使用等权。')+' 加权平均概率 '+pct(a.value)+'，选择'+(a.value>.5?'做多':'做空')+'。等效票数 '+num(a.effective,1)+'。';
+ const rows=[],blocks=[];
+ for(let j=0;j<3;j++){
+  const v=w.slice(j*100,(j+1)*100),total=v.reduce((s,x)=>s+x,0),i=step-1;
+  const line=v.map((x,z)=>num(4+z*6,1)+','+num(54-x/high*50,3)).join(' ');
+  blocks.push('<div style="display:flex;align-items:center;gap:12px;margin:6px 0"><b>Seed '+(42+j)+'</b><svg viewBox="0 0 602 58" style="background:#f1f6f4;cursor:crosshair;width:calc(100% - 100px);max-width:790px" role="img" aria-label="种子 '+(42+j)+' 每步票权"><polyline points="'+line+'" fill="none" stroke="#12675e" stroke-width="2"/><circle r="4" cx="'+(4+i*6)+'" cy="'+(54-v[i]/high*50)+'" fill="#b66120"/></svg></div>');
+  rows.push(['Seed '+(42+j),pct(total),num(v.reduce((u,x,k)=>u+x*(k+1),0)/total,1),num(v[i]*100,4)+'%',pct(p[100*j+i]/1e8),1+v.indexOf(Math.max(...v))]);
+ }
+ $('stepNumber').textContent=step+' / 100';
+ $('stepFig').innerHTML=blocks.join('');
+ $('stepStats').innerHTML=comparisonGrid(['种子','总票权','加权平均步','第 '+step+' 步的票权','该步做多概率','最大票权首步'],rows);
+ for(const svg of $('stepFig').querySelectorAll('svg'))svg.onclick=(e)=>{
+  const rect=svg.getBoundingClientRect(),pixel=602*(e.clientX-rect.left)/rect.width;
+  $('stepPick').value=Math.min(100,Math.max(1,1+Math.round((pixel-4)/6)));stepsRender();
+ };
+}
+function stepsInit(){
+ if(!stepVotes)return;
+ $('stepVotes').hidden=false;
+ $('stepGroup').innerHTML=Object.keys(stepVotes.arms).map(k=>'<option value="'+esc(k)+'">'+esc(stepVotes.labels[k])+'</option>').join('');
+ $('stepGroup').onchange=()=>{
+  const weeks=stepVotes.arms[$('stepGroup').value];
+  $('stepDate').innerHTML=weeks.map(q=>'<option>'+q.day+'</option>').join('');
+  $('stepDate').selectedIndex=weeks.length-1;
+  stepsRender();
+ };
+ $('stepGroup').value='PREFIX';
+ $('stepGroup').onchange();
+ $('stepDate').onchange=$('stepPick').oninput=stepsRender;
+ $('stepJump').onclick=()=>{
+  const arm=$('stepGroup').value,n=stepVotes.arms[arm][$('stepDate').selectedIndex].n;
+  $('window').value=String(n);options();$('head').value='';$('search').value='';$('screen').value='';$('group').value='逐步调权';
+  picked=stepVotes.labels[arm];render();$('period').scrollIntoView();
+ };
+}
+function jumpToAccount(name,n){
+ const a=accounts.find(v=>v.name===name&&v.n===n);
+ if(!a)return;
+ $('window').value=String(n);options();
+ $('search').value=$('screen').value=$('head').value='';$('group').value=a.group;
+ picked=a.name;render();$('period').scrollIntoView();
+}
+function bookInit(){
+ if(!decisionsRoot){$('bookLink').hidden=true;return}
+ $('rootPanel').hidden=false;
+ $('bookLink').onclick=()=>{$('rootDetail').open=true};
+ const labels=decisionsRoot.arms;
+ $('bookArm').innerHTML=Object.entries(labels).map(([k,v])=>'<option value="'+k+'">'+k+' · '+esc(v.split(' · ').at(-1))+'</option>').join('');
+ const all=decisionsRoot.days,select=$('bookDay');
+ let selected=[];
+ function guards(d,arm){
+  if(arm==='FLOWSP')return {...d.flowRisk.protect,PULSE:d.flowRisk.pulse,DEPTH:d.flowRisk.depth};
+  const f=arm==='PLAIN6'?d.sixRisk:d.r;
+  return arm==='PLAIN6'?{...f.protect,PULSE:Math.min(f.five.hedge,f.twenty.hedge),DEPTH:d.sixDepth}:f.protect;
+ }
+ function draw(){
+  const idx=select.selectedIndex,d=selected[idx],arm=$('bookArm').value;
+  $('bookPos').textContent=(idx+1)+' / '+selected.length;
+  $('bookPrev').disabled=idx<=0;$('bookNext').disabled=idx+1>=selected.length;
+  $('bookClock').textContent=(d.n===153?'验证':'历史')+' · '+d.date+' 决策　'+d.entry+' 开盘入场　'+d.exit+' 开盘结算'+(d.active?'　风险数据截至 '+d.r.through:'');
+  $('bookActive').hidden=!d.active;
+  $('bookMeter').hidden=!d.active;
+  $('bookMeter').style.display=d.active?'flex':'none';
+  const split=q=>d.up?[1-q,q]:[q,1-q];
+  if(d.active){
+   const six=arm==='PLAIN6',flow=arm==='FLOWSP',f=flow?d.flowRisk:six?d.sixRisk:d.r,p=guards(d,arm),h=p[arm],[l,s]=split(h);
+   $('bookTitle').textContent=arm+' · '+(d.up?'主多':'主空')+'　多 '+pct(l)+'　空 '+pct(s)+'　净敞口 '+sign(100*(l-s))+'%';
+   $('bookMeter').setAttribute('aria-label','多头 '+pct(l)+'，空头 '+pct(s));
+   $('bookMeter').innerHTML='<span style="width:'+100*l+'%"></span><span style="width:'+100*s+'%"></span>';
+   const note={FLOWSP:'按成交额调整 P6 后重算两种保护，建议额度各占一半。',PLAIN6:'仅用 P6，双窗压力与未收复跌幅的保护各占一半。',PULSE:'两窗都触发时，取两项建议的较小值。',DEPTH:'近 20 日未收复跌幅决定保护。',UNION:'取两种规则中较大的保护金额。',SPLIT:'下行冲击与未收复跌幅的保护比例各占一半。',JACK:'在两者各半的基础上，用能翻向的单只删股比例设保护下限，最多 25%。'};
+   const cause=f.opposed?('慢趋势反对该方向。'+note[arm]):'慢趋势支持当前方向，保护为零。';
+   $('bookLogic').textContent='三个方向分差均值为 '+sign(d.z,6)+'。'+cause+' 实际目标保护 '+pct(h)+'。'+(flow?'P6 按近期成交额中位数分成两组，前五各 12%，后五各 8%。':six?'空侧只有 P6 的十只等权股票。':'空侧 T2 引入 '+f.new_names+' 只新股票，新增合计占单位空篮 '+pct(f.short_shift)+'。');
+   $('bookHeads').innerHTML=comparisonGrid(['Seed','训练步','多侧项','空侧项','截距','分差 z'],d.heads.map(q=>[q.seed,q.step,...[q.long,q.short,q.bias,q.score].map(v=>sign(v,5))]));
+   const alarm=(title,g)=>[title,pct(g.observed),pct(g.limit),g.high?'超过':'未超过',pct(g.hedge)];
+   $('bookRisk').innerHTML=comparisonGrid(['检查','当期','上限','判断','建议保护'],[
+    alarm('5 日下行',f.five),alarm('20 日下行',f.twenty),['未收复跌幅',pct(f.loss),pct(f.budget),f.loss>f.budget+1e-14?'超过':'未超过',pct(p.DEPTH)]]);
+   $('bookRules').innerHTML=comparisonGrid(['规则','保护比例','目标多头','目标空头','主费净 bp','压力净 bp'],Object.entries({...d.r.protect,...d.sixRisk.protect,...d.flowRisk.protect}).map(([k,x])=>[(k===arm?'选中 · ':'')+k,pct(x),...split(x).map(pct),...d.fees[k].map(r=>sign(1e4*r[0]))]));
+   const holdings=[],choice=$('bookLocate'),named=['PULSE','SPLIT','JACK','PLAIN6','FLOWSP'].includes(arm);
+   for(const o of choice.options)if(!Number.isFinite(Number(o.value)))o.disabled=!named;
+   if(!named&&choice.selectedOptions[0]?.disabled)choice.value='1';
+   const key=choice.value,basketShort=flow?d.flowShort:six?d.sixShort:d.short;
+   const factor=t=>{const [liq,low]=d.locate[t];return Number(({LIQUID:liq,THIN:!liq,COOL:low,HOT:!low})[key]??key)};
+   const sell=Object.entries(basketShort).reduce((v,[t,w])=>v+w*s*factor(t),0),buy=d.up?l-(s-sell):l*sell/s;
+   $('bookAfter').textContent='限制后多 '+pct(buy)+'　空 '+pct(sell)+'　留现 '+pct(Math.max(0,1-buy-sell))+'　净 '+sign(100*(buy-sell))+'%';
+   for(const [side,weight,basket] of [['多',l,d.long],['空',s,basketShort]]){
+    if(weight<=0)continue;
+    Object.entries(basket).sort((a,b)=>b[1]-a[1]).forEach(([symbol,w])=>{
+     const actual=side==='多'?buy*w:s*w*factor(symbol);
+     holdings.push([side,symbol,...(flow?[side==='空'?num(d.amounts[symbol]/1e6):'—']:[]),pct(w),num(100*weight*w,4)+'%',num(100*actual,4)+'%']);
+    });
+   }
+   $('bookLegs').innerHTML=comparisonGrid(['方向','代码',...(flow?['20 日成交额中位数 / 百万']:[]),'篮内份额','原目标','限制后'],holdings);
+   $('bookDrops').innerHTML=comparisonGrid(['输入侧与位次','代码','分差影响','删除后 z','翻向'],d.top.map(r=>[(r.side===1?'多':'空')+r.rank,r.symbol,sign(r.difference,5),sign(r.score_without,5),r.flip?'是':'否']));
+   $('bookFlag').textContent='全部 50 次单只删除有 '+d.k+' 次会翻向。只列绝对影响最大的 5 只。翻向比例衡量对输入的敏感性，不能视作错误概率。';
+  }else{
+   $('bookTitle').textContent='共同现金周 · 多空均为零';
+   $('bookLogic').textContent='验证起始 13 周缺少共同有效的方向输入，全部账户保持空仓，仍计入日历。';
+  }
+  const rows=[];
+  for(const k of ['BASE',arm])d.fees[k].forEach(([net,gross,trade,borrow,turn,l,s],i)=>{
+   rows.push([(i?'压力':'主费')+' · '+k,pct(l),pct(s),pct(turn),sign(gross*1e4),num(trade*1e4),num(borrow*1e4),sign(net*1e4),sign((net-d.fees.BASE[i][0])*1e4)]);
+  });
+  $('bookNet').innerHTML=comparisonGrid(['账户','实际多头','实际空头','换手','毛 bp','交易费 bp','券费 bp','净 bp','对基准 bp'],rows);
+ }
+ function change(){
+  const date=select.value,arm=$('bookArm').value,filter=$('bookFilter').value;
+  selected=all.filter(d=>{
+    if(filter==='all')return true;
+    if(!d.active)return filter==='cash';
+    const p=guards(d,arm);
+    return ({cash:false,hedge:p[arm]>0,short:!d.up,flip:d.k>0,two:p.PULSE>0&&p.DEPTH>0,one:(p.PULSE>0)!==(p.DEPTH>0)})[filter]
+  });
+  select.innerHTML=selected.map(d=>'<option>'+esc(d.date)+'</option>').join('');
+  select.selectedIndex=Math.max(0,selected.findIndex(d=>date?d.date===date:d.n===295&&guards(d,arm)[arm]>0));
+  draw()
+ }
+ $('bookJump').onclick=()=>{
+  const arm=$('bookArm').value,n=selected[select.selectedIndex].n;
+  jumpToAccount(n===302&&arm==='PULSE'?'ROOT · 双窗异常':labels[arm],n);
+ };
+ $('bookLocate').onchange=draw;
+ $('bookPrev').onclick=()=>{select.selectedIndex--;draw()};
+ $('bookNext').onclick=()=>{select.selectedIndex++;draw()};
+ $('bookArm').onchange=$('bookFilter').onchange=change;
+ select.onchange=draw;change();
+}
+
+function robustTables(fee){
+ const slot=$('fitStep').value;
+ $('robustInfo').hidden=!robustness||!(slot in robustness.pairs);
+ if($('robustInfo').hidden)return;
+ const q=robustness.pairs[slot],paired=q.substitution,ns=[153,295,255],windows=paired.periods;
+ $('rootPairHint').textContent=(slot==='selected'?'独立按验证选步':'统一固定第 100 步')+' · '+(fee==='10'?'主费':'压力费')+' · 三窗同组双费均在替换容差内 '+paired.all_windows.length+' / 39。';
+ $('rootPairGrid').innerHTML=comparisonGrid(['周数','替换通过','方向分歧周中位','ROOT 年化中位','BCE 年化中位','配对周差中位 bp','ROOT 真标签胜','BCE 真标签胜'],ns.map(n=>{
+  const r=windows[n].groups[fee].median;
+  return [n,windows[n].same.length+' / 39',r.changes,pct(r.new_cagr),pct(r.old_cagr),sign(r.bp),q.root.windows[n].wins.length+' / 39',q.bce.windows[n].wins.length+' / 39']
+ }));
+ $('pairedWeeks').hidden=!robustness.weeks;
+ if(robustness.weeks){
+  const {bands,results}=robustness.weeks;
+  const draw=()=>{
+   const l=$('pairedLength').value, sub=results['sub_'+slot], mode=slot==='selected'?'各自选步':'固定末步';
+   $('pairedInterval').textContent=mode+' · '+(fee==='10'?'主费':'压力费')+' · 18 种条件中，换成 ROOT 的同步下界不低于 −1 bp 有 '+sub.noninferior+' 项，整个区间落入 ±1 bp 有 '+sub.equivalent+' 项。下表按当前费用和块长查看。';
+   const labels=[['sub_'+slot,'ROOT 减 BCE'],['BCE_'+slot,'BCE 真减错配'],['ROOT_'+slot,'ROOT 真减错配'],['pick_BCE','BCE 选步减末步'],['pick_ROOT','ROOT 选步减末步']];
+   const interval=(x,y)=>'['+sign(x,3)+', '+sign(y,3)+']';
+   const rows=labels.flatMap(([key,name])=>ns.map(n=>{
+     const [v,a,b,c,d,t,y]=bands[[n,key,fee,l].join('-')];
+     return [name,n,sign(v),interval(a,b),interval(c,d),sign(t),sign(y)];
+   }));
+   $('pairedDayGrid').innerHTML=comparisonGrid(['同周配对','周数','均值','单项 95%','同步 95%','去十周','删年最差'],rows);
+  };
+  $('pairedLength').onchange=draw;draw();
+ }
+  if(robustness.credit){
+  $('sideTable').hidden=false;
+  const view=()=> {
+   const q=robustness.credit[slot][$('sideWindow').value],s=q.split[fee];
+   $('sideSplit').textContent=(slot==='selected'?'验证选步':'末步固定')+' · 单边 '+fee+' bp。按先改多、先改空两种顺序平均分摊，多头贡献中位数为 '+sign(s[0])+' bp/周，空头为 '+sign(s[1])+' bp/周。';
+   $('sideData').innerHTML=comparisonGrid(['对比','周均差 bp','年化差 pp','Sharpe 差','周撤省 pp','联合省 pp','周均提高','风险改善','五项同优'],q.rows.map(r=>[r.label,...r.values[fee].map((v,i)=>sign(v,i===2?3:2)),...r.wins.map(v=>v+' / 39')]));
+  };
+  $('sideWindow').onchange=view;view();
+ }
+ const money=robustness.wallets;
+ $('restartMechanism').hidden=!money;
+ if(money){
+  const rows=[];
+  for(const [k,label] of [['B-U','只调篮内权重与空头预算'],['S-B','再加两项保护'],['S-U','完整 SPLIT 对等权']]){
+   const result=money.by_slot[slot][k];
+   for(const n of ns)rows.push([label,n,...['mean','risk','full'].map(v=>result[v].windows[n].ids.length+' / 39'),result.full.common.length+' / 39']);
+  }
+  $('restartGrid').innerHTML=comparisonGrid(['同一组方向','周数','净周均提高','风险三项改善','五项同优','三窗共同五项同优'],rows);
+ }
+ const items=[];
+ for(const [name,x] of Object.entries(robustness.crossed)){
+  for(const n of ns){
+   const z=x.d.windows[n],s=x.s[n],m=z.comparisons[fee];
+   items.push([name,n,z.valid.length+' / 5',sign(m.bp.median),sign(m.annual_pp.median),s.unstable,pct(s.share.interaction),x.paired?x.paired.windows[n].valid.length+' / 5':'—'])
+  }
+ }
+ $('crossDiag').innerHTML=comparisonGrid(['方向头','周数','换配过门','周差中位 bp','年化差中位 pp','六配对有分歧周','交互项占比','同配对兼容 BCE'],items);
+ $('robustLinks').innerHTML='<a href="research_20261214_root_pairs_results.md">234 次配对训练</a>　<a href="research_20261214_seed_cross_results.md">配对交换</a>'+(money?'　<a href="research_20261214_many_root_results.md">完整账户分解</a>':'')+('ROOT' in robustness.crossed?'　<a href="research_20261214_root_cross_results.md">ROOT 交叉核对</a>':'');
+}
+
+function voteInit(){
+ if(!rootVotes){$('voteLink').hidden=true;return}
+ $('votePanel').hidden=false;
+ $('voteLink').onclick=()=>{$('voteExplorer').open=true};
+ const select=$('voteDay'),rule=$('voteRule'),epoch=$('voteEpoch'),days=rootVotes.days;
+ rule.innerHTML=Object.entries(rootVotes.labels).map(([k,v])=>'<option value="'+k+'">'+k+' · '+esc(v.split(' · ').at(-1))+'</option>').join('');
+ let rows=[];
+ function draw(){
+  const day=rows[select.selectedIndex],v=day.votes[rule.value],no=+epoch.value-1;
+  const weights=(v.w.length?v.w:Array(300).fill(600)).map(a=>a/180000);
+  const batch=rows.filter(d=>d.n===day.n),moves=batch.filter(d=>d.votes[rule.value].changed);
+  const known=v.idx.map(j=>days[j]);
+  $('voteChange').disabled=!rows.some(r=>r.votes[rule.value].changed);
+  $('voteOverall').textContent=(v.z>0?'主多':'主空')+' · 加权分差 '+sign(v.z,5)+' · 保护仓 '+pct(v.h)+' · '+(v.changed?'较等权改向':'与等权同向')+' · 当期相对等权 '+sign(v.delta)+' bp';
+  $('voteWhen').textContent=day.time.slice(0,16).replace('T',' ')+' 上海时间。'+(known.length?'选取以下决策周的净收益，按成熟时间排列。'+known.map(w=>w.date).join('、')+'。最后一笔成熟于 '+known.at(-1).ready.slice(0,16).replace('T',' ')+'。':rule.value==='FLAT'?'全程等权，不使用以往收益。':'完整窗口不足，回到等权。');
+  let pictures='',matrix=[];
+  $('voteEpochTag').textContent='第 '+(no+1)+' 步';
+  for(let seed=42;seed<=44;seed++){
+   const start=(seed-42)*100,w=weights.slice(start,start+100),idx=start+no;
+   const total=w.reduce((s,a)=>a+s,0),mean=w.reduce((s,a,j)=>s+a*(j+1),0)/total;
+   const growth=known.length?Math.expm1(known.reduce((a,r)=>a+Math.log1p(r.net[idx]/1e10),0)):null;
+   const x=j=>2+296*j/99,y=v=>84-80*(v*300-.5);
+   const line=w.map((t,j)=>x(j)+','+y(t)).join(' ');
+   pictures+='<div><b>Seed '+seed+'</b><span>总权重 '+pct(total)+'</span><svg viewBox="0 0 300 88" preserveAspectRatio="none" aria-label="Seed '+seed+' 各训练步权重" role="img"><path d="M0 44H300" stroke="#97aaa7" stroke-dasharray="4 3"/><polyline fill="none" points="'+line+'" stroke="#06745d" stroke-width="1.8" vector-effect="non-scaling-stroke"/><path stroke="#b15a35" d="M'+x(no)+' 2V86"/><circle cx="'+x(no)+'" cy="'+y(w[no])+'" r="3" fill="#a5482b"/></svg></div>';
+   matrix.push([seed,pct(total),num(mean,2),no+1,num(100*w[no],4)+'%',pct(growth),sign(day.scores[idx]/1e9,6),day.scores[idx]>0?'多':'空']);
+  }
+  $('voteShape').innerHTML=pictures;
+  for(const svg of $('voteShape').querySelectorAll('svg'))svg.onclick=e=>{
+   const pos=svg.getBoundingClientRect();epoch.value=String(1+Math.max(0,Math.min(99,Math.round(((e.clientX-pos.left)*300/pos.width-2)*99/296))));draw()
+  };
+  $('voteBySeed').innerHTML=comparisonGrid(['Seed','总权重','加权训练步','当前步','单票权重','该票窗内净收益','该票原分差','该票方向'],matrix);
+  $('voteScore').innerHTML=comparisonGrid(['规则','可用周','有效票数','平均训练步','加权分差','主方向','对等权净差 bp','对原选步净差 bp'],Object.entries(day.votes).map(([k,w])=>[(rule.value===k?'选中 · ':'')+k,w.idx.length,num(w.effective,1),num(w.step,2),sign(w.z,5),w.z>0?'多':'空',sign(w.delta),sign(w.vsSplit)]));
+  $('voteWhat').textContent='本表用主费。'+day.n+' 周中有 '+moves.length+' 次改变等权方向，改变当周有 '+moves.filter(a=>a.votes[rule.value].delta>1e-10).length+' 次相对等权获利。'+(rule.value==='W1'?'近一周未过验证，没有历史交易账户。':'历史窗口已反复查看。');
+ }
+ function update(){
+  let old=select.value;
+  rows=days.filter(r=>r.votes[rule.value]);
+  select.innerHTML=rows.map(d=>'<option>'+esc(d.date)+'</option>').join('');
+  let index=rows.findIndex(r=>r.date===old);
+  if(index<0)index=rows.findIndex(r=>r.n===295&&r.votes[rule.value].changed);
+  if(index<0)index=rows.findIndex(r=>r.votes[rule.value].changed);
+  select.selectedIndex=Math.max(0,index);draw();
+ }
+ $('voteChange').onclick=()=>{
+  for(let j=1;j<=rows.length;j++){
+   const i=(select.selectedIndex+j)%rows.length;
+   if(rows[i].votes[rule.value].changed){select.selectedIndex=i;draw();break}
+  }
+ };
+ $('voteJump').onclick=()=>jumpToAccount(rootVotes.labels[rule.value],rows[select.selectedIndex].n);
+ rule.onchange=update;select.onchange=epoch.oninput=draw;rule.value='W5';update();
+}
+
+function diagnosticInit(){
+ const link=(id,detail)=>{$(id).onclick=()=>{$(detail).open=true}};
+ link('evidenceLink','evidenceDetail');link('rotationLink','rotationDetail');
+ for(const id of ['eFee','eRoster','fitStep','bridgeSeed'])$(id).onchange=evidenceDetails;
+ evidenceDetails();
+ const entries=Object.entries(rotations.labels).sort((a,b)=>a[0].localeCompare(b[0]));
+ if(!entries.length){$('rotationPanel').hidden=true;return}
+ $('rotArm').innerHTML=entries.map(([k,v])=>'<option value="'+esc(k)+'">'+esc(v)+'</option>').join('');
+ $('rotDate').innerHTML=rotations.days.map(d=>'<option>'+esc(d)+'</option>').join('');
+ $('rotArm').value='LOG_WIN_M1';
+ $('rotArm').onchange=rotationStart;
+ $('rotDate').onchange=rotationDetails;
+ $('rotChange').onclick=()=>{
+  const tape=rotations.records[$('rotArm').value],node=$('rotDate');
+  for(let step=1;step<=tape.length;step++){
+   const i=(node.selectedIndex+step)%tape.length;
+   if(tape[i][2]){node.selectedIndex=i;rotationDetails();break}
+  }
+ };
+ $('rotJump').onclick=()=>{
+  $('window').value='153';options();$('head').value='';$('screen').value='';$('search').value='';$('group').value=accounts.find(a=>a.n===153&&a.name===rotations.labels[$('rotArm').value]).group;
+  picked=rotations.labels[$('rotArm').value];render();$('period').scrollIntoView();
+ };
+ rotationStart();
+}
+rawInit();
+options();render();diagnosticInit();replacementInit();stepsInit();bookInit();voteInit();
+</script></html>

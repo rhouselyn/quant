@@ -1,0 +1,61 @@
+{
+  "reports": {
+    "validation": {
+      "weeks": 153,
+      "active": 140,
+      "flips": 55,
+      "unstable": 8,
+      "decisions": 612,
+      "orders": 10887,
+      "short": 21,
+      "error": {
+        "omissions": 0.0,
+        "original": 2.3776827251520416e-07,
+        "score": 7.216449660063518e-16,
+        "risk": 5.967448757360216e-16,
+        "stocks": 1.3877787807814457e-17,
+        "pnl": 1.3322676295501878e-15,
+        "nav": 2.6645352591003757e-15
+      }
+    },
+    "test": {
+      "weeks": 295,
+      "active": 295,
+      "flips": 375,
+      "unstable": 41,
+      "decisions": 1180,
+      "orders": 24479,
+      "short": 70,
+      "error": {
+        "omissions": 0.0,
+        "original": 2.1396582533528274e-07,
+        "score": 8.881784197001252e-16,
+        "risk": 7.216449660063518e-16,
+        "stocks": 2.7755575615628914e-17,
+        "pnl": 1.1102230246251565e-15,
+        "nav": 2.1316282072803006e-14
+      }
+    }
+  },
+  "samples": {
+    "first_validation": "2018-04-06",
+    "first_test": "2021-01-08",
+    "both_risks": "2021-06-04",
+    "one_risk": "2021-06-18"
+  },
+  "files": {
+    "validation_sealed.jsonl": "bae7f254c4a5ef7007bfb0bf6248b5e84ae010b813513b6ee3513c6df240a213",
+    "validation_panel.parquet": "da0a6fe240e00e8044238171fa626be4e642030a000bd8bca298cde00d2663cf",
+    "first_validation.json": "4e10edb51093de18d89a38db579f2d26e2a9a1f2181bbbc8d293eef6856eaf1d",
+    "validation_audit.json": "1ab80ab671a2c5cef913d3b2b3f7d66ac6768a9554458348dc4c42110da00fad",
+    "validation_seal.json": "055669a1253a36f367c117347d4c16dba39968c292020d8a80d0f19bcf19e6e1",
+    "test_sealed.jsonl": "b301b51a85e39894d276a47f4e11ee767b4f427e02a88d6872df15198b0c9431",
+    "test_panel.parquet": "15e388071a2b9242f2204d5eb06d8d60bff0ea4b5f2c39bee036bab25397a15b",
+    "both_risks.json": "0386343793db6f76d6fa9ccd4e9f264722e7c4abc010ab97dde60293e7ec00da",
+    "first_test.json": "3e903d3fe7a72768a5d369be9973207d65d9cbf8b3ad1268c8922f08ac536478",
+    "one_risk.json": "acd13a85d5d3724a0a73043d7eb248fcf01fdc8ec0790fe610ed8e08615a7069",
+    "test_audit.json": "6d70dd358dd9de3f55ead82d29a929cd12c242d51fcdf1026f35baf8396c47cc",
+    "test_seal.json": "281fd85bc97ae173f4e914408c7ad3c94b5aff8973b8362d99a6b19060e702c9",
+    "ready.json": "7c95248171fb58fe44e26054b631b7cf8a90689b9018f4791b0087b833f27dc1"
+  }
+}

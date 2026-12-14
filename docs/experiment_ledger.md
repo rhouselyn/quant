@@ -1,8 +1,511 @@
 # 实验台账与经验教训（截至 2026-11-03）
 
+2026-12-14　[同主干四任务的双费账户和分项归因](research_20261214_native_account_protocol.md)。预先固定 25 个账户，主看 ALT 联合更新。先封存两段，再比较交易收益、风险、逐股调权及方向判断。
+
+2026-12-14　[同主干的可决策名单与四任务联合注意力](research_20261214_native_tokens_protocol.md)。一次前向内先选股、后取同一批股票结果训练。交替、同时和屏蔽交流各有整网和冻结股票层版本，按成熟时钟重做。
+
+2026-12-14　[可决策多任务模型的股票层预训练](research_20261214_native_rank_protocol.md)。仅用 2018 年前的逐股成熟标签，训练同一模型的股票参数。不引入任何旧网络产物，不按后段表现选轮。
+
+2026-12-14　[同一主干的可见全池、可借代理及成熟回报已分开验收](research_20261214_native_panel_results.md)。1397 周五 × 580 股，216554 个成熟逐股标签。2018-04 起 435 周可选两侧。2020 首周前仅 88 周已成熟。
+
+2026-12-14　[两份尾损网络能否换成逐股可加项](research_20261214_clear_legs_results.md)。CLEAR 在 295 周年化 65.68% / 45.49%，周回撤 19.75% / 22.11%。相对 FLOWSP 保留原方案容差，相对 SPLIT 的 Sharpe 未达容差。旧名单对照。 [日线可加对照的风险输入类型恢复](research_20261214_clear_legs_recovery.md)。a001 在验证计划构建时拒绝 NumPy 标量。保留失败回执，a002 只把趋势转成同值 Python 双精度数。
+
+2026-12-14　[换成实际名单后旧方向映射失衡](research_20261214_input_proxy_results.md)。多侧平均重合 18.05 / 20，空侧仅 2.76 / 10。仅换输入，主多变为 138 / 140，验证年化由 43.62% 降至 27.02%。
+
+2026-12-14　[P6 十五轮按近期表现调票未胜过等权](research_20261214_epoch_short_results.md)。上周调轮数和种子的 PEH_W1 主费 62.51%，只调轮数 62.94%，原等权 65.05%。五周、四周及上月均未通过验证。 [P6 逐轮调权的风险输入类型恢复](research_20261214_epoch_short_recovery.md)。a001 在验证计划构建时拒绝 NumPy 标量。保留失败回执，a002 只把趋势转成同值 Python 双精度数。
+
+2026-12-14　[不用预制名单的整链复算](research_20261214_market_origin_protocol.md)。从 580 股特征、模型和历史券源资格重建七条规则的逐股目标，按五档券量与原归档外连接。 [整链复算的三个精度比较](research_20261214_market_origin_precision.md)。在计算前分别列清同源预测、跨源旧分和订单阈值。
+
+2026-12-14　[把上期多仓改成整户计划金额](research_20261214_buffer_long_results.md)。ONBOOK 对 BASE 三窗过全面，295 周净年化 66.66% 与 46.22%，验证未胜 SPLIT。FRESH 未过简化门。
+
+2026-12-14　[按日线逐一复算多腿权重](research_20261214_b0_origin_results.md)。455 周、9100 个目标逐值相同。虚拟多腿在前一期全空的 64 周之后，平均移动多腿 5.22%。
+
+2026-12-14　[从原始参数和行情重做 T2 空侧](research_20261214_t2_origin_protocol.md)。为双名单独立执行核验第二套空头。只复查 442 个已结清有效周的原始预测、顺序和名单。
+
+2026-12-14　[从行情和 30 份参数重建交易名单](research_20261214_rank_origin_protocol.md)。重做 442 个已结算有效周的 B0 和 P6，先封存名次再核入选、顺序和分数。
+
+2026-12-14　[逐年加入已成熟样本未能超过固定等权](research_20261214_annual_root_results.md)。年初重训，按旧代理和成交两腿监督分别改 20、2 周，验证主费年化 21.43% 和 35.58%，均低于静态 FLAT 的 40.87%。
+
+2026-12-14　[同周同步扰动后的择向证据](research_20261214_paired_dates_results.md)。选步 ROOT 减 BCE 295 周主费 +0.36 bp/周，同步区间 [−0.35, +1.08]。非劣 12/18，等效 6/18。两头标签贡献未过同步稳健门。
+
+2026-12-14　[三次推迟换边都少赚，半量也未改善](research_20261214_sign_delay_results.md)。三步、全票各 8、10 个敏感周，触发 3、5 次干预。四臂换手都省、最大回撤都未降，停在验证。
+
+2026-12-14　[只改共同周的交易胜负监督](research_20261214_label_link_results.md)。195 周旧新同向 169 周。只动 5.38% 训练权重，软化和替换在验证分别损失 12.95 和 15.24 bp/周，均停。
+
+2026-12-14　[FLOWSP 的逐券限制与独立周决策包](research_20261214_flow_supply_results.md)。54 档中 46 档五项均优，只有低成交额五只时简化容差六项都失败。455 周仓位和交易复核通过。
+
+2026-12-14　[全训练轨迹均值头压缩到三份权重，未通过](research_20261214_path_average_results.md)。AVGS 主费 295 周年化 62.48%、联合回撤 23.90%，仅历史通过风险门。与 300 票等权只分歧一周，也未在收益容差内。
+
+2026-12-14　[FLOWSP 成交额调权单空侧连续 303 周](research_20261214_flow_close_protocol.md)。与接续七周同一目标，开盘后登记。成熟后单独事后补账，禁止读取 12 月 11 日待结算回报。
+
+2026-12-14　[FLOWSP 连续 302 周的表现和限制](research_20261214_flow_extension_results.md)。主费年化 71.25%，净周均 112.54 bp，联合回撤 24.77%。双费五项仍好于 BASE，新增七周主费累计落后 4.75 个百分点。
+
+2026-12-14　[FLOWSP 独立锁定 304 周目标](research_20261214_flow_lock_results.md)。11:13:40 完成，前 295 周零误差，后九周截断重放一致。晚于退出开盘，12 月 4 日只作补记。
+
+2026-12-14　[只有一套空头时的成交额调权与保护](research_20261214_liquid_six_results.md)。FLOWSP 三窗全面门及简化容差均过，295 周主费年化 66.02%、联合回撤 24.77%，相对 PLAIN6 增加 1.31 bp/周，区间跨零。
+
+2026-12-14　[从收盘、方向与逐只可借量到六种仓位](research_20261214_pair_kit_results.md)。455 周、391352 笔逐股目标对齐。PLAIN6 的 54 项压力有 50 项在简化容差内，仅可借涨幅高组时历史四项超限。
+
+2026-12-14　[PLAIN6 独立补账至 303 周](research_20261214_lite_close_protocol.md)。18 时后核验成熟数据、原控制组、本组 302 周和 SPLIT 后，才可复算一周。已过退出开盘，不能称盲测。
+
+2026-12-14　[PLAIN6 保留简化容差，302 周降为风险备选](research_20261214_lite_extension_results.md)。年化 70.47% / 49.50%、联合回撤 25.23% / 27.48%，净周均比 BASE 少 0.46 / 0.08 bp。保留简化和降险，不再称五项同优。
+
+2026-12-14　[PLAIN6 目标在退出开盘后单独封存](research_20261214_lite_lock_results.md)。上海时间 10:39:07，304 周目标、9 个追加前缀和前 295 周身份已验，最大权重差 6.94×10⁻¹⁸。新价格未读。
+
+2026-12-14　[同样借五只，双窗 XBOTH 跨四种名单保持点值优势](research_20261214_name_supply_results.md)。相对同名单 BASE，XBOTH 在四项压力共 24 组五项同优，周差最小 +1.30 bp，区间均跨零。SPLIT 20/24、JACK 18/24。
+
+2026-12-14　[用交易两腿表示和胜负取代 40/10 输入未通过](research_20261214_direct_legs_results.md)。验证主费 SIGN20 年化 23.73%、SIZE20 10.73%，同期 BASE 41.02%。两方向头都扩大回撤，停止。
+
+2026-12-14　[同净敞口的配对与留现](research_20261214_cash_cover_results.md)。两种留现规则在验证 10 个保护周都放弃配对。省费不足弥补毛收益差，低于事后同仓，2020 两费周均也低于基准，停止。
+
+2026-12-14　[每周只用已知标签选 BCE 与 ROOT 训练步](research_20261214_walk_head_results.md)。验证主费年化 BCE 15.52%、ROOT 10.66%，一个方向差就让替代容差失败。2021 年首次决策前均已可选原三步。
+
+2026-12-14　[按近期表现给 39 组 ROOT 账户分配资金未过门](research_20261214_fresh_pool_results.md)。验证期等权年化 27.90%，上周调权 28.21%，其余 27.23%–27.50%，低于 BASE 41.02%。周回撤变小，Sharpe 降低，停止。
+
+2026-12-14　[ROOT 券量受限版在空目录与原周账对齐](research_20261214_reserve_kit_results.md)。455 周输入，300 个窗口与执行组合，435,320 条逐股目标，16 次合法与 4 次拒绝测试通过。
+
+2026-12-14　[去掉 T2 的单空侧保护 PLAIN6 通过简化门](research_20261214_lite_guard_results.md)。三窗双费相对 BASE 五项都优。295 周主费年化 65.05%、联合回撤 25.23%。相对 SPLIT 年化降 1.18 个百分点，在简化容差内。
+
+2026-12-14　[从日线逐周重算 ROOT，五种策略目标一致](research_20261214_day_root_results.md)。457 周、444 次有效主方向、2,285 个账户周的 45,495 项逐股目标均过门。无需旧 BCE，仍复用上游模型和选股结果。
+
+2026-12-14　[多头、空头与保护时点的分项检验](research_20261214_sleeve_attribution_results.md)。多侧对周均 39 组全过，空侧限额未过验证。SPLIT 在当期仓位基础上降险，相对等量保护提高周均，未证实各段都能减少回撤。
+
+2026-12-14　[投票保护的五档券源与净方向检查](research_20261214_range_supply_results.md)。五种静态和滚动方案均保留同档双费五项优势。302 周等票主费年化随供给 100%、50%、0% 从 71.88% 降到 53.66%、36.19%。
+
+2026-12-14　[敏感周保护的缺券复核](research_20261214_jack_supply_results.md)。JACK 在五档均跨窗同优，但无券会有 30 个主空周变净多。保持净方向后仅足额和 75% 同优。
+
+2026-12-14　[双窗保护在半额和无券时仍优于同档基准](research_20261214_dual_supply_results.md)。XBOTH 及保留净方向的 CASH_XBOTH 五档各过三窗双费五项，最弱周差 +2.94 和 +1.48 bp，区间均跨零。XSYNC 不升格。
+
+2026-12-14　[三百票保护五账户的 303 周接续](research_20261214_range_close_protocol.md)。不依据历史名次挑选窗口。五个原账户连续复算，核对两费五项，短段只看实得。
+
+2026-12-14　[五套保护调权的 302 周连续核验](research_20261214_range_extension_results.md)。五组维持双费全面和风险门。等权年化 71.88% / 50.81%，联合回撤 26.88% / 29.02%。四种近期调权的净收益和风险都没赢等权。
+
+2026-12-14　[去掉初值和选步，直接逐股加和没有通过](research_20261214_convex_head_results.md)。直接凸 ROOT / 平方的验证主费年化仅 12.63% / 19.09%，回撤均大于 30%，不打开历史账户。
+
+2026-12-14　[三百票保护五账户在开盘前完成补锁](research_20261214_range_lock_results.md)。08:49:07 完成全部 304 周补锁。88,500 项原影子收益及反向票权完全对回。
+
+2026-12-14　[三百票只分配保护金额的核验](research_20261214_range_vote_results.md)。五个账户两费三窗过 BASE。与等权 RANGE 相比，四种调权改善不足。相对 SPLIT 的最高增益为 0.43 bp/周且联合回撤更大。
+
+2026-12-14　[独立 ROOT 也依赖编码器和初值的配对](research_20261214_root_cross_results.md)。五种另配三窗各 0/5 兼容原组。ROOT 相对同配对 BCE 三窗过门两组，九格平均止于验证。
+
+2026-12-14　[单股敏感周保护的 303 周接续](research_20261214_jack_close_protocol.md)。成熟后只加一周，保持 JACK，不按 302 周成绩换账户。
+
+2026-12-14　[JACK 的 302 周续账及相对风险](research_20261214_jack_extension_results.md)。两费五项同优仍成立，但主费净周差只余 0.28 bp，七周主费累计少于 BASE 约 2.89 个百分点。
+
+2026-12-14　[JACK 已在开盘前封存 304 周目标](research_20261214_jack_lock_results.md)。上海 08:00:30 封存，295 周 JACK、304 周 SPLIT 逐股误差均低于 3×10⁻¹⁷。
+
+2026-12-14　[固定每组方向后，SPLIT 的增量跨初值重现](research_20261214_many_root_results.md)。39 组中相对自身等权，选步和末步 295 周分别 38 及 36 组双费五项同优，只有两组年化超过固定 BASE。
+
+2026-12-14　[ROOT 单股敏感周有盈利，JACK 的降险代价](research_20261214_fragile_root_results.md)。41 个历史敏感周 SPLIT 主费有 28 周盈利。额外保护使联合回撤降至 24.38%，周均对 SPLIT 少 0.91 bp。
+
+2026-12-14　[ROOT 三百票按成熟净收益调权未改善原账户](research_20261214_root_steps_results.md)。W1 未进历史，W4、W5、M1 在 295 周较等权分别少 7.17、9.52、4.51 bp/周。 [ROOT 调权延续费用归因更正](research_20261214_root_steps_recovery.md)。a001 在验证归因错误要求两周后换手差归零，四阶段阻塞。a002 锁原三百票、目标和账本，不改收益及准入。
+
+2026-12-14　[SPLIT 在五档同额券量下的双费对照](research_20261214_plain_supply_results.md)。原样 SPLIT 每档点值全面胜同档基准，所有周差区间跨零。无券有 27 周翻向，留现可防翻向但无一致增量。
+
+2026-12-14　[ROOT 简化保护的单文件策略包](research_20261214_plain_kit_results.md)。四个账户 35,366 项目标、21,750 次单股删除、双费净账及日路径核验通过。主干独立表示与代理监督仍沿用原版。
+
+2026-12-14　[独立简化保护通过账户的 303 周接续](research_20261214_plain_close_protocol.md)。只以原三窗通过且预先固定的账户接续，核查第八周补算及连续账户，不读十二月十一日新仓。
+
+2026-12-14　[简化保护接续七周及连续 302 周](research_20261214_plain_extension_results.md)。三种新增账户中 SPLIT 仍全面同向，年化 71.66% / 50.61%，联合回撤 25.63% / 27.87%。UNION、DEPTH 降为风险优先。
+
+2026-12-14　[四套简化规则投前目标已封存](research_20261214_plain_lock_results.md)。07:08:33 固定四套 304 周目标。末九周反序计算完全一致，PULSE 与 XBOTH 最大逐股差为零。
+
+2026-12-14　[独立双窗通过账户的 303 周接续](research_20261214_dual_close_protocol.md)。只以原三窗通过且预先固定的账户接续，核查第八周补算及连续账户，不读十二月十一日新仓。
+
+2026-12-14　[独立双窗与常规保护延伸 302 周](research_20261214_dual_extension_results.md)。XBOTH 两费五项维持改善，XSYNC 两费周均转弱，降为风险候选。七周均落后，名单原样留至 303 周。
+
+2026-12-14　[简化的独立 ROOT 保护策略](research_20261214_plain_guard_results.md)。三窗双费同优。SPLIT 主费 66.23%、106.26 bp/周、Sharpe 2.114、周结 21.12%、联合 25.63%。UNION 联合 22.72%。历史区间和删周风险仍在。
+
+2026-12-14　[双窗 ROOT 的十二月目标封存](research_20261214_dual_lock_results.md)。上海时间 06:59:49 封存两套 304 周研究目标，未动原 14 户。原目标、独立复算与截短检查通过。
+
+2026-12-14　[用独立 ROOT 重放双窗及叠加常规保护](research_20261214_sync_guard_results.md)。XBOTH 重现原 BOTH，XSYNC 两费三窗也全面胜 BASE。XSYNC 比 XTREND 压力联合回撤深 1.07 个百分点，未过升级门。
+
+2026-12-14　[用未收复跌幅设定保护的结果](research_20261214_path_guard_results.md)。MONTH 历史主费 63.96%、102.78 bp/周、Sharpe 2.180、周回撤 19.29%、联合 23.00%。验证通过全面门，历史只通过风险门。
+
+2026-12-14　[给保护票按实际胜负调权，增量未过门](research_20261214_vote_guard_results.md)。五账户三窗双费五项点值升，联合改善不足一百分点。上一自然月相对等票在 295 周主费只多 0.106 bp/周，验证略负。
+
+2026-12-14　[可独立运行的 ROOT 单周策略包](research_20261214_root_kit_results.md)。448 周、六种账户、51,158 项非零仓位全部核对，五种权重精确一致。三例可离线运行及导出历史周。
+
+2026-12-14　[ROOT 跨初值兼容旧 BCE，验证训练贡献仍偏弱](research_20261214_root_pairs_results.md)。主选步三窗同时兼容 31/39，真标签在验证双费胜错配仅 24/39。固定末步是另列对照。
+
+2026-12-14　[原初值与编码器的配对明显影响业绩](research_20261214_seed_cross_results.md)。BCE、SQUARE 五种换配在三窗各自均为 0/5 通过；九项均分两臂都止于验证。
+
+2026-12-14　[研究账户的可借量压力测试](research_20261214_borrow_stress_results.md)。330 行复核。XJOINT 三窗两费到半额仍胜同期受限基准，完全无券未过，295 周主费年化降至 34.60%。
+
+2026-12-14　[原始日线独立重放旧 BCE 的 435 次选择](research_20261214_source_replay_results.md)。原股票输入、顺序和全部 435 周方向都在规定误差内重建。仅证明冻结数据下可以按可见前缀重放，不证明初值或收益稳定。 [恢复从 2018 首个决策周起的日线重建](research_20261214_source_replay_recovery.md)。a001 的 939 周训练前缀与零基索引比较写错，未产生推理。保留 448 周、训练区间、参数和原门，a002 重做。
+
+2026-12-14　[多方案比较下的周均和回撤优势](research_20261214_family_review_results.md)。295 周的 61 个账户中有三个双费五项改善，但多方案周均差带均未过。302 周 TAIL 仅部分块长通过周均。
+
+2026-12-14　[SQUARE 换初值复验与三个集成账户](research_20261214_paired_heads_results.md)。39 组双费兼容在验证 25 组、历史 28 组，未满足各段至少 26。三种集成验证均未过门。
+
+2026-12-14　[篮子下行损失贡献调权的验证](research_20261214_downside_contribution_results.md)。140 次历史下行风险均下降，下一期四格均未胜过原尾损调权，按协议停在 153 周。
+
+2026-12-14　[新增 12 月 4 日决策周及连续账本核验](research_20261214_close_ledger_protocol.md)。仅在正式数据门通过后结算至 12 月 14 日退出，固定 302 周前缀并重算 303 周双费账户，12 月 11 日仍删失。
+
+2026-12-14　[ROOT 和 13 个对照账户的 302 周连续复账](research_20261214_candidate_extension_results.md)。七个接续周 ROOT 仍与旧头同向，XJOINT 五项保留但主费仅 +0.09 bp/周。XVOTE 主费 −1.04 bp/周，降为对照。
+
+2026-12-14　[按结算时钟核实 12 月 14 日日线及一周标签](research_20261214_q1_close_protocol.md)。本地时钟达到 12 月 14 日 18 时且研究目标完成封存后才核查。580 股同源增量、原 1406 周特征及原成熟标签不变，单一新周严格验收。
+
+2026-12-14　[十四个连续研究账户的两次目标封存](research_20261214_december_lock_results.md)。原九项四段摘要全部相同。新增 ROOT、XTAIL、XBUDGET、XJOINT、XVOTE，均在 12 月 14 日开盘前封存，未加入新收益。
+
+2026-12-14　[组合仓位勘误](research_20261214_matched_portfolio_corrected_results.md)。原封存文件保留，XTREND 按最小可行保护，25% 是上限。连续账户发布前按 Windows 完整相对路径复核目标文件哈希。
+
+2026-12-14　[ROOT 方向与风险保护的完整账户](research_20261214_matched_portfolio_corrected_results.md)。XJOINT 和 XVOTE 通过三窗双费全面门，历史联合回撤分别约省 0.06 和 0.50 个百分点。XTREND 降险更大但周均落后。
+
+2026-12-14　[逐侧删股多数票及资金调整均未过验证](research_20261214_roster_stability_results.md)。SQUARE 的 400 种删股组合在 19 周有分歧，多数票只改一周，当周净差 −11.59 个百分点。四种规则均止于验证。
+
+2026-12-14　[ROOT 有界胜负差独立替换旧 BCE](research_20261214_matched_loss_results.md)。原样本 634 条增强下，ROOT 在 435 个有效周与旧头同向，三窗两费完全复现，损失可换。SQUARE、PROB 在历史未过。
+
+2026-12-14　[逐股可加分差与完整回归的替换检验](research_20261214_linear_margin_results.md)。LINE 与 CURVE 验证通过，历史主费较 BASE 分别少 7.49 和 3.31 bp/周。CURVE 仅两周变号，2026-05-22 一周差 −1033.19 bp。
+
+2026-12-14　[将通过替换验收的独立头接入调权和下行保护](research_20261214_brier_portfolio_protocol.md)已搁置。brier-switch-v1 的 compatible 为空。未提交，没有新账户。
+
+2026-12-14　[按已结算表现动态调整 300 票](research_20261214_online_steps_results.md)。W4、W5 验证追平基准。按预登记复核 W5，295 周相对等票少 6.30 / 6.10 bp，触发五次额外翻向且当周均落后。 [300 票验证时钟列的封存修正](research_20261214_online_steps_recovery.md)。a001 静态对照的无记录时间戳混入动态账户后，读回精度类型不同。未进入计费，暂不收录。a002 保留 840 行原决策并逐项复查。
+
+2026-12-14　[删去最差一日再判断保护的结果](research_20261214_repeated_loss_results.md)。两种删日规则均不收录。叠加版历史少于原保护 1.11 bp/周，主费联合回撤加深 4.51 个百分点。
+
+2026-12-14　[旧头跨名单迁移与扣费贡献](research_20261214_bce_transfer_results.md)。旧目标与实际胜负在验证、历史分别有 82.9%、84.1% 同向，平衡准确率 54.0%、56.0%。历史扣费超同年配比 47.89 / 44.97 bp/周，市场成分单独占优未通过。
+
+2026-12-14　[按 epoch 和种子表现调原名单的份额](research_20261214_member_tilt_results.md)。仅上月逆向进入 295 周。相对原名单尾损调权，毛利少且换手高，净周均低 0.49 / 0.78 bp。
+
+2026-12-14　[同时确认近五日及二十日的下行风险](research_20261214_risk_release_results.md)。BOTH 两窗双费全面门通过。历史主费 67.25%、107.85 bp/周、Sharpe 2.085、周回撤 22.91%、联合 28.20%。仍用旧 BCE，周差区间跨零。
+
+2026-12-14　[不用旧权重的概率平方误差方向头](research_20261214_brier_switch_results.md)。RATIO 未过验证，RESID 验证 140 次决策全同，历史仅 4 周翻向却少 3.30 / 3.74 bp/周。替换与升级门均未过，保留可复算的方向解释。
+
+2026-12-14　bce-retrain-null-v1 [原版样本身份更正](research_20261214_bce_retrain_null_recovery.md)。a001 复现后期 708 增强版，未通过原头身份门，账本阻止。a002 改为原版有效 634 份，前置验明参数和信号。
+
+2026-12-14　[旧 BCE 的训练信号和初始化依赖](research_20261214_bce_retrain_null_results.md)。原 435 个方向完整复现。历史两费对 199 次训练标签打乱上尾均为 0.50%，39 个新初值中两费同胜 31 组，验证 24 组未过门。换初值后历史主费净年化中位 40.62%，低于原版 63.00%。
+
+2026-12-14　[分腿相似度扩大做空过多，三臂均未过门](research_20261214_angular_head_results.md)。在旧的 40/10 股票表示上重新拟合核岭，收益差路线的验证年化仅 33.34% / 14.43%，回撤也加深。
+
+2026-12-14　[方向头按上月择优有增益，但不稳定](research_20261214_head_rotation_results.md)。16 个轮换均未过门。月度择优只改 8 周，双费验证年化提高，2019 年回退，2020 年零差，压力费联合回撤更大。
+
+2026-12-14　[两期收益估值通过验证，历史未能代替旧头](research_20261214_next_value_results.md)。独立 PLAN 验证双费各五项和分期均通过，但 295 周仅 36.59% / 22.11%，联合回撤 35.58% / 42.58%，不收录。
+
+2026-12-14　[旧头跨名单有择时价值，验证段未过强证据门](research_20261214_bce_timing_results.md)。同年保留多空与切换次数重做一万条净账。主名单历史上尾 0.40%，验证 6.97%，两费判断相同。
+
+2026-12-14　[24 种轮换中只有一项微增收益，均未全面改善](research_20261214_member_rotation_results.md)。近一周按 seed 排名主费每周多 0.30 bp，回撤加深。近五周选 epoch 降险但收益下降。未入历史。
+
+2026-12-14　[risk-rebuild-v1 首次执行修复](research_20261214_risk_rebuild_recovery.md)。删年表字段分开，恢复按原协议。
+
+2026-12-14　[下行保护的回撤优势保留，延伸后年化优势减弱](research_20261214_risk_rebuild_results.md)。TREND 连续 302 周主费 68.32%，低于基准 69.24%，联合回撤 24.45% 对 33.12%。删掉 2024 年仍节省 6.52 个百分点。
+
+2026-12-13　[简化净敞口保护改善五项，但对固定配比优势有限](research_20261213_net_exposure_results.md)。NET 两段五项优于基准，历史周均落后同额对照。SCALED 通过历史风险观察，CLEAN 验证止步。
+
+2026-12-13　[逐年等权估值有潜力，最坏删年保护失效](research_20261213_year_panel_results.md)。独立 AVERAGE 验证主费年化 48.15%，压力费 2020 年未过分期。PANEL、CONSENSUS 双费落后，原 ONLY_YEAR 收盘回撤已补。
+
+2026-12-13　[慢趋势确认的下行保护显著缩小历史回撤](research_20261213_downside_guard_results.md)。TREND 主费周回撤 19.34%，联合回撤 24.45%，年化 63.31%，Sharpe 2.159。两费年化略高但周均低于基准，列风险优先。
+
+2026-12-13　[机会损失对冲降低历史风险，收益代价超限](research_20261213_regret_hedge_results.md)。REGRET 联合回撤少约 2 个百分点，双费年化下降 3.10 / 2.21 个百分点；独立 FREE 未过验证。
+
+2026-12-13　[交叉更换名单表示和监督后，独立估值未通过](research_20261213_matched_value_results.md)。195 周四格对照与 355 周估计均未胜基准，原代理的估值在本比较中更好。
+
+2026-12-13　[单周决策实现与 302 周成本复核](research_20261213_policy_rebuild_results.md)。独立重建八个账户。JOINT 主费 Sharpe 2.108，但周均成本余量仅 0.074 bp，BUDGET 有 3.624 bp。
+
+2026-12-13　[往返保护没有过门，跨年敏感性对照值得复验](research_20261213_return_guard_results.md)。ONLY_YEAR 独立决策验证双费四项优于 BASE，2020 明显落后，未进入历史。
+
+2026-12-13　[高水位限额错过恢复，净值回撤加深](research_20261213_equity_guard_results.md)。影子高水位触发 26 周，留现与配反向均未胜事后同均值对照。
+
+2026-12-13　[相似周分仓有成本改善，独立择向未通过](research_20261213_analogue_policy_results.md)。可见价量在验证主费为 31.34%，换手和券费高，不进入历史。
+
+2026-12-13　[空头分歧限额与重新估值的对冲通过双费点比较](research_20261213_joint_budget_results.md)。JOINT 双段两费五项均优，历史 Sharpe 2.038 / 1.556，日收盘回撤仅省 0.063 / 0.068 个百分点。
+
+2026-12-13　[直接学回撤和换手约束的多仓函数未过门](research_20261213_direct_policy_results.md)。六项有效斜率降低部分回撤，双费均未超固定训练均值。
+
+2026-12-13　[近期最坏持仓损失限额未通过验证](research_20261213_stress_budget_results.md)。140 个有仓周中 28 周触发保护，三项正式方案都落后于同方向同均值对照，按门槛停止。
+
+2026-12-13　[BOUND 加入每日收盘后的改善量](research_20261213_candidate_paths_results.md)。原周四项达标，历史联合回撤仅减轻 0.0068 / 0.0133 个百分点。反向保护牺牲了部分 TAIL 的毛收益。
+
+2026-12-13　[空头分歧限额提高组合收益，单独收益仍集中](research_20261213_short_disagreement_results.md)。BUDGET 两段双费周指标超过 BASE，历史主费年化 66.49%、夏普 1.900。相对 TAIL 删五个最佳周后仍转负。
+
+2026-12-13　[四个周指标同步改善的路径复核](research_20261213_paired_risk_results.md)。历史两费四项同时改善的八周块路径占比，TAIL 58.16%，TAIL_T2 31.34%，QUORUM 20.74%。无方案获全部区间支持。
+
+2026-12-13　[周结与日收盘联合回撤复核](research_20261213_daily_marks_results.md)。八个账户均未在两段两费严格降低联合回撤。295 周 BASE 33.12% / 33.92%，TAIL 33.28% / 34.06%。
+
+2026-12-13　[逐年 P6 精排得到 355 个合格训练周](research_20261213_rolling_short_results.md)。五种子共 35 个逐年训练头已验收，2011–17 共 358 周，355 个符合训练覆盖要求。真实历史券源仍缺证。
+
+2026-12-13　[按分歧、实际换仓与情景风险分配反向份额](research_20261213_net_hedge_results.md)。BOUND 达到两段双费四项周指标改善，历史主费年化 64.66%，Sharpe 2.020，周回撤 25.71%。净增量区间跨零，依赖旧择向。
+
+2026-12-13　[跨年敏感性定仓首次验证](research_20261213_mean_policy_results.md)。独立 STEP、UTILITY 未胜基准。旧头加四分之一 UTILITY 得到 39.16% / 24.05% 年化和 13.58% / 14.49% 周回撤，保留为验证期风险候选。
+
+2026-12-13　[可加调权的收益改善与回撤代价](research_20261213_additive_weights_results.md)。REAL 与 TRACE 的混合账户历史收益和夏普高于 BASE，回撤均加深。独立于原调权网络的 REAL 保留为解释性候选。
+
+2026-12-13　[全截面状态估值未达到替换要求](research_20261213_market_state_results.md)。VISIBLE 验证不做空，ENCODED 复用旧股票表示但不读 BCE，验证回撤降为 17.30% / 19.56%，年化仅 26.54% / 14.45%。
+
+2026-12-13　[延长至 302 周，最新完成周原名单调权少亏](research_20261213_december_book_results.md)。11-27 多头周 TAIL 双费少亏 2.13 和 2.99 bp，未增加完整做空周。
+
+2026-12-13　[580 股与国证 A 指日线更新至 12 月 11 日](research_20261213_q1_december_results.md)。1,160 份行情原件通过前缀一致性检查，1,406 周可用。11-27 决策已成熟，12-04、12-11 仍无完整退出。
+
+2026-12-13　[独立日线估值未触发做空](research_20261213_daily_edge_results.md)。140 个可交易周始终选多，主费验证年化 21.22%，回撤 24.28%。停止在验证。
+
+2026-12-13　[冲突时留现金未胜分侧同仓位对照](research_20261213_conflict_cash_results.md)。验证冲突半仓主费年化 39.61%，回撤 15.04%。两规则均落后各自同仓位净收益，历史未放行。
+
+2026-12-13　[T2 换空在接续的两个做空周均落后](research_20261213_tail_t2_extension_results.md)。六周 TAIL_T2 累计 34.34% / 31.97%，低于只做调权 35.27% / 32.85%。
+
+2026-12-13　[B0 调权与 T2 换空在双段双费下同向改善](research_20261213_sleeve_factorial_results.md)。TAIL_T2 历史年化 67.01% / 46.58%，回撤 25.88% / 26.89%。删五周净差转负，旧头未变。
+
+2026-12-13　[快慢信号冲突限额降低双费回撤，历史年化略降](research_20261213_horizon_mandate_results.md)。QUORUM 历史主费 61.48% / 101.13 bp / Sharpe 1.938 / 回撤 23.56%，保留风险候选，仍依赖旧头。
+
+2026-12-13　[独立市场情景配比改善 Sharpe，未达替换门](research_20261213_scenario_budget_results.md)。连续配比加 B0 调权的验证 Sharpe 1.575，主费年化 35.34%，回撤 20.09%，双费收益仍不足。
+
+2026-12-13　[独立择向首轮](research_20261213_hybrid_oof_results.md) · [同窗对照](hybrid_independent_20261213.html)。五种子两折恢复完成。独立规则验证主费年化 18.55%，旧头 41.02%，回撤加深。未放行历史。
+
+2026-12-12　[混合基准旧 BCE 逐周贡献](research_20261212_hybrid_bce_audit_results.md)。主费历史年内择向贡献 49.33 bp/周，腿差最大的 30 周占 75.7%。[改进合集](improvement_candidates.md)已接入跨会话维护。 仅原账归因，未升级策略。
+
+2026-12-12　[组合基准与实验同窗对照](baseline_review_20261212.html) · [复核结论与证据](research_20261212_baseline_review_results.md)。B0 原名单尾损调权相对混合对照，295 周双费净周均 +2.83 / +3.17 bp。补记 B0 纯多及组合六周延伸和两项 P6 纯空判决，更新 12 月 4 日登记状态。
+
+2026-12-12　[T2 自训 BCE 单头全多空](research_20261212_p6_t2_self_bce_results.md)。固定 T2 第 42 号种子双腿，旧三头换自训单头后，主费年化 62.03% 降至 29.04%，压力费 34.75% 降至 4.77%。同 443 周旧单头也领先。保留旧 BCE，单种子选股优势未在五种子双腿复现。未做多编码器集成。[沿用的训练协议](research_20261123_p6_linear_native_bce443_protocol.md)
+
+2026-12-12　[P6 骨干、真实收益建模与多空组合会话归档](research_20261212_p6_session_archive_results.md)。原名单尾损及尾损加缓冲均严格改善对 P6 双腿原组合的 12 项，历史主费优势分别在删前五、前两个贡献做多周后消失。同期 SERIAL_ID 换多腿另列。 [联合似然验证结论](research_20261203_single_p6_joint_results.md) · [DyT 与 G1 四周验收补记](research_20261204_dyt_cs_independent_extension_results.md)
+
+2026-12-12　[AllocFlow 与总仓位控制研究汇总](research_20261212_allocflow_gross_summary.md)。汇集九份结果、三类对照和删周复核。保留单周当前与多周当前两个研究候选，原满仓组合仍为基准。
+
+2026-12-12　[P6 五题最终判决](research_20261212_p6_session_results.md)。当前 B0 多＋P6 线性空的六种替换均未通过两段双费全部指标。T2 换空历史主费／压力费年化为 64.68%／44.28%，主费夏普略降。SERIAL_ID 独立纯空五种子历史双费年化均提高，换旧版 P6/P6 多腿通过全部 12 项。F432 多空各半五种子主费平均年化仅提高 0.09 个百分点。[协议](research_20261212_p6_transfer_protocol.md) · [正式组合 48 项配对结果](research_20261212_p6_transfer_results.md)
+
+2026-12-12　[原多头名单调权的逐年与极端周复核](research_20261212_p6_long_robustness_results.md)。历史主费下，只加尾损剔除贡献最大的 5 个做多周后由 +1.26 降至 −0.22 bp/周。尾损加缓冲剔除第一个后仅余 +0.001 bp/周，剔除前两个后为 −0.28 bp/周。缓冲在 96 个做多周省费但损失毛收益。
+
+2026-12-12　[原多头名单的尾损调权与缓冲](research_20261212_p6_long_weights_results.md)。固定原名单、原 BCE 和原空腿，尾损调权与尾损调权加缓冲均严格改善双段双费全部 12 项。仅两者合用还在两段双费下同时保住毛收益并降低交易费。单加缓冲逐笔等同原组合，12 项持平。
+
+2026-12-12　[固定原 BCE 的多腿分步归因结果](research_20261212_long_sleeve_steps_results.md)。5 个候选均未通过全部 12 项。完整多腿通过 10 项，其余各通过 9 项。历史主费下，换名单使净收益减少 4.28 bp/周，尾损调权追回 2.02 bp/周，加限仓和缓冲再追回约 0.11 bp/周，最终落后 2.15 bp/周。
+
+2026-12-12　[训练期锁定多空固定仓位的复验](research_20261212_gross_train_lock_results.md)。191 周压力费下仅多动态年化 37.42%，超过训练锁双固定的 28.91%，低于双动态的 42.95%。相对双固定删前十贡献周后三项均落后。
+
+2026-12-12　[做多动态、做空固定的三账户回放](research_20261212_gross_long_dynamic_results.md)。191 周压力费下新账户年化 43.50%、Sharpe 1.713、回撤 15.62%。去掉相对双边固定贡献最大的五周，三项仍优于固定；去掉前十周，收益和 Sharpe 落后。
+
+2026-12-12　[单周当前仓位的多空与集中度复核](research_20261212_gross_week_concentration_results.md)。压力费下 295/191 周段的增量主要来自做多周，去掉前五贡献周后仅余 +2.84/+1.60 bp/周，后者的 Sharpe 和回撤优势消失。
+
+2026-12-12　[固定原 BCE 的纯腿迁移结果](research_20261212_frozen_sleeve_transfer_results.md)。仅换多腿与双腿替换各通过 10/12 项，均在历史主费下的年化和周均落后。仅换空腿通过 5/12 项。三种替换均未满足双段双费的完整标准。
+
+2026-12-12　完成[总仓位分方向配平归因](research_20261212_gross_side_results.md)。191 周压力费下，方向内逐周调仓占四种方案净周收益增量的 77%–87%；295 周相应占比约 −34% 至 58%。多周无记忆在 295 周双费下较分向固定同时增加收益、提高 Sharpe 并降低回撤。
+
+2026-12-12　完成[真实方向与名单的仓位复验](research_20261212_gross_real_results.md)。191 周压力费两个单周方案同时提高同额收益与 Sharpe、降低回撤；双费联合门均未通过。
+
+2026-12-12　登记 [T2、F432 与 SERIAL_ID 五种子正式组合单腿对照](research_20261212_p6_transfer_protocol.md)，按原验证锁补十个种子，六个单腿替换与原组合并排回放双费。[作业登记与追踪](research_20261212_p6_transfer_registration.md)
+
+2026-12-12　完成 [P6 五题全量历史测试](research_20261212_p6_all_history_results.md)。40 个配置、双费共 200 组。多空各半的温和尾部加权与常规宽 FFN 主费年化约 25.8%、回撤约 9%。首步恒等串行 FFN 的纯空三种子周均增量均为正；压力费下全部纯空年化均为负。
+
+2026-12-11　完成[固定多空方向的总仓位控制](research_20261211_gross_window_results.md)。四臂均未晋级。压力费下多周＋账户记忆净年化 8.87%、Sharpe 0.999、最大回撤 6.85%，同平均仓位固定对照为 9.35%、1.054、8.03%。
+
+2026-12-11　[P6 五题验证与故障恢复](research_20261211_p6_bw_results.md)完成九组同 BW 配对。锁窗主费 S10 中，Q40 相对 Q32MATH 为 +4.44 bp/周，硬尾部相对原基线为 −4.26 bp/周，两项区间均跨零。本机首步恒等串行 FFN 相对稠密控制三种子均为正，平均 +10.46 bp/周。
+
+2026-12-11　P6 缺失的四个 seed42 机制对照进入 [BW 补跑协议](research_20261211_p6_bw_protocol.md)，含五个同硬件匹配控制。另在本机登记 [SERIAL_ID seed43/44](research_20261211_p6_serial_id_replication_protocol.md)。原已暴露验证结果与本次探索分开记录。
+
+2026-12-10　P6 五题验证已登记至中央队列。A 复用，B/C/D 分离监督、读出及交互；原 M1/M2/M3 和双多头匹配风险对照均纳入。候选晋级依赖冻结的 153 周验证门。[执行协议](research_20261210_p6_dec_queue_protocol.md) · [入队核验](research_20261210_p6_dec_queue_registration.md)
+
+2026-12-11 完成[同一模仿检查点的奖励与蒸馏对照](research_20261211_allocflow_factor_results.md)。固定 Sharpe 减六周的压力费净收益，平均蒸馏开关后纯多 −0.42、纯空 +1.37 bp/周；蒸馏主效应 +0.01/−0.05 bp/周。六项 Holm 主检验均未达标，两侧均未超过强基准。
+
+2026-12-11 [AllocFlow 教师、微调与生成噪声追加验证](research_20261211_allocflow_mechanism_results.md)完成 12 本新回放。压力费下直接教师已落后强基准，多/空分别少 6.53/17.69 bp 每周。空侧双路径比原单路径多 0.56 bp 每周，仍低于高斯。
+
+2026-12-11 [AllocFlow三轮完整结果与教训](research_20261211_allocflow_transfer_results.md)：共30个唯一小头、120本独立账本验收，三轮均未过门。FLOW主费L 17.08%→16.48%，S 16.33%→17.14%→17.16%，强基准20.19%/27.92%。同源信息使拟合容易，放宽S域后140活跃周集成仍未越旧盒；flow未胜高斯，候选均未入历史。本批完成，无在跑任务；后续重点是强配置教师的因果OOF及真实名单/状态支持。
+
+2026-12-10 [G05 与 DyT+SELF 接入正式组合](research_20261210_fixed_short_specialists_results.md)完成八臂双段正式回放与逐笔验收。G05 只换空头通过验证，历史压力费回撤 37.23% 对 31.96%，扩大主要来自空篮子毛收益。DyT+SELF 只换空头的历史双费收益下降。[协议](research_20261210_fixed_short_specialists_protocol.md)
+
+2026-12-10 [P6 逐股 SELF 分支内的 DyT 消融](research_20261210_p6_self_norm_results.md)完成。用原 DYT_SELF seed42 配对，锁定 LS50 主费和压力费分别少 3.06、3.24 bp/周，回撤增加 2.24 和 4.24 个百分点。固定第八轮空腿有改善，原选轮规则下的六项门均未通过。[协议](research_20261210_p6_self_norm_protocol.md)
+
+2026-12-04 [P6大亏分解](research_20261204_pure_p6_market_residual.md)确认历史压力周兼有广谱市场上涨和名单相对上涨。已登记[纯空双风险头](research_20261204_pure_p6_factor_risk_protocol.md)，与等平均仓位对照。
+
+2026-12-04 [P6同名单排序上界](research_20261204_pure_p6_rank_capacity.md)完成。原P6毛亏超过5%的28周，事后最优调权仍全部亏损，均值由−8.91%缩到−4.88%。
+
+2026-12-04 [仅替换B0多腿的独立组合复账](research_20261204_b0_long_transfer_results.md)历史双费四项改善。净年化65.31%/44.99%对照63.00%/42.71%，回撤25.88%/26.89%。已登记[六周同规则复验](research_20261204_b0_long_transfer_extension_protocol.md)，等待原B0新增订单。
+
+2026-12-04 已登记[原P6纯空的普涨条件专家](research_20261204_pure_p6_regime_experts_protocol.md)。固定原580股、原P6候选名单及100%资金，在同CNN下比较一套输出与按市场普涨概率融合的两情景输出。
+
+2026-12-04 [原P6固定满仓尾部约束](research_20261204_pure_p6_upside_budget_results.md)主费年化10.86%、回撤63.71%，原6.17%、60.31%，未晋级。[名单内注意力](research_20261204_pure_short_context_training_results.md)收益落后卷积对照。[固定旧方向的完整组合归因](research_20261204_hybrid_weight_bridge_results.md)锁定方案历史57.77%/40.60%，低于63.00%/42.71%。[B0新增六周](research_20261204_b0_weight_extension_a002.md)以原五成员恢复评分接续。
+
+2026-12-04 [B0与P6原名单的单边骨干迁移](research_20261204_pure_hybrid_rosters_results.md)完成。B0同股纯多主费32.44%、27.30%回撤，两窗通过；P6同股满仓纯空验证通过、历史回撤退步，额外六周净收益也弱。[新增周逐笔归因](research_20261204_pure_recent_deltas.md)已核验。另登记[纯空名单注意力](research_20261204_pure_short_context_training_protocol.md)和[固定方向的组合归因](research_20261204_hybrid_weight_bridge_protocol.md)。
+
+2026-12-04 [尾损纯多六周延伸](research_20261204_pure_tail_long_extension_results.md)完结，新−1.92%/−2.65%，43号−1.63%/−2.40%；全301周新模型仍优。[两个达标纯空的融合](research_20261204_pure_short_verified_blend_results.md)净收益未优于卷积原单臂。
+
+2026-12-04 [两套通过双阶段的纯空权重融合](research_20261204_pure_short_verified_blend_protocol.md)已登记。最新纯多延伸a002[恢复原股票顺序](research_20261204_pure_tail_long_extension_a002.md)，保持原精度阈值。
+
+2026-12-04 [尾损纯多加换手缓冲](research_20261204_pure_tail_long_execution_results.md)通过双阶段、双费用。295周主费净年化26.97%、回撤23.40%，原43号25.27%和23.92%。[六周延伸](research_20261204_pure_tail_long_extension_protocol.md)已冻结。
+
+2026-12-04 [成对换股优势网络](research_20261204_pure_swap_network_results.md)完成，纯空压力费有所改善，两侧均未通过双费验收。
+
+2026-12-04 [风格组时序Transformer](research_20261204_pure_style_transformer_results.md)结束。神经风格组均未晋级；静态市值空侧截至2025退步。[纯多尾损权重的成交缓冲](research_20261204_pure_tail_long_execution_protocol.md)已经登记。
+
+2026-12-04 [纯多通过扣费反传](research_20261204_pure_long_net_training_results.md)结算。尾损损失将主费净年化升到26.79%，压力费40.70 bp/周仍低于43号41.30，未晋级。
+
+2026-12-04 [纯空原池可加和上涨尾部对照](research_20261204_pure_short_underwater_results.md)完成，固定72%双窗通过，主费12.45%、回撤45.77%。已登记[纯多直接通过真实周费用训练](research_20261204_pure_long_net_training_protocol.md)。
+
+2026-12-04 [纯多持续性监督](research_20261204_pure_long_persistence_results.md)已完成。多周模型降低纯多回撤，较高交易费下仍未保住43号收益。
+
+2026-12-04 [新骨干纯空后续两周](research_20261204_pure_backbone_extension_results.md)实际9.82%/9.25%，低于原11.49%/10.84%，全297周仍占优。[纯多四参照股网络](research_20261204_pure_landmark_ranker_results.md)止于验证。[财报与持有成本融合](research_20261204_pure_short_signals_results.md)未通过历史回撤条件。[持续性纯多](research_20261204_pure_long_persistence_protocol.md)已登记。
+
+2026-12-04 [原580股新骨干的纯空双窗胜出](research_20261204_pure_backbone_execution_results.md)完成。主费295周净年化12.91%、回撤46.28%，原7.82%、49.29%；压力费−1.74%、52.90%，原−7.65%、59.50%。同样72%仓位，骨干增加10.75/10.81 bp/周。[两个新增决策周](research_20261204_pure_backbone_extension_protocol.md)已登记。
+
+2026-12-04 换手约束a001因满仓资金精度中止，未签验证锁。[a002资金精度修订](research_20261204_pure_backbone_execution_a002.md)已登记，仍用同一模型和窗口。
+
+2026-12-04 [原580股骨干和损失交叉训练](research_20261204_pure_daily_backbone_results.md)完成。卷积加排序的纯空验证双费59.71/33.65 bp，但回撤加深；纯多压力费掉队。已冻结[显式换手惩罚和同股留存](research_20261204_pure_backbone_execution_protocol.md)。
+
+2026-12-04 [原池与池外训练同结构实测](research_20261204_pure_external_stocks_results.md)。纯空主费59.06与59.04 bp/周；池外没有带来验证增量，纯空原池名次权重在回撤上仍弱。已另登记[原580股两尺度上涨尾部网络](research_20261204_pure_short_underwater_protocol.md)。
+
+2026-12-04 登记[原580股从日线端到端训练的股票骨干](research_20261204_pure_daily_backbone_protocol.md)。纯多和纯空各自比较全连接与因果卷积，并交叉比较稳健收益损失及截面收益排序损失。池外训练支线保留已完成的验证，历史工作已撤出队列。
+
+2026-12-04 [16个真实成员的128轮权重](research_20261204_pure_checkpoint_members_results.md)完成。多侧主要损失在新增交易费，空侧主要损失在毛收益，八个单边组合均止于验证。
+
+2026-12-04 新纯多实验直接把门槛提高到43号原纯多，检验[四只参照股票的成对比较网络](research_20261204_pure_landmark_ranker_protocol.md)。两套旧日期前缀分别导出原骨干表示，按真实个股收益差训练六个新头。
+
+2026-12-04 [43号与五种子在四个新增周的独立纯多复账](research_20261204_pair43_extension_results.md)完成。四周主费累计−1.36%与−3.97%，六周−1.63%与−2.46%；完整301周43号年化24.37%、回撤23.92%、Sharpe 0.931。
+
+2026-12-04 纯空新增[财报反应与持有成本树的逐股融合](research_20261204_pure_short_signals_protocol.md)，检验两个各有收益的信号合在同一S_CASH80账户后能否同时压低回撤。
+
+2026-12-04 [PAIR_REPLACE 43号纯多](research_20261204_pure_pair43_results.md)在153/295周双费四项均超过同架构五种子，历史主费年化25.27%、回撤23.92%；随后两周累计−0.27%，对照+1.58%。已登记[四个新增周的原模型检验](research_20261204_pair43_extension_protocol.md)与[池外股票的可解释选股训练](research_20261204_pure_external_stocks_protocol.md)。
+
+2026-12-04 两个[纯账户的逐周回撤归因](research_20261204_pure_drawdowns.md)共复核1,792条净收益。空侧压力费的交易与借券合计55.50 bp/周；已登记[换股净优势的成对网络](research_20261204_pure_swap_network_protocol.md)，逐笔估计保留现有股票或换入新股的收益差。
+
+2026-12-04 用户指定后续聚焦纯多和纯空。已分别登记[16个骨干成员的八轮权重](research_20261204_pure_checkpoint_members_protocol.md)与[风格组上下行预测网络](research_20261204_pure_style_transformer_protocol.md)，并[接续逐股两融数据](research_20261204_stock_lending_resume.md)。前一阶段[替换空腿](research_20261204_hybrid_specialist_ablation_results.md)未越过组合基准，[六周最大回撤](research_20261204_hybrid_drawdown.md)全部持多，[境内外历史案例](research_20261204_context_books_results.md)未通过验证。
+
 本文是项目 2026-09-20 至 2026-09-27 全部训练臂、零训练诊断与执行层规则的完整账目：每个想法的结果、判决与死因，以及从试错中提炼的方法论。所有金额单位为 **bps/周**，除注明外均为 Top-20 等权、10bps 成本、测试期 75 周。分析工具与逐周数字的出处都标了脚本名，可复现。
 
 配套阅读：架构与实现见 [实现与实验记录](hierarchy_implementation.md)。
+
+2026-12-10｜p6-head-refit-v1｜complete：62项退出0；40个八轮OOF前缀、40个精排头、12个方向头全部验收，12,544周账通过。行业NO主费60.27%/23.61%局部改善，但压力回撤34.87%高于BASE31.96%；四族NN历史两费年化均低于各自NO，验证无eligible，原BASE保持。替代此前partial进度判断，旧快照保留。[完整结果](research_20261210_p6_head_refit_results.md)
+
+
+2026-12-07｜b0-dyt-cs-adapter-v1｜complete / rejected：B0 的 12 个活跃 `LayerNorm(128)`→DyT，以及 entmax 截面残差 `G1−G0` 均完成 seed42–44。seed42 两对均为正并触发扩展，但 `DYT_SELF−SELF` 三 seed 平均 `−0.0589 bp/周`、2/3 为正、Sharpe 差 `−0.01659`；`G1−G0` 平均 `−2.8607 bp/周`、1/3 为正、Sharpe 差 `−0.01803`。两者均未通过确认门，B0 baseline 不变，不读 2021+。a004 的 15 个耐久节点及最终产物全部验收完成。[协议](research_20261204_b0_dyt_cs_adapter_protocol.md)｜[结果](research_20261207_b0_dyt_cs_adapter_results.md)
+
+2026-12-10｜b0-dyt-cs-adapter-test-v1｜complete / descriptive：固定父批十二套验证 lock，在 2021–2026 的 297 周历史中完成四臂三 seed、ensemble、四本组合和五个压力情景。DyT 相对 SELF 的 S10/LS50 为 `+8.3216/+4.0709 bp/周`、均 3/3 seed 正向；G1 相对 G0 的 L20 为 `+11.1459 bp/周`、3/3 正向，但 S10 为 `−5.4087 bp/周`。压力情景方向一致：DyT 改善空腿/多空，G1 改善多腿但伤空腿。15 个耐久节点全部验收；历史已暴露，只支持新的分腿预注册，不改写父批验证判决。[协议](research_20261207_b0_dyt_cs_adapter_test_protocol.md)｜[结果](research_20261210_b0_dyt_cs_adapter_test_results.md)
+
+2026-12-04｜p6-head-refit-v1｜partial：10:30核验27/62项退出0、无失败，18/40个前缀、16/40精排头、3/12方向头完成。当前等待集中调度，最终扣费收益/回撤尚未生成。更正12月3日23:03的耗时估计，实际双侧精排每seed约4分钟，剩余本批执行约9–11小时，排队另计。[状态及更正](research_20261203_p6_head_refit_status.md)
+
+2026-12-04 [按最大概率执行三状态头](research_20261204_payoff_argmax_results.md)完成：空仓19次、双赚等权5次；双亏判断0/19命中，真实9个双亏全漏掉。153周主费年化仅空仓26.07%、再等权25.09%，均低于混合BASE41.02%，回撤也上升；双费均未晋级，候选不进历史。
+
+2026-12-04 [混合baseline的双亏空仓与双赚等权](research_20261204_payoff_gate_results.md)完成：a002全部14任务成功，140个可预测验证周两类概率均未达0.60，空仓/等权均0次；双费账本逐周持平混合BASE，概率交叉熵0.979弱于常数0.701，未晋级，候选不进入已读历史。
+
+2026-12-04 用户指定[B0多＋P6空＋旧信号](research_20261204_hybrid_benchmark_results.md)为完整策略必须超过的组合；295周两费分别104.19、77.98 bp/周，153周73.97、53.00 bp/周。已实训[股票原型专家](research_20261204_factor_codebook_results.md)与[行业日内隔夜网络](research_20261204_sector_path_network_results.md)，均未通过。原基准[新增四周](research_20261203_p6_reference_extension_results.md)与[原生持仓追踪](research_20261203_tracking_baskets_results.md)另见各自账本。
+
+2026-12-03 [原始三编码器](research_20261203_legacy_extension_results.md)完整恢复了新增四周股票表示；[同源收益差](research_20261203_native_payoff_margin_results.md)和[固定P6股票的四状态](research_20261203_p6_payoff_states_results.md)均未过验证。另登记[逐券融资融券上下尾](research_20261203_stock_lending_risk_protocol.md)。[正式基准四周账本](research_20261203_p6_reference_extension_replay_a002.md)已桥接模型与订单，延伸回放重用同一签档。
+
+2026-12-03 [九账户收益来源](research_20261203_portfolio_exposures_results.md)显示五组合融合的295周行业内个股项少49.53 bp/周，市场敞口项少23.35 bp/周。[Shibor期限结构](research_20261203_funding_curve_results.md)四组未过验证。新批次检验[实际持仓追踪原生篮子](research_20261203_tracking_baskets_protocol.md)和[固定P6选股的市场/行业内收益状态](research_20261203_p6_payoff_states_protocol.md)。
+
+2026-12-03 登记[原三编码器四周输入](research_20261203_legacy_extension_protocol.md)与[正式基准四周回放](research_20261203_p6_reference_extension_protocol.md)，须先逐股桥接三个已有周，并重建此前297周。另登记[银行间期限结构择时](research_20261203_funding_curve_protocol.md)，预训练流动性期限分项的收益差，按实际强纯多、纯空订单执行。
+
+2026-12-03 [五个账户融合](research_20261203_winner_portfolios_results.md)验证51.21%年化、历史12.64%；[直接回撤损失](research_20261203_window_drawdowns_results.md)降低风险而未增加周均收益。[纯多费用储备](research_20261203_long_specialist_reserve_results.md)双档全期四项略优，但截至2025未过。[强腿盯市](research_20261203_marked_sleeves_results.md)、[股票模型拆腿](research_20261203_residual_specialists_results.md)和[实施分红](research_20261203_yield_specialists_results.md)均已复账。[新增四周数据](research_20261203_weekly_extension_results.md)已逐包核验。另登记[同源条件收益差与逐股敏感性](research_20261203_native_payoff_margin_protocol.md)。
+
+2026-12-03 登记[强单边实时持仓估值择时](research_20261203_marked_sleeves_protocol.md)，把最近已结算周与当周仍在持有、但已可用收盘估值的收益分开学习。
+
+2026-12-03 [原生成员名单的方向排序](research_20261203_native_axis_ordering_results.md)验证AUC为0.480，单改阈值缺少依据。已登记[强纯多固定费用储备](research_20261203_long_specialist_reserve_protocol.md)、[旧获胜组合的股票模型拆到纯腿](research_20261203_residual_specialists_protocol.md)及[实施分红的独立信息](research_20261203_yield_specialists_protocol.md)。
+
+2026-12-03 [配对拆腿](research_20261203_matched_single_sides_results.md)的可学习增量集中在原生空名单，[在强单边上重估](research_20261203_specialist_refits_results.md)没有保住双阶段四指标。原生方向头从旧到实际名单的[逐腿归因](research_20261203_native_roster_shift_results.md)及[完整账户](research_20261203_self_priced_accounts_results.md)已核验。[上证期权活动](research_20261203_option_demand_results.md)与[极端机会分头拟合](research_20261203_tail_opportunity_results.md)均未晋级。
+
+2026-12-03 已登记[五个曾通过验证的实际组合跨策略融合](research_20261203_winner_portfolios_protocol.md)和[按连续26周回撤训练仓位](research_20261203_window_drawdowns_protocol.md)。
+
+2026-12-03 [实际择时机会](research_20261203_direction_opportunity_results.md)在295周和153周的集中度明显不同；[逐股配对](research_20261203_matched_opportunities_results.md)比同名单半仓控制多7.19 bp/周，主费区间跨零。[模型家族认同度](research_20261203_family_conviction_results.md)及[纯多替换表决](research_20261203_incumbent_challenges_results.md)均未晋级。已登记[极端机会分布预测](research_20261203_tail_opportunity_protocol.md)与[逐股配对拆腿](research_20261203_matched_single_sides_protocol.md)。
+
+2026-12-03 [11月四个新成熟周](research_20261203_weekly_extension_protocol.md)与[纯空评分](research_20261203_short_extension_scores_protocol.md)分别登记。核实M6两名成员的六份空腿权重和两个GRU上游曾被清理，新增评分依赖[原SHA重建](research_20261203_m6_member_recovery_protocol.md)及[双前序更正](research_20261203_short_extension_scores_recovery_a002.md)。另登记[正式P6实际两腿方向机会诊断](research_20261203_direction_opportunity_protocol.md)。
+
+2026-12-03 新登记四项独立检验：[上证50ETF认购认沽活动](research_20261203_option_demand_protocol.md)、[原生三账户各自估价](research_20261203_self_priced_accounts_protocol.md)、[五种子逐笔表决纯多换股](research_20261203_incumbent_challenges_protocol.md)、[逐股配对多空机会与同周排序](research_20261203_matched_opportunities_protocol.md)。
+
+2026-12-03 [未来多数交易日选边](research_20261203_session_majority_results.md)事后222.29 bp/周，提前计数8.28至9.88。[财报调权](research_20261203_announcement_drift_results.md)、[八类架构投票](research_20261203_architecture_ballots_results.md)与[保持市场beta](research_20261203_active_risk_projection_results.md)均未产生全面改进。另见[融资反应滚动估计](research_20261203_credit_recalibration_results.md)、[原生案例定价](research_20261203_native_case_returns_results.md)及新登记[两腿名单相对认同](research_20261203_family_conviction_protocol.md)。
+
+2026-12-03 [原生历史案例定价](research_20261203_native_case_returns_protocol.md)用原473周真实收益差、两个互斥年份案例库判断同源股票仓位。
+
+2026-12-03 [融资资金流](research_20261203_margin_flows_results.md)验证主费55.29%，295周降至12.75%，详见[五项锁后组合](research_20261203_independent_timing_review.md)。新登记[融资反应在线估值](research_20261203_credit_recalibration_protocol.md)、[财报披露后的股价反应](research_20261203_announcement_drift_protocol.md)、[八类名单投票与互补](research_20261203_architecture_ballots_protocol.md)。
+
+2026-12-03 [独立多空阶段汇总](research_20261203_independent_timing_review.md)列出四个锁后完整组合及单边证据。[个股尾损约束](research_20261203_constituent_tail_results.md)未提高纯多或已改良纯空的验证收益。[上交所两融资金流](research_20261203_margin_flows_protocol.md)开始比较上行与下行金额。
+
+2026-12-03 [境内期货期限结构](research_20261203_index_futures_curve_results.md)在压力费下验证年化19.82%，主费29.00%未过。[同源逐股和双腿预测](research_20261203_native_twins_results.md)完成12次拟合，全期两臂153周全选多。[固定名单内部尾损优化](research_20261203_constituent_tail_protocol.md)独立检验两条纯腿。
+
+2026-12-03 [纯空额外两周](research_20261203_pure_short_extension_results.md)主费累计11.49%，原M6为12.91%。[纯空接入择时](research_20261203_improved_short_routing_results.md)、[名单换手预算](research_20261203_specialist_turnover_budget_results.md)、[一期与四期预测](research_20261203_native_holding_horizon_results.md)、[逐股非对称损失](research_20261203_native_expectiles_results.md)均完成。另登记[境内股指期货曲线](research_20261203_index_futures_curve_protocol.md)。
+
+2026-12-03 [独立纯空风险预算](research_20261203_specialist_risk_budget_results.md)在153周和295周已读历史双费四指标均胜原M6持续满仓。历史主费7.82%年化、49.29%回撤，均值增量区间跨零。[单种子融合](research_20261203_side_specialist_blends_results.md) · [原生决策树](research_20261203_native_policy_trees_results.md) · [行业收益传递](research_20261203_sector_transmission_results.md) · [组合接入](research_20261203_improved_short_routing_protocol.md) · [一期与四期持有](research_20261203_native_holding_horizon_protocol.md)。
+
+2026-12-03 [境外股票相对强弱](research_20261203_offshore_equity_results.md)、[当前名单相似历史](research_20261203_roster_analogs_results.md)与[跨周期融合](research_20261203_horizon_votes_results.md)已验收。融合验证主费42.44%/回撤11.89%，295周已读历史18.50%/23.42%。[可解释原生决策树](research_20261203_native_policy_trees_protocol.md)检验最差年份的机会损失。
+
+2026-12-03 独立多空后续完成。[可微净值损失](research_20261203_net_wealth_books_results.md)、[原生名单估值](research_20261203_native_sleeves_results.md)、[独立财务选股](research_20261203_characteristic_books_results.md)、[成熟净值在线分仓](research_20261203_delayed_expert_allocation_results.md)、[日历投票](research_20261203_calendar_payoffs_results.md)、[择时与名单周账归因](research_20261203_side_book_attribution_results.md)。宽度和日历在295周已读历史的主费择时贡献为−64.82和−59.50 bp/周。
+
+2026-12-03 单个 P6 估计下一期简单收益。绝对、市场及行业分解主费周均分别为−10.17、12.43、14.12 bp。后续核条件分布的对数财富为−6.42 bp/周，两批均未过153周验证门，295周历史封存。随后登记单骨干对角与共同冲击似然微调。[收益分解](research_20261203_single_p6_returns_results.md) · [条件市场分布](research_20261203_single_p6_law_results.md) · [联合似然](research_20261203_single_p6_joint_protocol.md)
+
+2026-12-03 23:03配套精排与方向头仍未完成，4/40前缀和2/40精排头完成，BCE 0/12；四组缓存已完成，无失败。按实测修订剩余串行执行约40小时量级，排队另计。[实时状态与证据](research_20261203_p6_head_refit_status.md)
+
+2026-12-03 检验固定旧精排和多空头是否限制新输入主干。四组各比旧/旧、新/旧、新/新，主基线与费用、153/295周协议保持。62项耐久作业已登记，双设备预检通过，尚无新头绩效。[协议](research_20261203_p6_head_refit_protocol.md) · [执行交接](research_20261203_p6_head_refit_status.md)
+
+2026-12-03 单个可学习attention token三seed直接P6对照，LS50验证主费净周均+1.38bp但NLL/RankIC双双退步；16,200周账核验完成，停止扩展。[判决](research_20261203_attention_sink_results.md)
+
+2026-12-03 R32用QR与最小二乘压缩方向头，三个头的系数少12.36%，验证153周与已读历史295周在两费档七项账本字段逐周精确相同。R0删去全部非线性在历史改4周方向，未过门。[验收与权重](research_20261203_rank_reduced_heads_results.md)
+
+2026-12-03 费用决策与复利目标在验证未过门；方向网络标量投影在验证精确复现方向，但历史主费年化56.40%、周均96.18bp、回撤24.96%，未达门。集中worker16项退出0，已独立核实5,770条周账。[综合判决](research_20261203_direction_simplification_results.md) · [双篮子无增强重训](research_20261203_basket_likelihood_protocol.md)
+
+2026-12-03 不同简化途径的条件试验。将已有无增强三头各腿的输出或内部残差投影到仿射函数，分别测量模型压缩与组合结果。前序达到目标时跳过。[投影协议](research_20261203_affine_projection_protocol.md)
+
+2026-12-03 以利润差及对数财富差对照拟合，比较旧40股与20股多侧标签。条件任务已登记，依赖费用决策终态；若前序满足总目标，仅写跳过收据。[增长目标协议](research_20261203_log_growth_protocol.md)
+
+2026-12-03 从概率假设推导多空方向。分类判别头验证退步，条件收益头在153周主费接近对照、压力费少2.62bp/周。两臂未进入已读历史。后续检验稳健成本决策对同一条件均值的增量。[协议](research_20261203_gaussian_direction_protocol.md) · [首批判决](research_20261203_gaussian_direction_results.md) · [第二批](research_20261203_gaussian_cost_protocol.md)
+
+2026-12-02 P6 持仓缓冲与多空尾部分位风险网络：[协议](research_20261202_rank_risk_protocol.md) · [完成结果](research_20261202_rank_risk_results.md)。缓冲降换手和回撤，主费净年化未过门。
+
+2026-12-02 多空决策头架构与损失：[协议](research_20261202_direction_head_protocol.md) · [完成结果](research_20261202_direction_head_results.md)。12头1200步，Derf 改判后退步，另两项没有改变验证方向。
+
+2026-12-02 全截面相对收益专家：[协议](research_20261202_cross_rank_expert_protocol.md) · [完成结果](research_20261202_cross_rank_expert_results.md)。验证锁定原/融合名单各半，已读历史两档净年化均下降。
+
+2026-12-02 延续上期持仓与逆向市场信号：[协议](research_20261202_exposure_vintage_protocol.md) · [完成结果](research_20261202_exposure_vintage_results.md)。自适应保留仓位在295周降低约31个百分点周换手，但主费净年化降到50.00%。
+
+2026-12-02 同一篮子风格择时：[协议](research_20261202_style_rotation_protocol.md) · [结果](research_20261202_style_rotation_results.md)。风格重排在历史主费年化58.48%、回撤26.16%，没有过门。
+
+2026-12-02 跨主干多头分仓与条件风险预算：[协议](research_20261202_family_risk_protocol.md) · [结果](research_20261202_family_risk_results.md)。全验证分仓改善，但2020主费退步。
+
+2026-12-02 股票对共振与同侧持仓集中度：[协议](research_20261202_pair_diversity_protocol.md) · [结果](research_20261202_pair_diversity_results.md)。贪心去重历史双费年化略升，主费最大回撤持平。
+
+2026-12-02 全市场日线宽度与多空状态：[协议](research_20261202_breadth_guard_protocol.md) · [结果](research_20261202_breadth_guard_results.md)。验证20次强冲突，直接反向收益升、回撤也升。
+
+2026-12-02 五种子排名投票与仓位：[协议](research_20261202_rank_votes_protocol.md) · [结果](research_20261202_rank_votes_results.md)。验证锁定各占20%资金的BAG，历史主费降至52.49%。
+
+2026-12-02 成交量推算的持有成本与股票彩票特征：[协议](research_20261202_cost_basis_protocol.md) · [结果](research_20261202_cost_basis_results.md)。历史双费年化上升，主费回撤升0.15个百分点。
+
+2026-12-02 同篮子尾部风险预算：[协议](research_20261202_tail_budget_protocol.md) · [结果](research_20261202_tail_budget_results.md)。风险配平缩小了主费回撤差，25.01%仍未过门。
+
+2026-12-02 从20日价格和成交路径学习的卷积排序：[协议](research_20261202_daily_conv_protocol.md) · [结果](research_20261202_daily_conv_results.md) · [首个成功候选两周补评登记](research_20261202_mature_extension_protocol.md)。卷积重排在历史主费年化56.49%。
+
+2026-12-02 已成熟的两篮子收益与在线选择专家：[协议](research_20261202_expert_router_protocol.md) · [结果](research_20261202_expert_router_results.md)。五种动态规则均未过2020主费用门。
+
+2026-12-02 弱市场中限制多头敞口或下行beta：[协议](research_20261202_trend_defense_protocol.md) · [结果](research_20261202_trend_defense_results.md)。24个验证弱市多头周，三政策均未改善父模型回撤。
+
+2026-12-02 九个方向头的意见分歧与仓位：[协议](research_20261202_vote_confidence_protocol.md) · [结果](research_20261202_vote_confidence_results.md)。分歧缩仓验证减回撤，主费年化也降。
+
+2026-12-02 B0与P6的个股名次一致性：[协议](research_20261202_stock_agreement_protocol.md) · [结果](research_20261202_stock_agreement_results.md)。验证选择重排，历史收益下降，回撤上升。
+
+2026-12-02 市场调整后的回报路径与配对损失：[执行协议](research_20261202_residual_path_protocol.md) · [结果](research_20261202_residual_path_results.md)。融合后历史双费年化上升，主费回撤高0.059个百分点。
+
+2026-12-02 完整换向与一周借券费用预留：[执行协议](research_20261202_cost_reserve_protocol.md) · [结果](research_20261202_cost_reserve_results.md)。统一留现改善全期，但截至2025主费年化落后0.026个百分点。
+
+2026-12-02 按多空方向分别预留费用：[执行协议](research_20261202_side_reserve_protocol.md) · [首个通过的历史候选、四组合归因及两周补评](research_20261202_side_reserve_results.md)。295周主费净年化60.48%、周回撤24.88%，压力费33.91%/30.89%；两周均亏损、累计少亏约0.12个百分点，未来稳定性待验证。
+
+2026-12-03 完整P6市场与行业输入对照完成：[协议](research_20261202_p6_input_protocol.md) · [结果与逐项归因](research_20261203_p6_input_results.md) · [执行验收](evidence/20261203_p6_inputs/execution.json)。20次八轮全部完成，四臂原择时组合双费年化均低于基线；行业强弱改善固定50/50辅助对照。
+
+2026-12-02 真实市场和行业K线与全A广度：[执行协议](research_20261202_market_bar_protocol.md) · [输入对照与实测结果](research_20261202_market_bar_results.md)。国证A指30维AUC .595高于原六维.459；全部44维主费30.92%/15.77%，收益未过验证门。
+
+2026-12-02 行业K线30维共享排序：[执行协议](research_20261202_industry_bar_probe_protocol.md) · [输入对照与实测结果](research_20261202_market_bar_results.md)。行业30维秩相关.035，直接5周动量.069，两维拟合.065。
+
+2026-12-02 同一国证A指6维、压缩6维及30维：[执行协议](research_20261202_market_bar_width_protocol.md) · [输入对照与实测结果](research_20261202_market_bar_results.md)。同源选6维、PCA6和完整30维AUC分别.481、.490、.595，配对区间见报告。
+
+2026-12-01 共同尺度残差安全门完成：[协议](research_20261201_safe_residual_gate_protocol.md) · [结果](research_20261201_safe_residual_gate_results.md)。固定P6-Muon BASE与原P6结构代理，仅比较共享lambda×共同z(group+stock)，2019/2020两个滚动折同时过Sharpe+0.05、周均+1bp才放行。2019最佳lambda .25（Sharpe2.652对1.275），2020最佳0，所有正lambda在2020均退步；无候选过门，锁0。2021+ SAFE与BASE LS50/10bp同为18.45%年化、14.08% MDD、Sharpe1.261，三本双费逐周净收益/换手误差≤1e-12。a003两worker作业done、16测试通过；baseline不改，不按已读历史调lambda或扩adapter。
+
+2026-12-01 外部时序残差与主干输出数学适配完成：[协议](research_20261201_surrogate_residual_suite_protocol.md) · [结果](research_20261201_surrogate_residual_suite_results.md)。方向层用Kronos/Chronos代理对旧BCE做训练期正交残差，主干层用原P6代理对P6-Muon按market/group/stock分解；RAW/RESID/HIER/SHUFFLE和双费用均回放。有效a002四个worker作业完成、14测试通过、direct账本误差≤1e-12。RESID_C验证BCE .68125虽优于BASE .68609但未胜RAW_C .68070；HIER在2020 LS50/10bp周均较BASE低33.66bp、Sharpe .034对1.392。2021+整体RESID年化23.41%/Sharpe1.561的反转不覆盖验证失败。两门均FAIL，不改baseline、不放行外部adapter或末层解冻。a001连续标签错误及输入哈希漂移失败单列，不作结论。
+
+2026-12-01 用户确认后续长任务默认采用不中断优先的耐久执行方式：[常驻政策](durable_execution_policy.md) · [本轮诊断归档](research_20261201_queue_interruption_diagnosis.md)。本轮连续红灯主要是普通 supervisor 链、裸文件锁、失败依赖错误释放和两项 preflight 假设共同造成，并非已开始的三批训练反复崩溃。当前运行链不迁移；结束后新增训练/评分/数据构建使用系统托管的单一集中 worker、冻结 attempt、显式依赖、lease 与完整恢复门。
+
+2026-12-01 P6固定路由分组FFN单seed已登记并入集中队列：[协议](research_20261201_grouped_ffn_single_seed_protocol.md)。父臂固定为P6_MUON_SQRELU seed42，仅第4个block把4/384个FFN隐藏神经元真正拆成共享380＋固定组分支，不是LoRA叠加；step0全模型输出、共享梯度、分组梯度守恒、严格回读和Muon路由门通过。行业臂29组；训练期31维零点梯度签名的diag-GMM原始BIC选K15但含单股退化组，预注册最小组20后BIC选K3（195/45/303），37只缺签名股票为OTHER，和行业ARI仅0.0063。两条seed42八轮作业等待现有DyT/行业/soft-pool链完成；尚无验证或历史收益结论，不扩多seed、精排或层数搜索。
+
+2026-12-01 P6分组FFN新增单条AP-gated补充臂：[协议](research_20261201_grouped_ffn_ap_protocol.md) · [运行](research_20261201_grouped_ffn_ap_status.md)。固定父批同一31维梯度签名，只换PCA2/AffinityPropagation；Q3% preference、damping.90在86轮收敛为11簇而非用户报告10簇，故不调参凑数。保留7个规模≥10主体，8只小簇股票均未通过目标簇Q95距离门，与37只缺签名股票组成fallback，最终8路81/48/142/23/89/137/15/45；半期共同股票门控ARI=-0.00726。完整P6 step0桥接与7,196参数增量检查通过；单seed八轮排在GMM终态后，尚无收益结论。
+
+2026-12-02 P6分组FFN队列恢复a002：[恢复记录](research_20261202_grouped_ffn_queue_recovery.md)。原a001三条训练从未启动，仅被无关DyT/industry/soft-industry资源排序marker阻塞；上游在12/12训练后因说明文档哈希变化停止。重新核验分组冻结输入和空输出后，新attempt移除该非数据依赖，旧消费者以`BLOCKED/superseded_by`保留。13:33行业臂已由集中worker进入CUDA训练；GMM、AP和报告仍按原先顺序，不据恢复成功预判收益。
+
+2026-12-02 P6分组FFN单seed完成并停止：[完整结果](research_20261202_grouped_ffn_results.md)。LS50主费验证/历史年化：父15.13/21.39%，行业17.30/21.89%，GMM16.86/20.52%，AP13.72/17.92%。行业历史只+0.49pp，Sharpe略降、MDD高0.81pp，逐周+0.89bp的L8区间跨零且去2024后转负；GMM收益退步但MDD改善；AP历史−5.63bp/周、L8区间`[-13.89,-0.73]`，明确否决。自动paired表仅含各自LS50对LONG_CASH，已从36,000周账独立补算候选对父。五个a002作业退出0；不改baseline、不扩多seed或回看历史调参数。
+
+2026-12-02 P6梯度行业族与固定路由FFN容量对照a002已登记：[协议](research_20261202_industry_cluster_moe_protocol.md) · [运行状态](research_20261202_industry_cluster_moe_status.md)。只用2010–2017训练期31维股票梯度签名聚合成29个行业中心，Ward在每族至少3行业约束下按silhouette锁K2（21/8行业、420/160股，silhouette .2343）；两半训练期ARI .2065，故不附会稳定经济语义。同一固定路由比较最后block的4/64/384专属神经元；384是完整FFN专家但注意力及其它block共享，新增参数1,028/16,448/98,688。六个耐久job已发布，正式preflight/训练0/3，训练排在attention-sink a003终态后；已读历史探索，不改baseline。
+
+2026-12-02 P6梯度行业族与固定路由FFN容量对照完成：[结果](research_20261202_industry_cluster_moe_results.md) · [状态与验收](research_20261202_industry_cluster_moe_status.md)。六个a002作业均done/exit0，4/64/384三臂各seed42八轮；完整384专家CUDA接线和1.74GiB显存均可行。LS50主费验证/历史年化为父15.13/21.39%、FFN4 16.77/20.77%、FFN64 14.86/20.14%、FFN384 13.12/12.45%；完整专家历史MDD19.91%，30bp为−5.01%/41.41%。同宽4的K2行业族也比旧29行业历史年化低1.12pp。聚类分半ARI仅.207，容量越大点估计越差；不改baseline、不扩完整Transformer block、多层MoE或多seed。
+
+2026-12-04 软/可学习行业方式完成：[结果](research_20261201_soft_industry_pool_results.md) · [协议](research_20261201_soft_industry_pool_protocol.md) · [一手证据](research_20261201_soft_learnable_industry_evidence.md)。SOFTPOOL G0/G1验证增量为−1.453/−1.377bp周且均仅1/3 seed为正；有效比例约.983–.999，未塌缩但基本等权。按停止线结束，不补lambda=.5或扩软聚类/图网络，保留硬行业等权汇总。
+
+2026-12-03 截面行业内/跨行业残差完成：[结果](research_20261201_dyt_cs_industry_results.md) · [协议](research_20261201_dyt_cs_industry_protocol.md) · [证据](research_20261201_sector_neutrality_evidence.md)。G1验证+3.122bp周、2/3 seed为正，G05仅1/3；G1锁定轮次的industry-only Sharpe三seed均负而within-only均正。保留硬行业结构，G1只作待独立确认候选，不按已读历史选择G05。
+
+2026-12-03 DyT×稀疏截面×符号增量完成：[结果](research_20261201_dyt_cs_followup_results.md) · [协议](research_20261201_dyt_cs_followup_protocol.md)。DYT_SELF验证相对SELF +12.163bp周且3/3 seed为正；DYT_ENTMAX相对ENTMAX仅1/3同向、相对DYT_SELF为负；两种显式符号×幅度均触发停止线。只保留DYT_SELF待独立确认，不扩top-p/MultiMax/深度，不改baseline。
+
+2026-12-01 DyT与全截面首轮运行中：[协议](research_20261201_dyt_cs_protocol.md) · [验收/运行](research_20261201_dyt_cs_status.md)。固定seed42–44、12个八轮新训，DYT_LN/SELF/普通softmax/entmax15，当前P6对照复用。seed42四臂完成、seed43训练中；首seed验证仅作续训依据，不是效果结论。
+
+2026-11-30 冻结外部表示的全多空BCE完成：[协议](research_20261130_pretrained_longshort_protocol.md) · [判决](research_20261130_pretrained_longshort_review.md)。固定当前P6线性名单及443/123/295、统一158维分布读出，48头4800步、四套47194股票周编码/740块及11800周、120指标独立验收通过。固定5% Kronos主/压力年化22.60/1.23%、MDD26.93/41.49%；Chronos5.87/−12.70%、52.22/62.75%；同头local38.29/13.25%，登记旧冻结60.01/33.45%。Kronos对random区间跨零且删5周增量转负，Chronos低于random/shuffle；28/48头选第1步。预训练时间重叠与历史已读限制明确，按停止线不扩模型/group/微调，不改baseline；进程已退出且锁释放，轻量证据已归档。
 
 2026-11-24 48维旧BCE迁移当前新P6线性组合完成：[完整结果](research_20261124_p6_linear_bce48_transfer_results.md)。不训练、不改股票和执行；同295周五信号×两规则×两费用20指标5900周独立复算通过，登记590周复现。48固定5%全多空年化62.93/35.86%、MDD24.96/26.95%，登记32固定5%60.01/33.45%、24.96/31.96%；同口径32固定5%59.94/33.33%，与登记版差2023-02-24一周判向，已单列桥接。去2026为61.61/34.94%对55.62/29.81%，宽档压力回撤略增。准确率未提高，配对区间跨零，48非原验证优选；仅研究候选，不改baseline。轻量锁/周账/源码/审计已入docs/evidence，完整模型行情仅本机。
 
@@ -2580,3 +3083,41 @@ P6 Muon＋SquaredReLU集成18.54%/MDD14.08%/Sharpe1.270，父12.31%/26.47%。同
 ## 2026-11-24 BCE状态通道独立验收与判决
 
 同新名单/标签的三组18头完成，原生对照六头逐步/权重精确复现。补状态主费35.99%/MDD54.49%，压力10.21%/60.32%，较新z收益升、回撤略升；删三大贡献周后增量转负，AUC仍.505。旧z按新任务重训11.77/−9.45%，说明旧冻结优势不能单归因旧z。4720周与32指标独立复算通过，两次训练前实现修复原件保留。维持当前baseline。[结论](research_20261124_bce_state_channel_review.md)。
+
+
+2026-12-01｜pretrained-old-bce128-v1｜planned：[冻结协议](research_20261201_pretrained_old_bce128_protocol.md)。按用户指定恢复原473周与40/10标签、旧LegPool/f10，只换Kronos/Chronos表示并学习投影128、不做PCA；24头2400步，旧六头复现+恒等适配器控制，旧/当前baseline双book回放。共享GPU排队，未读本批测试。
+
+
+2026-12-01｜pretrained-old-bce128-v1｜waiting_gpu：旧473周BCE接外部embedding可学习128维投影：[冻结协议](research_20261201_pretrained_old_bce128_protocol.md) · [实际进度](research_20261201_pretrained_old_bce128_status.md) · [冻结源码恢复04](research_20261201_pretrained_old_bce128_recovery04.md)。保留旧40/10、LegPool/f10和473/123/295，无PCA；CPU12/24头及1200步完成，六测试、旧六头参数/曲线和1770参考周账通过。原等待PID39940消失后已归档死锁/日志；根financial_return被并行研究修改，恢复器逐项核原manifest且仅将该路径重定向到同SHA冻结副本，主PID36228重新等待DyT释放GPU。尚无新候选测试结论。
+
+
+2026-12-01｜pretrained-old-bce128-v1｜complete：旧473周BCE外部表示128维投影（2026-12-01完成）：[协议](research_20261201_pretrained_old_bce128_protocol.md) · [双book对照与验收](research_20261201_pretrained_old_bce128_results.md)。24头2400步、10030周账及旧六头参数/曲线复现通过；原634冻结baseline另列；历史已读及外部预训练重叠限制仍在，未自动替换baseline。
+
+
+2026-12-01｜pretrained-old-bce128-v1｜最终判决：旧473周BCE接外部可学习128维投影（2026-12-01完成）：[判决与验收](research_20261201_pretrained_old_bce128_review.md) · [完整机器表](research_20261201_pretrained_old_bce128_results.md) · [协议](research_20261201_pretrained_old_bce128_protocol.md)。24头2400步、10030周账及102指标通过，旧六头参数误差0。当前P6线性book固定5% Kronos净年化32.53/7.69%、Chronos20.15/−1.52%，登记baseline60.01/33.45%；两者回撤更大，旧book亦退步。原634冻结参考与708公共任务分列；历史已读与预训练重叠限制保留，按停止线不扩训、不改baseline。
+
+
+2026-12-01｜pretrained-old-bce128-diagnosis｜complete，只读：旧BCE外部embedding差距诊断（2026-12-01只读完成）：[曲线、梯度、取层与冻结分析](research_20261201_pretrained_old_bce128_diagnosis.md)。Kronos两头best6早于冻结、训练拟合显著强于验证；六外部头所选点投影梯度与验证均冲突。实际D→128→32两层共同f10，Chronos取历史末patch而预测头用forecast-query，实例loc/scale未接头。不能分摊因果；建议先单独放开新adapter再比取法，未新增训练/测试预测或更改队列。
+
+
+2026-12-01｜multiview-bridge-v1｜planned：多视图时序桥接（2026-12-01登记）：[冻结协议](research_20261201_multiview_bridge_protocol.md) · [运行交接](research_20261201_multiview_bridge_status.md)。借鉴视觉多模态的非线性128适配、分腿查询和零初始化残差；Kronos2状态、Chronos六通道各2状态、30维尺度旁路。固定473/123/295和708增强，8臂×三seed共24头2400步；集中系统worker执行，GPU排在原soft-pool链之后，不改baseline。
+
+
+2026-12-01｜multiview-bridge-v1｜running：多视图时序桥接（2026-12-01运行）：[架构说明](research_20261201_multiview_bridge_architecture.md) · [冻结协议](research_20261201_multiview_bridge_protocol.md) · [实际状态](research_20261201_multiview_bridge_status.md)。a003经冻结动态依赖门恢复；12/24 CPU头已完成，前10步冻结对照误差≤2.4e-7，Kronos新token已完成、Chronos编码中。多token＋非线性128适配＋30维状态＋分腿查询及零初始化baseline残差；同473/123/295和708增强，24头2400步，尚无新候选测试结果。
+
+
+2026-12-01 | multiview-bridge-v1 execution follow-up | One-shot same-thread completion callback registered; original 31 jobs unchanged. 22 tests and ephemeral CLI probe passed; first real terminal resume pending. [Protocol and evidence](research_20261201_research_chat_callback.md).
+
+
+2026-12-01｜multiview-bridge-v1｜complete：多视图时序桥接（2026-12-01完成）：[协议](research_20261201_multiview_bridge_protocol.md) · [完整对照](research_20261201_multiview_bridge_results.md)。24头2400步、13570周账及138指标完成，FREE/尺度/查询/原baseline残差配对齐备；历史已读，不自动改baseline。
+
+
+2026-12-01 | multiview-bridge-v1 final acceptance | 31 research jobs exit0; 24 heads/2400 updates/13570 weekly rows/138 metric rows/4130 references independently passed. FUSION all-short; BASE_FUSION direction changes0, so matching baseline is fallback. FREE_C 33.29/9.20% vs baseline60.01/33.45%; stop expansion. [Review](research_20261201_multiview_bridge_review.md). Callback failed with active-writer conflict, evidence preserved.
+
+2026-12-03｜side-experts-v1｜已登记。[独立多空专家与情景收益协议](research_20261203_side_experts_protocol.md)。分腿、损失、固定仓位及事后选择均预先锁定。
+
+2026-12-03｜side-experts-v1 完成。两费全验证四指标提高，2018–2019退步。[首批验收](research_20261203_side_experts_results.md)。breadth-payoffs-v1 已登记，按预测的上涨比例及正负幅度直接计算组合收益，[协议](research_20261203_breadth_payoffs_protocol.md)。
+
+2026-12-03｜独立多空专家。日线均值回归过验证，历史主费5.17%/37.89%；海外波动未过回撤；三份经济预测等额分仓改善全验证但早期回报落后。公司特征纯腿另行登记。[日线](research_20261203_breadth_payoffs_results.md) · [海外](research_20261203_overseas_risk_results.md) · [分仓](research_20261203_expert_consensus_results.md) · [选股](research_20261203_characteristic_books_protocol.md)。
+
+2026-12-04｜p6-head-refit-v1｜12:19进度：20/40个八轮前缀、20/40个精排头、3/12个方向头已按预算验收，30/62项退出0且无失败。M30在构造方向训练名单，BETA训练完成，RELATIVE/SECTOR前缀待调度；尚无最终收益与回撤，未更改协议或队列优先级。[实时状态](research_20261203_p6_head_refit_status.md)

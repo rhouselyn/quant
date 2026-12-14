@@ -1,0 +1,67 @@
+{
+  "checks_passed": true,
+  "jobs": 26,
+  "heads": [
+    "S_DET_42",
+    "S_DET_43",
+    "S_GAUSS_42",
+    "S_GAUSS_43",
+    "S_FLOW_42",
+    "S_FLOW_43"
+  ],
+  "independent_books": 24,
+  "max_error": 8.881784197001252e-16,
+  "selected": {
+    "S": null
+  },
+  "report_identities": [
+    {
+      "pid": 36948,
+      "create_time": 1796928228.0258
+    },
+    {
+      "pid": 26848,
+      "create_time": 1796928228.356347
+    },
+    {
+      "pid": 8536,
+      "create_time": 1796928228.0007
+    }
+  ],
+  "manifest_sha256": "08ab56af680b0d6ebbf217d877a17bf52707c4b3eef2867d51109053abdb5704",
+  "complete_sha256": "6929e994b3e8e7e730b9571d251a9d99f274df87ce1c196a29a754c47c67ce13",
+  "frozen_members": 494,
+  "action_space_utilization": {
+    "DET": {
+      "weeks": 140,
+      "outside_old_weeks": 0,
+      "median_min_ratio": 0.7321442156930953,
+      "median_max_ratio": 1.2063818015104633,
+      "max_ratio": 1.3111122283454335
+    },
+    "GAUSS": {
+      "weeks": 140,
+      "outside_old_weeks": 0,
+      "median_min_ratio": 0.7738382032863784,
+      "median_max_ratio": 1.2138334786180596,
+      "max_ratio": 1.3586852068868782
+    },
+    "FLOW": {
+      "weeks": 140,
+      "outside_old_weeks": 0,
+      "median_min_ratio": 0.7565126785311318,
+      "median_max_ratio": 1.211900685871035,
+      "max_ratio": 1.3537578131294739
+    }
+  },
+  "process_verification": {
+    "central_task_state": "Running",
+    "report_pid_matches": []
+  },
+  "passed": true,
+  "all_six_fresh": true,
+  "parent_shared_files_identical": 12,
+  "long_and_cash_not_trained": true,
+  "cpu_gpu_lease": "not_applicable; central worker continues unrelated jobs",
+  "metadata_discrepancy": "Original inactive L reason preserved; see a005_inactive_scope_note.json. Root wording corrected; 6 regression tests passed."
+}

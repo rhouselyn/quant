@@ -1,0 +1,16 @@
+{
+  "files": {
+    "diagnose.py": "4241534c25cd4ceecaed2f99c13425f461d9731f8d9d8448a4eadbb01aa89ec0",
+    "scope.json": "191dd85a1772d11524a7e4f4a990358bc07236bbdeb47c57e4897ffa9a330075",
+    "input_manifest.json": "6a07a33db7fa65f1f32a111a8516a6e2d550c17dde6d6c6d817cb4578f97fab6",
+    "complete.json": "770c3ed5c675b99aa771572673a2057c3dc69c2838e19a8eaac4d47fc0259f0b",
+    "logits.csv": "30ae1da91d7814d7f99a636c60a386df2726c98e1969e4f40f23fa9e722d36c3",
+    "geometry.csv": "36b8720215767205ac4b6eec64d09687ce1d272f9d7be0d542594d37fde9c3e5",
+    "local_gradients.csv": "ed99887fcfc562ac294d46d504d106c9f62cd9eccbe3429d8591715be2c3669e",
+    "effective_maps.csv": "5cfbb516f9a521ccedad02f6e6282f0e72c6007e7556e016b3593e145146b2b9",
+    "curve_summary.csv": "40ef77b305b8c4a3070e06ace767bf977f2190334ab94529457dd990517055df",
+    "parent_quality_summary.csv": "3797a823143c66bfa26a99e4f32d9fbca8cb74fc36d0f4311b3f6177e83764ab",
+    "source_audit.json": "4badd5f82dede5add00ec948771623366c21e921f76e84a38d43d20e37032caf",
+    "README.md": "9c837d10ea3e574accf8effe840ec09dc03b9cbaba3099e8bf7b450b9f29bfc9"
+  }
+}

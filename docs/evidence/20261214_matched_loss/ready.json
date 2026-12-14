@@ -1,0 +1,27 @@
+{
+  "checks": {
+    "SQUARE": {
+      "gradient": 0.0,
+      "resume": true
+    },
+    "ROOT": {
+      "gradient": 1.1102230246251565e-16,
+      "resume": true
+    },
+    "PROB": {
+      "gradient": 2.7755575615628914e-17,
+      "resume": true
+    }
+  },
+  "inputs": [
+    "ccb7139f5e7881792229b44f959b07d0f97dda36ed3b01bb0985cee2538e0087",
+    "03ada2eef89df6fd7977a79391e738afbe15e289c6e64a91085128f98fa8c604",
+    "81502f498bd1717486a94de880e70c42747810261c2b07607b0b5d0e517c6fde"
+  ],
+  "paired": 256,
+  "arms": [
+    "SQUARE",
+    "ROOT",
+    "PROB"
+  ]
+}

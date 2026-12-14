@@ -1,0 +1,20 @@
+{
+  "packet_hashes": 1160,
+  "symbols": 580,
+  "labels": 2320,
+  "valid_by_week": {
+    "2026-10-30": 580,
+    "2026-11-06": 580,
+    "2026-11-13": 579,
+    "2026-11-20": 579
+  },
+  "missing_reasons": {
+    "no_exit_open": 1,
+    "no_entry_open": 1
+  },
+  "max_abs_log_return_error": 0.0,
+  "receipt_sha": "2850f6a397ddddcc9dc8907c2483be733f0ef830b7bc92bc650fe364d15c8022",
+  "snapshot_sha": "8a1722674984e86d328b65edea90b15f27cd78591e287c8f1972efe43aacc8bf",
+  "complete_sha": "017920575f9476dabf12c4d73aeceabc7d6db3a5f00f489f7ea64338723cdbb8",
+  "code_sha": "4eaf9989d03ee6ce4b209250ce2a6c401cb6c5ae63b9673352375d6d3e03177e"
+}

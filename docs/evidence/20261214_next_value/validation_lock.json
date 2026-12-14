@@ -1,0 +1,13 @@
+{
+  "arms": [
+    "PLAN",
+    "SWITCH",
+    "RETURN",
+    "NOW"
+  ],
+  "files": {
+    "validation_allocation.parquet": "e57cb1ff37f9ec98ef192c35d6a3c9f628c2a4bb091a61afe8ff6979dad0eb8d",
+    "validation_intents.parquet": "0d94e2fb8f051f79126dbb43ed88325e1465eb4a5e4fb5c1329cac844c66f188",
+    "validation_scenarios.parquet": "8c986ad3275c0e3c186cd8166236137a08a41243aa1ca00d46d7fb3b60745e1f"
+  }
+}

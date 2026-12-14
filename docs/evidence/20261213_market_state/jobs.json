@@ -1,0 +1,237 @@
+[
+  {
+    "id": "market_state_a002_preflight",
+    "attempt": "market_state-a002",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\market_state_v1\\a002\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\market_state_v1\\a002\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\market_state_v1\\a002\\source\\run_market_state.py",
+        "preflight"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\market_state_v1\\a002\\ready.json"
+    ],
+    "needs_states": [
+      "hybrid_benchmark_a001_validation",
+      "pure_hybrid_rosters_a001_history",
+      "hybrid_weight_bridge_a001_history",
+      "hybrid_independent_a001_report",
+      "sleeve_factorial_a001_report",
+      "daily_edge_a001_report",
+      "side_experts_a001_history",
+      "legacy_extension_a001_verify"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "market_state_a002_fit",
+    "attempt": "market_state-a002",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\market_state_v1\\a002\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\market_state_v1\\a002\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\market_state_v1\\a002\\source\\run_market_state.py",
+        "fit"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\market_state_v1\\a002\\fit.json"
+    ],
+    "needs_states": [
+      "market_state_a002_preflight"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "market_state_a002_plan",
+    "attempt": "market_state-a002",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\market_state_v1\\a002\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\market_state_v1\\a002\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\market_state_v1\\a002\\source\\run_market_state.py",
+        "plan"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\market_state_v1\\a002\\validation_allocation.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\market_state_v1\\a002\\validation_signals.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\market_state_v1\\a002\\validation_lock.json"
+    ],
+    "needs_states": [
+      "market_state_a002_fit"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "market_state_a002_validation",
+    "attempt": "market_state-a002",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\market_state_v1\\a002\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\market_state_v1\\a002\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\market_state_v1\\a002\\source\\run_market_state.py",
+        "validation"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\market_state_v1\\a002\\validation_weekly.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\market_state_v1\\a002\\validation_checks.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\market_state_v1\\a002\\choice.json"
+    ],
+    "needs_states": [
+      "market_state_a002_plan"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "market_state_a002_conditional",
+    "attempt": "market_state-a002",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\market_state_v1\\a002\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\market_state_v1\\a002\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\market_state_v1\\a002\\source\\run_market_state.py",
+        "conditional"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\market_state_v1\\a002\\test_lock.json"
+    ],
+    "needs_states": [
+      "market_state_a002_validation"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "market_state_a002_history",
+    "attempt": "market_state-a002",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\market_state_v1\\a002\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\market_state_v1\\a002\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\market_state_v1\\a002\\source\\run_market_state.py",
+        "history"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\market_state_v1\\a002\\test_checks.json"
+    ],
+    "needs_states": [
+      "market_state_a002_conditional"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "market_state_a002_report",
+    "attempt": "market_state-a002",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\market_state_v1\\a002\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\market_state_v1\\a002\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\market_state_v1\\a002\\source\\run_market_state.py",
+        "report"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\market_state_v1\\a002\\summary.json"
+    ],
+    "needs_states": [
+      "market_state_a002_history"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  }
+]

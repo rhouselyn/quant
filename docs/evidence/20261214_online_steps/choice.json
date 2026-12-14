@@ -1,0 +1,13 @@
+{
+  "selected": [
+    "W5"
+  ],
+  "files": {
+    "validation_lock.json": "b0c3f79723128dddcff6af08e3c0de5d09960287dd6cd9dfddfc2e81dfe8bb3d",
+    "validation.json": "a2db5427fdf1d8618750f9cfa529b74de63e53c320efa49318619bdff1cc0169",
+    "validation_weekly.parquet": "2bb5f84bd64adee3877226ff3bf02c165c4fabe53584b584acb68e629c97c2d2",
+    "fit_42.json": "85a389b9ab2bd53a6b055e7dd6e3b6695e3d852f61db13699dfb3d7afa011ab4",
+    "fit_43.json": "a9ced31eb4c6cd9e4185a9fcea5b2ced2bdab31d43b32e09bcf400f4b73e96be",
+    "fit_44.json": "51972feef4be36020f30450edc6a5b321fc36db3431aa4fb5b4d51260858bf63"
+  }
+}

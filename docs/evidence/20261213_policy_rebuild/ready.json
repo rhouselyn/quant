@@ -1,0 +1,20 @@
+{
+  "selected": [
+    "BASE",
+    "TAIL",
+    "TAIL_T2",
+    "BUDGET",
+    "HALVES",
+    "BOUND",
+    "JOINT",
+    "LINK"
+  ],
+  "calendar": "2026-11-27",
+  "dependencies": [
+    "short_disagreement_a001_report",
+    "joint_budget_a001_report",
+    "december_book_a002_report",
+    "net_hedge_a002_report",
+    "candidate_paths_a001_report"
+  ]
+}

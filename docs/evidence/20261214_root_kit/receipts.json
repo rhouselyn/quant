@@ -1,0 +1,82 @@
+{
+  "root_kit_a001_preflight": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797201812.65782,
+      "job_digest": "5c03092a3311d2e1ea972826b704ccf6e1e7a197078f1cba7384df000aacaaf2"
+    },
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "duration": 13.098
+  },
+  "root_kit_a001_inputs_validation": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797201837.6945302,
+      "job_digest": "df1b0cece9efbe18899ca6eb4d391316324c0bc00cb1a0118b92553bb175e12b"
+    },
+    "log_hash": "88feeee9c42588ac9c3e179a0376d8dae875be983927bed388de845b0992d44e",
+    "duration": 20.085
+  },
+  "root_kit_a001_inputs_test": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797201865.7545257,
+      "job_digest": "902709a692ae85ff5ed6dc4e7169065c51acca0af9cee8588a1342418c9ceedb"
+    },
+    "log_hash": "fde923e55a1dbbe7345c907f7c3108f88670fb6ef4898fc3a6e65cd14f24b1af",
+    "duration": 23.889
+  },
+  "root_kit_a001_replay_validation": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797201891.1744275,
+      "job_digest": "64bbed0640471ec21d96a481e64c6a11f6a47404e80b8cdc2ff79160af4b1626"
+    },
+    "log_hash": "0eab9a1c556e5ecfce1f489a3cc09b78aaa7f0f073f6f15e9e0b0ab0a8db8a01",
+    "duration": 20.912
+  },
+  "root_kit_a001_replay_test": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797201928.5425246,
+      "job_digest": "5f5ba4f6c1107048f3429526f952227533989850d263fc95988fc594ecf92765"
+    },
+    "log_hash": "73fc7a2d3d7905b0ef88005ae9a85c43f9a1c70e3507d8d68fe11c081178e72b",
+    "duration": 32.784
+  },
+  "root_kit_a001_check_validation": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797201948.9214265,
+      "job_digest": "29d5dfbe7724c6eb7bf38eb3d3f3a11ee7b6b4edd99a08e52c9eecb5dab194fe"
+    },
+    "log_hash": "cc7e9f5b30e355c1987e157f8770060b6974282d358d9e025b9a7f70f6979722",
+    "duration": 15.877
+  },
+  "root_kit_a001_check_test": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797201970.8431358,
+      "job_digest": "a7e98450b038b0a2cfa61c16e0c7d1a38fd0220c9efbb7deff7216917fb0b4ba"
+    },
+    "log_hash": "38c62077411588cb64574776cd71c1b5a1d5a7fe5309d33c5241ef65caff1ecf",
+    "duration": 17.71
+  },
+  "root_kit_a001_report": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797201987.8925643,
+      "job_digest": "af85a2b69ad0366cbd78c695a83a6e5f13b59e1756a783b342539e5a52eba5a8"
+    },
+    "log_hash": "a2b315bbf28ec4d6b97eeacc29741b85be20689d5903bcb908fdbef1c4a97cde",
+    "duration": 12.198
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "arms": [
+    "REAL",
+    "TRACE",
+    "RESET",
+    "REAL_FREE"
+  ],
+  "files": {
+    "fit.json": "7b419147bae0ad0b32917c0631e4b6f86a205dff56ac580a51a595b8c587ebb4",
+    "validation_allocation.parquet": "0ddc9f0080c58dce46b84ad11c38ea6d01235ad70cd3a51bc9c310f7a25e1623",
+    "validation_weights.parquet": "7c4d08bd95e03d048f67fc6622f1a6e647b0bbf41e458f6b2a96bc9d2d349098",
+    "validation_terms.parquet": "3bbd07115e1c36fd50d35aabf85b81066e1105319b8ef4737ab207aecb6ec2a4"
+  }
+}

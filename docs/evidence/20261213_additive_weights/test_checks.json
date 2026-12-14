@@ -1,0 +1,38 @@
+{
+  "errors": {
+    "BASE_10": 1.1102230246251565e-15,
+    "BASE_30": 1.1102230246251565e-15,
+    "bridgeBASE10": 2.220446049250313e-16,
+    "referenceBASE10": 0.0,
+    "bridgeBASE30": 4.440892098500626e-16,
+    "referenceBASE30": 0.0,
+    "bridgeTAIL10": 2.220446049250313e-16,
+    "referenceTAIL10": 0.0,
+    "bridgeTAIL30": 2.220446049250313e-16,
+    "referenceTAIL30": 0.0,
+    "bridgeREAL10": 2.220446049250313e-16,
+    "bridgeREAL30": 4.440892098500626e-16,
+    "bridgeTRACE10": 2.220446049250313e-16,
+    "bridgeTRACE30": 2.220446049250313e-16
+  },
+  "changed": {
+    "BASE": {
+      "weeks": 225,
+      "mean_l1": 0.14010909567370422
+    },
+    "TAIL": {
+      "weeks": 0,
+      "mean_l1": 0.0
+    },
+    "REAL": {
+      "weeks": 225,
+      "mean_l1": 0.14911262561917696
+    },
+    "TRACE": {
+      "weeks": 225,
+      "mean_l1": 0.08782386475704013
+    }
+  },
+  "reentry": 32,
+  "long": 225
+}

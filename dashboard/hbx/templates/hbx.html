@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>冰封黄白线 · 日线审查</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='hbx.css') }}">
+  <script defer src="{{ url_for('static', filename='hbx.js') }}"></script>
+</head>
+<body data-page-view="{{ page_view }}">
+<header><div class="wrap mast"><span class="brand"><i></i>冰封黄白线</span><span class="version">HBX V5.16 / A 股日线</span></div></header>
+<main class="wrap">
+  <div class="intro"><h1>日线信号审查</h1><p>选择股票，分析最新已收盘日线。信号供人工审查。</p></div>
+  <section class="wallet">
+    <p>可分析 <strong id="balance">—</strong> 次 <small id="activeVoucher"></small></p>
+    <form id="redeem">
+      <label for="voucher" class="visually-hidden">兑换码</label>
+      <input id="voucher" name="voucher" type="password" placeholder="输入兑换码" required maxlength="64" spellcheck="false" autocomplete="off">
+      <button type="submit" id="redeemButton">使用</button>
+    </form>
+    <p id="redeemStatus" role="status"></p>
+  </section>
+  <form id="picker">
+    <label>搜索股票<input id="search" type="search" placeholder="股票代码或名称" autocomplete="off" maxlength="40" disabled></label>
+    <label>行业<select id="industry" required disabled></select></label>
+    <label>股票<select id="stock" required disabled></select></label>
+    <button id="run" disabled>开始分析</button>
+  </form>
+  <p id="status" role="status"></p>
+  <div id="result" hidden>
+    <section class="analysis">
+      <p id="reportMeta" class="label"></p>
+      <h2 id="reportTitle">DeepSeek 分析</h2>
+      <p class="report-verdict" id="reportVerdict"></p>
+      <div id="analysis"></div>
+    </section>
+    <div class="market">
+      <section class="tape">
+        <div class="tapehead"><div><p id="meta"></p><h2 id="stockTitle"></h2></div><b id="price"></b></div>
+        <div class="legend"><span class="yellow">黄线 HX</span><span class="white">白线 BX</span><span>34 低吸 / 35 减仓 / 36 离场</span></div>
+        <canvas id="chart" role="img" aria-label="最近日线、黄白线、信号和 ATR 乖离图"></canvas>
+        <div id="chartDates" class="chart-dates"></div>
+      </section>
+      <aside class="verdict">
+        <p class="label">公式判定</p><h2 id="verdict"></h2>
+        <div id="signals"></div>
+        <div class="atr"><h3>ATR 乖离</h3><div id="atr"></div><p>颜色深浅表示偏离档位，仅度量距离。</p></div>
+      </aside>
+    </div>
+    <div class="review">
+      <section><h2>判定明细</h2><div id="trace"></div>
+        <details><summary>指标中间值</summary><div id="raw" class="raw"></div></details>
+      </section>
+    </div>
+  </div>
+</main>
+</body>
+</html>

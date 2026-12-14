@@ -1,0 +1,52 @@
+{
+  "plain_extension_a001_preflight": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797203502.156079,
+      "job_digest": "e615a66eb68f7e1927dfabb6e34914c3da3bc11837b36f94113906dc1ef2d022"
+    },
+    "log_hash": "d5acea46cd02d9e87b1d6547818d4ce44894e3b21b75dac67e2f22ac10e5cb01",
+    "duration": 5.042
+  },
+  "plain_extension_a001_settle": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797203604.1115835,
+      "job_digest": "c4b64a867fa800d0deacc40069c504cfbec3c54224fe90b84e1f4e228eb17135"
+    },
+    "log_hash": "1bc6555dbdef8d36c69c21fe8117ac95986037e16b4bd4255ebb019db7e5f933",
+    "duration": 98.519
+  },
+  "plain_extension_a001_prices": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797203640.555157,
+      "job_digest": "8b40967a2d01b20d688ef612f9ede5a5b70a2fe88e6ad46561622300b04cda91"
+    },
+    "log_hash": "ab68c1c0c12d48768289fe338b7eb2131f4300b879e1cfde806e39d3cf18c16d",
+    "duration": 30.567
+  },
+  "plain_extension_a001_audit": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797203676.858753,
+      "job_digest": "80e4e5bc011490f7c80e884e4d8ece4271e6c03d2361f32b3d33884490212c3e"
+    },
+    "log_hash": "683efc95b7781fba29ea897c2cfc7d467d9434518eb7ec1a96669bb6a200a828",
+    "duration": 32.041
+  },
+  "plain_extension_a001_report": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797203687.7691054,
+      "job_digest": "0ee0d23885c763a6ea20d95a1dc032e89ff55355d75e11e2325bd75eac903ccc"
+    },
+    "log_hash": "650cc96d66e5e2be8a80ac2fd82cc29f804fb6174bfad05a77deff54af990c8d",
+    "duration": 6.831
+  }
+}

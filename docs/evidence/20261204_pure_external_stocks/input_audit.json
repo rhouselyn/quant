@@ -1,0 +1,16 @@
+{
+  "source_panel": "030b9b7f919b8009bedca9e5f037cef3f7d915146830d00f016c96caba449730",
+  "disjoint": true,
+  "post_2017_outside_absent": true,
+  "post_2017_label_absent": true,
+  "sampled_stock_weeks": 1133,
+  "largest_errors_pp": [
+    1.86362549925434e-06,
+    4.6030689837550653e-07,
+    4.729379945445089e-07
+  ],
+  "counts": {
+    "LOCAL": 246101,
+    "OUTSIDE": 260423
+  }
+}

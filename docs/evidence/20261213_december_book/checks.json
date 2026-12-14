@@ -1,0 +1,22 @@
+{
+  "BASE_10_prior": 0.0,
+  "BASE_10_independent": 1.1102230246251565e-15,
+  "BASE_30_prior": 0.0,
+  "BASE_30_independent": 1.1102230246251565e-15,
+  "TAIL_10_prior": 0.0,
+  "TAIL_10_independent": 8.881784197001252e-16,
+  "TAIL_30_prior": 0.0,
+  "TAIL_30_independent": 8.881784197001252e-16,
+  "T2_10_prior": 0.0,
+  "T2_10_independent": 1.3322676295501878e-15,
+  "T2_30_prior": 0.0,
+  "T2_30_independent": 1.1102230246251565e-15,
+  "TAIL_T2_10_prior": 0.0,
+  "TAIL_T2_10_independent": 8.881784197001252e-16,
+  "TAIL_T2_30_prior": 0.0,
+  "TAIL_T2_30_independent": 8.881784197001252e-16,
+  "QUORUM_10_prior": 0.0,
+  "QUORUM_10_independent": 1.3322676295501878e-15,
+  "QUORUM_30_prior": 0.0,
+  "QUORUM_30_independent": 1.7763568394002505e-15
+}

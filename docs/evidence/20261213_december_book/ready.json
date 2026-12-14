@@ -1,0 +1,11 @@
+{
+  "arms": [
+    "BASE",
+    "TAIL",
+    "T2",
+    "TAIL_T2",
+    "QUORUM"
+  ],
+  "overlap": 7,
+  "snapshot": "90cdec99b9353f04f035aaddc2eb79bfb3e37fe23c0e6432ded2a5dbe579c065"
+}

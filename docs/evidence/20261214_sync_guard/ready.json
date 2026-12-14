@@ -1,0 +1,9 @@
+{
+  "arms": [
+    "XBOTH",
+    "XSYNC"
+  ],
+  "prefix": true,
+  "cases": 58,
+  "independent": true
+}

@@ -1,0 +1,12 @@
+{
+  "arms": [
+    "MEAN100",
+    "MEANSEL",
+    "FINAL3"
+  ],
+  "files": {
+    "validation_allocation.parquet": "17da7bc9613539221c47259aa535342e577704cd8f2d412dee3bb97c200652e3",
+    "validation_intents.parquet": "d1b17a05654fc6bf99594f6ce7a8ff358f09261793f74748139386efc6490778",
+    "validation_scenarios.parquet": "181fd3f4b9811b8ab9c7dc5538e178635b04b2e2bd5e82dcbc3904e19f5f88ab"
+  }
+}

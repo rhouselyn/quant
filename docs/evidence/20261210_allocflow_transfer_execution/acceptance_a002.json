@@ -1,0 +1,32 @@
+{
+  "timestamp": "2026-12-11T00:31:39+08:00",
+  "passed": true,
+  "jobs_done": 26,
+  "exit_codes_all_zero": true,
+  "required_outputs": 44,
+  "completed_weights": [
+    "L_DET_42.pt",
+    "L_DET_43.pt",
+    "L_GAUSS_42.pt",
+    "L_GAUSS_43.pt",
+    "L_FLOW_42.pt",
+    "L_FLOW_43.pt",
+    "S_DET_42.pt",
+    "S_DET_43.pt",
+    "S_GAUSS_42.pt",
+    "S_GAUSS_43.pt",
+    "S_FLOW_42.pt",
+    "S_FLOW_43.pt"
+  ],
+  "weights_used_by_completed_validation": true,
+  "independent_candidate_books": 48,
+  "max_candidate_ledger_error": 6.661338147750939e-16,
+  "history_candidate_scoring": false,
+  "final_wrapper_pid": 29088,
+  "final_child_pid": 11436,
+  "independent_system_process_query": "2026-12-11 read-only CIM: neither PID exists",
+  "log_mtime_stopped": "2026-12-11T00:14:34+08:00",
+  "own_gpu_lock": "not applicable: CPU jobs only; central worker lease continues with a003",
+  "manifest_sha256": "d0c293382e5897006300c768c140c54edb578ab5d1a10ce46ced3a3b043ed604",
+  "complete_sha256": "959e16c1598dcaa29ce83814e63aa18d286dd0feb206d6d289f9257a0d5fdfbb"
+}

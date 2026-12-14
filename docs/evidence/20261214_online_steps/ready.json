@@ -1,0 +1,17 @@
+{
+  "resume": true,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "steps": 100,
+  "arms": [
+    "PREFIX",
+    "W5",
+    "M1",
+    "W4",
+    "W1"
+  ],
+  "paths": 256
+}

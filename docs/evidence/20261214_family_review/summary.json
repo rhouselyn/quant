@@ -1,0 +1,609 @@
+{
+  "windows": {
+    "295": {
+      "8": {
+        "accounts": 61,
+        "complete": 61,
+        "tests": 610,
+        "constant": 0,
+        "unique_bp": 112,
+        "bp_c": 3.241366046735713,
+        "all_c": 4.936098974585332,
+        "positive": [
+          "B0 \u5c3e\u635f\u8c03\u6743",
+          "B0 \u8c03\u6743 + T2 \u6362\u7a7a",
+          "B0 \u8c03\u6743 + \u7a7a\u5934\u5206\u6b67\u9650\u989d",
+          "B0 \u8c03\u6743 + \u7a7a\u5934\u540d\u5355\u5404\u534a",
+          "\u4fdd\u5b88\u5bf9\u51b2 \u00b7 \u9010\u80a1\u5b9a\u4ed3",
+          "\u51c0\u655e\u53e3 \u00b7 \u53d6\u6d88\u5e38\u89c4\u4fdd\u62a4",
+          "\u5206\u6b67\u9650\u989d + \u539f\u6bd4\u4f8b\u5bf9\u51b2",
+          "\u5206\u6b67\u9650\u989d + \u91cd\u4f30\u5bf9\u51b2",
+          "\u53ef\u52a0\u8c03\u6743 \u00b7 \u5c3e\u635f\u84b8\u998f",
+          "\u53ef\u52a0\u8c03\u6743 \u00b7 \u6536\u76ca\u4e0e\u4e0b\u884c",
+          "\u6df7\u5408 \u00b7 T2 \u6362\u7a7a"
+        ],
+        "bp_alone": [
+          "B0 \u5c3e\u635f\u8c03\u6743",
+          "B0 \u8c03\u6743 + \u7a7a\u5934\u5206\u6b67\u9650\u989d",
+          "\u53ef\u52a0\u8c03\u6743 \u00b7 \u5c3e\u635f\u84b8\u998f"
+        ],
+        "bp_family": [],
+        "all_positive": [
+          "\u4fdd\u5b88\u5bf9\u51b2 \u00b7 \u9010\u80a1\u5b9a\u4ed3",
+          "\u51c0\u655e\u53e3 \u00b7 \u53d6\u6d88\u5e38\u89c4\u4fdd\u62a4",
+          "\u5206\u6b67\u9650\u989d + \u91cd\u4f30\u5bf9\u51b2"
+        ],
+        "full": [],
+        "fields": {
+          "annual_pp": [],
+          "bp": [],
+          "sharpe": [],
+          "dd_saved_pp": [],
+          "mark_saved_pp": []
+        }
+      },
+      "4": {
+        "accounts": 61,
+        "complete": 61,
+        "tests": 610,
+        "constant": 0,
+        "unique_bp": 112,
+        "bp_c": 3.19904100828172,
+        "all_c": 4.92827455790494,
+        "positive": [
+          "B0 \u5c3e\u635f\u8c03\u6743",
+          "B0 \u8c03\u6743 + T2 \u6362\u7a7a",
+          "B0 \u8c03\u6743 + \u7a7a\u5934\u5206\u6b67\u9650\u989d",
+          "B0 \u8c03\u6743 + \u7a7a\u5934\u540d\u5355\u5404\u534a",
+          "\u4fdd\u5b88\u5bf9\u51b2 \u00b7 \u9010\u80a1\u5b9a\u4ed3",
+          "\u51c0\u655e\u53e3 \u00b7 \u53d6\u6d88\u5e38\u89c4\u4fdd\u62a4",
+          "\u5206\u6b67\u9650\u989d + \u539f\u6bd4\u4f8b\u5bf9\u51b2",
+          "\u5206\u6b67\u9650\u989d + \u91cd\u4f30\u5bf9\u51b2",
+          "\u53ef\u52a0\u8c03\u6743 \u00b7 \u5c3e\u635f\u84b8\u998f",
+          "\u53ef\u52a0\u8c03\u6743 \u00b7 \u6536\u76ca\u4e0e\u4e0b\u884c",
+          "\u6df7\u5408 \u00b7 T2 \u6362\u7a7a"
+        ],
+        "bp_alone": [
+          "B0 \u5c3e\u635f\u8c03\u6743"
+        ],
+        "bp_family": [],
+        "all_positive": [
+          "\u4fdd\u5b88\u5bf9\u51b2 \u00b7 \u9010\u80a1\u5b9a\u4ed3",
+          "\u51c0\u655e\u53e3 \u00b7 \u53d6\u6d88\u5e38\u89c4\u4fdd\u62a4",
+          "\u5206\u6b67\u9650\u989d + \u91cd\u4f30\u5bf9\u51b2"
+        ],
+        "full": [],
+        "fields": {
+          "annual_pp": [],
+          "bp": [],
+          "sharpe": [],
+          "dd_saved_pp": [],
+          "mark_saved_pp": []
+        }
+      },
+      "13": {
+        "accounts": 61,
+        "complete": 61,
+        "tests": 610,
+        "constant": 0,
+        "unique_bp": 112,
+        "bp_c": 3.1970703078951015,
+        "all_c": 5.132548165625943,
+        "positive": [
+          "B0 \u5c3e\u635f\u8c03\u6743",
+          "B0 \u8c03\u6743 + T2 \u6362\u7a7a",
+          "B0 \u8c03\u6743 + \u7a7a\u5934\u5206\u6b67\u9650\u989d",
+          "B0 \u8c03\u6743 + \u7a7a\u5934\u540d\u5355\u5404\u534a",
+          "\u4fdd\u5b88\u5bf9\u51b2 \u00b7 \u9010\u80a1\u5b9a\u4ed3",
+          "\u51c0\u655e\u53e3 \u00b7 \u53d6\u6d88\u5e38\u89c4\u4fdd\u62a4",
+          "\u5206\u6b67\u9650\u989d + \u539f\u6bd4\u4f8b\u5bf9\u51b2",
+          "\u5206\u6b67\u9650\u989d + \u91cd\u4f30\u5bf9\u51b2",
+          "\u53ef\u52a0\u8c03\u6743 \u00b7 \u5c3e\u635f\u84b8\u998f",
+          "\u53ef\u52a0\u8c03\u6743 \u00b7 \u6536\u76ca\u4e0e\u4e0b\u884c",
+          "\u6df7\u5408 \u00b7 T2 \u6362\u7a7a"
+        ],
+        "bp_alone": [
+          "B0 \u5c3e\u635f\u8c03\u6743",
+          "B0 \u8c03\u6743 + \u7a7a\u5934\u5206\u6b67\u9650\u989d"
+        ],
+        "bp_family": [],
+        "all_positive": [
+          "\u4fdd\u5b88\u5bf9\u51b2 \u00b7 \u9010\u80a1\u5b9a\u4ed3",
+          "\u51c0\u655e\u53e3 \u00b7 \u53d6\u6d88\u5e38\u89c4\u4fdd\u62a4",
+          "\u5206\u6b67\u9650\u989d + \u91cd\u4f30\u5bf9\u51b2"
+        ],
+        "full": [],
+        "fields": {
+          "annual_pp": [],
+          "bp": [],
+          "sharpe": [],
+          "dd_saved_pp": [],
+          "mark_saved_pp": []
+        }
+      }
+    },
+    "153": {
+      "8": {
+        "accounts": 193,
+        "complete": 127,
+        "tests": 1798,
+        "constant": 30,
+        "unique_bp": 344,
+        "bp_c": 3.4916224594458014,
+        "all_c": 5.755063099709858,
+        "positive": [
+          "B0 \u5c3e\u635f\u8c03\u6743",
+          "B0 \u8c03\u6743 + T2 \u6362\u7a7a",
+          "B0 \u8c03\u6743 + \u7a7a\u5934\u5206\u6b67\u9650\u989d",
+          "B0 \u8c03\u6743 + \u7a7a\u5934\u540d\u5355\u5404\u534a",
+          "seed \u8c03\u6743 \u00b7 \u8fd1\u4e00\u5468",
+          "\u4e0b\u884c\u5f02\u5e38 \u00b7 \u53d6\u6d88\u5e38\u89c4\u4fdd\u62a4",
+          "\u4e0b\u884c\u5f02\u5e38 \u00b7 \u6162\u8d8b\u52bf\u786e\u8ba4",
+          "\u4e24\u6b65\u914d\u7f6e \u00b7 \u5168\u989d\u5207\u6362",
+          "\u4e24\u6b65\u914d\u7f6e \u00b7 \u7eed\u6301\u4f30\u503c",
+          "\u4fdd\u5b88\u5bf9\u51b2 \u00b7 \u4e8c\u6863",
+          "\u4fdd\u5b88\u5bf9\u51b2 \u00b7 \u53bb\u8d39\u7528",
+          "\u4fdd\u5b88\u5bf9\u51b2 \u00b7 \u53bb\u98ce\u9669",
+          "\u4fdd\u5b88\u5bf9\u51b2 \u00b7 \u7b49\u6743\u4f30\u4ef7",
+          "\u4fdd\u5b88\u5bf9\u51b2 \u00b7 \u9010\u80a1\u5b9a\u4ed3",
+          "\u51c0\u655e\u53e3 \u00b7 \u4fdd\u7559\u5e38\u89c4\u4fdd\u62a4",
+          "\u51c0\u655e\u53e3 \u00b7 \u53d6\u6d88\u5e38\u89c4\u4fdd\u62a4",
+          "\u5206\u5e74\u4f30\u503c \u00b7 \u5168\u671f\u5220\u5e74",
+          "\u5206\u5e74\u4f30\u503c \u00b7 \u5e74\u5747",
+          "\u5206\u6b67\u9650\u989d + \u539f\u6bd4\u4f8b\u5bf9\u51b2",
+          "\u5206\u6b67\u9650\u989d + \u91cd\u4f30\u5bf9\u51b2",
+          "\u53ef\u52a0\u8c03\u6743 \u00b7 \u5c3e\u635f\u84b8\u998f",
+          "\u53ef\u52a0\u8c03\u6743 \u00b7 \u6536\u76ca\u4e0e\u4e0b\u884c",
+          "\u53ef\u52a0\u8c03\u6743 \u00b7 \u65e0\u6362\u624b\u60e9\u7f5a",
+          "\u5c3e\u635f\u8c03\u6743 \u00b7 \u591a\u5934\u518d\u5165",
+          "\u5e73\u5747\u4f30\u503c \u00b7 \u9650\u989d\u7a7a\u7bee",
+          "\u5feb\u6162\u51b2\u7a81\u9650\u989d + B0 \u8c03\u6743",
+          "\u65b9\u5411\u62e9\u8fb9 \u00b7 \u62e9\u4f18 \u00b7 \u4e0a\u4e2a\u81ea\u7136\u6708",
+          "\u673a\u4f1a\u635f\u5931 \u00b7 \u539f\u7a7a\u7bee",
+          "\u673a\u4f1a\u635f\u5931 \u00b7 \u9650\u989d\u7a7a\u7bee",
+          "\u6df7\u5408 \u00b7 T2 \u6362\u7a7a",
+          "\u77ed\u671f\u4fdd\u62a4 \u00b7 \u53ea\u770b\u5e74\u9645\u654f\u611f\u5ea6",
+          "\u80dc\u8d1f\u5206\u5dee \u00b7 \u9010\u80a1\u7ebf\u6027",
+          "\u9650\u989d + B0 \u8c03\u6743 + T2"
+        ],
+        "bp_alone": [],
+        "bp_family": [],
+        "all_positive": [
+          "B0 \u5c3e\u635f\u8c03\u6743",
+          "B0 \u8c03\u6743 + T2 \u6362\u7a7a",
+          "B0 \u8c03\u6743 + \u7a7a\u5934\u5206\u6b67\u9650\u989d",
+          "B0 \u8c03\u6743 + \u7a7a\u5934\u540d\u5355\u5404\u534a",
+          "\u4e0b\u884c\u5f02\u5e38 \u00b7 \u53d6\u6d88\u5e38\u89c4\u4fdd\u62a4",
+          "\u4e0b\u884c\u5f02\u5e38 \u00b7 \u6162\u8d8b\u52bf\u786e\u8ba4",
+          "\u4e24\u6b65\u914d\u7f6e \u00b7 \u7eed\u6301\u4f30\u503c",
+          "\u4fdd\u5b88\u5bf9\u51b2 \u00b7 \u9010\u80a1\u5b9a\u4ed3",
+          "\u51c0\u655e\u53e3 \u00b7 \u4fdd\u7559\u5e38\u89c4\u4fdd\u62a4",
+          "\u51c0\u655e\u53e3 \u00b7 \u53d6\u6d88\u5e38\u89c4\u4fdd\u62a4",
+          "\u5206\u5e74\u4f30\u503c \u00b7 \u5168\u671f\u5220\u5e74",
+          "\u5206\u5e74\u4f30\u503c \u00b7 \u5e74\u5747",
+          "\u5206\u6b67\u9650\u989d + \u539f\u6bd4\u4f8b\u5bf9\u51b2",
+          "\u5206\u6b67\u9650\u989d + \u91cd\u4f30\u5bf9\u51b2",
+          "\u53ef\u52a0\u8c03\u6743 \u00b7 \u5c3e\u635f\u84b8\u998f",
+          "\u53ef\u52a0\u8c03\u6743 \u00b7 \u6536\u76ca\u4e0e\u4e0b\u884c",
+          "\u5e73\u5747\u4f30\u503c \u00b7 \u9650\u989d\u7a7a\u7bee",
+          "\u673a\u4f1a\u635f\u5931 \u00b7 \u539f\u7a7a\u7bee",
+          "\u673a\u4f1a\u635f\u5931 \u00b7 \u9650\u989d\u7a7a\u7bee",
+          "\u6df7\u5408 \u00b7 T2 \u6362\u7a7a",
+          "\u77ed\u671f\u4fdd\u62a4 \u00b7 \u53ea\u770b\u5e74\u9645\u654f\u611f\u5ea6"
+        ],
+        "full": [],
+        "fields": {
+          "annual_pp": [],
+          "bp": [],
+          "sharpe": [],
+          "dd_saved_pp": [],
+          "mark_saved_pp": []
+        }
+      },
+      "4": {
+        "accounts": 193,
+        "complete": 127,
+        "tests": 1798,
+        "constant": 30,
+        "unique_bp": 344,
+        "bp_c": 3.550446758678263,
+        "all_c": 5.756838526315963,
+        "positive": [
+          "B0 \u5c3e\u635f\u8c03\u6743",
+          "B0 \u8c03\u6743 + T2 \u6362\u7a7a",
+          "B0 \u8c03\u6743 + \u7a7a\u5934\u5206\u6b67\u9650\u989d",
+          "B0 \u8c03\u6743 + \u7a7a\u5934\u540d\u5355\u5404\u534a",
+          "seed \u8c03\u6743 \u00b7 \u8fd1\u4e00\u5468",
+          "\u4e0b\u884c\u5f02\u5e38 \u00b7 \u53d6\u6d88\u5e38\u89c4\u4fdd\u62a4",
+          "\u4e0b\u884c\u5f02\u5e38 \u00b7 \u6162\u8d8b\u52bf\u786e\u8ba4",
+          "\u4e24\u6b65\u914d\u7f6e \u00b7 \u5168\u989d\u5207\u6362",
+          "\u4e24\u6b65\u914d\u7f6e \u00b7 \u7eed\u6301\u4f30\u503c",
+          "\u4fdd\u5b88\u5bf9\u51b2 \u00b7 \u4e8c\u6863",
+          "\u4fdd\u5b88\u5bf9\u51b2 \u00b7 \u53bb\u8d39\u7528",
+          "\u4fdd\u5b88\u5bf9\u51b2 \u00b7 \u53bb\u98ce\u9669",
+          "\u4fdd\u5b88\u5bf9\u51b2 \u00b7 \u7b49\u6743\u4f30\u4ef7",
+          "\u4fdd\u5b88\u5bf9\u51b2 \u00b7 \u9010\u80a1\u5b9a\u4ed3",
+          "\u51c0\u655e\u53e3 \u00b7 \u4fdd\u7559\u5e38\u89c4\u4fdd\u62a4",
+          "\u51c0\u655e\u53e3 \u00b7 \u53d6\u6d88\u5e38\u89c4\u4fdd\u62a4",
+          "\u5206\u5e74\u4f30\u503c \u00b7 \u5168\u671f\u5220\u5e74",
+          "\u5206\u5e74\u4f30\u503c \u00b7 \u5e74\u5747",
+          "\u5206\u6b67\u9650\u989d + \u539f\u6bd4\u4f8b\u5bf9\u51b2",
+          "\u5206\u6b67\u9650\u989d + \u91cd\u4f30\u5bf9\u51b2",
+          "\u53ef\u52a0\u8c03\u6743 \u00b7 \u5c3e\u635f\u84b8\u998f",
+          "\u53ef\u52a0\u8c03\u6743 \u00b7 \u6536\u76ca\u4e0e\u4e0b\u884c",
+          "\u53ef\u52a0\u8c03\u6743 \u00b7 \u65e0\u6362\u624b\u60e9\u7f5a",
+          "\u5c3e\u635f\u8c03\u6743 \u00b7 \u591a\u5934\u518d\u5165",
+          "\u5e73\u5747\u4f30\u503c \u00b7 \u9650\u989d\u7a7a\u7bee",
+          "\u5feb\u6162\u51b2\u7a81\u9650\u989d + B0 \u8c03\u6743",
+          "\u65b9\u5411\u62e9\u8fb9 \u00b7 \u62e9\u4f18 \u00b7 \u4e0a\u4e2a\u81ea\u7136\u6708",
+          "\u673a\u4f1a\u635f\u5931 \u00b7 \u539f\u7a7a\u7bee",
+          "\u673a\u4f1a\u635f\u5931 \u00b7 \u9650\u989d\u7a7a\u7bee",
+          "\u6df7\u5408 \u00b7 T2 \u6362\u7a7a",
+          "\u77ed\u671f\u4fdd\u62a4 \u00b7 \u53ea\u770b\u5e74\u9645\u654f\u611f\u5ea6",
+          "\u80dc\u8d1f\u5206\u5dee \u00b7 \u9010\u80a1\u7ebf\u6027",
+          "\u9650\u989d + B0 \u8c03\u6743 + T2"
+        ],
+        "bp_alone": [],
+        "bp_family": [],
+        "all_positive": [
+          "B0 \u5c3e\u635f\u8c03\u6743",
+          "B0 \u8c03\u6743 + T2 \u6362\u7a7a",
+          "B0 \u8c03\u6743 + \u7a7a\u5934\u5206\u6b67\u9650\u989d",
+          "B0 \u8c03\u6743 + \u7a7a\u5934\u540d\u5355\u5404\u534a",
+          "\u4e0b\u884c\u5f02\u5e38 \u00b7 \u53d6\u6d88\u5e38\u89c4\u4fdd\u62a4",
+          "\u4e0b\u884c\u5f02\u5e38 \u00b7 \u6162\u8d8b\u52bf\u786e\u8ba4",
+          "\u4e24\u6b65\u914d\u7f6e \u00b7 \u7eed\u6301\u4f30\u503c",
+          "\u4fdd\u5b88\u5bf9\u51b2 \u00b7 \u9010\u80a1\u5b9a\u4ed3",
+          "\u51c0\u655e\u53e3 \u00b7 \u4fdd\u7559\u5e38\u89c4\u4fdd\u62a4",
+          "\u51c0\u655e\u53e3 \u00b7 \u53d6\u6d88\u5e38\u89c4\u4fdd\u62a4",
+          "\u5206\u5e74\u4f30\u503c \u00b7 \u5168\u671f\u5220\u5e74",
+          "\u5206\u5e74\u4f30\u503c \u00b7 \u5e74\u5747",
+          "\u5206\u6b67\u9650\u989d + \u539f\u6bd4\u4f8b\u5bf9\u51b2",
+          "\u5206\u6b67\u9650\u989d + \u91cd\u4f30\u5bf9\u51b2",
+          "\u53ef\u52a0\u8c03\u6743 \u00b7 \u5c3e\u635f\u84b8\u998f",
+          "\u53ef\u52a0\u8c03\u6743 \u00b7 \u6536\u76ca\u4e0e\u4e0b\u884c",
+          "\u5e73\u5747\u4f30\u503c \u00b7 \u9650\u989d\u7a7a\u7bee",
+          "\u673a\u4f1a\u635f\u5931 \u00b7 \u539f\u7a7a\u7bee",
+          "\u673a\u4f1a\u635f\u5931 \u00b7 \u9650\u989d\u7a7a\u7bee",
+          "\u6df7\u5408 \u00b7 T2 \u6362\u7a7a",
+          "\u77ed\u671f\u4fdd\u62a4 \u00b7 \u53ea\u770b\u5e74\u9645\u654f\u611f\u5ea6"
+        ],
+        "full": [],
+        "fields": {
+          "annual_pp": [],
+          "bp": [],
+          "sharpe": [],
+          "dd_saved_pp": [],
+          "mark_saved_pp": []
+        }
+      },
+      "13": {
+        "accounts": 193,
+        "complete": 127,
+        "tests": 1798,
+        "constant": 30,
+        "unique_bp": 344,
+        "bp_c": 3.423169380950884,
+        "all_c": 5.767912760524458,
+        "positive": [
+          "B0 \u5c3e\u635f\u8c03\u6743",
+          "B0 \u8c03\u6743 + T2 \u6362\u7a7a",
+          "B0 \u8c03\u6743 + \u7a7a\u5934\u5206\u6b67\u9650\u989d",
+          "B0 \u8c03\u6743 + \u7a7a\u5934\u540d\u5355\u5404\u534a",
+          "seed \u8c03\u6743 \u00b7 \u8fd1\u4e00\u5468",
+          "\u4e0b\u884c\u5f02\u5e38 \u00b7 \u53d6\u6d88\u5e38\u89c4\u4fdd\u62a4",
+          "\u4e0b\u884c\u5f02\u5e38 \u00b7 \u6162\u8d8b\u52bf\u786e\u8ba4",
+          "\u4e24\u6b65\u914d\u7f6e \u00b7 \u5168\u989d\u5207\u6362",
+          "\u4e24\u6b65\u914d\u7f6e \u00b7 \u7eed\u6301\u4f30\u503c",
+          "\u4fdd\u5b88\u5bf9\u51b2 \u00b7 \u4e8c\u6863",
+          "\u4fdd\u5b88\u5bf9\u51b2 \u00b7 \u53bb\u8d39\u7528",
+          "\u4fdd\u5b88\u5bf9\u51b2 \u00b7 \u53bb\u98ce\u9669",
+          "\u4fdd\u5b88\u5bf9\u51b2 \u00b7 \u7b49\u6743\u4f30\u4ef7",
+          "\u4fdd\u5b88\u5bf9\u51b2 \u00b7 \u9010\u80a1\u5b9a\u4ed3",
+          "\u51c0\u655e\u53e3 \u00b7 \u4fdd\u7559\u5e38\u89c4\u4fdd\u62a4",
+          "\u51c0\u655e\u53e3 \u00b7 \u53d6\u6d88\u5e38\u89c4\u4fdd\u62a4",
+          "\u5206\u5e74\u4f30\u503c \u00b7 \u5168\u671f\u5220\u5e74",
+          "\u5206\u5e74\u4f30\u503c \u00b7 \u5e74\u5747",
+          "\u5206\u6b67\u9650\u989d + \u539f\u6bd4\u4f8b\u5bf9\u51b2",
+          "\u5206\u6b67\u9650\u989d + \u91cd\u4f30\u5bf9\u51b2",
+          "\u53ef\u52a0\u8c03\u6743 \u00b7 \u5c3e\u635f\u84b8\u998f",
+          "\u53ef\u52a0\u8c03\u6743 \u00b7 \u6536\u76ca\u4e0e\u4e0b\u884c",
+          "\u53ef\u52a0\u8c03\u6743 \u00b7 \u65e0\u6362\u624b\u60e9\u7f5a",
+          "\u5c3e\u635f\u8c03\u6743 \u00b7 \u591a\u5934\u518d\u5165",
+          "\u5e73\u5747\u4f30\u503c \u00b7 \u9650\u989d\u7a7a\u7bee",
+          "\u5feb\u6162\u51b2\u7a81\u9650\u989d + B0 \u8c03\u6743",
+          "\u65b9\u5411\u62e9\u8fb9 \u00b7 \u62e9\u4f18 \u00b7 \u4e0a\u4e2a\u81ea\u7136\u6708",
+          "\u673a\u4f1a\u635f\u5931 \u00b7 \u539f\u7a7a\u7bee",
+          "\u673a\u4f1a\u635f\u5931 \u00b7 \u9650\u989d\u7a7a\u7bee",
+          "\u6df7\u5408 \u00b7 T2 \u6362\u7a7a",
+          "\u77ed\u671f\u4fdd\u62a4 \u00b7 \u53ea\u770b\u5e74\u9645\u654f\u611f\u5ea6",
+          "\u80dc\u8d1f\u5206\u5dee \u00b7 \u9010\u80a1\u7ebf\u6027",
+          "\u9650\u989d + B0 \u8c03\u6743 + T2"
+        ],
+        "bp_alone": [],
+        "bp_family": [],
+        "all_positive": [
+          "B0 \u5c3e\u635f\u8c03\u6743",
+          "B0 \u8c03\u6743 + T2 \u6362\u7a7a",
+          "B0 \u8c03\u6743 + \u7a7a\u5934\u5206\u6b67\u9650\u989d",
+          "B0 \u8c03\u6743 + \u7a7a\u5934\u540d\u5355\u5404\u534a",
+          "\u4e0b\u884c\u5f02\u5e38 \u00b7 \u53d6\u6d88\u5e38\u89c4\u4fdd\u62a4",
+          "\u4e0b\u884c\u5f02\u5e38 \u00b7 \u6162\u8d8b\u52bf\u786e\u8ba4",
+          "\u4e24\u6b65\u914d\u7f6e \u00b7 \u7eed\u6301\u4f30\u503c",
+          "\u4fdd\u5b88\u5bf9\u51b2 \u00b7 \u9010\u80a1\u5b9a\u4ed3",
+          "\u51c0\u655e\u53e3 \u00b7 \u4fdd\u7559\u5e38\u89c4\u4fdd\u62a4",
+          "\u51c0\u655e\u53e3 \u00b7 \u53d6\u6d88\u5e38\u89c4\u4fdd\u62a4",
+          "\u5206\u5e74\u4f30\u503c \u00b7 \u5168\u671f\u5220\u5e74",
+          "\u5206\u5e74\u4f30\u503c \u00b7 \u5e74\u5747",
+          "\u5206\u6b67\u9650\u989d + \u539f\u6bd4\u4f8b\u5bf9\u51b2",
+          "\u5206\u6b67\u9650\u989d + \u91cd\u4f30\u5bf9\u51b2",
+          "\u53ef\u52a0\u8c03\u6743 \u00b7 \u5c3e\u635f\u84b8\u998f",
+          "\u53ef\u52a0\u8c03\u6743 \u00b7 \u6536\u76ca\u4e0e\u4e0b\u884c",
+          "\u5e73\u5747\u4f30\u503c \u00b7 \u9650\u989d\u7a7a\u7bee",
+          "\u673a\u4f1a\u635f\u5931 \u00b7 \u539f\u7a7a\u7bee",
+          "\u673a\u4f1a\u635f\u5931 \u00b7 \u9650\u989d\u7a7a\u7bee",
+          "\u6df7\u5408 \u00b7 T2 \u6362\u7a7a",
+          "\u77ed\u671f\u4fdd\u62a4 \u00b7 \u53ea\u770b\u5e74\u9645\u654f\u611f\u5ea6"
+        ],
+        "full": [],
+        "fields": {
+          "annual_pp": [],
+          "bp": [],
+          "sharpe": [],
+          "dd_saved_pp": [],
+          "mark_saved_pp": []
+        }
+      }
+    },
+    "255": {
+      "8": {
+        "accounts": 61,
+        "complete": 61,
+        "tests": 610,
+        "constant": 0,
+        "unique_bp": 112,
+        "bp_c": 3.373720819381911,
+        "all_c": 5.197600051954657,
+        "positive": [
+          "B0 \u5c3e\u635f\u8c03\u6743",
+          "B0 \u8c03\u6743 + T2 \u6362\u7a7a",
+          "B0 \u8c03\u6743 + \u7a7a\u5934\u5206\u6b67\u9650\u989d",
+          "B0 \u8c03\u6743 + \u7a7a\u5934\u540d\u5355\u5404\u534a",
+          "\u4fdd\u5b88\u5bf9\u51b2 \u00b7 \u9010\u80a1\u5b9a\u4ed3",
+          "\u51c0\u655e\u53e3 \u00b7 \u53d6\u6d88\u5e38\u89c4\u4fdd\u62a4",
+          "\u5206\u6b67\u9650\u989d + \u539f\u6bd4\u4f8b\u5bf9\u51b2",
+          "\u5206\u6b67\u9650\u989d + \u91cd\u4f30\u5bf9\u51b2",
+          "\u53ef\u52a0\u8c03\u6743 \u00b7 \u5c3e\u635f\u84b8\u998f",
+          "\u53ef\u52a0\u8c03\u6743 \u00b7 \u6536\u76ca\u4e0e\u4e0b\u884c",
+          "\u62e9\u65f6\u590d\u6838 \u00b7 \u8c03\u6743\u6362\u7a7a \u00b7 \u8fdf\u4e00\u5468",
+          "\u6df7\u5408 \u00b7 T2 \u6362\u7a7a"
+        ],
+        "bp_alone": [
+          "B0 \u5c3e\u635f\u8c03\u6743"
+        ],
+        "bp_family": [],
+        "all_positive": [
+          "\u4fdd\u5b88\u5bf9\u51b2 \u00b7 \u9010\u80a1\u5b9a\u4ed3",
+          "\u51c0\u655e\u53e3 \u00b7 \u53d6\u6d88\u5e38\u89c4\u4fdd\u62a4",
+          "\u5206\u6b67\u9650\u989d + \u91cd\u4f30\u5bf9\u51b2"
+        ],
+        "full": [],
+        "fields": {
+          "annual_pp": [],
+          "bp": [],
+          "sharpe": [],
+          "dd_saved_pp": [],
+          "mark_saved_pp": []
+        }
+      },
+      "4": {
+        "accounts": 61,
+        "complete": 61,
+        "tests": 610,
+        "constant": 0,
+        "unique_bp": 112,
+        "bp_c": 3.275118703216281,
+        "all_c": 5.093386843926017,
+        "positive": [
+          "B0 \u5c3e\u635f\u8c03\u6743",
+          "B0 \u8c03\u6743 + T2 \u6362\u7a7a",
+          "B0 \u8c03\u6743 + \u7a7a\u5934\u5206\u6b67\u9650\u989d",
+          "B0 \u8c03\u6743 + \u7a7a\u5934\u540d\u5355\u5404\u534a",
+          "\u4fdd\u5b88\u5bf9\u51b2 \u00b7 \u9010\u80a1\u5b9a\u4ed3",
+          "\u51c0\u655e\u53e3 \u00b7 \u53d6\u6d88\u5e38\u89c4\u4fdd\u62a4",
+          "\u5206\u6b67\u9650\u989d + \u539f\u6bd4\u4f8b\u5bf9\u51b2",
+          "\u5206\u6b67\u9650\u989d + \u91cd\u4f30\u5bf9\u51b2",
+          "\u53ef\u52a0\u8c03\u6743 \u00b7 \u5c3e\u635f\u84b8\u998f",
+          "\u53ef\u52a0\u8c03\u6743 \u00b7 \u6536\u76ca\u4e0e\u4e0b\u884c",
+          "\u62e9\u65f6\u590d\u6838 \u00b7 \u8c03\u6743\u6362\u7a7a \u00b7 \u8fdf\u4e00\u5468",
+          "\u6df7\u5408 \u00b7 T2 \u6362\u7a7a"
+        ],
+        "bp_alone": [
+          "B0 \u5c3e\u635f\u8c03\u6743"
+        ],
+        "bp_family": [],
+        "all_positive": [
+          "\u4fdd\u5b88\u5bf9\u51b2 \u00b7 \u9010\u80a1\u5b9a\u4ed3",
+          "\u51c0\u655e\u53e3 \u00b7 \u53d6\u6d88\u5e38\u89c4\u4fdd\u62a4",
+          "\u5206\u6b67\u9650\u989d + \u91cd\u4f30\u5bf9\u51b2"
+        ],
+        "full": [],
+        "fields": {
+          "annual_pp": [],
+          "bp": [],
+          "sharpe": [],
+          "dd_saved_pp": [],
+          "mark_saved_pp": []
+        }
+      },
+      "13": {
+        "accounts": 61,
+        "complete": 61,
+        "tests": 610,
+        "constant": 0,
+        "unique_bp": 112,
+        "bp_c": 3.2634797973517236,
+        "all_c": 5.653742534854657,
+        "positive": [
+          "B0 \u5c3e\u635f\u8c03\u6743",
+          "B0 \u8c03\u6743 + T2 \u6362\u7a7a",
+          "B0 \u8c03\u6743 + \u7a7a\u5934\u5206\u6b67\u9650\u989d",
+          "B0 \u8c03\u6743 + \u7a7a\u5934\u540d\u5355\u5404\u534a",
+          "\u4fdd\u5b88\u5bf9\u51b2 \u00b7 \u9010\u80a1\u5b9a\u4ed3",
+          "\u51c0\u655e\u53e3 \u00b7 \u53d6\u6d88\u5e38\u89c4\u4fdd\u62a4",
+          "\u5206\u6b67\u9650\u989d + \u539f\u6bd4\u4f8b\u5bf9\u51b2",
+          "\u5206\u6b67\u9650\u989d + \u91cd\u4f30\u5bf9\u51b2",
+          "\u53ef\u52a0\u8c03\u6743 \u00b7 \u5c3e\u635f\u84b8\u998f",
+          "\u53ef\u52a0\u8c03\u6743 \u00b7 \u6536\u76ca\u4e0e\u4e0b\u884c",
+          "\u62e9\u65f6\u590d\u6838 \u00b7 \u8c03\u6743\u6362\u7a7a \u00b7 \u8fdf\u4e00\u5468",
+          "\u6df7\u5408 \u00b7 T2 \u6362\u7a7a"
+        ],
+        "bp_alone": [
+          "B0 \u5c3e\u635f\u8c03\u6743"
+        ],
+        "bp_family": [],
+        "all_positive": [
+          "\u4fdd\u5b88\u5bf9\u51b2 \u00b7 \u9010\u80a1\u5b9a\u4ed3",
+          "\u51c0\u655e\u53e3 \u00b7 \u53d6\u6d88\u5e38\u89c4\u4fdd\u62a4",
+          "\u5206\u6b67\u9650\u989d + \u91cd\u4f30\u5bf9\u51b2"
+        ],
+        "full": [],
+        "fields": {
+          "annual_pp": [],
+          "bp": [],
+          "sharpe": [],
+          "dd_saved_pp": [],
+          "mark_saved_pp": []
+        }
+      }
+    },
+    "302": {
+      "8": {
+        "accounts": 11,
+        "complete": 11,
+        "tests": 110,
+        "constant": 0,
+        "unique_bp": 22,
+        "bp_c": 2.6578016089525294,
+        "all_c": 3.9804303642620114,
+        "positive": [
+          "B0 \u5c3e\u635f\u8c03\u6743",
+          "B0 \u8c03\u6743 + T2 \u6362\u7a7a",
+          "B0 \u8c03\u6743 + \u7a7a\u5934\u5206\u6b67\u9650\u989d",
+          "B0 \u8c03\u6743 + \u7a7a\u5934\u540d\u5355\u5404\u534a",
+          "\u5206\u6b67\u9650\u989d + \u539f\u6bd4\u4f8b\u5bf9\u51b2",
+          "\u5206\u6b67\u9650\u989d + \u91cd\u4f30\u5bf9\u51b2",
+          "\u6df7\u5408 \u00b7 T2 \u6362\u7a7a"
+        ],
+        "bp_alone": [
+          "B0 \u5c3e\u635f\u8c03\u6743",
+          "B0 \u8c03\u6743 + \u7a7a\u5934\u5206\u6b67\u9650\u989d"
+        ],
+        "bp_family": [
+          "B0 \u5c3e\u635f\u8c03\u6743"
+        ],
+        "all_positive": [
+          "\u5206\u6b67\u9650\u989d + \u91cd\u4f30\u5bf9\u51b2"
+        ],
+        "full": [],
+        "fields": {
+          "annual_pp": [],
+          "bp": [],
+          "sharpe": [],
+          "dd_saved_pp": [],
+          "mark_saved_pp": []
+        }
+      },
+      "4": {
+        "accounts": 11,
+        "complete": 11,
+        "tests": 110,
+        "constant": 0,
+        "unique_bp": 22,
+        "bp_c": 2.6220747424111486,
+        "all_c": 3.9311814826806497,
+        "positive": [
+          "B0 \u5c3e\u635f\u8c03\u6743",
+          "B0 \u8c03\u6743 + T2 \u6362\u7a7a",
+          "B0 \u8c03\u6743 + \u7a7a\u5934\u5206\u6b67\u9650\u989d",
+          "B0 \u8c03\u6743 + \u7a7a\u5934\u540d\u5355\u5404\u534a",
+          "\u5206\u6b67\u9650\u989d + \u539f\u6bd4\u4f8b\u5bf9\u51b2",
+          "\u5206\u6b67\u9650\u989d + \u91cd\u4f30\u5bf9\u51b2",
+          "\u6df7\u5408 \u00b7 T2 \u6362\u7a7a"
+        ],
+        "bp_alone": [
+          "B0 \u5c3e\u635f\u8c03\u6743",
+          "B0 \u8c03\u6743 + \u7a7a\u5934\u5206\u6b67\u9650\u989d"
+        ],
+        "bp_family": [],
+        "all_positive": [
+          "\u5206\u6b67\u9650\u989d + \u91cd\u4f30\u5bf9\u51b2"
+        ],
+        "full": [],
+        "fields": {
+          "annual_pp": [],
+          "bp": [],
+          "sharpe": [],
+          "dd_saved_pp": [],
+          "mark_saved_pp": []
+        }
+      },
+      "13": {
+        "accounts": 11,
+        "complete": 11,
+        "tests": 110,
+        "constant": 0,
+        "unique_bp": 22,
+        "bp_c": 2.6153924483982864,
+        "all_c": 4.043973334045084,
+        "positive": [
+          "B0 \u5c3e\u635f\u8c03\u6743",
+          "B0 \u8c03\u6743 + T2 \u6362\u7a7a",
+          "B0 \u8c03\u6743 + \u7a7a\u5934\u5206\u6b67\u9650\u989d",
+          "B0 \u8c03\u6743 + \u7a7a\u5934\u540d\u5355\u5404\u534a",
+          "\u5206\u6b67\u9650\u989d + \u539f\u6bd4\u4f8b\u5bf9\u51b2",
+          "\u5206\u6b67\u9650\u989d + \u91cd\u4f30\u5bf9\u51b2",
+          "\u6df7\u5408 \u00b7 T2 \u6362\u7a7a"
+        ],
+        "bp_alone": [
+          "B0 \u5c3e\u635f\u8c03\u6743",
+          "B0 \u8c03\u6743 + \u7a7a\u5934\u5206\u6b67\u9650\u989d"
+        ],
+        "bp_family": [
+          "B0 \u5c3e\u635f\u8c03\u6743"
+        ],
+        "all_positive": [
+          "\u5206\u6b67\u9650\u989d + \u91cd\u4f30\u5bf9\u51b2"
+        ],
+        "full": [],
+        "fields": {
+          "annual_pp": [],
+          "bp": [],
+          "sharpe": [],
+          "dd_saved_pp": [],
+          "mark_saved_pp": []
+        }
+      }
+    }
+  },
+  "source": "0203e2a649d8c26bb46dbc36c6a6d3888df0b642b784d40faf012bec7980350e",
+  "files": {
+    "bands_295_8.parquet": "a730405b9a969c87beae78d9b3ee23018cda84b913fb1925bf89937477927234",
+    "bands_295_4.parquet": "366d5ff15e813ce0f9bb4be9c0ad686023ad06168c9534a05f72001a6de6074b",
+    "bands_295_13.parquet": "4d2d97aa85ba1a0cb040d493fa118fc943f4e6938bacc41f47439d1e53d096b2",
+    "bands_153_8.parquet": "57ac7aaa2b9b871ef26a69763007354752eb460ac3d38275013c3908221e297f",
+    "bands_153_4.parquet": "16189379165351c389ca9fe1357a4c1b9f8ca3c6d1ee7def83b62ffa695336c4",
+    "bands_153_13.parquet": "7137b75f1ff73e5e45a29487757392226a7f40ca54f0010519c0850bc9574091",
+    "bands_255_8.parquet": "640227f684a681a2b54187aea385764aef14090dec634f61c40571fd9f779dfd",
+    "bands_255_4.parquet": "8ad157384a887e4f24d110cc83401c76f885340e7a41ddf3798d1d1bfd9ef217",
+    "bands_255_13.parquet": "13ac0540e4d619b61046f686c4977bdb1c303721f0db40322bf327e6f0f3666d",
+    "bands_302_8.parquet": "a45e18bb36e73be6d09969b85c04d9279775858a4235116ec4991c6a02b1697f",
+    "bands_302_4.parquet": "421327836c803a29c91dcaf0d2ffbb4f221d869bf422aa8ede5b9a38e1a2cb3c",
+    "bands_302_13.parquet": "cbc4971924b6145d418bb2403029ecf934bb56a431b325d7dce50af8c255e674",
+    "ready.json": "cb1499e079a5db51fafae54ac59c2c4f3ca3c176e19021803c5fcc10b989cb52",
+    "w153.json": "caf66efb503be1fe40c272c8f446d84a51a47f283dba6e65db1a9881de71d5d2",
+    "w255.json": "e07cdc2b47603cafdbf29f166c4166c26083f52fa80e009c745263f5cac5bf69",
+    "w295.json": "dd5599dc9f8d282b215f33b070eb9781d4800f9f94ff9205f60c7cee6ec3be8b",
+    "w302.json": "81b403cddeaf8568274b521e6326777175c8fdeaf825506cac4032526966d8df"
+  }
+}

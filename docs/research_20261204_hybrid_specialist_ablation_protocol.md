@@ -1,0 +1,7 @@
+# 固定指定混合基准的方向，单独检验替换股票网络的作用
+
+2026-12-04，Asia/Shanghai，hybrid-specialist-ablation-v1/a001。过去独立原生择时和改良纯空常同时换了名单、方向与仓位，单腿的历史改善不足以回答能否改进B0多/P6空完整组合。本批将原旧fixed_5的每个方向和缺信号日固定，只对股票模型做消融。这些结果有助于定位哪条腿值得进入自主择时；所有实验臂仍依赖旧方向，只能作为选股阶段证据。[混合对照](research_20261204_hybrid_benchmark_results.md) · [此前独立择时](research_20261203_improved_short_routing_results.md)
+
+五个事前固定组合。LONG_PAIR在多周由B0改为五种子PAIR_REPLACE；SHORT_DYT在空周由P6改为既有DyT逐股模型44号种子；SHORT_80改为已验证的M6/DyT双模型S_CASH80，含原20%现金及连续入选权重；SHORT_BLEND将P6和S_CASH80的目标各半；BOTH同时采用PAIR_REPLACE及S_CASH80。对照是B0 direct多＋P6线性空＋旧信号。逐日复制原冻结纯腿事前目标，核对S_CASH80两批原件完全一致；切回同一侧时真实成交、漂移、交易费和券费从混合账户自己的上一期重算。2021-2026部分年共同295周已读，严禁把纯策略原回报按方向剪贴。
+
+验证153周双费年化/周bp/Sharpe均需提高、回撤均需降低，2018–19与2020双费周均增量均正。通过者按双费较小年化增量选一组，再判295周及截至2025。各侧模型身份、名义仓位及活跃方向另存。资料来自已有模型和锁，此消融不重训；CPU集中worker三个阶段约1–3分钟。入口 `python scripts/run_hybrid_specialist_ablation.py publish`。

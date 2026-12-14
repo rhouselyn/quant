@@ -1,0 +1,47 @@
+{
+  "targets": {
+    "R1": {
+      "295": "03dea8ee6a98e50557fb89ea46622db2ef22b31786423b06b4333c9c0f6bce05",
+      "302": "a98ec29640f728d5652ac015b0bd3a8c5c8f169fa098ab9545b9ac9628c2165b",
+      "303": "025e4a158bd111cbddec356e7ad29b726d03bca8361c7cb3b0f520621bdcedf2",
+      "304": "13573a6fd03b5de47c8dbdf908a3a81377be4468759f6223f6ab0ec56d25aefe"
+    },
+    "R4": {
+      "295": "d8c6fe8be2c203061647fa698d8df3d616cff2d0d7259d6569c43a02e49bed00",
+      "302": "afda197ccb1b89b1b2f26f040b2efe4eeafef061d26928ccb32f2d6e78b2569c",
+      "303": "089f4015dac3ed98a6ce629b1227e92e285f80bff6ff40d35e1298fa82d27c0d",
+      "304": "479cc060a007efdc2aa635a382913fc72a8d1b13d5ac7abb08a8639a8439274c"
+    },
+    "R5": {
+      "295": "6f68064e5cf7c14d74ebabb0bc4d6605cf12c52f2dd80b2d0d73cd56bb262f29",
+      "302": "ac75de9eca0fef03fded408eba4abd4a2eb259f1b825447cfdf8b5f2e6ba1258",
+      "303": "40d6afb0abfa0f6222d6bfdd17d823c4dfd4b04a4298ab2e5e4f341e2181288f",
+      "304": "0e4b5c12bd167ba96c8d4bacb2861eb303d7e1ae26a6841d7002313b1fdd340a"
+    },
+    "RANGE": {
+      "295": "72a40d75726068966cb61130e47cf71ebec6c06f0c83e7e83083a509afe2d269",
+      "302": "7112bfb85d55894a48f707a17fa69bd5609daf6f92e43f03ebc4b5b5366d8416",
+      "303": "9c0be68ff87fea188d81082271b323e8ddaada342ec53d8a34f1ea5235bdc260",
+      "304": "9bf5ad53bcf9d998dad8e669234152a427bca21bcb2e0b1fc9e0f99a282575bd"
+    },
+    "RM": {
+      "295": "86f36f49d17c997e5fb3c66e19f147d2d171d1c1f0e53d1f9b49058285a9347e",
+      "302": "6c324bb14737a28163aae0994d3cf4db489957ccb72703f6d71c27644d99e7c7",
+      "303": "ede738bc6a2c9b1499d263462a574321ecc2ad59cf0a08b12fb1b9d8f2c84b80",
+      "304": "3f94cce3b713ddc98846b8fc57cfa9489e3eee4839d0df436e7807ef7add4588"
+    }
+  },
+  "created": "2026-12-14T08:49:07.908082+08:00",
+  "before_open": true,
+  "before_label": true,
+  "days": 304,
+  "checks": {
+    "shadow": 0.0,
+    "fraction": 0.0,
+    "split": 2.42861286636753e-17,
+    "prefix": 0.0
+  },
+  "components": {
+    "sealed\\targets.parquet": "414d4372352093092df74e6b992aae643b6da65df73bef4cc9fe21ee0ca8e24b"
+  }
+}

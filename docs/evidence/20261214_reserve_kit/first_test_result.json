@@ -1,0 +1,452 @@
+{
+  "basic": {
+    "date": "2021-01-08",
+    "active": true,
+    "arm": "SPLIT",
+    "percent": 0,
+    "mode": "basic",
+    "decision": {
+      "score": 0.12294427056181789,
+      "main_long": true,
+      "heads": [
+        {
+          "seed": 42,
+          "step": 100,
+          "long": 0.38980847700416066,
+          "short": -0.24646659362602488,
+          "bias": -0.1117754802107811,
+          "score": 0.03156640316735468
+        },
+        {
+          "seed": 43,
+          "step": 14,
+          "long": 0.6925281119732873,
+          "short": -0.5417376602968804,
+          "bias": 0.01848720572888851,
+          "score": 0.16927765740529543
+        },
+        {
+          "seed": 44,
+          "step": 81,
+          "long": 0.5309405681634204,
+          "short": -0.42006123630706554,
+          "bias": 0.057109419256448746,
+          "score": 0.1679887511128036
+        }
+      ],
+      "flips": 0,
+      "omit": [
+        {
+          "rank": 3,
+          "side": -1,
+          "symbol": "600295.SS",
+          "score_without": 0.09621331670953975,
+          "difference": 0.02673095385227814,
+          "flip": false
+        },
+        {
+          "rank": 7,
+          "side": -1,
+          "symbol": "600827.SS",
+          "score_without": 0.1492741208426069,
+          "difference": -0.02632985028078902,
+          "flip": false
+        },
+        {
+          "rank": 2,
+          "side": -1,
+          "symbol": "600976.SS",
+          "score_without": 0.14554732819778685,
+          "difference": -0.022603057635968954,
+          "flip": false
+        },
+        {
+          "rank": 23,
+          "side": 1,
+          "symbol": "002782.SZ",
+          "score_without": 0.10227552909685123,
+          "difference": 0.020668741464966667,
+          "flip": false
+        },
+        {
+          "rank": 8,
+          "side": -1,
+          "symbol": "002242.SZ",
+          "score_without": 0.10237076737491475,
+          "difference": 0.02057350318690314,
+          "flip": false
+        }
+      ]
+    },
+    "facts": {
+      "slow_signed": 0.010871508363369515,
+      "opposed": false,
+      "five": {
+        "observed": 0.021738830128227308,
+        "limit": 0.020121304183675175,
+        "high": true,
+        "hedge": 0.0
+      },
+      "twenty": {
+        "observed": 0.013576511690341046,
+        "limit": 0.02077806001751139,
+        "high": false,
+        "hedge": 0.0
+      },
+      "loss": 0.1012684745893111,
+      "budget": 0.10341703493052701,
+      "minimum": 0.1012684745893111,
+      "at_depth": 0.1012684745893111,
+      "reason": "within_budget",
+      "protect": {
+        "PULSE": 0.0,
+        "DEPTH": 0.0,
+        "UNION": 0.0,
+        "SPLIT": 0.0,
+        "JACK": 0.0
+      },
+      "through": "2021-01-08",
+      "new_names": 3,
+      "t2_blend": 0.3333333333333333,
+      "short_shift": 0.1,
+      "jack_floor": 0.0,
+      "protection_before_supply": 0.0
+    },
+    "targets": [
+      {
+        "side": 1,
+        "symbol": "000020.SZ",
+        "weight": 0.05274168998876669
+      },
+      {
+        "side": 1,
+        "symbol": "000779.SZ",
+        "weight": 0.02711846225470585
+      },
+      {
+        "side": 1,
+        "symbol": "000985.SZ",
+        "weight": 0.05815218187483842
+      },
+      {
+        "side": 1,
+        "symbol": "002615.SZ",
+        "weight": 0.05374160250964588
+      },
+      {
+        "side": 1,
+        "symbol": "002652.SZ",
+        "weight": 0.0446859703057326
+      },
+      {
+        "side": 1,
+        "symbol": "002713.SZ",
+        "weight": 0.049429408051523155
+      },
+      {
+        "side": 1,
+        "symbol": "002779.SZ",
+        "weight": 0.06006590801571847
+      },
+      {
+        "side": 1,
+        "symbol": "002798.SZ",
+        "weight": 0.05736912965669509
+      },
+      {
+        "side": 1,
+        "symbol": "002799.SZ",
+        "weight": 0.034196153632558624
+      },
+      {
+        "side": 1,
+        "symbol": "300374.SZ",
+        "weight": 0.06670208361891951
+      },
+      {
+        "side": 1,
+        "symbol": "300416.SZ",
+        "weight": 0.04521812797233318
+      },
+      {
+        "side": 1,
+        "symbol": "300467.SZ",
+        "weight": 0.05132389306991114
+      },
+      {
+        "side": 1,
+        "symbol": "600088.SS",
+        "weight": 0.037048518725537716
+      },
+      {
+        "side": 1,
+        "symbol": "600148.SS",
+        "weight": 0.05758863491528175
+      },
+      {
+        "side": 1,
+        "symbol": "600523.SS",
+        "weight": 0.05751111535711381
+      },
+      {
+        "side": 1,
+        "symbol": "600980.SS",
+        "weight": 0.032383133254375196
+      },
+      {
+        "side": 1,
+        "symbol": "603168.SS",
+        "weight": 0.04591287591795917
+      },
+      {
+        "side": 1,
+        "symbol": "603268.SS",
+        "weight": 0.06579420811106819
+      },
+      {
+        "side": 1,
+        "symbol": "603519.SS",
+        "weight": 0.05016852792551374
+      },
+      {
+        "side": 1,
+        "symbol": "603701.SS",
+        "weight": 0.05284837484180209
+      }
+    ],
+    "full_long": 1.0000000000000002,
+    "full_short": 0.0,
+    "long": 1.0000000000000002,
+    "short": 0.0,
+    "gross": 1.0000000000000002,
+    "net": 1.0000000000000002,
+    "cash": 0.0,
+    "reversed": false,
+    "neutral": false
+  },
+  "reserve": {
+    "date": "2021-01-08",
+    "active": true,
+    "arm": "SPLIT",
+    "percent": 0,
+    "mode": "reserve",
+    "decision": {
+      "score": 0.12294427056181789,
+      "main_long": true,
+      "heads": [
+        {
+          "seed": 42,
+          "step": 100,
+          "long": 0.38980847700416066,
+          "short": -0.24646659362602488,
+          "bias": -0.1117754802107811,
+          "score": 0.03156640316735468
+        },
+        {
+          "seed": 43,
+          "step": 14,
+          "long": 0.6925281119732873,
+          "short": -0.5417376602968804,
+          "bias": 0.01848720572888851,
+          "score": 0.16927765740529543
+        },
+        {
+          "seed": 44,
+          "step": 81,
+          "long": 0.5309405681634204,
+          "short": -0.42006123630706554,
+          "bias": 0.057109419256448746,
+          "score": 0.1679887511128036
+        }
+      ],
+      "flips": 0,
+      "omit": [
+        {
+          "rank": 3,
+          "side": -1,
+          "symbol": "600295.SS",
+          "score_without": 0.09621331670953975,
+          "difference": 0.02673095385227814,
+          "flip": false
+        },
+        {
+          "rank": 7,
+          "side": -1,
+          "symbol": "600827.SS",
+          "score_without": 0.1492741208426069,
+          "difference": -0.02632985028078902,
+          "flip": false
+        },
+        {
+          "rank": 2,
+          "side": -1,
+          "symbol": "600976.SS",
+          "score_without": 0.14554732819778685,
+          "difference": -0.022603057635968954,
+          "flip": false
+        },
+        {
+          "rank": 23,
+          "side": 1,
+          "symbol": "002782.SZ",
+          "score_without": 0.10227552909685123,
+          "difference": 0.020668741464966667,
+          "flip": false
+        },
+        {
+          "rank": 8,
+          "side": -1,
+          "symbol": "002242.SZ",
+          "score_without": 0.10237076737491475,
+          "difference": 0.02057350318690314,
+          "flip": false
+        }
+      ]
+    },
+    "facts": {
+      "slow_signed": 0.010871508363369515,
+      "opposed": false,
+      "five": {
+        "observed": 0.021738830128227308,
+        "limit": 0.020121304183675175,
+        "high": true,
+        "hedge": 0.0
+      },
+      "twenty": {
+        "observed": 0.013576511690341046,
+        "limit": 0.02077806001751139,
+        "high": false,
+        "hedge": 0.0
+      },
+      "loss": 0.1012684745893111,
+      "budget": 0.10341703493052701,
+      "minimum": 0.1012684745893111,
+      "at_depth": 0.1012684745893111,
+      "reason": "within_budget",
+      "protect": {
+        "PULSE": 0.0,
+        "DEPTH": 0.0,
+        "UNION": 0.0,
+        "SPLIT": 0.0,
+        "JACK": 0.0
+      },
+      "through": "2021-01-08",
+      "new_names": 3,
+      "t2_blend": 0.3333333333333333,
+      "short_shift": 0.1,
+      "jack_floor": 0.0,
+      "protection_before_supply": 0.0
+    },
+    "targets": [
+      {
+        "side": 1,
+        "symbol": "000020.SZ",
+        "weight": 0.05274168998876669
+      },
+      {
+        "side": 1,
+        "symbol": "000779.SZ",
+        "weight": 0.02711846225470585
+      },
+      {
+        "side": 1,
+        "symbol": "000985.SZ",
+        "weight": 0.05815218187483842
+      },
+      {
+        "side": 1,
+        "symbol": "002615.SZ",
+        "weight": 0.05374160250964588
+      },
+      {
+        "side": 1,
+        "symbol": "002652.SZ",
+        "weight": 0.0446859703057326
+      },
+      {
+        "side": 1,
+        "symbol": "002713.SZ",
+        "weight": 0.049429408051523155
+      },
+      {
+        "side": 1,
+        "symbol": "002779.SZ",
+        "weight": 0.06006590801571847
+      },
+      {
+        "side": 1,
+        "symbol": "002798.SZ",
+        "weight": 0.05736912965669509
+      },
+      {
+        "side": 1,
+        "symbol": "002799.SZ",
+        "weight": 0.034196153632558624
+      },
+      {
+        "side": 1,
+        "symbol": "300374.SZ",
+        "weight": 0.06670208361891951
+      },
+      {
+        "side": 1,
+        "symbol": "300416.SZ",
+        "weight": 0.04521812797233318
+      },
+      {
+        "side": 1,
+        "symbol": "300467.SZ",
+        "weight": 0.05132389306991114
+      },
+      {
+        "side": 1,
+        "symbol": "600088.SS",
+        "weight": 0.037048518725537716
+      },
+      {
+        "side": 1,
+        "symbol": "600148.SS",
+        "weight": 0.05758863491528175
+      },
+      {
+        "side": 1,
+        "symbol": "600523.SS",
+        "weight": 0.05751111535711381
+      },
+      {
+        "side": 1,
+        "symbol": "600980.SS",
+        "weight": 0.032383133254375196
+      },
+      {
+        "side": 1,
+        "symbol": "603168.SS",
+        "weight": 0.04591287591795917
+      },
+      {
+        "side": 1,
+        "symbol": "603268.SS",
+        "weight": 0.06579420811106819
+      },
+      {
+        "side": 1,
+        "symbol": "603519.SS",
+        "weight": 0.05016852792551374
+      },
+      {
+        "side": 1,
+        "symbol": "603701.SS",
+        "weight": 0.05284837484180209
+      }
+    ],
+    "full_long": 1.0000000000000002,
+    "full_short": 0.0,
+    "long": 1.0000000000000002,
+    "short": 0.0,
+    "gross": 1.0000000000000002,
+    "net": 1.0000000000000002,
+    "cash": 0.0,
+    "reversed": false,
+    "neutral": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "arms": [
+    "SHARE",
+    "MOVE",
+    "LIMIT",
+    "MAJ"
+  ],
+  "order_invariant": true,
+  "all_400_checked": true,
+  "prefix": true,
+  "steps": {
+    "42": 100,
+    "43": 14,
+    "44": 81
+  },
+  "paths": 256
+}

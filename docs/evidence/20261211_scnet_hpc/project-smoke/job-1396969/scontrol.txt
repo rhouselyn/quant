@@ -1,0 +1,31 @@
+JobId=1396969 JobName=quant-p6-bw-smoke
+   UserId=houselyn(629645) GroupId=houselyn(629645) MCS_label=N/A
+   Priority=1294 Nice=0 Account=houselyn QOS=user_houselyn
+   JobState=COMPLETED Reason=None Dependency=(null)
+   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:01:31 TimeLimit=00:15:00 TimeMin=00:08:00
+   SubmitTime=2026-12-11T00:55:58 EligibleTime=2026-12-11T00:55:58
+   AccrueTime=2026-12-11T00:55:58
+   StartTime=2026-12-11T00:58:07 EndTime=2026-12-11T00:59:38 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-11T00:58:07 Scheduler=Backfill
+   Partition=hx1hdtest AllocNode:Sid=zz-login03:807995
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=f11r3n06
+   BatchHost=f11r3n06
+   StepMgrEnabled=Yes
+   NumNodes=1 NumCPUs=16 NumTasks=16 CPUs/Task=1 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=16,mem=62208M,node=1,billing=16,gres/dcu=1
+   AllocTRES=cpu=16,mem=62208M,node=1,billing=16,gres/dcu=1
+   Socks/Node=* NtasksPerN:B:S:C=16:0:*:* CoreSpec=*
+   MinCPUsNode=16 MinMemoryCPU=3888M MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=OK Contiguous=0 Licenses=(null) Network=(null)
+   Command=/public/home/houselyn/quant-p6-bw-a003/run-p6-smoke.slurm
+   WorkDir=/public/home/houselyn/quant-p6-bw-a003
+   StdErr=/public/home/houselyn/quant-p6-bw-a003/slurm-1396969.err
+   StdIn=/dev/null
+   StdOut=/public/home/houselyn/quant-p6-bw-a003/slurm-1396969.out
+   GresEnforceBind=Yes
+   TresPerNode=gres/dcu:1
+   
+

@@ -1,0 +1,11 @@
+{
+  "arms": [
+    "XBOTH",
+    "XSYNC"
+  ],
+  "files": {
+    "test_scenarios.parquet": "77ea8a9cb6fa5fc98d30c362816ca1c163fee2227618637ab94e4c0eb5f69030",
+    "test_allocation.parquet": "066fe29c00c5f4073020e54d47b92ae21eaacab8cd5ab4c071c10ea9ce0eafa2",
+    "test_intents.parquet": "ea42dace6508e9f89a9d0a26818ac93bf71372cd7c659fc127e45cdf3dbfc926"
+  }
+}

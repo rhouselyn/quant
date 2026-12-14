@@ -1,0 +1,10 @@
+{
+  "arms": [
+    "PLAN"
+  ],
+  "files": {
+    "test_allocation.parquet": "90ea5eded18b00faeb30d4fba026d28be4f88954d9e5e0e29132906ca098cdd1",
+    "test_intents.parquet": "cc595a51712fbab29f5518af65af7dfe1aac93f3e6c2d332db7458c1fa4c0279",
+    "test_scenarios.parquet": "b981419f101d0d5f5b73599bfa647895e41b74d7bb6becbbcbb3478b5868b5ac"
+  }
+}

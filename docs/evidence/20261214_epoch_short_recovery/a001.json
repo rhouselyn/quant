@@ -1,0 +1,142 @@
+{
+  "jobs_hash": "fcbdf2f9d1c08ebad5f2302775c78d16fd6c6f55e994406cfb14f717c95e932b",
+  "manifest": "750cf175dec2d99a3e8ba75a699f25f0b2f9e41a8519dd3a2f5b6d4a132e5cad",
+  "receipts": {
+    "epoch_short_a001_preflight": {
+      "state": {
+        "id": "epoch_short_a001_preflight",
+        "attempt": "epoch_short-a001",
+        "job_digest": "511cf33d2eceecf9d7869001dbd6dd3679fa56bb534c3555622a5d53d1cec0dc",
+        "state": "done",
+        "worker": {
+          "pid": 15140,
+          "create_time": 1797107530.643854
+        },
+        "heartbeat": 1797226687.7193215,
+        "child": {
+          "pid": 36632,
+          "create_time": 1797226663.3300657
+        },
+        "command_index": 0,
+        "exit_codes": [
+          0
+        ],
+        "missing_outputs": [],
+        "finished_at": 1797226687.7183223
+      },
+      "log_sha256": "2ffc0e40da1d3eba28028802c5dc9d957e301a6f0a07cf3be24c0fa523681abb",
+      "receipt": {
+        "exit_code": 0,
+        "finished_at": 1797226687.6295843,
+        "job_digest": "511cf33d2eceecf9d7869001dbd6dd3679fa56bb534c3555622a5d53d1cec0dc"
+      },
+      "outputs": {
+        "ready.json": "f5ac0c1851ea561887badd3cf4644dd177bef5f9502ad1d1d1a2c19a7e96ff18"
+      }
+    },
+    "epoch_short_a001_plan_validation": {
+      "state": {
+        "id": "epoch_short_a001_plan_validation",
+        "attempt": "epoch_short-a001",
+        "job_digest": "91ac85634dd6f8f830890d0a79d9199e98ffabbe9f97bea0617a0e45c8fafe37",
+        "state": "failed",
+        "worker": {
+          "pid": 15140,
+          "create_time": 1797107530.643854
+        },
+        "heartbeat": 1797226715.303566,
+        "child": null,
+        "command_index": 0,
+        "exit_codes": [
+          1
+        ],
+        "missing_outputs": [
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\epoch_short_v1\\a001\\validation_lock.json",
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\epoch_short_v1\\a001\\validation_scenarios.parquet",
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\epoch_short_v1\\a001\\validation_intents.parquet",
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\epoch_short_v1\\a001\\validation_allocation.parquet",
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\epoch_short_v1\\a001\\validation_shadows.parquet",
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\epoch_short_v1\\a001\\validation_p6_audit.parquet"
+        ],
+        "finished_at": 1797226715.301565
+      },
+      "log_sha256": "02954865e48cfc40eea8ca9ac78124a7c9e65a7e57f743ea233501499532d8c0",
+      "exception": [
+        "  File \"C:\\Users\\14815\\Projects\\quant\\outputs\\epoch_short_v1\\a001\\source\\direction_trial.py\", line 79, in plan",
+        "    fixed.seal(phase,arms,self.design(phase,arms))",
+        "                          ^^^^^^^^^^^^^^^^^^^^^^^",
+        "  File \"C:\\Users\\14815\\Projects\\quant\\outputs\\epoch_short_v1\\a001\\source\\run_epoch_short.py\", line 182, in design",
+        "    obs = observations(panel,roster,tape,pools,side)",
+        "          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+        "  File \"C:\\Users\\14815\\Projects\\quant\\outputs\\epoch_short_v1\\a001\\source\\run_epoch_short.py\", line 148, in observations",
+        "    baseline = legs.hedge(up,trend,loss,moves[:,pool.original].mean(1))",
+        "               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+        "  File \"C:\\Users\\14815\\Projects\\quant\\outputs\\epoch_short_v1\\a001\\source\\leg_trial.py\", line 50, in hedge",
+        "    h = c.slim.guards(*args)['protect']['SPLIT']",
+        "        ^^^^^^^^^^^^^^^^^^^^",
+        "  File \"C:\\Users\\14815\\Projects\\quant\\outputs\\epoch_short_v1\\a001\\source\\root_slim.py\", line 185, in guards",
+        "    against = number(slow)<0.",
+        "              ^^^^^^^^^^^^",
+        "  File \"C:\\Users\\14815\\Projects\\quant\\outputs\\epoch_short_v1\\a001\\source\\root_slim.py\", line 63, in number",
+        "    raise ValueError(\"numeric value required\")",
+        "ValueError: numeric value required"
+      ]
+    },
+    "epoch_short_a001_settle_validation": {
+      "state": {
+        "id": "epoch_short_a001_settle_validation",
+        "attempt": "epoch_short-a001",
+        "job_digest": "780d31e709d8c34b957253c7e5ae825d882374420a206b8f6aaa8225c5e48f09",
+        "state": "BLOCKED",
+        "worker": {
+          "pid": 15140,
+          "create_time": 1797107530.643854
+        },
+        "heartbeat": 1797226717.8411741,
+        "reason": "dependency failed"
+      }
+    },
+    "epoch_short_a001_plan_test": {
+      "state": {
+        "id": "epoch_short_a001_plan_test",
+        "attempt": "epoch_short-a001",
+        "job_digest": "e781e16999659e6a98b8c816fd406ab2edc00c6108c8a4b72b1ef887835c4eb4",
+        "state": "BLOCKED",
+        "worker": {
+          "pid": 15140,
+          "create_time": 1797107530.643854
+        },
+        "heartbeat": 1797226746.1895916,
+        "reason": "dependency failed"
+      }
+    },
+    "epoch_short_a001_settle_test": {
+      "state": {
+        "id": "epoch_short_a001_settle_test",
+        "attempt": "epoch_short-a001",
+        "job_digest": "1380ab4591109a457d953871a9cb945732abe7f8f87af38f75ee0cd9ae3e723b",
+        "state": "BLOCKED",
+        "worker": {
+          "pid": 15140,
+          "create_time": 1797107530.643854
+        },
+        "heartbeat": 1797226746.200619,
+        "reason": "dependency failed"
+      }
+    },
+    "epoch_short_a001_report": {
+      "state": {
+        "id": "epoch_short_a001_report",
+        "attempt": "epoch_short-a001",
+        "job_digest": "2dc027f014f8363b729c8171e6ed4ce14c228edf225e3d4746653466d62e622f",
+        "state": "BLOCKED",
+        "worker": {
+          "pid": 15140,
+          "create_time": 1797107530.643854
+        },
+        "heartbeat": 1797226775.212481,
+        "reason": "dependency failed"
+      }
+    }
+  }
+}

@@ -1,0 +1,1154 @@
+{
+  "coverage": {
+    "validation_L": {
+      "raw": 473,
+      "unique": 281
+    },
+    "test_L": {
+      "raw": 405,
+      "unique": 240
+    },
+    "validation_S": {
+      "raw": 358,
+      "unique": 219
+    },
+    "test_S": {
+      "raw": 306,
+      "unique": 185
+    }
+  },
+  "matching_both": {
+    "L": [
+      {
+        "source": "outputs/long_specialist_reserve_v1/a001/phase_weeks.parquet",
+        "spec": {
+          "arm": "RESERVED"
+        },
+        "validation": {
+          "10": [
+            0.23973902005443923,
+            49.55292940694468,
+            0.24942686019579774,
+            0.9222587319655933
+          ],
+          "30": [
+            0.16365936734827657,
+            37.13910304087823,
+            0.27303913067407937,
+            0.6913939642340093
+          ]
+        },
+        "history": {
+          "10": [
+            0.2407856512808796,
+            48.928005449263566,
+            0.27241270868231937,
+            0.9554561025111088
+          ],
+          "30": [
+            0.17164480168975346,
+            37.67328012826539,
+            0.3029237743847426,
+            0.7361720094076933
+          ]
+        },
+        "validation_returns_sha": "06b36e6151b1cecb9f4facbbb9d82b3e3c922cdceb7ad3e6da6750bc6675f17d"
+      },
+      {
+        "source": "outputs/rolling_anchor_seeds_v1/report/weekly.parquet",
+        "spec": {
+          "phase": "period",
+          "arm": "PAIR_REPLACE_full",
+          "seed": "43",
+          "book": "L20"
+        },
+        "validation": {
+          "10": [
+            0.25432104152730495,
+            52.60298717998011,
+            0.24853956951609457,
+            0.9336358790525842
+          ],
+          "30": [
+            0.1839962911217661,
+            41.29757090537081,
+            0.27487787356261406,
+            0.7327933126846574
+          ]
+        },
+        "history": {
+          "10": [
+            0.25269904113814523,
+            51.288474702084216,
+            0.23918627458029296,
+            0.9649000653138475
+          ],
+          "30": [
+            0.18568311890959768,
+            40.505769249954184,
+            0.25498323478441154,
+            0.7619312709871344
+          ]
+        },
+        "validation_returns_sha": "31279f7a2bf0be332e90a61df12fcdaadfe423a4161d9befc737ea5016dc313c"
+      }
+    ],
+    "S": []
+  },
+  "ambiguous": 794,
+  "eligible_files": 263,
+  "sources": {
+    "outputs/active_risk_projection_v1/a001/test_weeks.parquet": {
+      "rows": 3540,
+      "has_entry_exit_time": true
+    },
+    "outputs/active_risk_projection_v1/a001/validation_weeks.parquet": {
+      "rows": 2754,
+      "has_entry_exit_time": true
+    },
+    "outputs/affine_projection_v1/a001/test_weeks.parquet": {
+      "rows": 1180,
+      "has_entry_exit_time": true
+    },
+    "outputs/affine_projection_v1/a001/validation_weeks.parquet": {
+      "rows": 1224,
+      "has_entry_exit_time": true
+    },
+    "outputs/anchor_judge_seeds_v1/report/weekly.parquet": {
+      "rows": 64800,
+      "has_entry_exit_time": true
+    },
+    "outputs/anchor_linear_seeds_v1/report/weekly.parquet": {
+      "rows": 75600,
+      "has_entry_exit_time": true
+    },
+    "outputs/announcement_drift_v1/a001/test_weeks.parquet": {
+      "rows": 2950,
+      "has_entry_exit_time": true
+    },
+    "outputs/announcement_drift_v1/a001/validation_weeks.parquet": {
+      "rows": 2754,
+      "has_entry_exit_time": true
+    },
+    "outputs/architecture_ballots_v1/a001/test_weeks.parquet": {
+      "rows": 1770,
+      "has_entry_exit_time": true
+    },
+    "outputs/architecture_ballots_v1/a001/validation_weeks.parquet": {
+      "rows": 2754,
+      "has_entry_exit_time": true
+    },
+    "outputs/b0_long_p6_short_v1/weekly.parquet": {
+      "rows": 1770,
+      "has_entry_exit_time": true
+    },
+    "outputs/b0_p6_frozen_bce_transfer_v1/report/weekly.parquet": {
+      "rows": 3396,
+      "has_entry_exit_time": false
+    },
+    "outputs/backbone_complementarity_probe_v1/weekly.parquet": {
+      "rows": 2360,
+      "has_entry_exit_time": true
+    },
+    "outputs/backbone_complementarity_v1/weekly.parquet": {
+      "rows": 9528,
+      "has_entry_exit_time": true
+    },
+    "outputs/backbone_pair_v1/report/weekly.parquet": {
+      "rows": 8100,
+      "has_entry_exit_time": true
+    },
+    "outputs/backbone_ranknet_legs_v1/weekly.parquet": {
+      "rows": 18880,
+      "has_entry_exit_time": true
+    },
+    "outputs/backbone_ranknet_seeds_v1/weekly.parquet": {
+      "rows": 11888,
+      "has_entry_exit_time": true
+    },
+    "outputs/backbone_short_ranknet_transition_v1/weekly.parquet": {
+      "rows": 9440,
+      "has_entry_exit_time": true
+    },
+    "outputs/backbone_short_ranknet_v1/weekly.parquet": {
+      "rows": 14160,
+      "has_entry_exit_time": true
+    },
+    "outputs/basket_likelihood_v1/a002/test_weeks.parquet": {
+      "rows": 1180,
+      "has_entry_exit_time": true
+    },
+    "outputs/basket_likelihood_v1/a002/validation_weeks.parquet": {
+      "rows": 1530,
+      "has_entry_exit_time": true
+    },
+    "outputs/bce_factor_audit_v1/weekly.parquet": {
+      "rows": 14716,
+      "has_entry_exit_time": false
+    },
+    "outputs/bce_fixed5_ensemble_p6_v1/weekly.parquet": {
+      "rows": 4528,
+      "has_entry_exit_time": false
+    },
+    "outputs/bce_fixed5_ensemble_v1/weekly.parquet": {
+      "rows": 3396,
+      "has_entry_exit_time": false
+    },
+    "outputs/bce_fixed5_seeds_v1/weekly.parquet": {
+      "rows": 6792,
+      "has_entry_exit_time": false
+    },
+    "outputs/bce_old_selector_transfer_v1/weekly.parquet": {
+      "rows": 13584,
+      "has_entry_exit_time": false
+    },
+    "outputs/bce_resample_low_grid_full_v1/weekly.parquet": {
+      "rows": 12452,
+      "has_entry_exit_time": false
+    },
+    "outputs/bce_resample_low_grid_v1/weekly.parquet": {
+      "rows": 4528,
+      "has_entry_exit_time": false
+    },
+    "outputs/bce_resample_steps_v1/weekly.parquet": {
+      "rows": 4528,
+      "has_entry_exit_time": false
+    },
+    "outputs/bce_resample_strength_v1/weekly.parquet": {
+      "rows": 5660,
+      "has_entry_exit_time": false
+    },
+    "outputs/bce_state_channel_v1/weekly.parquet": {
+      "rows": 4720,
+      "has_entry_exit_time": true
+    },
+    "outputs/breadth_guard_v1/a002/test_weeks.parquet": {
+      "rows": 590,
+      "has_entry_exit_time": true
+    },
+    "outputs/breadth_guard_v1/a002/validation_weeks.parquet": {
+      "rows": 1530,
+      "has_entry_exit_time": true
+    },
+    "outputs/breadth_payoffs_v1/a003/test_weeks.parquet": {
+      "rows": 1180,
+      "has_entry_exit_time": true
+    },
+    "outputs/breadth_payoffs_v1/a003/validation_weeks.parquet": {
+      "rows": 2754,
+      "has_entry_exit_time": true
+    },
+    "outputs/calendar_payoffs_v1/a001/test_weeks.parquet": {
+      "rows": 1180,
+      "has_entry_exit_time": true
+    },
+    "outputs/calendar_payoffs_v1/a001/validation_weeks.parquet": {
+      "rows": 1530,
+      "has_entry_exit_time": true
+    },
+    "outputs/characteristic_books_v1/a001/test_weeks.parquet": {
+      "rows": 590,
+      "has_entry_exit_time": true
+    },
+    "outputs/characteristic_books_v1/a001/validation_weeks.parquet": {
+      "rows": 4284,
+      "has_entry_exit_time": true
+    },
+    "outputs/complementary_books_v1/weekly.parquet": {
+      "rows": 160250,
+      "has_entry_exit_time": true
+    },
+    "outputs/constituent_tail_v1/a001/test_weeks.parquet": {
+      "rows": 590,
+      "has_entry_exit_time": true
+    },
+    "outputs/constituent_tail_v1/a001/validation_weeks.parquet": {
+      "rows": 2142,
+      "has_entry_exit_time": true
+    },
+    "outputs/constituent_tail_v1/a002/test_weeks.parquet": {
+      "rows": 590,
+      "has_entry_exit_time": true
+    },
+    "outputs/constituent_tail_v1/a002/validation_weeks.parquet": {
+      "rows": 2142,
+      "has_entry_exit_time": true
+    },
+    "outputs/context_books_v1/a001/test_weeks.parquet": {
+      "rows": 590,
+      "has_entry_exit_time": true
+    },
+    "outputs/context_books_v1/a001/validation_weeks.parquet": {
+      "rows": 1530,
+      "has_entry_exit_time": true
+    },
+    "outputs/cost_basis_v1/a001/test_weeks.parquet": {
+      "rows": 1180,
+      "has_entry_exit_time": true
+    },
+    "outputs/cost_basis_v1/a001/validation_weeks.parquet": {
+      "rows": 1836,
+      "has_entry_exit_time": true
+    },
+    "outputs/cost_reserve_v1/a001/test_weeks.parquet": {
+      "rows": 2360,
+      "has_entry_exit_time": true
+    },
+    "outputs/cost_reserve_v1/a001/validation_weeks.parquet": {
+      "rows": 1224,
+      "has_entry_exit_time": true
+    },
+    "outputs/credit_recalibration_v1/a001/test_weeks.parquet": {
+      "rows": 590,
+      "has_entry_exit_time": true
+    },
+    "outputs/credit_recalibration_v1/a001/validation_weeks.parquet": {
+      "rows": 1224,
+      "has_entry_exit_time": true
+    },
+    "outputs/cross_rank_expert_v1/a001/test_weeks.parquet": {
+      "rows": 1180,
+      "has_entry_exit_time": true
+    },
+    "outputs/cross_rank_expert_v1/a001/validation_weeks.parquet": {
+      "rows": 1836,
+      "has_entry_exit_time": true
+    },
+    "outputs/daily_conv_v1/a001/test_weeks.parquet": {
+      "rows": 1180,
+      "has_entry_exit_time": true
+    },
+    "outputs/daily_conv_v1/a001/validation_weeks.parquet": {
+      "rows": 1836,
+      "has_entry_exit_time": true
+    },
+    "outputs/delayed_expert_allocation_v1/a001/test_weeks.parquet": {
+      "rows": 590,
+      "has_entry_exit_time": true
+    },
+    "outputs/delayed_expert_allocation_v1/a001/validation_weeks.parquet": {
+      "rows": 1224,
+      "has_entry_exit_time": true
+    },
+    "outputs/direction_head_v1/a001/test_weeks.parquet": {
+      "rows": 590,
+      "has_entry_exit_time": true
+    },
+    "outputs/direction_head_v1/a001/validation_weeks.parquet": {
+      "rows": 2754,
+      "has_entry_exit_time": true
+    },
+    "outputs/dyt_cs_followup_v1/report/weekly.parquet": {
+      "rows": 64800,
+      "has_entry_exit_time": true
+    },
+    "outputs/dyt_cs_industry_v1/report/weekly.parquet": {
+      "rows": 40500,
+      "has_entry_exit_time": true
+    },
+    "outputs/dyt_cs_v1/report/weekly.parquet": {
+      "rows": 40500,
+      "has_entry_exit_time": true
+    },
+    "outputs/ensemble_frozen_bce_v1/weekly.parquet": {
+      "rows": 8260,
+      "has_entry_exit_time": true
+    },
+    "outputs/equal_weight_model_books_v1/report/weekly.parquet": {
+      "rows": 4074,
+      "has_entry_exit_time": true
+    },
+    "outputs/expert_consensus_v1/a001/test_weeks.parquet": {
+      "rows": 590,
+      "has_entry_exit_time": true
+    },
+    "outputs/expert_consensus_v1/a001/validation_weeks.parquet": {
+      "rows": 1224,
+      "has_entry_exit_time": true
+    },
+    "outputs/expert_router_v1/a001/test_weeks.parquet": {
+      "rows": 590,
+      "has_entry_exit_time": true
+    },
+    "outputs/expert_router_v1/a001/validation_weeks.parquet": {
+      "rows": 1836,
+      "has_entry_exit_time": true
+    },
+    "outputs/exposure_vintage_v1/a001/test_weeks.parquet": {
+      "rows": 1180,
+      "has_entry_exit_time": true
+    },
+    "outputs/exposure_vintage_v1/a001/validation_weeks.parquet": {
+      "rows": 2142,
+      "has_entry_exit_time": true
+    },
+    "outputs/factor_codebook_v1/a001/test_weeks.parquet": {
+      "rows": 590,
+      "has_entry_exit_time": true
+    },
+    "outputs/factor_codebook_v1/a001/validation_weeks.parquet": {
+      "rows": 1836,
+      "has_entry_exit_time": true
+    },
+    "outputs/family_conviction_v1/a001/test_weeks.parquet": {
+      "rows": 590,
+      "has_entry_exit_time": true
+    },
+    "outputs/family_conviction_v1/a001/validation_weeks.parquet": {
+      "rows": 1836,
+      "has_entry_exit_time": true
+    },
+    "outputs/family_risk_v1/a001/test_weeks.parquet": {
+      "rows": 590,
+      "has_entry_exit_time": true
+    },
+    "outputs/family_risk_v1/a001/validation_weeks.parquet": {
+      "rows": 1530,
+      "has_entry_exit_time": true
+    },
+    "outputs/finance_faithful_v1/report/weekly.parquet": {
+      "rows": 45000,
+      "has_entry_exit_time": true
+    },
+    "outputs/finance_return_v1/report/weekly.parquet": {
+      "rows": 45000,
+      "has_entry_exit_time": true
+    },
+    "outputs/funding_curve_v1/a001/test_weeks.parquet": {
+      "rows": 590,
+      "has_entry_exit_time": true
+    },
+    "outputs/funding_curve_v1/a001/validation_weeks.parquet": {
+      "rows": 1836,
+      "has_entry_exit_time": true
+    },
+    "outputs/gaussian_cost_v1/a001/validation_weeks.parquet": {
+      "rows": 918,
+      "has_entry_exit_time": true
+    },
+    "outputs/gaussian_direction_v1/a001/validation_weeks.parquet": {
+      "rows": 918,
+      "has_entry_exit_time": true
+    },
+    "outputs/group_fox_v1/report/weekly.parquet": {
+      "rows": 36000,
+      "has_entry_exit_time": true
+    },
+    "outputs/grouped_ffn_ap_single_seed_v1/report/weekly.parquet": {
+      "rows": 36000,
+      "has_entry_exit_time": true
+    },
+    "outputs/grouped_ffn_single_seed_v1/report/weekly.parquet": {
+      "rows": 27000,
+      "has_entry_exit_time": true
+    },
+    "outputs/horizon_votes_v1/a001/test_weeks.parquet": {
+      "rows": 1180,
+      "has_entry_exit_time": true
+    },
+    "outputs/horizon_votes_v1/a001/validation_weeks.parquet": {
+      "rows": 918,
+      "has_entry_exit_time": true
+    },
+    "outputs/hybrid_benchmark_v1/a001/test_weeks.parquet": {
+      "rows": 590,
+      "has_entry_exit_time": true
+    },
+    "outputs/hybrid_benchmark_v1/a001/validation_weeks.parquet": {
+      "rows": 306,
+      "has_entry_exit_time": true
+    },
+    "outputs/hybrid_specialist_ablation_v1/a001/test_weeks.parquet": {
+      "rows": 1180,
+      "has_entry_exit_time": true
+    },
+    "outputs/hybrid_specialist_ablation_v1/a001/validation_weeks.parquet": {
+      "rows": 1836,
+      "has_entry_exit_time": true
+    },
+    "outputs/improved_short_routing_v1/a001/test_weeks.parquet": {
+      "rows": 590,
+      "has_entry_exit_time": true
+    },
+    "outputs/improved_short_routing_v1/a001/validation_weeks.parquet": {
+      "rows": 1530,
+      "has_entry_exit_time": true
+    },
+    "outputs/incumbent_challenges_v1/a001/test_weeks.parquet": {
+      "rows": 1180,
+      "has_entry_exit_time": true
+    },
+    "outputs/incumbent_challenges_v1/a001/validation_weeks.parquet": {
+      "rows": 1530,
+      "has_entry_exit_time": true
+    },
+    "outputs/index_futures_curve_v1/a001/test_weeks.parquet": {
+      "rows": 590,
+      "has_entry_exit_time": true
+    },
+    "outputs/index_futures_curve_v1/a001/validation_weeks.parquet": {
+      "rows": 1224,
+      "has_entry_exit_time": true
+    },
+    "outputs/industry_allocation_v1/report/weekly.parquet": {
+      "rows": 21600,
+      "has_entry_exit_time": false
+    },
+    "outputs/industry_attention_v1/report/weekly.parquet": {
+      "rows": 3600,
+      "has_entry_exit_time": false
+    },
+    "outputs/industry_attention_width64_dynamic_v1/report/weekly.parquet": {
+      "rows": 8100,
+      "has_entry_exit_time": false
+    },
+    "outputs/industry_attention_width64_v1/report/weekly.parquet": {
+      "rows": 6300,
+      "has_entry_exit_time": false
+    },
+    "outputs/industry_cluster_moe_v1/report/weekly.parquet": {
+      "rows": 36000,
+      "has_entry_exit_time": true
+    },
+    "outputs/industry_freeze10_v1/report/weekly.parquet": {
+      "rows": 81900,
+      "has_entry_exit_time": false
+    },
+    "outputs/industry_full_sign_v1/report/weekly.parquet": {
+      "rows": 5400,
+      "has_entry_exit_time": true
+    },
+    "outputs/industry_joint_risk_v1/report/weekly.parquet": {
+      "rows": 5400,
+      "has_entry_exit_time": false
+    },
+    "outputs/industry_long_oracle_v1/report/weekly.parquet": {
+      "rows": 3600,
+      "has_entry_exit_time": true
+    },
+    "outputs/industry_mlp64_binary_v1/report/weekly.parquet": {
+      "rows": 7200,
+      "has_entry_exit_time": false
+    },
+    "outputs/industry_mlp_fee_v1/report/weekly.parquet": {
+      "rows": 8100,
+      "has_entry_exit_time": false
+    },
+    "outputs/industry_mlp_joint_fee_matched_v1/report/weekly.parquet": {
+      "rows": 8100,
+      "has_entry_exit_time": false
+    },
+    "outputs/industry_mlp_joint_v1/report/weekly.parquet": {
+      "rows": 3600,
+      "has_entry_exit_time": false
+    },
+    "outputs/industry_mlp_mse_fee_matched_v1/report/weekly.parquet": {
+      "rows": 8100,
+      "has_entry_exit_time": false
+    },
+    "outputs/industry_mlp_v1/report/weekly.parquet": {
+      "rows": 3600,
+      "has_entry_exit_time": false
+    },
+    "outputs/industry_mlp_width64_joint_v1/report/weekly.parquet": {
+      "rows": 3600,
+      "has_entry_exit_time": false
+    },
+    "outputs/industry_mlp_width64_v1/report/weekly.parquet": {
+      "rows": 3600,
+      "has_entry_exit_time": false
+    },
+    "outputs/industry_oracle_v1/report/weekly.parquet": {
+      "rows": 1800,
+      "has_entry_exit_time": false
+    },
+    "outputs/industry_sign_loss_v1/report/weekly.parquet": {
+      "rows": 5400,
+      "has_entry_exit_time": true
+    },
+    "outputs/industry_tails_v1/report/weekly.parquet": {
+      "rows": 43200,
+      "has_entry_exit_time": false
+    },
+    "outputs/kit_risk_replay_v1/weekly.parquet": {
+      "rows": 4050,
+      "has_entry_exit_time": true
+    },
+    "outputs/kit_transfer_seed_v1/report/weekly.parquet": {
+      "rows": 144000,
+      "has_entry_exit_time": true
+    },
+    "outputs/kit_transfer_v1/report/weekly.parquet": {
+      "rows": 36000,
+      "has_entry_exit_time": true
+    },
+    "outputs/linear_seed_ensemble_v1/report/weekly.parquet": {
+      "rows": 32400,
+      "has_entry_exit_time": true
+    },
+    "outputs/log_growth_v1/a001/validation_weeks.parquet": {
+      "rows": 1530,
+      "has_entry_exit_time": true
+    },
+    "outputs/long_specialist_reserve_v1/a001/test_weeks.parquet": {
+      "rows": 2950,
+      "has_entry_exit_time": true
+    },
+    "outputs/long_specialist_reserve_v1/a001/validation_weeks.parquet": {
+      "rows": 1530,
+      "has_entry_exit_time": true
+    },
+    "outputs/longshort_cost_attribution_v1/report/weekly.parquet": {
+      "rows": 10800,
+      "has_entry_exit_time": false
+    },
+    "outputs/longshort_cost_v1/report/weekly.parquet": {
+      "rows": 10800,
+      "has_entry_exit_time": false
+    },
+    "outputs/longshort_prediction_v1/report/weekly.parquet": {
+      "rows": 30600,
+      "has_entry_exit_time": false
+    },
+    "outputs/longshort_ratio_rules_v1/report/weekly.parquet": {
+      "rows": 29700,
+      "has_entry_exit_time": false
+    },
+    "outputs/longshort_two_heads_v1/report/weekly.parquet": {
+      "rows": 30600,
+      "has_entry_exit_time": false
+    },
+    "outputs/longshort_width32_v1/report/weekly.parquet": {
+      "rows": 1800,
+      "has_entry_exit_time": false
+    },
+    "outputs/m6_history_v1/report_1/weekly.parquet": {
+      "rows": 108000,
+      "has_entry_exit_time": true
+    },
+    "outputs/m6_history_v1/report_2/weekly.parquet": {
+      "rows": 72000,
+      "has_entry_exit_time": true
+    },
+    "outputs/margin_flows_v1/a001/test_weeks.parquet": {
+      "rows": 1180,
+      "has_entry_exit_time": true
+    },
+    "outputs/margin_flows_v1/a001/validation_weeks.parquet": {
+      "rows": 1530,
+      "has_entry_exit_time": true
+    },
+    "outputs/marked_sleeves_v1/a001/test_weeks.parquet": {
+      "rows": 590,
+      "has_entry_exit_time": true
+    },
+    "outputs/marked_sleeves_v1/a001/validation_weeks.parquet": {
+      "rows": 1836,
+      "has_entry_exit_time": true
+    },
+    "outputs/market_bar_v1/a001/test_weeks.parquet": {
+      "rows": 590,
+      "has_entry_exit_time": true
+    },
+    "outputs/market_bar_v1/a001/validation_weeks.parquet": {
+      "rows": 2142,
+      "has_entry_exit_time": true
+    },
+    "outputs/matched_opportunities_v1/a001/test_weeks.parquet": {
+      "rows": 590,
+      "has_entry_exit_time": true
+    },
+    "outputs/matched_opportunities_v1/a001/validation_weeks.parquet": {
+      "rows": 2754,
+      "has_entry_exit_time": true
+    },
+    "outputs/matched_single_sides_v1/a001/test_weeks.parquet": {
+      "rows": 590,
+      "has_entry_exit_time": true
+    },
+    "outputs/matched_single_sides_v1/a001/validation_weeks.parquet": {
+      "rows": 3366,
+      "has_entry_exit_time": true
+    },
+    "outputs/model_extensions_v1/report/weekly.parquet": {
+      "rows": 36000,
+      "has_entry_exit_time": true
+    },
+    "outputs/multiview_bridge_v1/weekly.parquet": {
+      "rows": 13570,
+      "has_entry_exit_time": true
+    },
+    "outputs/native_case_returns_v1/a001/test_weeks.parquet": {
+      "rows": 590,
+      "has_entry_exit_time": true
+    },
+    "outputs/native_case_returns_v1/a001/validation_weeks.parquet": {
+      "rows": 1530,
+      "has_entry_exit_time": true
+    },
+    "outputs/native_expectiles_v1/a001/test_weeks.parquet": {
+      "rows": 590,
+      "has_entry_exit_time": true
+    },
+    "outputs/native_expectiles_v1/a001/validation_weeks.parquet": {
+      "rows": 1530,
+      "has_entry_exit_time": true
+    },
+    "outputs/native_holding_horizon_v1/a001/test_weeks.parquet": {
+      "rows": 590,
+      "has_entry_exit_time": true
+    },
+    "outputs/native_holding_horizon_v1/a001/validation_weeks.parquet": {
+      "rows": 1530,
+      "has_entry_exit_time": true
+    },
+    "outputs/native_payoff_margin_v1/a001/test_weeks.parquet": {
+      "rows": 590,
+      "has_entry_exit_time": true
+    },
+    "outputs/native_payoff_margin_v1/a001/validation_weeks.parquet": {
+      "rows": 1836,
+      "has_entry_exit_time": true
+    },
+    "outputs/native_policy_trees_v1/a001/test_weeks.parquet": {
+      "rows": 590,
+      "has_entry_exit_time": true
+    },
+    "outputs/native_policy_trees_v1/a001/validation_weeks.parquet": {
+      "rows": 1224,
+      "has_entry_exit_time": true
+    },
+    "outputs/native_sleeves_v1/a001/test_weeks.parquet": {
+      "rows": 590,
+      "has_entry_exit_time": true
+    },
+    "outputs/native_sleeves_v1/a001/validation_weeks.parquet": {
+      "rows": 2142,
+      "has_entry_exit_time": true
+    },
+    "outputs/native_twins_v1/a001/test_weeks.parquet": {
+      "rows": 590,
+      "has_entry_exit_time": true
+    },
+    "outputs/native_twins_v1/a001/validation_weeks.parquet": {
+      "rows": 1530,
+      "has_entry_exit_time": true
+    },
+    "outputs/net_wealth_books_v1/a001/test_weeks.parquet": {
+      "rows": 590,
+      "has_entry_exit_time": true
+    },
+    "outputs/net_wealth_books_v1/a001/validation_weeks.parquet": {
+      "rows": 3978,
+      "has_entry_exit_time": true
+    },
+    "outputs/offshore_equity_v1/a001/test_weeks.parquet": {
+      "rows": 1770,
+      "has_entry_exit_time": true
+    },
+    "outputs/offshore_equity_v1/a001/validation_weeks.parquet": {
+      "rows": 2754,
+      "has_entry_exit_time": true
+    },
+    "outputs/option_demand_v1/a001/test_weeks.parquet": {
+      "rows": 590,
+      "has_entry_exit_time": true
+    },
+    "outputs/option_demand_v1/a001/validation_weeks.parquet": {
+      "rows": 1530,
+      "has_entry_exit_time": true
+    },
+    "outputs/overseas_risk_v1/a001/test_weeks.parquet": {
+      "rows": 590,
+      "has_entry_exit_time": true
+    },
+    "outputs/overseas_risk_v1/a001/validation_weeks.parquet": {
+      "rows": 1530,
+      "has_entry_exit_time": true
+    },
+    "outputs/p4_global_pair_v1/report/weekly.parquet": {
+      "rows": 8100,
+      "has_entry_exit_time": true
+    },
+    "outputs/p4_muon_seeds_v1/report/weekly.parquet": {
+      "rows": 32400,
+      "has_entry_exit_time": true
+    },
+    "outputs/p4_p6_short_ranknet_v1/weekly.parquet": {
+      "rows": 14160,
+      "has_entry_exit_time": true
+    },
+    "outputs/p6_global_pair_v1/report/weekly.parquet": {
+      "rows": 8100,
+      "has_entry_exit_time": true
+    },
+    "outputs/p6_linear_bce48_transfer_v1/weekly.parquet": {
+      "rows": 5900,
+      "has_entry_exit_time": true
+    },
+    "outputs/p6_linear_five_encoder_bce_v1/weekly.parquet": {
+      "rows": 4720,
+      "has_entry_exit_time": true
+    },
+    "outputs/p6_linear_frozen_bce_v1/weekly.parquet": {
+      "rows": 4720,
+      "has_entry_exit_time": true
+    },
+    "outputs/p6_linear_native_bce443_v1/weekly.parquet": {
+      "rows": 5900,
+      "has_entry_exit_time": true
+    },
+    "outputs/p6_linear_short_ranknet_v1/weekly.parquet": {
+      "rows": 17700,
+      "has_entry_exit_time": true
+    },
+    "outputs/p6_matched_bce_postfreeze_v1/weekly.parquet": {
+      "rows": 6792,
+      "has_entry_exit_time": false
+    },
+    "outputs/p6_matched_bce_v1/weekly.parquet": {
+      "rows": 6792,
+      "has_entry_exit_time": false
+    },
+    "outputs/p6_muon_linear_seeds_v1/report/weekly.parquet": {
+      "rows": 32400,
+      "has_entry_exit_time": true
+    },
+    "outputs/p6_muon_seeds_v1/report/weekly.parquet": {
+      "rows": 32400,
+      "has_entry_exit_time": true
+    },
+    "outputs/p6_original_controls_v1/weekly.parquet": {
+      "rows": 6792,
+      "has_entry_exit_time": false
+    },
+    "outputs/p6_own_bce_v1/weekly.parquet": {
+      "rows": 3396,
+      "has_entry_exit_time": false
+    },
+    "outputs/p6_payoff_states_v1/a001/test_weeks.parquet": {
+      "rows": 590,
+      "has_entry_exit_time": true
+    },
+    "outputs/p6_payoff_states_v1/a001/validation_weeks.parquet": {
+      "rows": 1224,
+      "has_entry_exit_time": true
+    },
+    "outputs/p6_preprocessing_v1/weekly.parquet": {
+      "rows": 6792,
+      "has_entry_exit_time": false
+    },
+    "outputs/p6_q1_features_v1/weekly.parquet": {
+      "rows": 6792,
+      "has_entry_exit_time": false
+    },
+    "outputs/p6_tail_v1/report/weekly.parquet": {
+      "rows": 27000,
+      "has_entry_exit_time": true
+    },
+    "outputs/p6gap_foxconst_v1/report/weekly.parquet": {
+      "rows": 45000,
+      "has_entry_exit_time": true
+    },
+    "outputs/pair_backbone_rerank_v1/report/weekly.parquet": {
+      "rows": 32400,
+      "has_entry_exit_time": true
+    },
+    "outputs/pair_diversity_v1/a001/test_weeks.parquet": {
+      "rows": 1180,
+      "has_entry_exit_time": true
+    },
+    "outputs/pair_diversity_v1/a001/validation_weeks.parquet": {
+      "rows": 1224,
+      "has_entry_exit_time": true
+    },
+    "outputs/pair_tournament_v1/report/weekly.parquet": {
+      "rows": 16200,
+      "has_entry_exit_time": true
+    },
+    "outputs/pretrained_longshort_v1/weekly.parquet": {
+      "rows": 11800,
+      "has_entry_exit_time": true
+    },
+    "outputs/pretrained_old_bce128_v1/weekly.parquet": {
+      "rows": 10030,
+      "has_entry_exit_time": true
+    },
+    "outputs/pseries_linear_seeds_v1/report/weekly.parquet": {
+      "rows": 97200,
+      "has_entry_exit_time": true
+    },
+    "outputs/rank_blend_v1/report/weekly.parquet": {
+      "rows": 13500,
+      "has_entry_exit_time": true
+    },
+    "outputs/rank_ensemble_v1/report/weekly.parquet": {
+      "rows": 16200,
+      "has_entry_exit_time": true
+    },
+    "outputs/rank_reduced_heads_v1/a001/test_weeks.parquet": {
+      "rows": 1770,
+      "has_entry_exit_time": true
+    },
+    "outputs/rank_reduced_heads_v1/a001/validation_weeks.parquet": {
+      "rows": 918,
+      "has_entry_exit_time": true
+    },
+    "outputs/rank_risk_v1/a005/test_weeks.parquet": {
+      "rows": 590,
+      "has_entry_exit_time": true
+    },
+    "outputs/rank_risk_v1/a005/validation_weeks.parquet": {
+      "rows": 1836,
+      "has_entry_exit_time": true
+    },
+    "outputs/rank_votes_v1/a001/test_weeks.parquet": {
+      "rows": 1180,
+      "has_entry_exit_time": true
+    },
+    "outputs/rank_votes_v1/a001/validation_weeks.parquet": {
+      "rows": 1836,
+      "has_entry_exit_time": true
+    },
+    "outputs/residual_path_v1/a001/test_weeks.parquet": {
+      "rows": 1180,
+      "has_entry_exit_time": true
+    },
+    "outputs/residual_path_v1/a001/validation_weeks.parquet": {
+      "rows": 1836,
+      "has_entry_exit_time": true
+    },
+    "outputs/residual_specialists_v1/a001/test_weeks.parquet": {
+      "rows": 590,
+      "has_entry_exit_time": true
+    },
+    "outputs/residual_specialists_v1/a001/validation_weeks.parquet": {
+      "rows": 2754,
+      "has_entry_exit_time": true
+    },
+    "outputs/rolling_anchor_rerank_v1/report/weekly.parquet": {
+      "rows": 32400,
+      "has_entry_exit_time": true
+    },
+    "outputs/rolling_anchor_seeds_v1/report/weekly.parquet": {
+      "rows": 108000,
+      "has_entry_exit_time": true
+    },
+    "outputs/roster_analogs_v1/a001/test_weeks.parquet": {
+      "rows": 590,
+      "has_entry_exit_time": true
+    },
+    "outputs/roster_analogs_v1/a001/validation_weeks.parquet": {
+      "rows": 2754,
+      "has_entry_exit_time": true
+    },
+    "outputs/score_fusion_scale_industry_v1/weekly.parquet": {
+      "rows": 27000,
+      "has_entry_exit_time": true
+    },
+    "outputs/sector_path_network_v1/a001/test_weeks.parquet": {
+      "rows": 590,
+      "has_entry_exit_time": true
+    },
+    "outputs/sector_path_network_v1/a001/validation_weeks.parquet": {
+      "rows": 1836,
+      "has_entry_exit_time": true
+    },
+    "outputs/sector_transmission_v1/a001/test_weeks.parquet": {
+      "rows": 590,
+      "has_entry_exit_time": true
+    },
+    "outputs/sector_transmission_v1/a001/validation_weeks.parquet": {
+      "rows": 1224,
+      "has_entry_exit_time": true
+    },
+    "outputs/self_priced_accounts_v1/a001/test_weeks.parquet": {
+      "rows": 590,
+      "has_entry_exit_time": true
+    },
+    "outputs/self_priced_accounts_v1/a001/validation_weeks.parquet": {
+      "rows": 1530,
+      "has_entry_exit_time": true
+    },
+    "outputs/session_majority_v1/a001/test_weeks.parquet": {
+      "rows": 590,
+      "has_entry_exit_time": true
+    },
+    "outputs/session_majority_v1/a001/validation_weeks.parquet": {
+      "rows": 1836,
+      "has_entry_exit_time": true
+    },
+    "outputs/short_ranknet_mature_weeks_v1/weekly.parquet": {
+      "rows": 96,
+      "has_entry_exit_time": true
+    },
+    "outputs/side_book_attribution_v1/a001/test_weeks.parquet": {
+      "rows": 3540,
+      "has_entry_exit_time": true
+    },
+    "outputs/side_book_attribution_v1/a001/validation_weeks.parquet": {
+      "rows": 1836,
+      "has_entry_exit_time": true
+    },
+    "outputs/side_experts_v1/a001/test_weeks.parquet": {
+      "rows": 590,
+      "has_entry_exit_time": true
+    },
+    "outputs/side_experts_v1/a001/validation_weeks.parquet": {
+      "rows": 2754,
+      "has_entry_exit_time": true
+    },
+    "outputs/side_reserve_v1/a001/test_weeks.parquet": {
+      "rows": 2360,
+      "has_entry_exit_time": true
+    },
+    "outputs/side_reserve_v1/a001/validation_weeks.parquet": {
+      "rows": 1224,
+      "has_entry_exit_time": true
+    },
+    "outputs/side_specialist_blends_v1/a003/test_weeks.parquet": {
+      "rows": 1180,
+      "has_entry_exit_time": true
+    },
+    "outputs/side_specialist_blends_v1/a003/validation_weeks.parquet": {
+      "rows": 3366,
+      "has_entry_exit_time": true
+    },
+    "outputs/single_p6_joint_v1/a001/validation_weeks.parquet": {
+      "rows": 918,
+      "has_entry_exit_time": true
+    },
+    "outputs/single_p6_law_v1/a001/validation_weeks.parquet": {
+      "rows": 918,
+      "has_entry_exit_time": true
+    },
+    "outputs/single_p6_returns_v1/a001/validation_weeks.parquet": {
+      "rows": 918,
+      "has_entry_exit_time": true
+    },
+    "outputs/specialist_refits_v1/a001/test_weeks.parquet": {
+      "rows": 1770,
+      "has_entry_exit_time": true
+    },
+    "outputs/specialist_refits_v1/a001/validation_weeks.parquet": {
+      "rows": 2754,
+      "has_entry_exit_time": true
+    },
+    "outputs/specialist_risk_budget_v1/a001/test_weeks.parquet": {
+      "rows": 2950,
+      "has_entry_exit_time": true
+    },
+    "outputs/specialist_risk_budget_v1/a001/validation_weeks.parquet": {
+      "rows": 3366,
+      "has_entry_exit_time": true
+    },
+    "outputs/specialist_turnover_budget_v1/a001/test_weeks.parquet": {
+      "rows": 590,
+      "has_entry_exit_time": true
+    },
+    "outputs/specialist_turnover_budget_v1/a001/validation_weeks.parquet": {
+      "rows": 2754,
+      "has_entry_exit_time": true
+    },
+    "outputs/standard_bce_pool_v1/weekly.parquet": {
+      "rows": 7200,
+      "has_entry_exit_time": false
+    },
+    "outputs/stock_agreement_v1/a001/test_weeks.parquet": {
+      "rows": 1180,
+      "has_entry_exit_time": true
+    },
+    "outputs/stock_agreement_v1/a001/validation_weeks.parquet": {
+      "rows": 1836,
+      "has_entry_exit_time": true
+    },
+    "outputs/stock_option_joint_v1/report/weekly.parquet": {
+      "rows": 1674,
+      "has_entry_exit_time": false
+    },
+    "outputs/stock_option_short_v2/report/weekly.parquet": {
+      "rows": 2700,
+      "has_entry_exit_time": false
+    },
+    "outputs/style_rotation_v1/a001/test_weeks.parquet": {
+      "rows": 1180,
+      "has_entry_exit_time": true
+    },
+    "outputs/style_rotation_v1/a001/validation_weeks.parquet": {
+      "rows": 1836,
+      "has_entry_exit_time": true
+    },
+    "outputs/tail_budget_v1/a001/test_weeks.parquet": {
+      "rows": 1180,
+      "has_entry_exit_time": true
+    },
+    "outputs/tail_budget_v1/a001/validation_weeks.parquet": {
+      "rows": 1836,
+      "has_entry_exit_time": true
+    },
+    "outputs/tail_opportunity_v1/a001/test_weeks.parquet": {
+      "rows": 590,
+      "has_entry_exit_time": true
+    },
+    "outputs/tail_opportunity_v1/a001/validation_weeks.parquet": {
+      "rows": 1530,
+      "has_entry_exit_time": true
+    },
+    "outputs/tail_rerank_v1/report/weekly.parquet": {
+      "rows": 8100,
+      "has_entry_exit_time": true
+    },
+    "outputs/tracking_baskets_v1/a001/test_weeks.parquet": {
+      "rows": 590,
+      "has_entry_exit_time": true
+    },
+    "outputs/tracking_baskets_v1/a001/validation_weeks.parquet": {
+      "rows": 1836,
+      "has_entry_exit_time": true
+    },
+    "outputs/trend_defense_v1/a001/test_weeks.parquet": {
+      "rows": 590,
+      "has_entry_exit_time": true
+    },
+    "outputs/trend_defense_v1/a001/validation_weeks.parquet": {
+      "rows": 1530,
+      "has_entry_exit_time": true
+    },
+    "outputs/vector_pair_full_v1/report/weekly.parquet": {
+      "rows": 10800,
+      "has_entry_exit_time": true
+    },
+    "outputs/vote_confidence_v1/a001/test_weeks.parquet": {
+      "rows": 590,
+      "has_entry_exit_time": true
+    },
+    "outputs/vote_confidence_v1/a001/validation_weeks.parquet": {
+      "rows": 1836,
+      "has_entry_exit_time": true
+    },
+    "outputs/window_drawdowns_v1/a001/test_weeks.parquet": {
+      "rows": 590,
+      "has_entry_exit_time": true
+    },
+    "outputs/window_drawdowns_v1/a001/validation_weeks.parquet": {
+      "rows": 1530,
+      "has_entry_exit_time": true
+    },
+    "outputs/winner_portfolios_v1/a001/test_weeks.parquet": {
+      "rows": 1180,
+      "has_entry_exit_time": true
+    },
+    "outputs/winner_portfolios_v1/a001/validation_weeks.parquet": {
+      "rows": 1530,
+      "has_entry_exit_time": true
+    },
+    "outputs/yield_specialists_v1/a001/test_weeks.parquet": {
+      "rows": 590,
+      "has_entry_exit_time": true
+    },
+    "outputs/yield_specialists_v1/a001/validation_weeks.parquet": {
+      "rows": 2754,
+      "has_entry_exit_time": true
+    }
+  }
+}

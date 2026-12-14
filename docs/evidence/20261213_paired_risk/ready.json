@@ -1,0 +1,8 @@
+{
+  "weeks": {
+    "validation": 153,
+    "test": 295
+  },
+  "synthetic": true,
+  "same_blocks": true
+}

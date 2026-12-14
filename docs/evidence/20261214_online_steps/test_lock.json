@@ -1,0 +1,12 @@
+{
+  "arms": [
+    "W5",
+    "AVG"
+  ],
+  "files": {
+    "test_allocation.parquet": "78f28a0e15142d0e2222e974bba90c11ffc63b2a3edbb239e781584a78d26133",
+    "test_intents.parquet": "43d272798f9f8f4f6b00b7458a0acb36a64089e0f5827532f4bc332f10077260",
+    "test_scenarios.parquet": "8ddef7ee9d1fe9cac89a1173d3bed5acb17539b44305b028e37e08d8023e8f5b",
+    "test_evidence.parquet": "8cde2345cf982c865a9aaa095fcbc7c48d05c232cfe34b3ce43b86357065ee34"
+  }
+}

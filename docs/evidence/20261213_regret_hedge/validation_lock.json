@@ -1,0 +1,13 @@
+{
+  "arms": [
+    "REGRET",
+    "REGRET_B",
+    "FREE",
+    "MEAN_B"
+  ],
+  "files": {
+    "validation_allocation.parquet": "2c5832ee0f0cde0c217d4e723a99d4b893be2a9a375060cfae6a87a80b693134",
+    "validation_intents.parquet": "edb73b05875631ca152a9d6dd5b36267e2a8ea1aeebfec1f1bb5668e8c026230",
+    "validation_scenarios.parquet": "098afe03c1d9b11334f39becf35fb96c1b44cb6bb7c0a29be0a6c2329171c891"
+  }
+}

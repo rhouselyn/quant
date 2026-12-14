@@ -1,0 +1,10 @@
+{
+  "arms": [
+    "MONTH",
+    "WEEK",
+    "BOTH"
+  ],
+  "decisions": 420,
+  "prefix": true,
+  "inputs": true
+}

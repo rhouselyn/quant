@@ -1,0 +1,2 @@
+# The comparison renderer checks the generated HTML byte for byte.
+/strategy_comparison.html text eol=lf

@@ -80,3 +80,29 @@ def test_differential_training_and_standard_scoring(tiny_training,tmp_path,monke
     scorer.main(['validation','--run',str(run),'--snapshot',str(tmp_path),'--out',str(out),'--reuse-audit',str(audit),'--device','cpu'])
     frame=pd.read_parquet(out)
     assert set(frame.epoch)=={1,2} and np.isfinite(frame.score).all()
+
+
+def test_attention_sink_is_causal_shape_preserving_and_restorable():
+    args=dict(input_dim=4,d_model=8,embedding_dim=8,n_heads=2,n_layers=2,dropout=0.)
+    torch.manual_seed(42); baseline=AttentionEncoder(**args)
+    torch.manual_seed(42); model=AttentionEncoder(**args,attention_sink_token=True)
+    assert set(model.state_dict()) == set(baseline.state_dict()) | {'sink_token'}
+    for key,value in baseline.state_dict().items():
+        torch.testing.assert_close(value,model.state_dict()[key],rtol=0,atol=0)
+    x=torch.randn(3,9,4); changed=x.clone();changed[:,5:]+=100
+    first=model(x,return_sequence=True,normalize=False)
+    second=model(changed,return_sequence=True,normalize=False)
+    assert first.shape==(3,9,8) and model(x).shape==(3,8)
+    torch.testing.assert_close(first[:,:5],second[:,:5])
+    first.square().sum().backward()
+    assert torch.isfinite(model.sink_token.grad).all() and model.sink_token.grad.abs().sum()>0
+    restored=AttentionEncoder(**args,attention_sink_token=True)
+    restored.load_state_dict(model.state_dict(),strict=True)
+    torch.testing.assert_close(restored(x),model(x))
+    with pytest.raises(ValueError,match='boolean'):
+        AttentionEncoder(**args,attention_sink_token=1)
+
+
+def test_attention_sink_training_resume(tiny_training,tmp_path,monkeypatch):
+    tiny_training[0]['attention_sink_token']=True
+    run_ranker_restore(tiny_training,tmp_path,monkeypatch,'joint','cpu')

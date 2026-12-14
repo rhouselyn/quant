@@ -1,0 +1,15 @@
+{
+  "arms": [
+    "FULL",
+    "BINARY",
+    "OO",
+    "ON",
+    "NO",
+    "NN"
+  ],
+  "files": {
+    "fit.json": "a6f384460df181df9ad8f21fbd4ee65e22800a94c8a26dd25dd9775fa60b55d0",
+    "validation_allocation.parquet": "abdabdd653dd31e8225d2c52f9b5aabbbd5c5e4d5a76e8bd8b94b187c3f0946e",
+    "validation_signals.parquet": "28d7dc4535e6b4d4a13fa257b552e1d0c2338e1fdec0d9b56270a767785580ec"
+  }
+}

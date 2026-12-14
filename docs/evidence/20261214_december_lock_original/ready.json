@@ -1,0 +1,21 @@
+{
+  "spec": {
+    "head": null,
+    "role": null,
+    "extra": [],
+    "arms": [
+      "BASE",
+      "TAIL",
+      "T2",
+      "TAIL_T2",
+      "QUORUM",
+      "BUDGET",
+      "JOINT",
+      "TREND",
+      "SCALED"
+    ]
+  },
+  "days": 304,
+  "q1": "a50a26287d888d02370e549748308a0e4d13821085f85c389bf62886bd42e0cd",
+  "old_lock": "6f7fcf846446ae2fba88f2fd6ae1b3dfcd7370bc84926dcbb5575861a89530f2"
+}

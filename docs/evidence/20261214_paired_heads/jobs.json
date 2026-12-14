@@ -1,0 +1,488 @@
+[
+  {
+    "id": "paired_heads_a001_preflight",
+    "attempt": "paired_heads-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\source\\run_paired_heads.py",
+        "preflight"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\ready.json"
+    ],
+    "needs_states": [
+      "candidate_paths_a001_report",
+      "net_hedge_a002_report",
+      "additive_weights_a001_report",
+      "daily_marks_a001_report",
+      "paired_risk_a001_report",
+      "bce_retrain_null_a002_report",
+      "matched_loss_a001_report"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "paired_heads_a001_fit_42",
+    "attempt": "paired_heads-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\source\\run_paired_heads.py",
+        "fit_42"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\fit_42.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g01_s42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g02_s42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g03_s42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g04_s42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g05_s42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g06_s42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g07_s42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g08_s42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g09_s42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g10_s42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g11_s42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g12_s42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g13_s42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g14_s42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g15_s42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g16_s42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g17_s42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g18_s42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g19_s42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g20_s42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g21_s42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g22_s42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g23_s42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g24_s42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g25_s42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g26_s42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g27_s42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g28_s42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g29_s42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g30_s42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g31_s42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g32_s42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g33_s42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g34_s42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g35_s42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g36_s42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g37_s42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g38_s42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g39_s42.pt"
+    ],
+    "needs_states": [
+      "paired_heads_a001_preflight"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "paired_heads_a001_fit_43",
+    "attempt": "paired_heads-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\source\\run_paired_heads.py",
+        "fit_43"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\fit_43.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g01_s43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g02_s43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g03_s43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g04_s43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g05_s43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g06_s43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g07_s43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g08_s43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g09_s43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g10_s43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g11_s43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g12_s43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g13_s43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g14_s43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g15_s43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g16_s43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g17_s43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g18_s43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g19_s43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g20_s43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g21_s43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g22_s43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g23_s43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g24_s43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g25_s43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g26_s43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g27_s43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g28_s43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g29_s43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g30_s43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g31_s43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g32_s43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g33_s43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g34_s43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g35_s43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g36_s43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g37_s43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g38_s43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g39_s43.pt"
+    ],
+    "needs_states": [
+      "paired_heads_a001_fit_42"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "paired_heads_a001_fit_44",
+    "attempt": "paired_heads-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\source\\run_paired_heads.py",
+        "fit_44"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\fit_44.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g01_s44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g02_s44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g03_s44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g04_s44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g05_s44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g06_s44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g07_s44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g08_s44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g09_s44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g10_s44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g11_s44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g12_s44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g13_s44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g14_s44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g15_s44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g16_s44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g17_s44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g18_s44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g19_s44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g20_s44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g21_s44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g22_s44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g23_s44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g24_s44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g25_s44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g26_s44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g27_s44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g28_s44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g29_s44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g30_s44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g31_s44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g32_s44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g33_s44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g34_s44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g35_s44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g36_s44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g37_s44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g38_s44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\checkpoints\\g39_s44.pt"
+    ],
+    "needs_states": [
+      "paired_heads_a001_fit_43"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "paired_heads_a001_plan",
+    "attempt": "paired_heads-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\source\\run_paired_heads.py",
+        "plan"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\validation_lock.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\validation_allocation.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\validation_intents.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\validation_scenarios.parquet"
+    ],
+    "needs_states": [
+      "paired_heads_a001_fit_44"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "paired_heads_a001_validation",
+    "attempt": "paired_heads-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\source\\run_paired_heads.py",
+        "validation"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\validation.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\choice.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\validation_weekly.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\validation_intervals.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\validation_years.parquet"
+    ],
+    "needs_states": [
+      "paired_heads_a001_plan"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "paired_heads_a001_conditional",
+    "attempt": "paired_heads-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\source\\run_paired_heads.py",
+        "conditional"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\test_lock.json"
+    ],
+    "needs_states": [
+      "paired_heads_a001_validation"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "paired_heads_a001_history",
+    "attempt": "paired_heads-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\source\\run_paired_heads.py",
+        "history"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\test.json"
+    ],
+    "needs_states": [
+      "paired_heads_a001_conditional"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "paired_heads_a001_contrast_validation",
+    "attempt": "paired_heads-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\source\\run_paired_heads.py",
+        "contrast_validation"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\validation_pairs.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\validation_pairs.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\validation_raw.parquet"
+    ],
+    "needs_states": [
+      "paired_heads_a001_history"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "paired_heads_a001_contrast_test",
+    "attempt": "paired_heads-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\source\\run_paired_heads.py",
+        "contrast_test"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\test_pairs.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\test_pairs.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\test_raw.parquet"
+    ],
+    "needs_states": [
+      "paired_heads_a001_contrast_validation"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "paired_heads_a001_report",
+    "attempt": "paired_heads-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\source\\run_paired_heads.py",
+        "report"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_heads_v1\\a001\\summary.json"
+    ],
+    "needs_states": [
+      "paired_heads_a001_contrast_test"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "weeks_with_cost": 602,
+  "max_error": 1.3322676295501878e-15,
+  "original_receipt": "7afb4dea4f99cd78c9d8f326fd1f14a42645457b86c5e59336588920ef75ac19",
+  "new4": {
+    "10": 0.4234722044671484,
+    "30": 0.40495205991496985
+  },
+  "earlier297": true
+}

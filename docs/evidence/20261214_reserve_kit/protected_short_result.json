@@ -1,0 +1,351 @@
+{
+  "basic": {
+    "date": "2019-03-15",
+    "active": true,
+    "arm": "SPLIT",
+    "percent": 0,
+    "mode": "basic",
+    "decision": {
+      "score": -0.1275480191251335,
+      "main_long": false,
+      "heads": [
+        {
+          "seed": 42,
+          "step": 100,
+          "long": 0.2904894670232373,
+          "short": -0.25361185890083554,
+          "bias": -0.1117754802107811,
+          "score": -0.07489787208837934
+        },
+        {
+          "seed": 43,
+          "step": 14,
+          "long": 0.3421594987398964,
+          "short": -0.6180136563948848,
+          "bias": 0.01848720572888851,
+          "score": -0.25736695192609993
+        },
+        {
+          "seed": 44,
+          "step": 81,
+          "long": 0.25513323739896066,
+          "short": -0.36262189001633066,
+          "bias": 0.057109419256448746,
+          "score": -0.05037923336092126
+        }
+      ],
+      "flips": 0,
+      "omit": [
+        {
+          "rank": 7,
+          "side": -1,
+          "symbol": "000554.SZ",
+          "score_without": -0.17291937904090396,
+          "difference": 0.04537135991577046,
+          "flip": false
+        },
+        {
+          "rank": 2,
+          "side": -1,
+          "symbol": "600088.SS",
+          "score_without": -0.08724211149439864,
+          "difference": -0.040305907630734855,
+          "flip": false
+        },
+        {
+          "rank": 1,
+          "side": -1,
+          "symbol": "600391.SS",
+          "score_without": -0.09288488685419856,
+          "difference": -0.03466313227093494,
+          "flip": false
+        },
+        {
+          "rank": 5,
+          "side": -1,
+          "symbol": "000811.SZ",
+          "score_without": -0.16215116791578046,
+          "difference": 0.034603148790646965,
+          "flip": false
+        },
+        {
+          "rank": 9,
+          "side": -1,
+          "symbol": "600616.SS",
+          "score_without": -0.09590407839994726,
+          "difference": -0.03164394072518624,
+          "flip": false
+        }
+      ]
+    },
+    "facts": {
+      "slow_signed": -0.012022311601167464,
+      "opposed": true,
+      "five": {
+        "observed": 0.03237712469284742,
+        "limit": 0.022147643628122972,
+        "high": true,
+        "hedge": 0.15797389610363222
+      },
+      "twenty": {
+        "observed": 0.024168532539468865,
+        "limit": 0.017513726839935802,
+        "high": true,
+        "hedge": 0.13767500547799727
+      },
+      "loss": 0.2037809136848434,
+      "budget": 0.10089065779518973,
+      "minimum": 0.1203093689039696,
+      "at_depth": 0.1203093689039696,
+      "reason": "smallest_loss",
+      "protect": {
+        "PULSE": 0.13767500547799727,
+        "DEPTH": 0.25,
+        "UNION": 0.25,
+        "SPLIT": 0.19383750273899863,
+        "JACK": 0.19383750273899863
+      },
+      "through": "2019-03-15",
+      "new_names": 1,
+      "t2_blend": 0.5,
+      "short_shift": 0.05,
+      "jack_floor": 0.0,
+      "protection_before_supply": 0.19383750273899863
+    },
+    "targets": [
+      {
+        "side": 1,
+        "symbol": "000663.SZ",
+        "weight": 0.011362733724038565
+      },
+      {
+        "side": 1,
+        "symbol": "000985.SZ",
+        "weight": 0.012236282260445154
+      },
+      {
+        "side": 1,
+        "symbol": "002615.SZ",
+        "weight": 0.010796162470581903
+      },
+      {
+        "side": 1,
+        "symbol": "002686.SZ",
+        "weight": 0.01274686541605693
+      },
+      {
+        "side": 1,
+        "symbol": "002729.SZ",
+        "weight": 0.010822114779484018
+      },
+      {
+        "side": 1,
+        "symbol": "300127.SZ",
+        "weight": 0.008661077628157186
+      },
+      {
+        "side": 1,
+        "symbol": "300275.SZ",
+        "weight": 0.006756512285734739
+      },
+      {
+        "side": 1,
+        "symbol": "300375.SZ",
+        "weight": 0.007872533056521795
+      },
+      {
+        "side": 1,
+        "symbol": "300447.SZ",
+        "weight": 0.01272709151770312
+      },
+      {
+        "side": 1,
+        "symbol": "300448.SZ",
+        "weight": 0.0068450158691593
+      },
+      {
+        "side": 1,
+        "symbol": "300500.SZ",
+        "weight": 0.009670297297255544
+      },
+      {
+        "side": 1,
+        "symbol": "300521.SZ",
+        "weight": 0.010828062003082176
+      },
+      {
+        "side": 1,
+        "symbol": "600281.SS",
+        "weight": 0.011118462851729455
+      },
+      {
+        "side": 1,
+        "symbol": "600455.SS",
+        "weight": 0.013082808451477627
+      },
+      {
+        "side": 1,
+        "symbol": "600883.SS",
+        "weight": 0.009473574607591885
+      },
+      {
+        "side": 1,
+        "symbol": "600980.SS",
+        "weight": 0.006474859690352599
+      },
+      {
+        "side": 1,
+        "symbol": "603168.SS",
+        "weight": 0.007262762026911955
+      },
+      {
+        "side": 1,
+        "symbol": "603701.SS",
+        "weight": 0.01090871273844579
+      },
+      {
+        "side": 1,
+        "symbol": "603738.SS",
+        "weight": 0.006766457060309027
+      },
+      {
+        "side": 1,
+        "symbol": "603909.SS",
+        "weight": 0.007425117003959955
+      }
+    ],
+    "full_long": 0.19383750273899872,
+    "full_short": 0.8061624972610014,
+    "long": 0.19383750273899872,
+    "short": 0.0,
+    "gross": 0.19383750273899872,
+    "net": 0.19383750273899872,
+    "cash": 0.8061624972610013,
+    "reversed": true,
+    "neutral": false
+  },
+  "reserve": {
+    "date": "2019-03-15",
+    "active": true,
+    "arm": "SPLIT",
+    "percent": 0,
+    "mode": "reserve",
+    "decision": {
+      "score": -0.1275480191251335,
+      "main_long": false,
+      "heads": [
+        {
+          "seed": 42,
+          "step": 100,
+          "long": 0.2904894670232373,
+          "short": -0.25361185890083554,
+          "bias": -0.1117754802107811,
+          "score": -0.07489787208837934
+        },
+        {
+          "seed": 43,
+          "step": 14,
+          "long": 0.3421594987398964,
+          "short": -0.6180136563948848,
+          "bias": 0.01848720572888851,
+          "score": -0.25736695192609993
+        },
+        {
+          "seed": 44,
+          "step": 81,
+          "long": 0.25513323739896066,
+          "short": -0.36262189001633066,
+          "bias": 0.057109419256448746,
+          "score": -0.05037923336092126
+        }
+      ],
+      "flips": 0,
+      "omit": [
+        {
+          "rank": 7,
+          "side": -1,
+          "symbol": "000554.SZ",
+          "score_without": -0.17291937904090396,
+          "difference": 0.04537135991577046,
+          "flip": false
+        },
+        {
+          "rank": 2,
+          "side": -1,
+          "symbol": "600088.SS",
+          "score_without": -0.08724211149439864,
+          "difference": -0.040305907630734855,
+          "flip": false
+        },
+        {
+          "rank": 1,
+          "side": -1,
+          "symbol": "600391.SS",
+          "score_without": -0.09288488685419856,
+          "difference": -0.03466313227093494,
+          "flip": false
+        },
+        {
+          "rank": 5,
+          "side": -1,
+          "symbol": "000811.SZ",
+          "score_without": -0.16215116791578046,
+          "difference": 0.034603148790646965,
+          "flip": false
+        },
+        {
+          "rank": 9,
+          "side": -1,
+          "symbol": "600616.SS",
+          "score_without": -0.09590407839994726,
+          "difference": -0.03164394072518624,
+          "flip": false
+        }
+      ]
+    },
+    "facts": {
+      "slow_signed": -0.012022311601167464,
+      "opposed": true,
+      "five": {
+        "observed": 0.03237712469284742,
+        "limit": 0.022147643628122972,
+        "high": true,
+        "hedge": 0.15797389610363222
+      },
+      "twenty": {
+        "observed": 0.024168532539468865,
+        "limit": 0.017513726839935802,
+        "high": true,
+        "hedge": 0.13767500547799727
+      },
+      "loss": 0.2037809136848434,
+      "budget": 0.10089065779518973,
+      "minimum": 0.1203093689039696,
+      "at_depth": 0.1203093689039696,
+      "reason": "smallest_loss",
+      "protect": {
+        "PULSE": 0.13767500547799727,
+        "DEPTH": 0.25,
+        "UNION": 0.25,
+        "SPLIT": 0.19383750273899863,
+        "JACK": 0.19383750273899863
+      },
+      "through": "2019-03-15",
+      "new_names": 1,
+      "t2_blend": 0.5,
+      "short_shift": 0.05,
+      "jack_floor": 0.0,
+      "protection_before_supply": 0.19383750273899863
+    },
+    "targets": [],
+    "full_long": 0.19383750273899872,
+    "full_short": 0.8061624972610014,
+    "long": 0.0,
+    "short": 0.0,
+    "gross": 0.0,
+    "net": 0.0,
+    "cash": 1.0,
+    "reversed": false,
+    "neutral": true
+  }
+}

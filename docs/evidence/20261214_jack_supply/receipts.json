@@ -1,0 +1,42 @@
+{
+  "jack_supply_a001_preflight": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797210279.5986912,
+      "job_digest": "493330ee0ce8299e416f84511ab038f7ed5bd0aab6c30f4b1f6e52d1cbefb579"
+    },
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "duration": 5.073
+  },
+  "jack_supply_a001_validation": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797210326.7244463,
+      "job_digest": "f12fe730a4724f645f6f0cf568df38dfc1bc503f6176bbce06f5dee20bdfeb4d"
+    },
+    "log_hash": "fa772c2dbf78e8468e47eb746ebcd6167f0204461b88939bc79a9f6256acdc4d",
+    "duration": 43.175
+  },
+  "jack_supply_a001_continuous": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797210389.6783447,
+      "job_digest": "fe15cc936d9c8468fee651b381dd96bb0d5af7c178f8378fb1386aa0039d2b5b"
+    },
+    "log_hash": "11db2092d81845529b542870d5794da47a62bf4defa17a25ab573132f83e1455",
+    "duration": 58.963
+  },
+  "jack_supply_a001_report": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797210402.792234,
+      "job_digest": "0f8838cc92c65409773aa3d975d86cd259be53fe8360b80fdb04600e143d9781"
+    },
+    "log_hash": "b2956551ea31425877e62b84c672cf5bc8cbd7aec6324c92a2e999593823b05f",
+    "duration": 9.369
+  }
+}

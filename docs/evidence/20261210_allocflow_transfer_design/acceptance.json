@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-10",
+  "scope": "design-document acceptance only; not model/data/preflight/financial validation",
+  "status": "design_complete_execution_planned",
+  "protocol": "docs/research_20261210_allocflow_transfer_protocol.md",
+  "checks": {
+    "relative_links": true,
+    "math_and_code_fences": true,
+    "tree_node_planned_without_effects": true,
+    "new_batch_output_absent": true,
+    "central_inbox_has_no_allocflow_job": true,
+    "no_training_forward_scoring_or_backtest_issued_by_this_chat": true,
+    "experiment_tree_render_and_check": "passed: 347 nodes, 665 links"
+  },
+  "broken_links": [],
+  "head_budget": {
+    "fixed_heads": 12,
+    "conditional_gross_heads_max": 4,
+    "new_encoder_training": 0
+  },
+  "known_boundaries": [
+    "No runner or head module implemented",
+    "Encoder hashes copied from existing metadata, not independently rehashed",
+    "No model runtime, accounting parity, statistical superiority or wall time validated",
+    "Historical development and test exposure remains as recorded"
+  ],
+  "source_code_head": "fcbd4354db239dd910e37f07db31bded3d6c0326",
+  "documents_sha256": {
+    "docs/research_20261210_allocflow_transfer_protocol.md": "a477c030c6989b4261a2db99fe9cf8924258e070169af9a138b335570cdbb693",
+    "docs/INDEX.md": "0c86eb0f0495c04d937ad2f39e92cf63280c1dbb293ff2053d067cf840fd76ce",
+    "docs/experiment_ledger.md": "7c15d1b80ff82b525c283523d06656e74d3851d2766d3f926ff1ac69748701b0",
+    "docs/experiment_tree.json": "05bef4f940646c010997dcf3c918717a8fdd9fcaad182d5c623761b9813ecc5b",
+    "docs/experiment_tree.html": "4a98b798b2635d8a6e5b328280c01066a9fd972abf72d573ad928ab77808a394"
+  }
+}

@@ -1,0 +1,261 @@
+{
+  "jobs_hash": "1a12a4d0b48f3176c99f15d9de3cac6d12284ced9f92f3fbcaa489774c3b33df",
+  "manifest": "20157f2650b6c74ad40406c809bfded66b2853db70abc7b4694c0444e45644ed",
+  "receipts": {
+    "risk_rebuild_a001_preflight": {
+      "state": {
+        "id": "risk_rebuild_a001_preflight",
+        "attempt": "risk_rebuild-a001",
+        "job_digest": "c17d9f946d1e3a92efd8e923ad59ccf405e9c8fec325f16c76ebd0bb5acf421e",
+        "state": "done",
+        "worker": {
+          "pid": 15140,
+          "create_time": 1797107530.643854
+        },
+        "heartbeat": 1797186542.543732,
+        "child": null,
+        "command_index": 0,
+        "exit_codes": [
+          0
+        ],
+        "missing_outputs": [],
+        "finished_at": 1797186542.5417273
+      },
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "receipt": {
+        "exit_code": 0,
+        "finished_at": 1797186542.145085,
+        "job_digest": "c17d9f946d1e3a92efd8e923ad59ccf405e9c8fec325f16c76ebd0bb5acf421e"
+      },
+      "outputs": {
+        "ready.json": "4f967d562849a1cb89a8cb97ab56be2f2c43a4cea046dd7862517ce2db400dad"
+      }
+    },
+    "risk_rebuild_a001_validation_plan": {
+      "state": {
+        "id": "risk_rebuild_a001_validation_plan",
+        "attempt": "risk_rebuild-a001",
+        "job_digest": "df158e765ab97d0147f780387eb6736559e6ecdd8d356675aad895ffe2db80e1",
+        "state": "done",
+        "worker": {
+          "pid": 15140,
+          "create_time": 1797107530.643854
+        },
+        "heartbeat": 1797186559.3895726,
+        "child": {
+          "pid": 28940,
+          "create_time": 1797186547.7203543
+        },
+        "command_index": 0,
+        "exit_codes": [
+          0
+        ],
+        "missing_outputs": [],
+        "finished_at": 1797186559.3870587
+      },
+      "log_sha256": "f7afce099d73a917cc344c125be0de777662ff73f971c2bf05aa14ed491f4d1e",
+      "receipt": {
+        "exit_code": 0,
+        "finished_at": 1797186559.1477394,
+        "job_digest": "df158e765ab97d0147f780387eb6736559e6ecdd8d356675aad895ffe2db80e1"
+      },
+      "outputs": {
+        "validation_decisions.parquet": "3d2ef273ec8aaf4d4726475392ad5a3a3bee99b21a05616a97cd9da22ea06126",
+        "validation_intents.parquet": "fb047553634d3aeba5643e3e806d5c687a0652c26d6b3495eaccf2a6f433975d",
+        "validation_shocks.parquet": "fe72e990a7acdc92cdbe3930239883b7552d0f8a5be4bab0112110d2aab2c393",
+        "validation_lock.json": "bff00c27cd24edabf02db6bc1c5fd501fed7fece73db6222ed73f9367bfecac1"
+      }
+    },
+    "risk_rebuild_a001_validation": {
+      "state": {
+        "id": "risk_rebuild_a001_validation",
+        "attempt": "risk_rebuild-a001",
+        "job_digest": "28711eae1eeb49306c55bc1a2ae731976388840d5b7f7c5f29465e2928e0c86e",
+        "state": "done",
+        "worker": {
+          "pid": 15140,
+          "create_time": 1797107530.643854
+        },
+        "heartbeat": 1797186574.775455,
+        "child": {
+          "pid": 37696,
+          "create_time": 1797186565.5505419
+        },
+        "command_index": 0,
+        "exit_codes": [
+          0
+        ],
+        "missing_outputs": [],
+        "finished_at": 1797186574.7744489
+      },
+      "log_sha256": "2fd69c740253ee2721eb89ed22be86afd8880914c12e8f938a13bfefdd7d1949",
+      "receipt": {
+        "exit_code": 0,
+        "finished_at": 1797186574.5455637,
+        "job_digest": "28711eae1eeb49306c55bc1a2ae731976388840d5b7f7c5f29465e2928e0c86e"
+      },
+      "outputs": {
+        "validation_weekly.parquet": "ab010e6e0b75d4a894dbe0576851fff2d6c958d8c7381fa9531640168b739156",
+        "validation_checks.json": "38d4459757c4d3ac4391433eb09c43d03a38a2661b5c097a5e783787106fc78b"
+      }
+    },
+    "risk_rebuild_a001_continuous_plan": {
+      "state": {
+        "id": "risk_rebuild_a001_continuous_plan",
+        "attempt": "risk_rebuild-a001",
+        "job_digest": "ed6c6e9c2531d269b48cb8b83bed9e2fc3dca0d4e37de2dad12e64b2a08ee330",
+        "state": "done",
+        "worker": {
+          "pid": 15140,
+          "create_time": 1797107530.643854
+        },
+        "heartbeat": 1797186598.0719802,
+        "child": {
+          "pid": 37528,
+          "create_time": 1797186580.3556514
+        },
+        "command_index": 0,
+        "exit_codes": [
+          0
+        ],
+        "missing_outputs": [],
+        "finished_at": 1797186598.0693674
+      },
+      "log_sha256": "41609dc55a69b0125b212f9c34fe9cd6dbec6ae748b7f6be0329045f030c114e",
+      "receipt": {
+        "exit_code": 0,
+        "finished_at": 1797186597.9381008,
+        "job_digest": "ed6c6e9c2531d269b48cb8b83bed9e2fc3dca0d4e37de2dad12e64b2a08ee330"
+      },
+      "outputs": {
+        "continuous_decisions.parquet": "00766a84e0e48d42fb6cff00da87a00f8b13c6b3fde78bc046b0e831cb51caa6",
+        "continuous_intents.parquet": "23dc731cfa586962f054550eeb2f5febf1290aa7bc069276eea790caa3a1a6a9",
+        "continuous_shocks.parquet": "f2292ebd331f73d8f740929fa2410669e7406814beba4f67f3a01fecef5b53a4",
+        "continuous_lock.json": "e9f880972a4434e00bf1abaeedbb118686d8dd4489698f394efde63807a3a171"
+      }
+    },
+    "risk_rebuild_a001_continuous": {
+      "state": {
+        "id": "risk_rebuild_a001_continuous",
+        "attempt": "risk_rebuild-a001",
+        "job_digest": "e85c49a0a04b279421f629bc646fff9bf5c42b8eedc73ecad045af34a8a1b866",
+        "state": "done",
+        "worker": {
+          "pid": 15140,
+          "create_time": 1797107530.643854
+        },
+        "heartbeat": 1797186614.6890695,
+        "child": {
+          "pid": 42060,
+          "create_time": 1797186603.145794
+        },
+        "command_index": 0,
+        "exit_codes": [
+          0
+        ],
+        "missing_outputs": [],
+        "finished_at": 1797186614.6885054
+      },
+      "log_sha256": "10a5a49b3f3b9c091f19c0bfbbd34be0abad36399591c587708d4d903b3eb139",
+      "receipt": {
+        "exit_code": 0,
+        "finished_at": 1797186614.5251722,
+        "job_digest": "e85c49a0a04b279421f629bc646fff9bf5c42b8eedc73ecad045af34a8a1b866"
+      },
+      "outputs": {
+        "continuous_weekly.parquet": "4ca2e8eeecac15aaaefea6eaadf54c197fac590700e25246696c43c104ee1302",
+        "continuous_checks.json": "069b0fc15de43203852646b4e46f19c6dfb4e9444052b11e87d7dd31c427270f"
+      }
+    },
+    "risk_rebuild_a001_prices": {
+      "state": {
+        "id": "risk_rebuild_a001_prices",
+        "attempt": "risk_rebuild-a001",
+        "job_digest": "bb09bf4ac2cf7cd9224c9b7fdae1468d1ced2f1d4eb975de32e2cc8142567563",
+        "state": "done",
+        "worker": {
+          "pid": 15140,
+          "create_time": 1797107530.643854
+        },
+        "heartbeat": 1797186643.099161,
+        "child": {
+          "pid": 43324,
+          "create_time": 1797186619.3665535
+        },
+        "command_index": 0,
+        "exit_codes": [
+          0
+        ],
+        "missing_outputs": [],
+        "finished_at": 1797186643.0966454
+      },
+      "log_sha256": "6ed3352e009dc51b60c35b5387027998fddccb72b931ca9d6fcc7c8b31392ff9",
+      "receipt": {
+        "exit_code": 0,
+        "finished_at": 1797186643.0341673,
+        "job_digest": "bb09bf4ac2cf7cd9224c9b7fdae1468d1ced2f1d4eb975de32e2cc8142567563"
+      },
+      "outputs": {
+        "marks.json": "383f2b84f3a69b3ba29ed87d1bb1b8f582cb2dc9999095c116a70799f95f412a"
+      }
+    },
+    "risk_rebuild_a001_audit": {
+      "state": {
+        "id": "risk_rebuild_a001_audit",
+        "attempt": "risk_rebuild-a001",
+        "job_digest": "cd39b9d3cdf56fd3acc834d41d8fd0fce133658fada9175eb244ec7bcd4399c9",
+        "state": "failed",
+        "worker": {
+          "pid": 15140,
+          "create_time": 1797107530.643854
+        },
+        "heartbeat": 1797186670.104971,
+        "child": {
+          "pid": 28360,
+          "create_time": 1797186648.1210392
+        },
+        "command_index": 0,
+        "exit_codes": [
+          1
+        ],
+        "missing_outputs": [
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\risk_rebuild_v1\\a001\\friction.parquet",
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\risk_rebuild_v1\\a001\\omissions.parquet",
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\risk_rebuild_v1\\a001\\contributions.json"
+        ],
+        "finished_at": 1797186670.1029744
+      },
+      "log_sha256": "954ab07df04e82a65d7c64b0c7ead8f0a75a63291dd2689d524d90b567ecf621",
+      "exception": [
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\risk_rebuild_v1\\a001\\source\\risk_observations.py:139: FutureWarning: Mismatched null-like values nan and None found. In a future version, pandas equality-testing functions (e.g. assert_frame_equal) will consider these not-matching and raise.",
+        "  pd.testing.assert_frame_equal(f,pd.read_parquet(OUT/f'{phase}_{k}.parquet'),check_exact=True)",
+        "cost and exposure validation 10",
+        "cost and exposure validation 30",
+        "Traceback (most recent call last):",
+        "  File \"C:\\Users\\14815\\Projects\\quant\\outputs\\risk_rebuild_v1\\a001\\source\\run_risk_rebuild.py\", line 199, in <module>",
+        "    dict(preflight=preflight,prices=prices,audit=audit,report=report)[stage]()",
+        "  File \"C:\\Users\\14815\\Projects\\quant\\outputs\\risk_rebuild_v1\\a001\\source\\run_risk_rebuild.py\", line 135, in audit",
+        "    x = metrics.omissions(w,paths,fee,n)",
+        "        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+        "  File \"C:\\Users\\14815\\Projects\\quant\\outputs\\risk_rebuild_v1\\a001\\source\\risk_attribution.py\", line 67, in omissions",
+        "    rows.append(dict(weeks=n,fee=fee,arm=name,removed=year,kept=len(keep),",
+        "                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+        "TypeError: dict() got multiple values for keyword argument 'bp'"
+      ]
+    },
+    "risk_rebuild_a001_report": {
+      "state": {
+        "id": "risk_rebuild_a001_report",
+        "attempt": "risk_rebuild-a001",
+        "job_digest": "8e6990daa23f64f803ccc5975a29a517866aa754a869a916461ebbb0e4ed082f",
+        "state": "BLOCKED",
+        "worker": {
+          "pid": 15140,
+          "create_time": 1797107530.643854
+        },
+        "heartbeat": 1797186672.9369116,
+        "reason": "dependency failed"
+      }
+    }
+  }
+}

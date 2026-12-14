@@ -1,0 +1,1176 @@
+{
+  "date": "2026-12-10",
+  "scope": "conservative active and pending attempt manifest member scan; no claim that stale state represents a live process",
+  "active_state_records": [
+    {
+      "path": "outputs\\finance_faithful_v1\\queue\\state\\test_research_P5_F0_s42_a1.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\finance_faithful_v1\\queue\\state\\test_research_P4_F0_s42_a1.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\finance_faithful_v1\\queue\\state\\research_P5_F0_s42_a1.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\finance_faithful_v1\\queue\\state\\research_P4_F0_s42_a1.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\finance_faithful_v1\\queue\\state\\report.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\surrogate_residual_a001_report.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\stock_lending_risk_a002_validation.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\stock_lending_risk_a002_train.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\stock_lending_risk_a002_history.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\stock_lending_risk_a002_chunk20.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\stock_lending_risk_a002_chunk19.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\stock_lending_risk_a002_chunk18.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\stock_lending_risk_a002_chunk17.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\stock_lending_risk_a002_chunk16.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\stock_lending_risk_a002_chunk15.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\stock_lending_risk_a002_chunk14.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\stock_lending_risk_a002_build.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\stock_lending_risk_a001_validation.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\stock_lending_risk_a001_train.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\stock_lending_risk_a001_history.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\soft_industry_a005_validation_entmax15_softpool_g1_s44.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\soft_industry_a005_validation_entmax15_softpool_g1_s43.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\soft_industry_a005_validation_entmax15_softpool_g1_s42.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\soft_industry_a005_validation_entmax15_softpool_g0_s44.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\soft_industry_a005_validation_entmax15_softpool_g0_s43.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\soft_industry_a005_validation_entmax15_softpool_g0_s42.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\soft_industry_a005_train_entmax15_softpool_g1_s44.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\soft_industry_a005_train_entmax15_softpool_g1_s43.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\soft_industry_a005_train_entmax15_softpool_g1_s42.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\soft_industry_a005_train_entmax15_softpool_g0_s44.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\soft_industry_a005_train_entmax15_softpool_g0_s43.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\soft_industry_a005_train_entmax15_softpool_g0_s42.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\soft_industry_a005_select_entmax15_softpool_g1_s44.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\soft_industry_a005_select_entmax15_softpool_g1_s43.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\soft_industry_a005_select_entmax15_softpool_g1_s42.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\soft_industry_a005_select_entmax15_softpool_g0_s44.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\soft_industry_a005_select_entmax15_softpool_g0_s43.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\soft_industry_a005_select_entmax15_softpool_g0_s42.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\soft_industry_a005_report.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\soft_industry_a005_lock.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\soft_industry_a005_history_entmax15_softpool_g1_s44.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\soft_industry_a005_history_entmax15_softpool_g1_s43.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\soft_industry_a005_history_entmax15_softpool_g1_s42.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\soft_industry_a005_history_entmax15_softpool_g0_s44.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\soft_industry_a005_history_entmax15_softpool_g0_s43.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\soft_industry_a005_history_entmax15_softpool_g0_s42.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\soft_industry_a005_cuda.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\soft_industry_a005_cpu.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\side_specialist_blends_a002_history.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\side_specialist_blends_a001_history.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\short_extension_scores_a002_preflight.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\short_extension_scores_a002_M44.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\short_extension_scores_a002_M43.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\short_extension_scores_a002_M42.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\short_extension_scores_a002_history.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\short_extension_scores_a002_execution.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\short_extension_scores_a002_D44.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\rank_risk_a004_history.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\rank_risk_a003_history.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\rank_risk_a002_validation.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\rank_risk_a002_train.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\rank_risk_a002_history.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\pure_backbone_execution_a001_history.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\payoff_gate_a001_validation.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\payoff_gate_a001_train_44.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\payoff_gate_a001_train_43.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\payoff_gate_a001_train_42.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\payoff_gate_a001_report.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\payoff_gate_a001_prepare.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\payoff_gate_a001_labels.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\payoff_gate_a001_history.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a005_train_SECTOR_46.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a005_train_SECTOR_45.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a005_train_SECTOR_44.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a005_train_SECTOR_43.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a005_train_SECTOR_42.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a005_train_RELATIVE_46.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a005_train_RELATIVE_45.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a005_train_RELATIVE_44.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a005_train_RELATIVE_43.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a005_train_RELATIVE_42.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a005_train_M30_46.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a005_train_M30_45.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a005_train_M30_44.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a005_train_M30_43.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a005_train_M30_42.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a005_train_BETA_46.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a005_train_BETA_45.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a005_train_BETA_44.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a005_train_BETA_43.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a005_train_BETA_42.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a005_report.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a005_preflight_cuda.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a005_preflight_cpu.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a005_locks.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a005_history_SECTOR.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a005_history_RELATIVE.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a005_history_M30.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a005_history_BETA.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a005_build.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a003_train_SECTOR_46.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a003_train_SECTOR_45.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a003_train_SECTOR_44.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a003_train_SECTOR_43.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a003_train_SECTOR_42.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a003_train_RELATIVE_46.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a003_train_RELATIVE_45.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a003_train_RELATIVE_44.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a003_train_RELATIVE_43.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a003_train_RELATIVE_42.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a003_train_M30_46.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a003_train_M30_45.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a003_train_M30_44.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a003_train_M30_43.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a003_train_M30_42.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a003_train_BETA_46.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a003_train_BETA_45.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a003_train_BETA_44.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a003_train_BETA_43.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a003_train_BETA_42.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a003_report.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a003_preflight_cuda.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a003_preflight_cpu.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a003_locks.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a003_history_SECTOR.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a003_history_RELATIVE.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a003_history_M30.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a003_history_BETA.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a003_build.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a002_train_SECTOR_46.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a002_train_SECTOR_45.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a002_train_SECTOR_44.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a002_train_SECTOR_43.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a002_train_SECTOR_42.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a002_train_RELATIVE_46.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a002_train_RELATIVE_45.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a002_train_RELATIVE_44.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a002_train_RELATIVE_43.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a002_train_RELATIVE_42.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a002_train_M30_46.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a002_train_M30_45.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a002_train_M30_44.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a002_train_M30_43.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a002_train_M30_42.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a002_train_BETA_46.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a002_train_BETA_45.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a002_train_BETA_44.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a002_train_BETA_43.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a002_train_BETA_42.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a002_report.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a002_preflight_cuda.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a002_preflight_cpu.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a002_locks.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a002_history_SECTOR.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a002_history_RELATIVE.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a002_history_M30.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a002_history_BETA.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a002_build.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a001_train_SECTOR_46.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a001_train_SECTOR_45.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a001_train_SECTOR_44.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a001_train_SECTOR_43.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a001_train_SECTOR_42.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a001_train_RELATIVE_46.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a001_train_RELATIVE_45.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a001_train_RELATIVE_44.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a001_train_RELATIVE_43.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a001_train_RELATIVE_42.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a001_train_M30_46.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a001_train_M30_45.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a001_train_M30_44.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a001_train_M30_43.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a001_train_M30_42.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a001_train_BETA_46.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a001_train_BETA_45.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a001_train_BETA_44.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a001_train_BETA_43.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a001_train_BETA_42.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a001_report.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a001_preflight_cuda.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a001_preflight_cpu.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a001_locks.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a001_history_SECTOR.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a001_history_RELATIVE.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a001_history_M30.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a001_history_BETA.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\p6_inputs_a001_build.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\multiview_a001_STATE_44.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\multiview_a001_STATE_43.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\multiview_a001_STATE_42.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\multiview_a001_report.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\multiview_a001_predict.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\multiview_a001_NO_STATE_44.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\multiview_a001_NO_STATE_43.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\multiview_a001_NO_STATE_42.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\multiview_a001_MEAN_44.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\multiview_a001_MEAN_43.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\multiview_a001_MEAN_42.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\multiview_a001_lock.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\multiview_a001_FUSION_44.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\multiview_a001_FUSION_43.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\multiview_a001_FUSION_42.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\multiview_a001_FREE_K_44.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\multiview_a001_FREE_K_43.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\multiview_a001_FREE_K_42.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\multiview_a001_FREE_C_44.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\multiview_a001_FREE_C_43.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\multiview_a001_FREE_C_42.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\multiview_a001_extract.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\multiview_a001_data.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\multiview_a001_cuda.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\multiview_a001_BASE_STATE_44.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\multiview_a001_BASE_STATE_43.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\multiview_a001_BASE_STATE_42.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\multiview_a001_BASE_FUSION_44.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\multiview_a001_BASE_FUSION_43.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\multiview_a001_BASE_FUSION_42.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\m6_member_recovery_a001_verify.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\m6_member_recovery_a001_FROZEN_44.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\m6_member_recovery_a001_FROZEN_43.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\grouped_ffn_ap_a001_train.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\grouped_ffn_ap_a001_report.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\grouped_ffn_a001_report.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\grouped_ffn_a001_industry.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\grouped_ffn_a001_gmm.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\breadth_payoffs_a002_validation.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\breadth_payoffs_a002_history.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\breadth_payoffs_a001_validation.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\breadth_payoffs_a001_train.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\breadth_payoffs_a001_history.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\breadth_guard_a001_validation.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\breadth_guard_a001_train.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\breadth_guard_a001_history.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\basket_likelihood_a001_validation.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\basket_likelihood_a001_train_44.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\basket_likelihood_a001_train_43.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\basket_likelihood_a001_train_42.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\basket_likelihood_a001_history.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\b0_weight_extension_a001_s46.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\b0_weight_extension_a001_s45.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\b0_weight_extension_a001_s44.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\b0_weight_extension_a001_s43.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\b0_weight_extension_a001_replay.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\b0_leg_recombination_a001_stress.json",
+      "state": "running"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\b0_dyt_cs_adapter_a003_SELF_44.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\b0_dyt_cs_adapter_a003_SELF_43.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\b0_dyt_cs_adapter_a003_report.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\b0_dyt_cs_adapter_a003_gate.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\b0_dyt_cs_adapter_a003_ENTMAX_G1_44.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\b0_dyt_cs_adapter_a003_ENTMAX_G1_43.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\b0_dyt_cs_adapter_a003_ENTMAX_G0_44.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\b0_dyt_cs_adapter_a003_ENTMAX_G0_43.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\b0_dyt_cs_adapter_a003_DYT_SELF_44.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\b0_dyt_cs_adapter_a003_DYT_SELF_43.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\b0_dyt_cs_adapter_a002_SELF_44.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\b0_dyt_cs_adapter_a002_SELF_43.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\b0_dyt_cs_adapter_a002_report.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\b0_dyt_cs_adapter_a002_gate.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\b0_dyt_cs_adapter_a002_ENTMAX_G1_44.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\b0_dyt_cs_adapter_a002_ENTMAX_G1_43.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\b0_dyt_cs_adapter_a002_ENTMAX_G0_44.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\b0_dyt_cs_adapter_a002_ENTMAX_G0_43.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\b0_dyt_cs_adapter_a002_DYT_SELF_44.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\b0_dyt_cs_adapter_a002_DYT_SELF_43.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\b0_dyt_cs_adapter_a001_SELF_44.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\b0_dyt_cs_adapter_a001_SELF_43.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\b0_dyt_cs_adapter_a001_report.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\b0_dyt_cs_adapter_a001_gate.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\b0_dyt_cs_adapter_a001_ENTMAX_G1_44.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\b0_dyt_cs_adapter_a001_ENTMAX_G1_43.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\b0_dyt_cs_adapter_a001_ENTMAX_G0_44.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\b0_dyt_cs_adapter_a001_ENTMAX_G0_43.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\b0_dyt_cs_adapter_a001_DYT_SELF_44.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\b0_dyt_cs_adapter_a001_DYT_SELF_43.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\attention_sink_a003_train_44.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\attention_sink_a003_train_43.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\attention_sink_a003_report.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\attention_sink_a003_history.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\attention_sink_a002_train_44.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\attention_sink_a002_train_43.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\attention_sink_a002_train_42.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\attention_sink_a002_report.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\attention_sink_a002_history.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\attention_sink_a001_train_44.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\attention_sink_a001_train_43.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\attention_sink_a001_train_42.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\attention_sink_a001_report.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\attention_sink_a001_preflight_cuda.json",
+      "state": "blocked"
+    },
+    {
+      "path": "outputs\\research_worker_v1\\queue\\state\\attention_sink_a001_history.json",
+      "state": "blocked"
+    }
+  ],
+  "jobs_examined": 326,
+  "manifests_examined": 35,
+  "target_membership": {
+    "docs/research_20261210_allocflow_transfer_protocol.md": [],
+    "docs/INDEX.md": [],
+    "docs/experiment_ledger.md": [],
+    "docs/experiment_tree.json": [],
+    "docs/experiment_tree.html": [],
+    "docs/evidence/20261210_allocflow_transfer_design/manifest_guard.json": [],
+    "docs/evidence/20261210_allocflow_transfer_design/acceptance.json": []
+  },
+  "errors": [],
+  "passed": true,
+  "rechecked_before_registration": true
+}

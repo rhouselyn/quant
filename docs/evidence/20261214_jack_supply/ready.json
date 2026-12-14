@@ -1,0 +1,23 @@
+{
+  "spec": {
+    "group": "jack",
+    "study": "fragile_root",
+    "source": "jack_extension",
+    "added": [
+      "JACK"
+    ],
+    "arms": [
+      "BASE",
+      "XBUDGET",
+      "JACK"
+    ],
+    "cash": [
+      "CASH_JACK"
+    ]
+  },
+  "inputs": 59,
+  "counts": {
+    "validation": 7977,
+    "continuous": 17313
+  }
+}

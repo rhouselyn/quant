@@ -1,0 +1,51 @@
+{
+  "train": 443,
+  "validation": 123,
+  "test": 295,
+  "variants": 663,
+  "families": [
+    "local",
+    "simple",
+    "kronos",
+    "kronos_random",
+    "kronos_shuffle",
+    "chronos",
+    "chronos_random",
+    "chronos_shuffle"
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "dimension": 158,
+  "pca": 16,
+  "history": 256,
+  "pooling": [
+    "mean",
+    "std",
+    "q10",
+    "q90"
+  ],
+  "steps": 100,
+  "freeze_after": 10,
+  "optimizer": {
+    "name": "Adam",
+    "lr": 0.001,
+    "weight_decay": 0.01
+  },
+  "select": "minimum 123-week validation BCE; earliest tie",
+  "threshold": 0,
+  "fees": [
+    [
+      10,
+      0.0835
+    ],
+    [
+      30,
+      0.12
+    ]
+  ],
+  "pretraining_overlap": true,
+  "historical_exploratory": true
+}

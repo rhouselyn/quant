@@ -1,0 +1,32 @@
+{
+  "jack_lock_a001_preflight": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797206399.260099,
+      "job_digest": "02f84745685d0440933d7fe9e62df4e1075d60282dd014246770ecf89b3874cc"
+    },
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "duration": 15.736
+  },
+  "jack_lock_a001_generate": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797206431.3580241,
+      "job_digest": "231e1c370cf8ce24580fa5db5d6337d274e78fdec71266e948d54ce8e35b7ebb"
+    },
+    "log_hash": "677bd103d0108c31a0cd632fc487d4d86a9692e674e63c8f70762ecbd0221a8a",
+    "duration": 28.146
+  },
+  "jack_lock_a001_report": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797206450.7398455,
+      "job_digest": "94105f91573f2c09801b6a1f37ae96600ed8d0c3d2c1bc9f38ef4110577bad86"
+    },
+    "log_hash": "b64fc20de59647c6527dd582325988cef9031bc441ef0f5718a363845bcd449b",
+    "duration": 14.764
+  }
+}

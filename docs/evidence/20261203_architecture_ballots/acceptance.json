@@ -1,0 +1,32 @@
+{
+  "weekly_rows": 4524,
+  "max_abs_error": 1.3322676295501878e-15,
+  "manifest_sha": "6b4637c3411aa34227cf20f4d9dcbb4d0d55a59a06005e8a3097f3c09f6df0ca",
+  "complete_sha": "096dcb17f08dd97e92b9b3929134ed6f80b2ddc7965c97f7f38f8dbe6db30e46",
+  "selection": {
+    "selected": "BASE",
+    "eligible": [],
+    "metrics": "9d778b18df402ae0ad24a731ead07991ce88230a4d4f8c9286b35cdf10a8dfa1",
+    "fit": "7744b5b5e20efac329c17c32410cc25553d360b395d5eb12fca11632a286c8d1"
+  },
+  "result": {
+    "selected": "BASE",
+    "historical_gate": false,
+    "files": {
+      "fit.json": "7744b5b5e20efac329c17c32410cc25553d360b395d5eb12fca11632a286c8d1",
+      "selection.json": "954165b5fec3285b5b08b19b7e66ccb11088caee1712c7ad6a6d939c2acba09e",
+      "test_events.parquet": "a97073a6f0038e781f2958488d847e97434ffc4829afb2112eba13a3f73a2cda",
+      "test_metrics.csv": "498e545512ef8b77124b02096a73468daad3d174170864979b526ec3b7c15732",
+      "test_overlap.csv": "1bfc3625fddf157a0a6e2c8a8ebba054ee6ab45cdf0f965605054cb39715fc54",
+      "test_votes.parquet": "cf361e6dd6cec506b8d6f868f7d85fb197edb1f4d369a569ec3ee374888b9778",
+      "test_weeks.parquet": "48fe8d7ef8923cca361f316800ba64d8dbf555d316b72c9140fbdf64828813bf",
+      "validation_diversity.csv": "5ad9ad6f9b7868d25e4ada920abdf9d2bd02761b981ab2de8543cd355c52d079",
+      "validation_events.parquet": "0d7fcf175b92ee77415774890360102c98e2eb1b21f59b0ce6af84493166e3c8",
+      "validation_metrics.csv": "9d778b18df402ae0ad24a731ead07991ce88230a4d4f8c9286b35cdf10a8dfa1",
+      "validation_overlap.csv": "09078c48ac4ad1f527b4e45b496396208da080d0c046ba60d10fbc976ac613bc",
+      "validation_pure_pairs.csv": "18315ce98be8e6ba6d1a1041be0becfd5007e41f18ce60a2587b038f315dfa43",
+      "validation_votes.parquet": "ce7f03e77ff918b72d285bbdcece77dc1604c9a8ffe75bb8a021452bca3c4f82",
+      "validation_weeks.parquet": "80e1d67f7ce78035776e49e075c7070a9d17a60c5b18dec3615c7149d235fb7e"
+    }
+  }
+}

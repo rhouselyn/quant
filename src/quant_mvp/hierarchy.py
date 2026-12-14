@@ -151,6 +151,7 @@ class TemporalTower(nn.Module):
                 weekly_residual_width=int(cfg.get('weekly_residual_width', 0) or 0),
                 attn_swiglu_width=int(cfg.get('attn_swiglu_width', 0) or 0),
                 weekly_dw_kernel=int(cfg.get('weekly_dw_kernel', 0) or 0),
+                attention_sink_token=cfg.get('attention_sink_token', False),
                 **encoder_kwargs)
         elif kind == 'conv_attn':
             self.encoder = ConvAttentionEncoder(cfg['n_features'],
@@ -183,7 +184,8 @@ class HierarchicalRanker(nn.Module):
         # here so a mistyped or unsupported arm fails before any training.
         for key in ('anchor_query_from', 'score_residual_width',
                     'weekly_residual_width', 'attn_swiglu_width',
-                    'weekly_dw_kernel', 'next_latent_width', 'cross_summary'):
+                    'weekly_dw_kernel', 'next_latent_width', 'cross_summary',
+                    'attention_sink_token'):
             value = cfg.get(key)
             # anchor_query_from=0 (Q0) is a real request, not a disabled key.
             requested = (value is not None) if key == 'anchor_query_from' else bool(value)

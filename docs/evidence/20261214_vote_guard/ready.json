@@ -1,0 +1,12 @@
+{
+  "arms": [
+    "EQUAL",
+    "W5",
+    "M1",
+    "W4",
+    "W1"
+  ],
+  "decisions": 700,
+  "prefix": true,
+  "weights": true
+}

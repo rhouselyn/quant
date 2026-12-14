@@ -1,0 +1,40 @@
+{
+  "combinations": 300,
+  "ledgers": 200,
+  "account_weeks": 45500,
+  "positions": 435320,
+  "observations": 455,
+  "samples": {
+    "cash": "2018-01-05",
+    "first_validation": "2018-04-06",
+    "first_test": "2021-01-08",
+    "protected_short": "2019-03-15",
+    "jack_extra": "2018-08-24"
+  },
+  "peak_week_error": 6.661338147750939e-16,
+  "peak_position_error": 4.85722573273506e-17,
+  "peak_metrics_error": 2.842170943040401e-14,
+  "files": {
+    "cash.json": "9de0535d1d2db0fa08164d61933277df06ed5b172761227c95f8b125630082d4",
+    "cash_result.json": "b8f7a860f5b27a7ea7f738ee6e52d1e641e87a451ef81c67b1f7e2b3ca408a62",
+    "continuous_checks.parquet": "02df091bf921dc5129fdbb0641e55f97b5471889b99cd476c4d6cc314bed72cf",
+    "continuous_events.parquet": "229c7fdda93347171ae46435775f86a508a43e15898fa037bbfc5168d38c039b",
+    "continuous_lock.json": "5fdf8676d170e514654a9e3903522f5b4afa06f3c2c3c181696ef84642ae61e4",
+    "continuous_positions.parquet": "9e61b73bd4fe832a2a96cc136866b5be7aeb524aa8afc813f47c80ea6ecf54b7",
+    "continuous_verified.parquet": "a1f106689d23f95ddf7ad707be9b4e64cd878b602ae103ff935fde8daa2cf839",
+    "first_test.json": "3e903d3fe7a72768a5d369be9973207d65d9cbf8b3ad1268c8922f08ac536478",
+    "first_test_result.json": "cf29351486d17b36b8da40799ad7f5c7636985a2c4778ab3485cf5e984360103",
+    "first_validation.json": "4e10edb51093de18d89a38db579f2d26e2a9a1f2181bbbc8d293eef6856eaf1d",
+    "first_validation_result.json": "46e76990b8f2fda3ad500d9a01575dd2cad00763a0acb34f8e89d993f1c2cd4e",
+    "jack_extra.json": "92a9f74da0f6f24891a94218bc59223f7d26d2f88e611c2d2a3f2dd710b89647",
+    "jack_extra_result.json": "739f0eb120a30f27fbe1c6b501d8f72bcb8922820cf5d7ffb70f122da18fae34",
+    "protected_short.json": "1c218bb0b10501bdd4f0992bf8e1edc4a6ded47f39c23c4c62433f3fb6d1aaf4",
+    "protected_short_result.json": "ea7768ffc6525d6056615cf2d22144e43c7d6f1bc9f86e46d8162cac801d3283",
+    "ready.json": "c3435f7d5fd0fc7e27799ab48e8163e7e850c09e5f6e4fedf4b1ccc1bcdaf436",
+    "validation_checks.parquet": "616199abbf204faed9e1823d5635af8cc0499bb6bc99628832941777f95729ed",
+    "validation_events.parquet": "24f44ed88560c64da2230e74a6ffcd856b61118ebf1dd54e97b963ec4a320273",
+    "validation_lock.json": "9ebdecaa1ec4cc67d05ffddd169f9c72c288109a5436d3b8758fc40ed69b9ba0",
+    "validation_positions.parquet": "6ad0e80a948aecc2813d86bd9e4985df82174ed0806705edb93b23a32e19a774",
+    "validation_verified.parquet": "f52f4f5a2de819883d559d9fe236cbb0cf5164580713c3048d5f2f08bfcfe4db"
+  }
+}

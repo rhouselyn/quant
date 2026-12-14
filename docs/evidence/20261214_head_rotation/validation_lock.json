@@ -1,0 +1,27 @@
+{
+  "arms": [
+    "LOG_WIN_W1",
+    "LOG_WIN_W4",
+    "LOG_WIN_W5",
+    "LOG_WIN_M1",
+    "LOG_RANK_W1",
+    "LOG_RANK_W4",
+    "LOG_RANK_W5",
+    "LOG_RANK_M1",
+    "MIX_WIN_W1",
+    "MIX_WIN_W4",
+    "MIX_WIN_W5",
+    "MIX_WIN_M1",
+    "MIX_RANK_W1",
+    "MIX_RANK_W4",
+    "MIX_RANK_W5",
+    "MIX_RANK_M1",
+    "UNIFORM"
+  ],
+  "files": {
+    "validation_allocation.parquet": "e374b2f2b4e6ff7c3cfc69b74feacaa76743357841a1bf0baeab77110781ab7d",
+    "validation_intents.parquet": "3a623272da625b14e6862968a1228d7ba0ce047bbd081e978aec3a6f0b10ffda",
+    "validation_scenarios.parquet": "a467fdf9ca38618c501128507379fc7216dc558f792783633c4c63c3374dd896",
+    "validation_shadow.parquet": "9b10fd49d5fbaa90e9df407435d778f73960dc1a0e2a3458acd3468744d1260b"
+  }
+}

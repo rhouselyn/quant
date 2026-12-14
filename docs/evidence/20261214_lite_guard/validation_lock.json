@@ -1,0 +1,10 @@
+{
+  "arms": [
+    "PLAIN6"
+  ],
+  "files": {
+    "validation_scenarios.parquet": "d111222b9890b1b58ab15bb07bf45612676692fd59bd9d8b4f5dd4644ad4da79",
+    "validation_allocation.parquet": "bd166bbb5f0c46a6bbaad816fcf5f8cd5912cb6626bce173ec01d559cf01c89b",
+    "validation_intents.parquet": "ced47c59bf892164db7251332a386966f4b8c2eff8445cc23c1b128752115080"
+  }
+}

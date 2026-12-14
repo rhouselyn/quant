@@ -1,0 +1,246 @@
+[
+  {
+    "id": "sleeve_attribution_a001_preflight",
+    "attempt": "sleeve_attribution-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\sleeve_attribution_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\sleeve_attribution_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\sleeve_attribution_v1\\a001\\source\\run_sleeve_attribution.py",
+        "preflight"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\sleeve_attribution_v1\\a001\\ready.json"
+    ],
+    "needs_states": [
+      "candidate_paths_a001_report",
+      "net_hedge_a002_report",
+      "additive_weights_a001_report",
+      "daily_marks_a001_report",
+      "paired_risk_a001_report",
+      "many_root_a001_report",
+      "root_pairs_a001_report",
+      "plain_kit_a001_report",
+      "root_kit_a001_report"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "sleeve_attribution_a001_lock_validation",
+    "attempt": "sleeve_attribution-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\sleeve_attribution_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\sleeve_attribution_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\sleeve_attribution_v1\\a001\\source\\run_sleeve_attribution.py",
+        "lock_validation"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\sleeve_attribution_v1\\a001\\validation_lock.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\sleeve_attribution_v1\\a001\\validation_legs.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\sleeve_attribution_v1\\a001\\w153.npz"
+    ],
+    "needs_states": [
+      "sleeve_attribution_a001_preflight"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "sleeve_attribution_a001_lock_test",
+    "attempt": "sleeve_attribution-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\sleeve_attribution_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\sleeve_attribution_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\sleeve_attribution_v1\\a001\\source\\run_sleeve_attribution.py",
+        "lock_test"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\sleeve_attribution_v1\\a001\\test_lock.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\sleeve_attribution_v1\\a001\\test_legs.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\sleeve_attribution_v1\\a001\\w295.npz",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\sleeve_attribution_v1\\a001\\w255.npz"
+    ],
+    "needs_states": [
+      "sleeve_attribution_a001_lock_validation"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "sleeve_attribution_a001_price_153",
+    "attempt": "sleeve_attribution-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\sleeve_attribution_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\sleeve_attribution_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\sleeve_attribution_v1\\a001\\source\\run_sleeve_attribution.py",
+        "price_153"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\sleeve_attribution_v1\\a001\\measures_153.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\sleeve_attribution_v1\\a001\\proof_153.json"
+    ],
+    "needs_states": [
+      "sleeve_attribution_a001_lock_test"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "sleeve_attribution_a001_price_295",
+    "attempt": "sleeve_attribution-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\sleeve_attribution_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\sleeve_attribution_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\sleeve_attribution_v1\\a001\\source\\run_sleeve_attribution.py",
+        "price_295"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\sleeve_attribution_v1\\a001\\measures_295.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\sleeve_attribution_v1\\a001\\proof_295.json"
+    ],
+    "needs_states": [
+      "sleeve_attribution_a001_price_153"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "sleeve_attribution_a001_price_255",
+    "attempt": "sleeve_attribution-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\sleeve_attribution_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\sleeve_attribution_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\sleeve_attribution_v1\\a001\\source\\run_sleeve_attribution.py",
+        "price_255"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\sleeve_attribution_v1\\a001\\measures_255.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\sleeve_attribution_v1\\a001\\proof_255.json"
+    ],
+    "needs_states": [
+      "sleeve_attribution_a001_price_295"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "sleeve_attribution_a001_report",
+    "attempt": "sleeve_attribution-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\sleeve_attribution_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\sleeve_attribution_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\sleeve_attribution_v1\\a001\\source\\run_sleeve_attribution.py",
+        "report"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\sleeve_attribution_v1\\a001\\summary.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\sleeve_attribution_v1\\a001\\accounts.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\sleeve_attribution_v1\\a001\\changes.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\sleeve_attribution_v1\\a001\\sides.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\sleeve_attribution_v1\\a001\\admission.parquet"
+    ],
+    "needs_states": [
+      "sleeve_attribution_a001_price_255"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  }
+]

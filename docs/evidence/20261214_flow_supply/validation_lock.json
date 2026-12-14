@@ -1,0 +1,39 @@
+{
+  "files": {
+    "samples\\cash.json": "fbde36ff268801a92f113fd2e75ce2f9e28c311c4b30cfe009bba429c442b5a3",
+    "samples\\cash_limit.json": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "samples\\first.json": "b0c154b779f80e9e231beaa4de36d261f09a53d4bdcf2a95dfa6149f5cc490f8",
+    "samples\\first.npz": "5113525436cb1eaaf785c8cf0bed2663debc8033c60a9fd95c42b9cd88037bc2",
+    "samples\\first_amount.npz": "338aa2e441aa1742a0fa26a5c235cbe7fe5331a9e8fc95682169073646fbc838",
+    "samples\\first_limit.json": "f030d27710b46e7a9805835dc4ef7248a7d5977c0d22d96f9ef21c422bf9f763",
+    "samples\\protected_short.json": "4032ed629a8ae9626687034f74d347592f6ce0088f69637f095adf2d6e698855",
+    "samples\\protected_short.npz": "32bd1852ea3a2f7e51b02dce2c7066ef5d332a5bc67c4d0da8dc8c34cce9a3bc",
+    "samples\\protected_short_amount.npz": "524d61b2a2357d6eedb809187b2cc741732f1864f36f3f3830b1eaa28a3c1927",
+    "samples\\protected_short_limit.json": "0ff4f550af9c34391faba1ee9aa2fe68ee2d8569f3ce1b4bb37af03980855b3d",
+    "validation_positions.parquet": "adcef20a9f7463f9aad913a767f9bbf0b6689dab05b12db288a0438189966cf7",
+    "validation_panel.parquet": "fd586bb6da3ae250127204f0021c2652268f492940d1c2754edeeeec6ae4959b"
+  },
+  "samples": {
+    "cash": "2018-01-05",
+    "first": "2018-04-06",
+    "protected_short": "2019-03-15"
+  },
+  "n": 34320,
+  "score": 0.0,
+  "errors": {
+    "100": 6.938893903907228e-18,
+    "75": 6.938893903907228e-18,
+    "50": 1.3877787807814457e-17,
+    "25": 1.734723475976807e-18,
+    "0": 6.938893903907228e-18,
+    "LIQUID": 6.938893903907228e-18,
+    "THIN": 6.938893903907228e-18,
+    "COOL": 6.938893903907228e-18,
+    "HOT": 6.938893903907228e-18,
+    "MATCH_LIQUID": 5.204170427930421e-18,
+    "MATCH_THIN": 1.3877787807814457e-17,
+    "MATCH_COOL": 1.3877787807814457e-17,
+    "MATCH_HOT": 1.3877787807814457e-17
+  },
+  "max_target": 1.3877787807814457e-17
+}

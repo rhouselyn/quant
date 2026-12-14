@@ -1,0 +1,10 @@
+{
+  "files": {
+    "C:\\Users\\14815\\Projects\\quant\\scripts\\report_pretrained_old_bce128.py": "a3130425127cd63a447abe55895cb46af3c1fe169bf05e743f2579292976924b",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_old_bce128_v1\\tests.json": "107cd50aa4eea2a279f6d212a958fee51bd658e23ec0ac1bd53bce308261bb60",
+    "C:\\Users\\14815\\Projects\\quant\\tests\\test_projected_leg_pool.py": "4e2d40376d1f804509c299275cca7e80ebd5e5ae0fb014042e0e2b366798e606",
+    "C:\\Users\\14815\\Projects\\quant\\tests\\test_pretrained_old_bce128_pipeline.py": "5df14a2eeea2b64e6bf257f2603ee528a3506859e6b862c9ec575a6f94f09d6b"
+  },
+  "purpose": "No training changes; post-completion independent audit and publication",
+  "input_manifest": "c8998eb068352ab4b27ebbaf66f343bb68e99dcfd7292c6185007ddcfa164ee7"
+}

@@ -1,0 +1,56 @@
+{
+  "reports": {
+    "validation": {
+      "total": 918,
+      "active": 840,
+      "orders": 16351,
+      "score": 2.377682725707153e-07,
+      "terms": 2.6029964295126717e-10,
+      "weights": {
+        "ROOT": 0.0,
+        "XBUDGET": 0.0,
+        "XJOINT": 0.0,
+        "XTAIL": 0.0,
+        "XTREND": 0.0,
+        "XVOTE": 7.924814359426546e-10
+      },
+      "ref": 0.0
+    },
+    "test": {
+      "total": 1770,
+      "active": 1770,
+      "orders": 34807,
+      "score": 2.139658255018162e-07,
+      "terms": 1.3105067031560225e-10,
+      "weights": {
+        "ROOT": 0.0,
+        "XBUDGET": 0.0,
+        "XJOINT": 0.0,
+        "XTAIL": 0.0,
+        "XTREND": 0.0,
+        "XVOTE": 2.2687016765221557e-08
+      },
+      "ref": 0.0
+    }
+  },
+  "files": {
+    "extra_vote.json": "f48cd2627a0098b3e4a98074cb6fb876693ec10fa23610e4ce5ed5ca082ba29d",
+    "first_test.json": "ac10cda7ac3a37d0619e57ef30d9c3a3bff9b9ab1c1d80ef8e877e9b3e1dfd93",
+    "first_validation.json": "2ae1acdd75c195154c7107fde1f4622d85797128796100d1f8d24bb8b4536f89",
+    "ready.json": "cae66be6c300f9ab4d1a47704433a82c33f6a99a683c4a899472a3506b77eb4b",
+    "test.npz": "76dde496a1899da727e84766e5367e85568b9ebddef0dd4747d3eeba63c72d5d",
+    "test_inputs.json": "38aeb79678afd54dd8595dbce596e769733f5081a09224a1723aea291081b557",
+    "test_replay.jsonl": "62c64fb211141cdc74e1a6a078f043c67642c35094d48c869b065352ea370d2b",
+    "test_review.parquet": "21194c5fb186256706627369427f65bcaaa60790aa0de32b28d5ca7d24310e81",
+    "test_sealed.json": "9647d47a5c729a36029402adde953b5a23c7dd3e264da463ed5b64885ef14359",
+    "validation.npz": "353ec4d4272a6bcbdb3d08bdc274a74da5f8fd641cbba4642a331a8e4cd344ae",
+    "validation_inputs.json": "5ced90dc18ad91255d0008ce2885df99f28bd77a0d5f563cc3545b3f1278df40",
+    "validation_replay.jsonl": "d56e5b384f1904ce0f18859a8b0a4a1c86e726f4aa58946a707f049301be38c1",
+    "validation_review.parquet": "89324d9604c53e344be70ce227c1072b6c46a627907b52f932dee956005487b3",
+    "validation_sealed.json": "19cdd583d6bef471aab39fd6c8ada52bc197158ac171a3f2a09e80ee68d41d11",
+    "weights\\index.json": "09a06df2865176b33940bcd6954d22cbd93802debc2a31d599db4d05acad93b9",
+    "weights\\s42.json": "4c8e1e7611555c92d33533fc2074f4fbbc3f086de978a18de4e79c0c2273f04d",
+    "weights\\s43.json": "42c0dcb2c7d22aba4b92fce5729467efd1acd2b9ef5323ee51bd91969c921dd1",
+    "weights\\s44.json": "6a1531b40191f6938665bdabc428bdc16edb4c1c4bf55a84ebe2f1c109c157c3"
+  }
+}

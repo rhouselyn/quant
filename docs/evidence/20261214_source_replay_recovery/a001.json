@@ -1,0 +1,195 @@
+{
+  "jobs_hash": "112cfca6ff96fbb21e529422b4ca59313fcd562315c52b5f440d06abc9123368",
+  "manifest": "5914eaaac1da2490b108ff3dc017211bb525748ee2d6ca186b85837e08534189",
+  "receipts": {
+    "source_replay_a001_preflight": {
+      "state": {
+        "id": "source_replay_a001_preflight",
+        "attempt": "source_replay-a001",
+        "job_digest": "aeea5ce51430ee936c4dc50a3119f478176db12dedcd33bbc29029b89be195a8",
+        "state": "done",
+        "worker": {
+          "pid": 15140,
+          "create_time": 1797107530.643854
+        },
+        "heartbeat": 1797206137.8977005,
+        "child": {
+          "pid": 37532,
+          "create_time": 1797206108.6344328
+        },
+        "command_index": 0,
+        "exit_codes": [
+          0
+        ],
+        "missing_outputs": [],
+        "finished_at": 1797206137.8951786
+      },
+      "log_sha256": "9f194f1db4c8ef19607bdba7f7590bddc6da2c551fca859f4cc4b30575d3ba01",
+      "receipt": {
+        "exit_code": 0,
+        "finished_at": 1797206137.6768172,
+        "job_digest": "aeea5ce51430ee936c4dc50a3119f478176db12dedcd33bbc29029b89be195a8"
+      },
+      "outputs": {
+        "ready.json": "468b8ca499edccf60cd753da8151ca417ae1d557369f601c1c0e494159964512",
+        "eligibility.parquet": "b48c518ed8c195610c6f9f14350ed8798f278038081695c52aaf3f174e53c121"
+      }
+    },
+    "source_replay_a001_raw": {
+      "state": {
+        "id": "source_replay_a001_raw",
+        "attempt": "source_replay-a001",
+        "job_digest": "fcff085c4ac9dd2e1d83bee4e018f21a399d8e92bb69710245b16230fdcc0d5d",
+        "state": "done",
+        "worker": {
+          "pid": 15140,
+          "create_time": 1797107530.643854
+        },
+        "heartbeat": 1797207183.445468,
+        "child": {
+          "pid": 12672,
+          "create_time": 1797207108.8538132
+        },
+        "command_index": 0,
+        "exit_codes": [
+          0
+        ],
+        "missing_outputs": [],
+        "finished_at": 1797207183.4444597
+      },
+      "log_sha256": "b144449bb1a3fa9bb85b0b91b171aba53c3ec5e777b056554a56d8942890c1b4",
+      "receipt": {
+        "exit_code": 0,
+        "finished_at": 1797207183.369654,
+        "job_digest": "fcff085c4ac9dd2e1d83bee4e018f21a399d8e92bb69710245b16230fdcc0d5d"
+      },
+      "outputs": {
+        "bars.json": "604a53f1de7d12205fe9ffaea50fc9bd1e318839af9dacff5b5f518c164761dd"
+      }
+    },
+    "source_replay_a001_features": {
+      "state": {
+        "id": "source_replay_a001_features",
+        "attempt": "source_replay-a001",
+        "job_digest": "e9a08d0ef47a1eb177d81b5d0ef33a495c127bde82c35df23ca6acb51d5131ac",
+        "state": "done",
+        "worker": {
+          "pid": 15140,
+          "create_time": 1797107530.643854
+        },
+        "heartbeat": 1797207880.616679,
+        "child": {
+          "pid": 7488,
+          "create_time": 1797207826.8215444
+        },
+        "command_index": 0,
+        "exit_codes": [
+          0
+        ],
+        "missing_outputs": [],
+        "finished_at": 1797207880.6147392
+      },
+      "log_sha256": "44c80cf5b2414615cf2394128a818e2bd186664ff0885c0d2288e31c6d022bc5",
+      "receipt": {
+        "exit_code": 0,
+        "finished_at": 1797207880.4948103,
+        "job_digest": "e9a08d0ef47a1eb177d81b5d0ef33a495c127bde82c35df23ca6acb51d5131ac"
+      },
+      "outputs": {
+        "encoded_input.npz": "9fdccb8acfa0f140f1160db953a26d3cb79dfb499236b8122fab62c3d1729282",
+        "features.json": "c2634df61caf135ee93db9959d208250dcd5faa4ad6b351540644af872cbf2db"
+      }
+    },
+    "source_replay_a001_encode_42": {
+      "state": {
+        "id": "source_replay_a001_encode_42",
+        "attempt": "source_replay-a001",
+        "job_digest": "2740f593b67db742e2dbcc3aa26917d415dfd995c7b7ea1be80b507bc1d3a65b",
+        "state": "failed",
+        "worker": {
+          "pid": 15140,
+          "create_time": 1797107530.643854
+        },
+        "heartbeat": 1797207906.2911882,
+        "child": {
+          "pid": 36392,
+          "create_time": 1797207889.6280768
+        },
+        "command_index": 0,
+        "exit_codes": [
+          1
+        ],
+        "missing_outputs": [
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\source_replay_v1\\a001\\s42.json"
+        ],
+        "finished_at": 1797207906.289186
+      },
+      "log_sha256": "8cf3afde76c6d9814456d99c5bd95e179e06a83b5062b16ca03594c4cdc88e1b",
+      "exception": [
+        "Traceback (most recent call last):",
+        "  File \"C:\\Users\\14815\\Projects\\quant\\outputs\\source_replay_v1\\a001\\source\\run_source_replay.py\", line 383, in <module>",
+        "    encode(int(stage.split('_')[1]))",
+        "  File \"C:\\Users\\14815\\Projects\\quant\\outputs\\source_replay_v1\\a001\\source\\run_source_replay.py\", line 219, in encode",
+        "    assert len(indices)==448 and min(indices)>CUT",
+        "                                 ^^^^^^^^^^^^^^^^",
+        "AssertionError"
+      ]
+    },
+    "source_replay_a001_encode_43": {
+      "state": {
+        "id": "source_replay_a001_encode_43",
+        "attempt": "source_replay-a001",
+        "job_digest": "1cd00729b03ba1743ce2dc6d24b44428f602b5ff9d69e7161d282eef15c08a08",
+        "state": "BLOCKED",
+        "worker": {
+          "pid": 15140,
+          "create_time": 1797107530.643854
+        },
+        "heartbeat": 1797207910.1369166,
+        "reason": "dependency failed"
+      }
+    },
+    "source_replay_a001_encode_44": {
+      "state": {
+        "id": "source_replay_a001_encode_44",
+        "attempt": "source_replay-a001",
+        "job_digest": "c3f7345a244c183e171ae11527c5174653b1ab56e3ef02a416331a4dfc732f39",
+        "state": "BLOCKED",
+        "worker": {
+          "pid": 15140,
+          "create_time": 1797107530.643854
+        },
+        "heartbeat": 1797207910.1462553,
+        "reason": "dependency failed"
+      }
+    },
+    "source_replay_a001_rank": {
+      "state": {
+        "id": "source_replay_a001_rank",
+        "attempt": "source_replay-a001",
+        "job_digest": "3e6a33039e32d2128fc657e3e6892e1aed507df5af3506c89ef014a19b3a914e",
+        "state": "BLOCKED",
+        "worker": {
+          "pid": 15140,
+          "create_time": 1797107530.643854
+        },
+        "heartbeat": 1797207910.1601415,
+        "reason": "dependency failed"
+      }
+    },
+    "source_replay_a001_report": {
+      "state": {
+        "id": "source_replay_a001_report",
+        "attempt": "source_replay-a001",
+        "job_digest": "e4c33e8f3b495ff3d9365905e0d8bc3024f1b18a5588b8c286116c5d9da20969",
+        "state": "BLOCKED",
+        "worker": {
+          "pid": 15140,
+          "create_time": 1797107530.643854
+        },
+        "heartbeat": 1797207910.1716945,
+        "reason": "dependency failed"
+      }
+    }
+  }
+}

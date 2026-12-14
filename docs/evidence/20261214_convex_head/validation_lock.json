@@ -1,0 +1,11 @@
+{
+  "arms": [
+    "CVROOT",
+    "CVLINE"
+  ],
+  "files": {
+    "validation_allocation.parquet": "f74aeb6b3cc397ac193ec8ffdf9783d82dd7d289d860a4e432cac907de7da431",
+    "validation_intents.parquet": "90facb404f2a999168df6f6af37c44535ad0d8829a3a1e36a735de73884108c1",
+    "validation_scenarios.parquet": "2bb74327e3b2ddffb60f973fb2d8156de8f8a09a724cea5f7417914cd79ce7c3"
+  }
+}

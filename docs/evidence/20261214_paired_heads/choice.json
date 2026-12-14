@@ -1,0 +1,11 @@
+{
+  "selected": [],
+  "files": {
+    "validation.json": "a59c9bbc01adf3b3572c4459dcc35a48d84cd55a0e18054727989c48d46f5fa8",
+    "validation_lock.json": "4add431de6fa53305730c82a28ed7cd98a41d718cd2109ffdeeb2d951d378aec",
+    "validation_weekly.parquet": "0741d7bb8a537ea8caa03df9ce90f0340e09e6e39b9f50295ebffa37495c7bc5",
+    "fit_42.json": "2c47d44268545ff6822d8245e333c7a9d1e62b02e79c6ab73f4dcebcbf4204b9",
+    "fit_43.json": "891aff77cac192564bdda1793befcfd444cbf498c5ed3b9fa6efd44eca2a8050",
+    "fit_44.json": "9cfa5a3fec289d1cf40f4070f53f72d6d99a26dd55649dd7f6a7edce5587fcb4"
+  }
+}

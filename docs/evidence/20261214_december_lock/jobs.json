@@ -1,0 +1,114 @@
+[
+  {
+    "id": "december_lock_a002_preflight",
+    "attempt": "december_lock-a002",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\december_lock_v1\\a002\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\december_lock_v1\\a002\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\december_lock_v1\\a002\\source\\run_december_lock.py",
+        "preflight"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\december_lock_v1\\a002\\ready.json"
+    ],
+    "needs_states": [
+      "candidate_paths_a001_report",
+      "net_hedge_a002_report",
+      "additive_weights_a001_report",
+      "daily_marks_a001_report",
+      "paired_risk_a001_report",
+      "short_disagreement_a001_report",
+      "joint_budget_a001_report",
+      "december_book_a002_report",
+      "risk_rebuild_a002_report",
+      "policy_rebuild_a001_report",
+      "downside_guard_a001_report",
+      "net_exposure_a001_report",
+      "matched_loss_a001_report",
+      "matched_portfolio_a001_report",
+      "december_lock_a001_report"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "december_lock_a002_generate",
+    "attempt": "december_lock-a002",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\december_lock_v1\\a002\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\december_lock_v1\\a002\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\december_lock_v1\\a002\\source\\run_december_lock.py",
+        "generate"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\december_lock_v1\\a002\\locked.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\december_lock_v1\\a002\\sealed\\targets.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\december_lock_v1\\a002\\sealed\\inputs.parquet"
+    ],
+    "needs_states": [
+      "december_lock_a002_preflight"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "december_lock_a002_report",
+    "attempt": "december_lock-a002",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\december_lock_v1\\a002\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\december_lock_v1\\a002\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\december_lock_v1\\a002\\source\\run_december_lock.py",
+        "report"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\december_lock_v1\\a002\\summary.json"
+    ],
+    "needs_states": [
+      "december_lock_a002_generate"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  }
+]

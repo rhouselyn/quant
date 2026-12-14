@@ -1,0 +1,140 @@
+{
+  "train": {
+    "weeks": 473,
+    "base_long": 188,
+    "arms": {
+      "BASE_FUSION": {
+        "long_weeks": 188,
+        "changed_vs_base": 0,
+        "max_logit_delta": 4.9114227294921875e-05
+      },
+      "BASE_STATE": {
+        "long_weeks": 172,
+        "changed_vs_base": 22,
+        "max_logit_delta": 0.05995778739452362
+      },
+      "FREE_C": {
+        "long_weeks": 256,
+        "changed_vs_base": 158,
+        "max_logit_delta": 1.0249725878238678
+      },
+      "FREE_K": {
+        "long_weeks": 206,
+        "changed_vs_base": 188,
+        "max_logit_delta": 1.8985097110271454
+      },
+      "FUSION": {
+        "long_weeks": 0,
+        "changed_vs_base": 188,
+        "max_logit_delta": 0.9624275292735548
+      },
+      "MEAN": {
+        "long_weeks": 0,
+        "changed_vs_base": 188,
+        "max_logit_delta": 0.9624275293026586
+      },
+      "NO_STATE": {
+        "long_weeks": 0,
+        "changed_vs_base": 188,
+        "max_logit_delta": 0.9623715893831105
+      },
+      "STATE": {
+        "long_weeks": 160,
+        "changed_vs_base": 184,
+        "max_logit_delta": 1.1487521529197693
+      }
+    }
+  },
+  "validation": {
+    "weeks": 123,
+    "base_long": 105,
+    "arms": {
+      "BASE_FUSION": {
+        "long_weeks": 105,
+        "changed_vs_base": 0,
+        "max_logit_delta": 4.401803016668149e-05
+      },
+      "BASE_STATE": {
+        "long_weeks": 104,
+        "changed_vs_base": 1,
+        "max_logit_delta": 0.032467924058437264
+      },
+      "FREE_C": {
+        "long_weeks": 57,
+        "changed_vs_base": 64,
+        "max_logit_delta": 1.2262878865003586
+      },
+      "FREE_K": {
+        "long_weeks": 46,
+        "changed_vs_base": 71,
+        "max_logit_delta": 1.4052131175994873
+      },
+      "FUSION": {
+        "long_weeks": 0,
+        "changed_vs_base": 105,
+        "max_logit_delta": 0.39808455787715497
+      },
+      "MEAN": {
+        "long_weeks": 0,
+        "changed_vs_base": 105,
+        "max_logit_delta": 0.39808455793536257
+      },
+      "NO_STATE": {
+        "long_weeks": 0,
+        "changed_vs_base": 105,
+        "max_logit_delta": 0.3981474541069474
+      },
+      "STATE": {
+        "long_weeks": 85,
+        "changed_vs_base": 42,
+        "max_logit_delta": 0.37615704047493637
+      }
+    }
+  },
+  "test": {
+    "weeks": 295,
+    "base_long": 225,
+    "arms": {
+      "BASE_FUSION": {
+        "long_weeks": 225,
+        "changed_vs_base": 0,
+        "max_logit_delta": 4.781037569050184e-05
+      },
+      "BASE_STATE": {
+        "long_weeks": 200,
+        "changed_vs_base": 25,
+        "max_logit_delta": 0.04524700343608856
+      },
+      "FREE_C": {
+        "long_weeks": 127,
+        "changed_vs_base": 152,
+        "max_logit_delta": 0.8440193049609661
+      },
+      "FREE_K": {
+        "long_weeks": 100,
+        "changed_vs_base": 149,
+        "max_logit_delta": 1.4036968387663364
+      },
+      "FUSION": {
+        "long_weeks": 0,
+        "changed_vs_base": 225,
+        "max_logit_delta": 0.492985512377345
+      },
+      "MEAN": {
+        "long_weeks": 0,
+        "changed_vs_base": 225,
+        "max_logit_delta": 0.4929855124064488
+      },
+      "NO_STATE": {
+        "long_weeks": 0,
+        "changed_vs_base": 225,
+        "max_logit_delta": 0.4930527524848002
+      },
+      "STATE": {
+        "long_weeks": 71,
+        "changed_vs_base": 202,
+        "max_logit_delta": 0.517184630036354
+      }
+    }
+  }
+}

@@ -1,0 +1,686 @@
+{
+  "verified_at": "2026-12-03T13:33:51+08:00",
+  "manifest_sha": "2f9a62d98debd887ce40f9e657ba72249d0e8468b2d732488dee95dd85445fe7",
+  "prepared_sha": "38610c2b46ed235f7ab9d1fd413c5662720b4ead8d5a54152f89107e041d7e22",
+  "stages": {
+    "p6_inputs_a004_build": {
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796191307.8232722
+    },
+    "p6_inputs_a004_preflight_cpu": {
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796191342.3951657
+    },
+    "p6_inputs_a004_preflight_cuda": {
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796200708.2601583
+    },
+    "p6_inputs_a004_train_M30_42": {
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796201906.3276007
+    },
+    "p6_inputs_a004_train_M30_43": {
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796209322.2647908
+    },
+    "p6_inputs_a004_train_M30_44": {
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796210496.8940284
+    },
+    "p6_inputs_a004_train_M30_45": {
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796211653.1449463
+    },
+    "p6_inputs_a004_train_M30_46": {
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796212810.1516576
+    },
+    "p6_inputs_a004_train_SECTOR_42": {
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796213905.2646174
+    },
+    "p6_inputs_a004_train_SECTOR_43": {
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796214990.9484851
+    },
+    "p6_inputs_a004_train_SECTOR_44": {
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796216192.6072986
+    },
+    "p6_inputs_a004_train_SECTOR_45": {
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796217301.8520863
+    },
+    "p6_inputs_a004_train_SECTOR_46": {
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796218371.382332
+    },
+    "p6_inputs_a004_train_RELATIVE_42": {
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796219459.05557
+    },
+    "p6_inputs_a004_train_RELATIVE_43": {
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796225270.439739
+    },
+    "p6_inputs_a004_train_RELATIVE_44": {
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796226423.9712687
+    },
+    "p6_inputs_a004_train_RELATIVE_45": {
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796227475.3493316
+    },
+    "p6_inputs_a004_train_RELATIVE_46": {
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796228555.895056
+    },
+    "p6_inputs_a004_train_BETA_42": {
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796236662.0545824
+    },
+    "p6_inputs_a004_train_BETA_43": {
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796239208.5007207
+    },
+    "p6_inputs_a004_train_BETA_44": {
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796241750.358272
+    },
+    "p6_inputs_a004_train_BETA_45": {
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796244320.6897187
+    },
+    "p6_inputs_a004_train_BETA_46": {
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796246846.5541046
+    },
+    "p6_inputs_a004_locks": {
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796246854.8191044
+    },
+    "p6_inputs_a004_history_M30": {
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796247692.0010889
+    },
+    "p6_inputs_a004_history_SECTOR": {
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796248561.6750796
+    },
+    "p6_inputs_a004_history_RELATIVE": {
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796249373.0312462
+    },
+    "p6_inputs_a004_history_BETA": {
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796250247.46785
+    },
+    "p6_inputs_a004_report": {
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796252582.1535437
+    }
+  },
+  "models": {
+    "M30/s42": {
+      "epochs": 8,
+      "lock_sha": "6c7cbf8b8cd6709da6e86725ef991409427371207c590241df7925ffbbf2c8e9",
+      "scored": {
+        "validation": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "test": [
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      }
+    },
+    "M30/s43": {
+      "epochs": 8,
+      "lock_sha": "d28e798eec309adc2d35e91b89a08d921dc73e34412fb2225d0a794c4ab68644",
+      "scored": {
+        "validation": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "test": [
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    "M30/s44": {
+      "epochs": 8,
+      "lock_sha": "a8d9775df66d24547f5493212d663cf0434f46642bc95ce432334c5d07905664",
+      "scored": {
+        "validation": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "test": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7
+        ]
+      }
+    },
+    "M30/s45": {
+      "epochs": 8,
+      "lock_sha": "90f7b293377d0d702b11afbaf2110366a7ac83e69fef5028e9ed76a2fd4c0bf7",
+      "scored": {
+        "validation": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "test": [
+          4,
+          5,
+          6
+        ]
+      }
+    },
+    "M30/s46": {
+      "epochs": 8,
+      "lock_sha": "8b9c30b4dce0cd7666f33b09b406be25a481aa6ca19a32c8963a150c3026ae01",
+      "scored": {
+        "validation": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "test": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      }
+    },
+    "SECTOR/s42": {
+      "epochs": 8,
+      "lock_sha": "56e94ea59e98b6a28cfc2dddfa0d27f0264f65afc0227e0f2c4d4f3ef54cb4b6",
+      "scored": {
+        "validation": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "test": [
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      }
+    },
+    "SECTOR/s43": {
+      "epochs": 8,
+      "lock_sha": "717f4db8d670aef05d84dffc1f8f3088e0df861f80821b4a2578731a35b121ae",
+      "scored": {
+        "validation": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "test": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    "SECTOR/s44": {
+      "epochs": 8,
+      "lock_sha": "07e6b5c75ea3ec073e9c7aeb9b9487877d4ce9e4c337dfda986f6d4bb0e30c9f",
+      "scored": {
+        "validation": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "test": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7
+        ]
+      }
+    },
+    "SECTOR/s45": {
+      "epochs": 8,
+      "lock_sha": "3fd5bcff703ea2f1178bda4da878cc500e39f1794c4540c6c6eb1141aa99ddd4",
+      "scored": {
+        "validation": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "test": [
+          4,
+          5,
+          6
+        ]
+      }
+    },
+    "SECTOR/s46": {
+      "epochs": 8,
+      "lock_sha": "ff719bde25173dbcbffe6a20d4782c8d704fbf72a229f2b67ac95c6fb63aaea8",
+      "scored": {
+        "validation": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "test": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      }
+    },
+    "RELATIVE/s42": {
+      "epochs": 8,
+      "lock_sha": "8c46240b2fa8395c763f80e645a42a0e7284c60dfd618155d65f837afab36edd",
+      "scored": {
+        "validation": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "test": [
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      }
+    },
+    "RELATIVE/s43": {
+      "epochs": 8,
+      "lock_sha": "afdc233d3404f05c09a388ea68afb78531e1856104c606b846491bae64ec7db7",
+      "scored": {
+        "validation": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "test": [
+          3,
+          4,
+          5,
+          6
+        ]
+      }
+    },
+    "RELATIVE/s44": {
+      "epochs": 8,
+      "lock_sha": "05cea0636c52ddfec25ed336a61584498459797c1c05a22e7ef652df48aa4871",
+      "scored": {
+        "validation": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "test": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7
+        ]
+      }
+    },
+    "RELATIVE/s45": {
+      "epochs": 8,
+      "lock_sha": "26cd23f30b3c9c52d819167e25987de8c53676b1c7394c2040770fe0aa6175ef",
+      "scored": {
+        "validation": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "test": [
+          4,
+          5,
+          6
+        ]
+      }
+    },
+    "RELATIVE/s46": {
+      "epochs": 8,
+      "lock_sha": "d88a0b0b274de1c1bca7b461a3ba61b6e75d0c8475c8293cb2c2a2eae6f9227e",
+      "scored": {
+        "validation": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "test": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      }
+    },
+    "BETA/s42": {
+      "epochs": 8,
+      "lock_sha": "30c2bf4e1ea776d9d3e4b443a577133557d0b09b4599d0fe3f07bf0ea1c0eb2b",
+      "scored": {
+        "validation": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "test": [
+          3,
+          4,
+          5,
+          6
+        ]
+      }
+    },
+    "BETA/s43": {
+      "epochs": 8,
+      "lock_sha": "dba726fdaa7b71069997c5c2b233c55803ea1d7d9407a2b01fdc21a263e1188d",
+      "scored": {
+        "validation": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "test": [
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      }
+    },
+    "BETA/s44": {
+      "epochs": 8,
+      "lock_sha": "faa9545f4c4eb39b0f251cb45e845a6ecf35f0dc264965b5214d53f5e077aa7c",
+      "scored": {
+        "validation": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "test": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7
+        ]
+      }
+    },
+    "BETA/s45": {
+      "epochs": 8,
+      "lock_sha": "0db296baf64ab379c8322ce8e6fe7712fb2e26b79259471406709acf039ab1c3",
+      "scored": {
+        "validation": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "test": [
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      }
+    },
+    "BETA/s46": {
+      "epochs": 8,
+      "lock_sha": "dbe3c7d8a45221bbb04c238d324f2b6e0916ffcae6b0e15dd3b07ea76085b018",
+      "scored": {
+        "validation": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "test": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      }
+    }
+  },
+  "audit": {
+    "rows": 4480,
+    "max_error": 1.3322676295501878e-15,
+    "sha": "a22baa76ffcfbe6321ff1ba08d17edf7501e2fb4a28f0352172b5bae1e7fd2bd"
+  },
+  "finished_at": "2026-12-03T07:03:02+08:00",
+  "no_running_children": true,
+  "archived_files": {
+    "audit.json": "a22baa76ffcfbe6321ff1ba08d17edf7501e2fb4a28f0352172b5bae1e7fd2bd",
+    "complete.json": "128c28ed43994cde31455512958926c26999d76fc9e35351d0f46e8c261b0d1a",
+    "diagnostic_books.csv": "d09e9ea5a5006c6ede133b9fc674cd8c024196c36ebcfe83014fc0fcc3bbb105",
+    "selection.json": "ab922cf0a3bd501016b2aa3518af2e6b0f9d565b77a3ca469ebc19104fbfbc96",
+    "test_drawdowns.csv": "c58d01d9bb78ab1a4a4e0b2f6d3955bee03c7608da02c2c99e2d6937e0433ede",
+    "test_metrics.csv": "7caa53e37d174ecc933a3058a98ee92b392c06581f6937156846f6d2235a9274",
+    "validation_drawdowns.csv": "23d6adfb331b9caa34303c4e98c1c96320a22785010da6d71d7ec9e5a1798989",
+    "validation_metrics.csv": "80344e73ae3fd98849853844991f11ab79d106bc27f965480b47bfcb7ac50754"
+  }
+}

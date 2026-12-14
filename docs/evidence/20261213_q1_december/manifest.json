@@ -1,0 +1,33 @@
+{
+  "files": {
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\weekly_extension_v1\\a001\\snapshot\\manifest.json": "8a1722674984e86d328b65edea90b15f27cd78591e287c8f1972efe43aacc8bf",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\weekly_extension_v1\\a001\\complete.json": "017920575f9476dabf12c4d73aeceabc7d6db3a5f00f489f7ea64338723cdbb8",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\weekly_extension_v1\\a001\\ready.json": "4ef691ada624cb15fbf160d9d78756aba44109527655b6070a4a587b52ca62fd",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\market_bar_inputs_v1\\sources\\sources.json": "c9bc386ade8ebe8c9b9815728c395a12aca12369a78455b2f191fb3a47992bc4",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\market_bar_inputs_v1\\sources\\399317.json": "ea6b39c9faed72a2bd0c99a5a81e2b99a6e3bc2e2b47c2f9546a2eeed1925c08",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\weekly_extension_v1\\a001\\raw.parquet": "e9db192a45ae0cddb4cae0d09650c2f21f32c7e98d79d6155c3cabbdbc2cc9a8",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\weekly_extension_v1\\a001\\hfq.parquet": "c2223d1302fbd4b6010449f4349b5d7023e0f835cba211829b3b6f6025f3f665",
+    "C:\\Users\\14815\\Projects\\quant\\data\\sw_580_observed_features_2000_fri_path30\\universe.csv": "61561d304077b833a9fe675574d4c8abcf05f60bb73ef66f29581bdc81f46e95",
+    "C:\\Users\\14815\\Projects\\quant\\data\\ashare_v2\\calendar\\sina_trade_dates.parquet": "6404a8bd35073198558606331d734f8ae7488639db719bfa10b6232d807b1a96",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\weekly_extension_v1\\a001\\snapshot\\labels.parquet": "0fbf6c02d2c9ee4f2b208439cc2c2376324b24bff268de4afcf472cf6d97b67d",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\weekly_extension_v1\\a001\\snapshot\\market_features.csv": "4b7f1febdc12a00f030bf1e420b700d849a74c9a175daacdcb13082fc90b7576",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\weekly_extension_v1\\a001\\snapshot\\sessions.parquet": "0f76812363887f3ea01b8c5d741b08b2ffbd46041544d8598872408dc82036b3",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\weekly_extension_v1\\a001\\snapshot\\universe.csv": "61561d304077b833a9fe675574d4c8abcf05f60bb73ef66f29581bdc81f46e95",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\weekly_extension_v1\\a001\\snapshot\\weekly.parquet": "013d6ef4e2b50ae156ad1fc88e5f97c9f56f91cadfc4113921fc65952e4c5d57",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\q1_december_v1\\a001\\source\\hybrid_persistent.py": "28505a604412a38a346cd8f3e9df819d639b751c1a0e9eed85da9a159ff5564b",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\q1_december_v1\\a001\\source\\q1_383992e210b828909f4a.zip": "35c69ecd9bae393d7b3d152fa5197ed641cd71079b1d8ae89e9716f640949a70",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\q1_december_v1\\a001\\source\\research_20261213_q1_december_protocol.md": "435961fc35d3ed0ec50073887aab43240bc61c99b2c277eae824d1dec5979274",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\q1_december_v1\\a001\\source\\run_q1_december.py": "b003078e6dcd5beb3f7b05fbe4c5e9f557ae8fe86fe09528ccebe2b4793528a6"
+  },
+  "attempt": "a001",
+  "python": "3.11.7 | packaged by Anaconda, Inc. | (main, Dec 15 2023, 18:05:47) [MSC v.1916 64 bit (AMD64)]",
+  "versions": {
+    "numpy": "1.26.4",
+    "torch": "2.5.1+cu121",
+    "pandas": "2.1.4",
+    "pyarrow": "23.0.1",
+    "PyYAML": "6.0.1",
+    "akshare": "1.18.94",
+    "requests": "2.31.0"
+  }
+}

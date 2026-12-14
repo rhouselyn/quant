@@ -1,0 +1,12 @@
+{
+  "files": {
+    "acceptance_audit.json": "1ef27f17c8d105ffe27db31ed1c1a141eea49320b2cad99959dfdc1c225066a6",
+    "signal_independent_audit.json": "733c1be95d302e89b533451bd0b5db1daeb36fcea979a112b7afa0e1181458ab",
+    "free_prefix_verification.csv": "f31be2899a6ad873284fdce9a2cf692131a5cf6c0c6f89dde10d2b0b2acf5974",
+    "data_independent_audit.json": "470c6af3707b98659151e0eb0f4b02414d1553495a46d7c9ad02f741fa597a3c",
+    "tokens_independent_audit.json": "04242433c432ebb9e904510830abb9ae0e0363576e611f7e089d4341de8ca07f",
+    "registration_tests.json": "0d7c08d2c581837071715da98dd285f9cd2c945554dcf93a8e99f8cb84011d13",
+    "audit_source.py": "658f8164c355d0af2f63e13cafb7bbaef7877d681641a0ef77988e907d38cf86",
+    "audit_manifest.json": "dea16938b8f75b57438704d1c7021893e7f56de8e0fb027029633e2ffdea33cb"
+  }
+}

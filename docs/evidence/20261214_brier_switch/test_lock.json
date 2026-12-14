@@ -1,0 +1,10 @@
+{
+  "arms": [
+    "RESID"
+  ],
+  "files": {
+    "test_allocation.parquet": "25f9259b1dad2022806be33909271c1c8bac697a6953e173a043550e22e1255f",
+    "test_intents.parquet": "7761954c4abd1e6f1bdd32bc891c539c3da9ef88d3f03b039bcdb811afbb3420",
+    "test_scenarios.parquet": "9e92a70219f402598cc4cb94b7e1b343776ed4353e69fd3f51c2ab3de162ef84"
+  }
+}

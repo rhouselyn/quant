@@ -1,0 +1,10 @@
+{
+  "arms": [
+    "PULSE",
+    "DEPTH",
+    "UNION",
+    "SPLIT"
+  ],
+  "inputs": "efeefda0b4b8cd96f2d0bdf9aa04f0c7832af5ead9531cc005a38f94bbe1e02f",
+  "initial": "987885b3cb00a7ca44cb04f7f47bfc61e0291d5002e48986b8cec127a13d6563"
+}

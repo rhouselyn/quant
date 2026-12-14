@@ -1,0 +1,11 @@
+{
+  "arms": [
+    "REPEAT",
+    "LAYERED"
+  ],
+  "files": {
+    "validation_allocation.parquet": "a2b9dfb775ac6f785b75f914f6eb37344becb5d6a996311ab6da2e0600ff1f61",
+    "validation_intents.parquet": "4dab8882c7759326c4db3595a488c54b88cb6c6f6f37321f875afcec4f17c3fb",
+    "validation_scenarios.parquet": "fbf8764d4721182e9edd27c11f06e5463e27c68a51797395183a14b893d7e413"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "selected": [
+    "JACK"
+  ],
+  "files": {
+    "validation_lock.json": "efdc62d2203ae6406fe4bc02502658f26c3d26202a65453d2d0f3bd46f7fb357",
+    "validation.json": "7d0aca10f9cb8dd53544ad63da5e4f96252a4b7281efa943f5d2a7cfcef3275c",
+    "validation_weekly.parquet": "2cbbc5e5629935bee473448ff8ea1f1f6e2d8fdbb14345eec63ab813bbad54c1"
+  }
+}

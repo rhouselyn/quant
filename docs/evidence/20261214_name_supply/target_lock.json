@@ -1,0 +1,10 @@
+{
+  "files": {
+    "validation_screens.parquet": "bb6153015bb93040ae8a12c3461e472941995a3af757f30577fc5adedcc9af84",
+    "validation_amounts.parquet": "dedf2c25ed3ac3c132f44e2895291a665d86da80fd61e8145960a06d583082a2",
+    "validation_goals.parquet": "baac7b21c7fb2aec120bc68a231d2c07c8225cfbb4d2607021c6bf68f2b91382",
+    "continuous_screens.parquet": "6b44dfc1fa9ff096a0d09ffab3d69845fd0bac69cb836cdf1e33273bd98674e8",
+    "continuous_amounts.parquet": "d39d2cbcfecff5c9cad232d7c205d367e5ad09fd1b10a4d17907f884a73a99b0",
+    "continuous_goals.parquet": "29a031b0b40062cdd58e69162101185f5341cf3ad47654880cf3e1d2fe6cb9f4"
+  }
+}

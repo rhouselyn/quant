@@ -1,0 +1,16 @@
+{
+  "files": {
+    "pretrain.npz": "6b1ccb390e9dd3c1dc5d4ac605951053ab3967dd25d51c158471fdd6e10d7e7a",
+    "validation.npz": "c49b2d744efc1f900de136467b45c5ffbcff1beb0556aa5fd6e0aebc1876eb58",
+    "test.npz": "baedcbb1a2d9a52d4c98f18165730274c7fdd66aa2b0e0d6d8e85eaca3642994",
+    "observed.json": "1f9ef8977261adf3bfe05e4e4497675e642e2690778b69bcaa25691d0d33e5e9",
+    "clock.parquet": "1b388638886997cadf2d5741985e4445c0105a19d09c1358c6724df318990ebc"
+  },
+  "training": {
+    "weeks": 776,
+    "training_labels": 216554,
+    "start": "2002-07-19",
+    "last": "2017-12-15",
+    "latest": "2017-12-25T18:00:00+08:00"
+  }
+}

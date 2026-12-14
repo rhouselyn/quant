@@ -1,0 +1,7 @@
+# 多视图桥接attempt a003：旧回放动态代码依赖
+
+2026-12-01 Asia/Shanghai。a002在入队前的冻结入口导入门停止，没有发布新作业、没有训练。旧equiv回放助手在import时还会以CWD相对路径runpy读取basket_sizes和final_audit脚本；仅冻结scripts/src而不复制这三枚输出目录脚本不能在独立冻结cwd运行。
+
+a003完整复制equiv/basket_sizes/final_audit三枚代码到对应SOURCE/outputs路径，并将旧runpy的绝对/相对outputs代码请求都路由到冻结副本；未知动态输出代码路径直接拒绝。AST同时绑定旧代码的静态data/outputs Path常量为仓库数据绝对路径，保持执行cwd冻结而不临时chdir到可变工作区。补录legacy_inputs实际读取的margin_eligibility季度JSON。所有复制代码compile，再过冻结入口真实导入门，然后才登记新作业。
+
+新attempt仍为同一24头2400步，数据、模型、选轮、优化器和费用未改。a001失败/BLOCKED作业与a002未登记源码保留。新31作业使用multiview_a003_*，当前指针current_attempt.json绑定a003。不是跳过校验或增加实验臂。

@@ -1,0 +1,22 @@
+[Unit]
+Description=HBX daily A-share market sync
+After=network-online.target
+Wants=network-online.target
+StartLimitIntervalSec=7200
+StartLimitBurst=3
+
+[Service]
+Type=oneshot
+User=hbx
+Group=hbx
+WorkingDirectory=/opt/hbx/current
+StateDirectory=hbx
+RuntimeDirectory=hbx
+UMask=0077
+Environment=HBX_DATA=/opt/hbx/data
+Environment=HBX_MARKET_DB=/var/lib/hbx/market.sqlite3
+ExecStart=/usr/bin/flock -n /run/hbx/market.lock /usr/bin/python3 /opt/hbx/current/sync_market.py
+Restart=on-failure
+RestartSec=120
+TimeoutStartSec=90min
+NoNewPrivileges=true

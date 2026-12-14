@@ -1,0 +1,11 @@
+{
+  "arms": [
+    "LINE",
+    "CURVE"
+  ],
+  "files": {
+    "validation_allocation.parquet": "7ba518a3b723ff60388c3ba2f6761c271d2132a398d111df5f67629e561e1119",
+    "validation_intents.parquet": "1e7e0083d21bdceb90771d62bc70bbe54ce33d02dcbeb26ca189c549afe53431",
+    "validation_scenarios.parquet": "d502ad0341672e844991ec3b2eec7cdfc4cc22c19ce1a76f15f523f9754a5be8"
+  }
+}

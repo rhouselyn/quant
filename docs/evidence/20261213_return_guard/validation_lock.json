@@ -1,0 +1,17 @@
+{
+  "arms": [
+    "ROUND",
+    "CASH",
+    "ONLY_COST",
+    "ONLY_YEAR",
+    "VISIBLE",
+    "LONG",
+    "MATCH_ROUND",
+    "MATCH_CASH"
+  ],
+  "files": {
+    "fit.json": "21443977415180d6de124b3cd3429cfff4cd015f07f9d14ab9d097439fbffc90",
+    "validation_allocation.parquet": "608475ff4ab603466adae4667d27d6192921daec94fc91cdf72fcf151a31f8d1",
+    "validation_signals.parquet": "104a375b906b482e69ee4f3c83b0c80cf30b6a2a848536ec80e0bef5c9b5c840"
+  }
+}

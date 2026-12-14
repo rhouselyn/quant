@@ -1,0 +1,11 @@
+{
+  "arms": [
+    "REVERSE_M1"
+  ],
+  "files": {
+    "test_allocation.parquet": "e51bcb68fe3b76ac5dff472902a8385a4f752cc70d3d328705c972f0169cc8e2",
+    "test_intents.parquet": "fcb82bc05b85cbaac93373e0450be0fefe3935eb6b27afcf1478d6d9674c6d7e",
+    "test_scenarios.parquet": "39ace72b30dbc4cecd998411fde197343f675052a92bfd75bf18e5429c65d855",
+    "test_shadow.parquet": "997a041b9b9178dbcea19dfec947f7a3043d55318d82412295b5ab06ef4b8ab7"
+  }
+}

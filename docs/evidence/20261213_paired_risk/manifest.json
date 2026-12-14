@@ -1,0 +1,21 @@
+{
+  "files": {
+    "C:\\Users\\14815\\Projects\\quant\\docs\\evidence\\20261213_sleeve_factorial\\summary.json": "8e009a680a59104f064304088eeb59e0599bec23cc1c7dbe1303daa0107c1b57",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\sleeve_factorial_v1\\a001\\summary.json": "8e009a680a59104f064304088eeb59e0599bec23cc1c7dbe1303daa0107c1b57",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\sleeve_factorial_v1\\a001\\validation_weekly.parquet": "31ed84a1adc693e309cf2208a14e77c5a0f442cdea8d1d6987835c0da6c1fa91",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\sleeve_factorial_v1\\a001\\test_weekly.parquet": "a6ed3260d9c529b5c9324b0a33781be04ac7e587e4e364945202980b9e4bd0e0",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_risk_v1\\a001\\source\\hybrid_persistent.py": "28505a604412a38a346cd8f3e9df819d639b751c1a0e9eed85da9a159ff5564b",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_risk_v1\\a001\\source\\hybrid_portfolio.py": "e1e13d4fe707fc84580da148070c4fc660e08703e3394f53444d81900bdd8a86",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_risk_v1\\a001\\source\\research_20261213_paired_risk_protocol.md": "5f05babaf3a1b848b2d51d3ceda9eda4a5d73dbd4611cfd40f7977e65fe43867",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\paired_risk_v1\\a001\\source\\run_paired_risk.py": "d1a7bb174699a682744d0c3ddca2f21ed37523ecd974c274b07b09ebeeb61634"
+  },
+  "attempt": "a001",
+  "python": "3.11.7 | packaged by Anaconda, Inc. | (main, Dec 15 2023, 18:05:47) [MSC v.1916 64 bit (AMD64)]",
+  "versions": {
+    "numpy": "1.26.4",
+    "torch": "2.5.1+cu121",
+    "pandas": "2.1.4",
+    "pyarrow": "23.0.1",
+    "PyYAML": "6.0.1"
+  }
+}

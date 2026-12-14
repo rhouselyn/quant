@@ -1,0 +1,72 @@
+{
+  "market_state_a002_preflight": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797105738.6268702,
+      "job_digest": "8ee3856d622b4dd577f9d9faf51b937061185a88dbe8409a2828d9af0a59b145"
+    },
+    "log_hash": "11d4b69014fed477352a01dc33b4c11d3735cb5c2d4061f988ae0d9a46efc582",
+    "duration": 22.28
+  },
+  "market_state_a002_fit": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797105753.6967938,
+      "job_digest": "194fe8617498f9ebeadf6b9a6f63505f6eb449fd352a229fcf1d21111a88f784"
+    },
+    "log_hash": "0aa86ce4a93522f0d7c1789a676615f3060145f4ff5a23c550d4929d0fc6108c",
+    "duration": 9.205
+  },
+  "market_state_a002_plan": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797105788.682041,
+      "job_digest": "470588a2466b8144212f37d51b22250922f00f4f0223c0ecb881dc85043cdfda"
+    },
+    "log_hash": "0e396a5279ea8fb4e226c9ac5c8ee404e6912a75c1e48b72ad48ea835c7c741f",
+    "duration": 29.539
+  },
+  "market_state_a002_validation": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797105826.1788356,
+      "job_digest": "52c56c9aa5397cf54edec495da18965cd4bac956c2d9ae261a745ddf225eeeee"
+    },
+    "log_hash": "3a96144361d70047317613992780d328a307e732f6e294305e545d0625af8d50",
+    "duration": 31.872
+  },
+  "market_state_a002_conditional": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797105836.0093956,
+      "job_digest": "b4017cd8eda3ed90589bac3d7ab0a9bba7efcacc246522d809390eeca36802f7"
+    },
+    "log_hash": "ebd8ee15b65fcd9326bd02772638c826ee75212f4a9a416f3b16da690d373e33",
+    "duration": 3.032
+  },
+  "market_state_a002_history": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797105844.0616546,
+      "job_digest": "56d7ab2949f7505835979739fbdd55bd3e59c4f0a9c54705b2e49ca84a3eaab0"
+    },
+    "log_hash": "21fe085cc5eadb582b8a291eaa605e60383a04328608162ccd3f3523f419288b",
+    "duration": 2.441
+  },
+  "market_state_a002_report": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797105852.5686781,
+      "job_digest": "adb0f33e0daf74d74ba377effb69cd12d938dd61100ef9866cc8a5af669942a8"
+    },
+    "log_hash": "83f96e59698799a64b92e43dec70b0097d643c85e953f73e6d139542a61b16df",
+    "duration": 3.444
+  }
+}

@@ -1,0 +1,308 @@
+{
+  "jobs_hash": "9beee8f7410bdbca425b376ad490a9f82ab02bd43992eb3ade067559f7d433eb",
+  "manifest": "69e0e7634b3f87a8da45b14f6c94785c4871fe9fcf28d57f065e49218ea5e27f",
+  "receipts": {
+    "root_steps_a001_preflight": {
+      "state": {
+        "id": "root_steps_a001_preflight",
+        "attempt": "root_steps-a001",
+        "job_digest": "059c6713e223e049714bb5bc5a7c96fcec5059d2b89da6c2b1ae51ae10e10a65",
+        "state": "done",
+        "worker": {
+          "pid": 15140,
+          "create_time": 1797107530.643854
+        },
+        "heartbeat": 1797205422.1010425,
+        "child": {
+          "pid": 23528,
+          "create_time": 1797205396.8450062
+        },
+        "command_index": 0,
+        "exit_codes": [
+          0
+        ],
+        "missing_outputs": [],
+        "finished_at": 1797205422.0990424
+      },
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "receipt": {
+        "exit_code": 0,
+        "finished_at": 1797205421.952597,
+        "job_digest": "059c6713e223e049714bb5bc5a7c96fcec5059d2b89da6c2b1ae51ae10e10a65"
+      },
+      "outputs": {
+        "ready.json": "965e91fdd964bc5eed3d03c2d22a56d1586ed9d7a3e5720931d9ce015848dec2"
+      }
+    },
+    "root_steps_a001_fit_42": {
+      "state": {
+        "id": "root_steps_a001_fit_42",
+        "attempt": "root_steps-a001",
+        "job_digest": "0b6d6026bc564a8e2dfa4ab803e67ebdf554929aad5146442c9bbb790febb145",
+        "state": "done",
+        "worker": {
+          "pid": 15140,
+          "create_time": 1797107530.643854
+        },
+        "heartbeat": 1797205453.5261478,
+        "child": {
+          "pid": 31356,
+          "create_time": 1797205427.5935895
+        },
+        "command_index": 0,
+        "exit_codes": [
+          0
+        ],
+        "missing_outputs": [],
+        "finished_at": 1797205453.524523
+      },
+      "log_sha256": "186657c98f0f99e502e8082b59f257b60e6431fbe30e36699ac6b9eaf95a5111",
+      "receipt": {
+        "exit_code": 0,
+        "finished_at": 1797205453.2122977,
+        "job_digest": "0b6d6026bc564a8e2dfa4ab803e67ebdf554929aad5146442c9bbb790febb145"
+      },
+      "outputs": {
+        "fit_42.json": "120f22cea591ae19267e9b019cf5b5121f229ba6838b465cdbd345669e5cbc95",
+        "steps\\42_100.pt": "d7c7cd89759f24f9e415f7ec5e84681d1dcab16d32521a3174dde5d1f39dcccf"
+      }
+    },
+    "root_steps_a001_fit_43": {
+      "state": {
+        "id": "root_steps_a001_fit_43",
+        "attempt": "root_steps-a001",
+        "job_digest": "d0302707c1ca5cee57738579290c6b99a1809ad131134a5eb407f9a404686e1a",
+        "state": "done",
+        "worker": {
+          "pid": 15140,
+          "create_time": 1797107530.643854
+        },
+        "heartbeat": 1797205485.4507387,
+        "child": {
+          "pid": 33624,
+          "create_time": 1797205459.081786
+        },
+        "command_index": 0,
+        "exit_codes": [
+          0
+        ],
+        "missing_outputs": [],
+        "finished_at": 1797205485.4490075
+      },
+      "log_sha256": "6121d42e75ca25c9122726529c09d35fd3f2c2b9f5227bee04bd72b887062cf5",
+      "receipt": {
+        "exit_code": 0,
+        "finished_at": 1797205485.0755844,
+        "job_digest": "d0302707c1ca5cee57738579290c6b99a1809ad131134a5eb407f9a404686e1a"
+      },
+      "outputs": {
+        "fit_43.json": "49c54344a74b721a95b1f5722617922de42ae0e0e4c8f884145421ca121bd586",
+        "steps\\43_100.pt": "5724cb0561d80aa1dc69a292b80f33963eafaa93a9bf1be9cd3564d28541235d"
+      }
+    },
+    "root_steps_a001_fit_44": {
+      "state": {
+        "id": "root_steps_a001_fit_44",
+        "attempt": "root_steps-a001",
+        "job_digest": "10abc2203012d7ac30667ab3d6caf2c510a6d4fe0462e8df46f2c78df56d22bc",
+        "state": "done",
+        "worker": {
+          "pid": 15140,
+          "create_time": 1797107530.643854
+        },
+        "heartbeat": 1797205517.9243402,
+        "child": {
+          "pid": 26960,
+          "create_time": 1797205491.0047393
+        },
+        "command_index": 0,
+        "exit_codes": [
+          0
+        ],
+        "missing_outputs": [],
+        "finished_at": 1797205517.922653
+      },
+      "log_sha256": "33bff5bb96681ee1411036b4551dc155d2bf3a63ba725328bef4dd2cc43da1b9",
+      "receipt": {
+        "exit_code": 0,
+        "finished_at": 1797205517.4681478,
+        "job_digest": "10abc2203012d7ac30667ab3d6caf2c510a6d4fe0462e8df46f2c78df56d22bc"
+      },
+      "outputs": {
+        "fit_44.json": "968749486036c5c394d0555ca99df903a0ee28f2f5ae28cef125b2172d738432",
+        "steps\\44_100.pt": "b640448cbec0ff841fc62a06b14327e4b37e202af6e94fccdfb518cae0b9f0a6"
+      }
+    },
+    "root_steps_a001_shadow_validation": {
+      "state": {
+        "id": "root_steps_a001_shadow_validation",
+        "attempt": "root_steps-a001",
+        "job_digest": "6b4dc786699cf22e703ebdb577eb8ce8cb39f1fd29d517220359159979227185",
+        "state": "done",
+        "worker": {
+          "pid": 15140,
+          "create_time": 1797107530.643854
+        },
+        "heartbeat": 1797205548.1721432,
+        "child": {
+          "pid": 32660,
+          "create_time": 1797205523.5617085
+        },
+        "command_index": 0,
+        "exit_codes": [
+          0
+        ],
+        "missing_outputs": [],
+        "finished_at": 1797205548.170143
+      },
+      "log_sha256": "99fee0d8b5736ec0f107430be44edcfcbc93e80fee50441d9590be39fecea2e8",
+      "receipt": {
+        "exit_code": 0,
+        "finished_at": 1797205547.8716333,
+        "job_digest": "6b4dc786699cf22e703ebdb577eb8ce8cb39f1fd29d517220359159979227185"
+      },
+      "outputs": {
+        "validation_members.parquet": "6ae96d340c192174645ebd2fb093892aee164d50e52d8f0296268ba0fe0e2e9b",
+        "validation_shadow.json": "f4659907cca2cc4265ecbb646a3a42f35673a947b431038c9d97952c1f7529cd"
+      }
+    },
+    "root_steps_a001_plan_validation": {
+      "state": {
+        "id": "root_steps_a001_plan_validation",
+        "attempt": "root_steps-a001",
+        "job_digest": "59b5a6d473b5f74d9ac91b8db54cb026dec1baeb8c2d5d12252b4dd54e7816c3",
+        "state": "done",
+        "worker": {
+          "pid": 15140,
+          "create_time": 1797107530.643854
+        },
+        "heartbeat": 1797205572.6753147,
+        "child": {
+          "pid": 43092,
+          "create_time": 1797205554.7633328
+        },
+        "command_index": 0,
+        "exit_codes": [
+          0
+        ],
+        "missing_outputs": [],
+        "finished_at": 1797205572.674312
+      },
+      "log_sha256": "123106aff07bd43bbbeb4daa13edc6d866d2f34f0741e2ddb9432e19bf121eef",
+      "receipt": {
+        "exit_code": 0,
+        "finished_at": 1797205572.5729432,
+        "job_digest": "59b5a6d473b5f74d9ac91b8db54cb026dec1baeb8c2d5d12252b4dd54e7816c3"
+      },
+      "outputs": {
+        "validation_lock.json": "7369b4603f7712dc22e220d301624ed20b0afc27b1b5051bc5353c4e333a6450",
+        "validation_intents.parquet": "166b62cc41898da465a294e3b10452728f1b8cfa5f480d21c987a53685b3a355",
+        "validation_scenarios.parquet": "f2da23f81e53ffc4338d17c854f3bb33d981ede265ecd25eb80a34974e9da03f",
+        "validation_allocation.parquet": "862997358d17e929a7b8d2a08557d3e050a6cec3e6ad9c9c616ae76c0bffbf6a"
+      }
+    },
+    "root_steps_a001_settle_validation": {
+      "state": {
+        "id": "root_steps_a001_settle_validation",
+        "attempt": "root_steps-a001",
+        "job_digest": "fce7f7f45cc355c26e074b92d949a31b4e44eb91b61e0b01bd83a6d0da2294c5",
+        "state": "failed",
+        "worker": {
+          "pid": 15140,
+          "create_time": 1797107530.643854
+        },
+        "heartbeat": 1797205645.9478846,
+        "child": {
+          "pid": 40908,
+          "create_time": 1797205577.6644647
+        },
+        "command_index": 0,
+        "exit_codes": [
+          1
+        ],
+        "missing_outputs": [
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\root_steps_v1\\a001\\validation.json",
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\root_steps_v1\\a001\\choice.json"
+        ],
+        "finished_at": 1797205645.9468856
+      },
+      "log_sha256": "57404432e598d73fb449d3047db99a322bac2b97a46d16a81a249458533452d1",
+      "exception": [
+        "    np.testing.assert_allclose(delta.loc[rest],0.,rtol=0,atol=1.e-8)",
+        "  File \"C:\\Users\\14815\\anaconda3\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 1504, in assert_allclose",
+        "    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),",
+        "  File \"C:\\Users\\14815\\anaconda3\\Lib\\contextlib.py\", line 81, in inner",
+        "    return func(*args, **kwds)",
+        "           ^^^^^^^^^^^^^^^^^^^",
+        "  File \"C:\\Users\\14815\\anaconda3\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 797, in assert_array_compare",
+        "    raise AssertionError(msg)",
+        "AssertionError: ",
+        "Not equal to tolerance rtol=0, atol=1e-08",
+        "",
+        "Mismatched elements: 2 / 151 (1.32%)",
+        "Max absolute difference: 0.00950139",
+        "Max relative difference: inf",
+        " x: array([ 0.000000e+00,  0.000000e+00,  0.000000e+00,  0.000000e+00,",
+        "        0.000000e+00,  0.000000e+00,  0.000000e+00,  0.000000e+00,",
+        "        0.000000e+00,  0.000000e+00,  0.000000e+00,  0.000000e+00,...",
+        " y: array(0.)"
+      ]
+    },
+    "root_steps_a001_shadow_test": {
+      "state": {
+        "id": "root_steps_a001_shadow_test",
+        "attempt": "root_steps-a001",
+        "job_digest": "2541957a0d221acb6fca4ee41f344db6b655df3c96ba4d601d2962212890677c",
+        "state": "BLOCKED",
+        "worker": {
+          "pid": 15140,
+          "create_time": 1797107530.643854
+        },
+        "heartbeat": 1797205887.9904752,
+        "reason": "dependency failed"
+      }
+    },
+    "root_steps_a001_plan_test": {
+      "state": {
+        "id": "root_steps_a001_plan_test",
+        "attempt": "root_steps-a001",
+        "job_digest": "1292f4eaa3cac8d22a6160851e9f22a08045c7815a77ed5dfabc94666442be59",
+        "state": "BLOCKED",
+        "worker": {
+          "pid": 15140,
+          "create_time": 1797107530.643854
+        },
+        "heartbeat": 1797205911.4966996,
+        "reason": "dependency failed"
+      }
+    },
+    "root_steps_a001_settle_test": {
+      "state": {
+        "id": "root_steps_a001_settle_test",
+        "attempt": "root_steps-a001",
+        "job_digest": "43beb17775a45036887e3211b4cb027f631b589b344dec86e1dbbe12295001f3",
+        "state": "BLOCKED",
+        "worker": {
+          "pid": 15140,
+          "create_time": 1797107530.643854
+        },
+        "heartbeat": 1797205911.510811,
+        "reason": "dependency failed"
+      }
+    },
+    "root_steps_a001_report": {
+      "state": {
+        "id": "root_steps_a001_report",
+        "attempt": "root_steps-a001",
+        "job_digest": "20041ebce5d6e7ac5ea0d41140b678a589d7255ab6a700887daefb310e28ea9a",
+        "state": "BLOCKED",
+        "worker": {
+          "pid": 15140,
+          "create_time": 1797107530.643854
+        },
+        "heartbeat": 1797205959.6825733,
+        "reason": "dependency failed"
+      }
+    }
+  }
+}

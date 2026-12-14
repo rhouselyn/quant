@@ -1,0 +1,14 @@
+{
+  "reason": "Report waiter exited before recovery04; finish without retraining",
+  "input_manifest": "c8998eb068352ab4b27ebbaf66f343bb68e99dcfd7292c6185007ddcfa164ee7",
+  "files": {
+    "C:\\Users\\14815\\Projects\\quant\\scripts\\report_pretrained_old_bce128_frozen.py": "dcdf03945c5a3b5f9a152873b5e34f6a50d72042a521c05d7e282f785f1a5c91",
+    "C:\\Users\\14815\\Projects\\quant\\scripts\\resume_pretrained_old_bce128_frozen.py": "3dbec5f74e55b8e30e420267347ee2b4963f56ad8266fd0b778e6dcf448fe968",
+    "C:\\Users\\14815\\Projects\\quant\\scripts\\report_pretrained_old_bce128.py": "a3130425127cd63a447abe55895cb46af3c1fe169bf05e743f2579292976924b"
+  },
+  "remap": {
+    "original": "C:\\Users\\14815\\Projects\\quant\\src\\quant_mvp\\financial_return.py",
+    "frozen": "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_old_bce128_v1\\source\\src\\quant_mvp\\financial_return.py",
+    "expected_sha256": "ee896ab1ca65bc45472395c510995a809841c8f28d70308e50290042c47828bc"
+  }
+}

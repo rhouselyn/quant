@@ -1,0 +1,7 @@
+{
+  "paths": 256,
+  "prefix": true,
+  "arms": [
+    "JACK"
+  ]
+}

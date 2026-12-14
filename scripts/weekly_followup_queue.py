@@ -32,7 +32,16 @@ REPO = Path(__file__).resolve().parents[1]
 def atomic_write_json(path, obj):
     tmp = Path(str(path) + ".tmp")
     tmp.write_text(json.dumps(obj, indent=2, ensure_ascii=False), encoding="utf-8")
-    os.replace(tmp, path)
+    # Windows readers without FILE_SHARE_DELETE can briefly block replacement.
+    delays = (.01, .02, .04, .08, .16, .32, .64, 1.)
+    for attempt in range(len(delays) + 1):
+        try:
+            os.replace(tmp, path)
+            return
+        except PermissionError:
+            if attempt == len(delays):
+                raise
+            time.sleep(delays[attempt])
 
 
 def scan_jobs(root):

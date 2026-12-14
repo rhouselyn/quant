@@ -1,0 +1,53 @@
+{
+  "arm": "BOTH_WEIGHTS",
+  "completed": "a2bae04565a2aee9b79ace2103fe807f018f2015a0c3effe7199a4984837c54e",
+  "direction_hash": "17fca191dae689a0b2aec76338b2d3e8d3f65bf314e0ca667151608ba1e0defc",
+  "weekly_hash": "4c94a4e6d6e0ebeb7c398f4a0d258800e82bd03c34801b2047507756f2b29f6d",
+  "unit": "bp per week, test",
+  "rows": [
+    {
+      "side": 1,
+      "fee_bp": 10,
+      "weeks": 225,
+      "net": 4.080248266679216,
+      "gross_ret": 3.4915973471665045,
+      "trading_cost": -0.5886509195127138,
+      "borrow_cost": 0.0,
+      "short_w": 0.0,
+      "long_w": -0.3844030167821484
+    },
+    {
+      "side": 1,
+      "fee_bp": 30,
+      "weeks": 225,
+      "net": 5.27054195661903,
+      "gross_ret": 3.4915973471665045,
+      "trading_cost": -1.778944609452527,
+      "borrow_cost": 0.0,
+      "short_w": 0.0,
+      "long_w": -0.3844030167821484
+    },
+    {
+      "side": -1,
+      "fee_bp": 10,
+      "weeks": 70,
+      "net": -46.21981262888611,
+      "gross_ret": -55.280542722164604,
+      "trading_cost": -4.452846340108368,
+      "borrow_cost": -4.607883753170129,
+      "short_w": -2814.6066208846855,
+      "long_w": 0.0
+    },
+    {
+      "side": -1,
+      "fee_bp": 30,
+      "weeks": 70,
+      "net": -35.25788616750101,
+      "gross_ret": -55.280542722164604,
+      "trading_cost": -13.400548166874183,
+      "borrow_cost": -6.62210838778941,
+      "short_w": -2814.6066208846855,
+      "long_w": 0.0
+    }
+  ]
+}

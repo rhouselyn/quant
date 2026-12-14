@@ -1,0 +1,34 @@
+{
+  "spec": {
+    "head": "ROOT",
+    "role": "compatible",
+    "extra": [
+      "XTAIL",
+      "XBUDGET",
+      "XJOINT",
+      "XVOTE"
+    ],
+    "arms": [
+      "BASE",
+      "TAIL",
+      "T2",
+      "TAIL_T2",
+      "QUORUM",
+      "BUDGET",
+      "JOINT",
+      "TREND",
+      "SCALED",
+      "ROOT",
+      "XTAIL",
+      "XBUDGET",
+      "XJOINT",
+      "XVOTE"
+    ]
+  },
+  "holdings": {
+    "validation": 29849,
+    "continuous": 64865
+  },
+  "inputs": 144,
+  "replay": 256
+}

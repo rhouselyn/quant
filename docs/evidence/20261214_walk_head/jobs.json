@@ -1,0 +1,281 @@
+[
+  {
+    "id": "walk_head_a001_preflight",
+    "attempt": "walk_head-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\walk_head_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\walk_head_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\walk_head_v1\\a001\\source\\run_walk_head.py",
+        "preflight"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\walk_head_v1\\a001\\ready.json"
+    ],
+    "needs_states": [
+      "candidate_paths_a001_report",
+      "net_hedge_a002_report",
+      "additive_weights_a001_report",
+      "daily_marks_a001_report",
+      "paired_risk_a001_report",
+      "root_steps_a002_report",
+      "matched_loss_a001_report",
+      "source_replay_a002_report",
+      "bce_retrain_null_a002_report",
+      "plain_guard_a001_report",
+      "root_kit_a001_report"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "walk_head_a001_fit_42",
+    "attempt": "walk_head-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\walk_head_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\walk_head_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\walk_head_v1\\a001\\source\\run_walk_head.py",
+        "fit_42"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\walk_head_v1\\a001\\fit_42.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\walk_head_v1\\a001\\BCE_42.npy",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\walk_head_v1\\a001\\ROOT_42.npy"
+    ],
+    "needs_states": [
+      "walk_head_a001_preflight"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "walk_head_a001_fit_43",
+    "attempt": "walk_head-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\walk_head_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\walk_head_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\walk_head_v1\\a001\\source\\run_walk_head.py",
+        "fit_43"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\walk_head_v1\\a001\\fit_43.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\walk_head_v1\\a001\\BCE_43.npy",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\walk_head_v1\\a001\\ROOT_43.npy"
+    ],
+    "needs_states": [
+      "walk_head_a001_fit_42"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "walk_head_a001_fit_44",
+    "attempt": "walk_head-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\walk_head_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\walk_head_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\walk_head_v1\\a001\\source\\run_walk_head.py",
+        "fit_44"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\walk_head_v1\\a001\\fit_44.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\walk_head_v1\\a001\\BCE_44.npy",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\walk_head_v1\\a001\\ROOT_44.npy"
+    ],
+    "needs_states": [
+      "walk_head_a001_fit_43"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "walk_head_a001_timetable",
+    "attempt": "walk_head-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\walk_head_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\walk_head_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\walk_head_v1\\a001\\source\\run_walk_head.py",
+        "timetable"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\walk_head_v1\\a001\\selection.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\walk_head_v1\\a001\\timetable.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\walk_head_v1\\a001\\calendar.parquet"
+    ],
+    "needs_states": [
+      "walk_head_a001_fit_44"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "walk_head_a001_plan",
+    "attempt": "walk_head-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\walk_head_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\walk_head_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\walk_head_v1\\a001\\source\\run_walk_head.py",
+        "plan"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\walk_head_v1\\a001\\validation_lock.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\walk_head_v1\\a001\\validation_intents.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\walk_head_v1\\a001\\validation_allocation.parquet"
+    ],
+    "needs_states": [
+      "walk_head_a001_timetable"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "walk_head_a001_settle",
+    "attempt": "walk_head-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\walk_head_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\walk_head_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\walk_head_v1\\a001\\source\\run_walk_head.py",
+        "settle"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\walk_head_v1\\a001\\validation.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\walk_head_v1\\a001\\validation_weekly.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\walk_head_v1\\a001\\validation_years.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\walk_head_v1\\a001\\validation_intervals.parquet"
+    ],
+    "needs_states": [
+      "walk_head_a001_plan"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "walk_head_a001_report",
+    "attempt": "walk_head-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\walk_head_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\walk_head_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\walk_head_v1\\a001\\source\\run_walk_head.py",
+        "report"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\walk_head_v1\\a001\\summary.json"
+    ],
+    "needs_states": [
+      "walk_head_a001_settle"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  }
+]

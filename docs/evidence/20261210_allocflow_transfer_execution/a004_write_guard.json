@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "paths": [
+    "scripts/weekly_followup_queue.py",
+    "tests/test_atomic_queue_io.py",
+    "scripts/allocflow_recovery.py",
+    "tests/test_allocflow_recovery.py",
+    "scripts/run_allocflow_transfer.py",
+    "tests/test_allocflow_ledger.py",
+    "scripts/worker_boundary_maintenance.py",
+    "docs/research_20261211_allocflow_transfer_recovery_a004.md",
+    "docs/research_20261211_worker_atomic_io_recovery.md",
+    "docs/research_20261211_allocflow_transfer_results.md",
+    "docs/research_20261210_allocflow_transfer_execution.md",
+    "docs/INDEX.md",
+    "docs/experiment_ledger.md",
+    "docs/experiment_tree.json",
+    "docs/experiment_tree.html",
+    "docs/evidence/20261210_allocflow_transfer_execution/a004_write_guard.json"
+  ],
+  "manifests_examined": 3,
+  "hits": []
+}

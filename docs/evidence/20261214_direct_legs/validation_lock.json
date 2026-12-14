@@ -1,0 +1,11 @@
+{
+  "arms": [
+    "SIGN20",
+    "SIZE20"
+  ],
+  "files": {
+    "validation_allocation.parquet": "44b0bf71d1b6179efae45cd748f289f7cb0396d51371fefd43dee6151b252350",
+    "validation_intents.parquet": "fac4d108572118560a25e1534fae9aa9c8950c609df9c285d704a9d29c1e4a72",
+    "validation_scenarios.parquet": "2ccb260e86d545c97e1b57dc67dc1caf44ae9943160df8541819520e9f6e34f3"
+  }
+}

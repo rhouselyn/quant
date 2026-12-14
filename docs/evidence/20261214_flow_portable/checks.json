@@ -1,0 +1,307 @@
+{
+  "cases": [
+    {
+      "arm": "FLOWSP",
+      "case": "cash",
+      "date": "2018-01-05",
+      "error": 0.0,
+      "gross": 0.0,
+      "net": 0.0,
+      "positions": 0,
+      "scenario": "LIQUID"
+    },
+    {
+      "arm": "FLOWSP",
+      "case": "cash",
+      "date": "2018-01-05",
+      "error": 0.0,
+      "gross": 0.0,
+      "net": 0.0,
+      "positions": 0,
+      "scenario": "100"
+    },
+    {
+      "arm": "FLOWSP",
+      "case": "cash",
+      "date": "2018-01-05",
+      "error": 0.0,
+      "gross": 0.0,
+      "net": 0.0,
+      "positions": 0,
+      "scenario": "75"
+    },
+    {
+      "arm": "FLOWSP",
+      "case": "cash",
+      "date": "2018-01-05",
+      "error": 0.0,
+      "gross": 0.0,
+      "net": 0.0,
+      "positions": 0,
+      "scenario": "50"
+    },
+    {
+      "arm": "FLOWSP",
+      "case": "cash",
+      "date": "2018-01-05",
+      "error": 0.0,
+      "gross": 0.0,
+      "net": 0.0,
+      "positions": 0,
+      "scenario": "25"
+    },
+    {
+      "arm": "FLOWSP",
+      "case": "cash",
+      "date": "2018-01-05",
+      "error": 0.0,
+      "gross": 0.0,
+      "net": 0.0,
+      "positions": 0,
+      "scenario": "0"
+    },
+    {
+      "arm": "FLOWSP",
+      "case": "first",
+      "date": "2018-04-06",
+      "error": 0.0,
+      "gross": 0.6,
+      "net": -0.6,
+      "positions": 5,
+      "scenario": "LIQUID"
+    },
+    {
+      "arm": "FLOWSP",
+      "case": "first",
+      "date": "2018-04-06",
+      "error": 0.0,
+      "gross": 1.0,
+      "net": -1.0,
+      "positions": 10,
+      "scenario": "100"
+    },
+    {
+      "arm": "FLOWSP",
+      "case": "first",
+      "date": "2018-04-06",
+      "error": 0.0,
+      "gross": 0.75,
+      "net": -0.75,
+      "positions": 10,
+      "scenario": "75"
+    },
+    {
+      "arm": "FLOWSP",
+      "case": "first",
+      "date": "2018-04-06",
+      "error": 0.0,
+      "gross": 0.5,
+      "net": -0.5,
+      "positions": 10,
+      "scenario": "50"
+    },
+    {
+      "arm": "FLOWSP",
+      "case": "first",
+      "date": "2018-04-06",
+      "error": 0.0,
+      "gross": 0.25,
+      "net": -0.25,
+      "positions": 10,
+      "scenario": "25"
+    },
+    {
+      "arm": "FLOWSP",
+      "case": "first",
+      "date": "2018-04-06",
+      "error": 0.0,
+      "gross": 0.0,
+      "net": 0.0,
+      "positions": 0,
+      "scenario": "0"
+    },
+    {
+      "arm": "FLOWSP",
+      "case": "protected_short",
+      "date": "2019-03-15",
+      "error": 0.0,
+      "gross": 0.6000000000000001,
+      "net": -0.38807556516999114,
+      "positions": 25,
+      "scenario": "LIQUID"
+    },
+    {
+      "arm": "FLOWSP",
+      "case": "protected_short",
+      "date": "2019-03-15",
+      "error": 0.0,
+      "gross": 1.0,
+      "net": -0.6467926086166519,
+      "positions": 30,
+      "scenario": "100"
+    },
+    {
+      "arm": "FLOWSP",
+      "case": "protected_short",
+      "date": "2019-03-15",
+      "error": 0.0,
+      "gross": 0.75,
+      "net": -0.48509445646248883,
+      "positions": 30,
+      "scenario": "75"
+    },
+    {
+      "arm": "FLOWSP",
+      "case": "protected_short",
+      "date": "2019-03-15",
+      "error": 0.0,
+      "gross": 0.5,
+      "net": -0.32339630430832594,
+      "positions": 30,
+      "scenario": "50"
+    },
+    {
+      "arm": "FLOWSP",
+      "case": "protected_short",
+      "date": "2019-03-15",
+      "error": 0.0,
+      "gross": 0.25,
+      "net": -0.16169815215416297,
+      "positions": 30,
+      "scenario": "25"
+    },
+    {
+      "arm": "FLOWSP",
+      "case": "protected_short",
+      "date": "2019-03-15",
+      "error": 0.0,
+      "gross": 0.0,
+      "net": 0.0,
+      "positions": 0,
+      "scenario": "0"
+    },
+    {
+      "arm": "FLOWSP",
+      "case": "last",
+      "date": "2026-11-27",
+      "error": 0.0,
+      "gross": 0.9440000000000003,
+      "net": 0.8600000000000002,
+      "positions": 25,
+      "scenario": "LIQUID"
+    },
+    {
+      "arm": "FLOWSP",
+      "case": "last",
+      "date": "2026-11-27",
+      "error": 0.0,
+      "gross": 1.0000000000000002,
+      "net": 0.8600000000000003,
+      "positions": 30,
+      "scenario": "100"
+    },
+    {
+      "arm": "FLOWSP",
+      "case": "last",
+      "date": "2026-11-27",
+      "error": 0.0,
+      "gross": 0.9650000000000003,
+      "net": 0.8600000000000003,
+      "positions": 30,
+      "scenario": "75"
+    },
+    {
+      "arm": "FLOWSP",
+      "case": "last",
+      "date": "2026-11-27",
+      "error": 0.0,
+      "gross": 0.9300000000000003,
+      "net": 0.8600000000000002,
+      "positions": 30,
+      "scenario": "50"
+    },
+    {
+      "arm": "FLOWSP",
+      "case": "last",
+      "date": "2026-11-27",
+      "error": 0.0,
+      "gross": 0.8950000000000002,
+      "net": 0.8600000000000003,
+      "positions": 30,
+      "scenario": "25"
+    },
+    {
+      "arm": "FLOWSP",
+      "case": "last",
+      "date": "2026-11-27",
+      "error": 0.0,
+      "gross": 0.8600000000000003,
+      "net": 0.8600000000000003,
+      "positions": 20,
+      "scenario": "0"
+    },
+    {
+      "arm": "FLOWSP",
+      "case": "last",
+      "date": "2026-11-27",
+      "error": 0.0,
+      "gross": 0.9300000000000003,
+      "net": 0.8600000000000002,
+      "positions": 30,
+      "scenario": "50"
+    },
+    {
+      "arm": "FLOWSP",
+      "case": "protected_short",
+      "date": "2019-03-15",
+      "error": 0.0,
+      "gross": 1.0,
+      "net": -0.6467926086166519,
+      "positions": 30,
+      "scenario": "100"
+    }
+  ],
+  "max_target_error": 0.0,
+  "members": {
+    "README.md": "122141d36af71439d731f248ee7b4a21e979d2827c7d85fd3c925b09a75e4015",
+    "SHA256SUMS": "d460446a375fe3c60272202e57a3217575dbafdab23c7005bcc0fb9e7d3416c2",
+    "cash.json": "fbde36ff268801a92f113fd2e75ce2f9e28c311c4b30cfe009bba429c442b5a3",
+    "cash_limit.json": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "first.json": "b0c154b779f80e9e231beaa4de36d261f09a53d4bdcf2a95dfa6149f5cc490f8",
+    "first.npz": "5113525436cb1eaaf785c8cf0bed2663debc8033c60a9fd95c42b9cd88037bc2",
+    "first_amount.npz": "338aa2e441aa1742a0fa26a5c235cbe7fe5331a9e8fc95682169073646fbc838",
+    "first_limit.json": "f030d27710b46e7a9805835dc4ef7248a7d5977c0d22d96f9ef21c422bf9f763",
+    "last.json": "f6cda742c92254c8b1a9d1e1f7672f7dbf414dc7366a55ac9de31c01ca48fe8d",
+    "last.npz": "c04e23ba9fb7c8b3bb15fea5f4ba8a193f319bac2e9387258e622272411d2581",
+    "last_amount.npz": "26e1889f1b332a8be8dde556106d90b91a8e2633e673f059e8866497ea22f51b",
+    "last_limit.json": "8015dafccde84cf10dcc599fe1aab0c80507239a0afcc28f3a38fcd88eec6320",
+    "protected_short.json": "4032ed629a8ae9626687034f74d347592f6ce0088f69637f095adf2d6e698855",
+    "protected_short.npz": "32bd1852ea3a2f7e51b02dce2c7066ef5d332a5bc67c4d0da8dc8c34cce9a3bc",
+    "protected_short_amount.npz": "524d61b2a2357d6eedb809187b2cc741732f1864f36f3f3830b1eaa28a3c1927",
+    "protected_short_limit.json": "0ff4f550af9c34391faba1ee9aa2fe68ee2d8569f3ce1b4bb37af03980855b3d",
+    "root_flow.py": "87aedc1f22e67c6242d4420e634b97d185af8a0f0e4d087e679179ba22150a14",
+    "root_jack.py": "7aa790fbc7882419a345fac274183e2a8d16357befa1b413f94ef8db980955e0",
+    "root_pair.py": "b38b3743b6b54ab25f9c4d7e559dfc80f5d7c5ea0f88d242492eba9457b40851",
+    "root_six.py": "b159484d1c0a34c7c8e25a855c4aca9580661a7493da7941da3248234cbaf594",
+    "root_slim.py": "bcf15ec512a7cec09d38b0a1eba8da899e8dab1dc4b4f3a944fb1768f9dbc552",
+    "weights/s42.json": "4c8e1e7611555c92d33533fc2074f4fbbc3f086de978a18de4e79c0c2273f04d",
+    "weights/s43.json": "42c0dcb2c7d22aba4b92fce5729467efd1acd2b9ef5323ee51bd91969c921dd1",
+    "weights/s44.json": "6a1531b40191f6938665bdabc428bdc16edb4c1c4bf55a84ebe2f1c109c157c3"
+  },
+  "rejections": [
+    "future",
+    "t2",
+    "precomputed_score",
+    "precomputed_hedge",
+    "negative",
+    "over",
+    "missing",
+    "date",
+    "not_p6",
+    "negative_turnover",
+    "nan_infinity",
+    "extra_turnover",
+    "tampered_model"
+  ],
+  "sha256": "935c2035be475ae3e95272e011563772562e0c9cf7a3a9aa27c1d8a455fb51cf"
+}

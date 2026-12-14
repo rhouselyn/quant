@@ -1,0 +1,20 @@
+[Unit]
+Description=HBX stock analysis web service
+After=network.target
+
+[Service]
+User=hbx
+Group=hbx
+WorkingDirectory=/opt/hbx/current
+StateDirectory=hbx
+UMask=0077
+Environment=HBX_DATA=/opt/hbx/data
+Environment=HBX_MARKET_DB=/var/lib/hbx/market.sqlite3
+Environment=HBX_LEDGER=/var/lib/hbx/costs.sqlite3
+EnvironmentFile=/etc/hbx/config
+ExecStart=/usr/bin/python3 -m uvicorn app:app --interface wsgi --host 127.0.0.1 --port 8516
+Restart=on-failure
+NoNewPrivileges=true
+
+[Install]
+WantedBy=multi-user.target

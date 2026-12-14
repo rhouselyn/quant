@@ -1,0 +1,13 @@
+{
+  "selected": [
+    "PULSE",
+    "DEPTH",
+    "UNION",
+    "SPLIT"
+  ],
+  "files": {
+    "validation_lock.json": "3d10e6aad121503aa88bdc9ac28038b450e3bba260cc9fad695f856cef6ddba9",
+    "validation_weekly.parquet": "216afbde9ac7fb7d1b4db24b9e234838fa0266cc724d7f558e9dad756a1ea126",
+    "validation.json": "abb199190d87c49a13248c0c42f2c0ba31fa896f5e601b168d58144babde9c66"
+  }
+}

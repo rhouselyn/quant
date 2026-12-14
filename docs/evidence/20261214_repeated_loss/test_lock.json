@@ -1,0 +1,10 @@
+{
+  "arms": [
+    "LAYERED"
+  ],
+  "files": {
+    "test_allocation.parquet": "2cc560ef606551aa1d39114ece4518674a6551966468f61e39d5a2e546f7dff1",
+    "test_intents.parquet": "929eaa75cc56835c9c07bcae5a8827a7e5e0c71e6ad2ec149de33581e427c985",
+    "test_scenarios.parquet": "e8aa65c204eab696eac466d81e2a73169fc34f482b17d0fa7e45af36e6b45d2b"
+  }
+}

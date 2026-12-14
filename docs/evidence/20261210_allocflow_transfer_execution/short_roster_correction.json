@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "maximum": 17,
+  "minimum_active": 11,
+  "stock_weeks": 1894,
+  "empty_weeks": 13,
+  "same_intended_stock_sets": {
+    "S_DIRECT90": true,
+    "S_STATIC90": true
+  },
+  "rule": "Preserve every original positive intention; never filter by filled/returns",
+  "inputs": {
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\announcement_drift_v1\\a001\\validation_events.parquet": "29c108e86b7f83fae707bdb241f6c0aac8c968bb68ff246e20c0d91bc9f433be",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\announcement_drift_v1\\a001\\complete.json": "c3d7d27f46a4c166e00f832314733507c763b883d2650d5b72b15c8567c1ff28"
+  }
+}

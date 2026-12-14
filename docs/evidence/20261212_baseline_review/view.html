@@ -1,0 +1,151 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>组合实验对照 · 2026 年 12 月 12 日</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#182f3d;background:#f7f9fa;font:14px/1.6 "Microsoft YaHei UI",sans-serif}
+main{max-width:1560px;margin:auto;padding:24px 3vw}h1{font-size:28px;margin:0;letter-spacing:1px}p{margin:6px 0 12px}
+header,nav,.tools{display:flex;gap:10px;align-items:center;flex-wrap:wrap}header{justify-content:space-between;border-top:4px solid #173547;padding-top:10px}
+nav{border-bottom:1px solid #becdd5;gap:18px;margin:10px 0 14px}
+button,input,select{color:inherit;font:inherit;cursor:pointer;background:white;border:1px solid #bdcbd4;padding:6px 10px;border-radius:4px;max-width:100%}input{cursor:text;width:210px}nav button{background:none;border:0;padding:9px 1px;border-bottom:3px solid transparent;border-radius:0}nav button.on{color:#006955;border-color:#008470;font-weight:bold}button:hover,select:hover{color:#006955}
+a{color:#066899;text-decoration:underline;text-underline-offset:3px}
+small,.muted,footer{color:#526b7a;font-size:13px}#info{margin:8px 0}#table{overflow:auto;max-height:67vh;border:1px solid #ccd7dc;background:white}
+table{border-spacing:0;min-width:100%;white-space:nowrap;text-align:right;font:14px/1.45 Consolas,"Microsoft YaHei UI",monospace;font-variant-numeric:tabular-nums}
+th,td{padding:9px 11px;border-bottom:1px solid #e5ebee}th{background:#18394b;color:white;position:sticky;top:0;z-index:2;cursor:pointer;font-size:13px}
+th:first-child,td:first-child{position:sticky;left:0;text-align:left;z-index:1}th:first-child{z-index:3}
+td{background:#fff}td:first-child{font-weight:600}tr.ref td{background:#e9eff4}tr.best td{background:#def3e9}tr:hover td{background:#eef7fd}
+.pos{color:#00755b}.neg{color:#aa4426}.line{border-left:2px solid #b5ccd8}td.line{background:#f2f6fb}
+details{border-bottom:1px solid #c8d7df;padding:10px 0}summary{cursor:pointer}article{white-space:normal;word-break:break-word}
+#foot{padding:10px 0}#tree{background:white;padding:0 15px}#tree div{margin:5px 0}dialog{max-width:min(900px,95vw);border:1px solid #b4c8d0;color:inherit;padding:24px;box-shadow:0 10px 40px #182f3d30}dialog::backdrop{background:#132e4170}dialog button{float:right}h2{margin:0 0 8px;font-size:19px}dialog section{overflow:auto;margin:12px 0}dialog table{font-size:13px}dialog td,dialog th{padding:7px}
+#chart{display:flex;gap:14px;flex-wrap:wrap;margin:12px 0}#chart div{min-width:290px;flex:1}svg{width:100%;display:block;font:12px Consolas,monospace}
+@media(max-width:720px){main{padding:12px}h1{font-size:22px}nav{gap:10px}table{font-size:12px}th,td{padding:7px}td:first-child,th:first-child{max-width:160px;white-space:normal;min-width:126px}#table{max-height:62vh}input{width:100%}}
+</style>
+<main><header><h1>组合实验对照</h1><span>研究快照　2026.12.12　 ·　<a href="research_20261212_baseline_review_results.md">复核记录</a>　<a href="evidence/20261212_baseline_review/comparison.csv">下载主表 CSV</a></span></header>
+<p>混合基准使用 B0 多头、P6 线性空头和旧 fixed_5 方向。仅调整 B0 多头权重，295 周净年化从 <b>63.00% 升至 65.31%</b>，压力费从 <b>42.71% 升至 44.99%</b>。两档回撤均缩小约 0.16 个百分点。</p>
+<nav id="nav"></nav><div class="tools" id="tools"></div><div id="info" class="muted"></div>
+<div id="table"></div><div id="tree"></div><div id="foot"></div>
+<footer>周均为扣费算术均值，100 bp 等于 1%。Sharpe 按周收益样本标准差、零无风险利率和 √52 计算。最大回撤为含初始净值 1 的周频损失幅度，越小越好。— 表示缺失或不适用。历史多次用于研究，含固定股池、券源与开盘成交代理偏差。原始文件链接依赖本地项目目录。</footer>
+<dialog id="detail"><button onclick="this.parentElement.close()">关闭</button><article id="inside"></article></dialog>
+</main>
+<script>
+const [A,R,N]=/*SNAPSHOT*/;
+const $=id=>document.getElementById(id), esc=s=>String(s??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+const num=(v,p=2)=>v==null?'—':v.toFixed(p),pct=v=>v==null?'—':num(v*100)+'%',sg=(v,p=2)=>v==null?'—':'<span class="'+(v>.0001?'pos':v<-.0001?'neg':'')+'">'+(v>=.5*10**(-p)?'+':'')+num(Math.abs(v)<.5*10**(-p)?0:v,p)+'</span>'
+const link=(p,name)=>'<a target="_blank" rel="noopener" href="../'+esc(p)+'">'+esc(name||p)+'</a>'
+const H=A[0].name,P='P6 基准', by=Object.fromEntries(A.map(o=>[o.name,o]))
+const windows={295:'历史 295 周 · 2021.01.08 至 2026.10.09',153:'验证 153 周 · 2018 至 2020',255:'截至 2025 · 255 周',301:'延伸 301 周 · 截至 2026.11.20',6:'新增 6 周 · 2026.10.16 至 11.20',191:'仓位 191 周 · 2023.01.20 起',297:'297 周 · 截至 2026.10.23'}
+const tabs=['双费对照','增量与删周','单边与骨干','按批查指标','实验登记']
+let mode=0,sort=-1,order=-1,page=0,active=[]
+const opt=(id,values)=>'<select id="'+id+'" aria-label="'+id+'">'+values.map(([k,v])=>'<option value="'+esc(k)+'">'+esc(v)+'</option>').join('')+'</select>'
+const names=x=>x.map(k=>[k,k])
+const search='<input id="q" placeholder="搜索实验或原臂名称" aria-label="搜索">'
+const matched=new Map()
+for(let r of R)if(r[11]&&r[1]=='BASE')matched.set([r[0],r[2],r[3]].join('|'),r)
+const key=r=>[r[0],r[1],r[2]].join('|'),pairs=new Map()
+for(let r of R){
+ const b=matched.get([r[0],r[2],r[3]].join('|'))
+ if(!b||r[4]!=b[4]||/oracle|perfect|future|hindsight/i.test(r[1]))continue
+ if(r[5]>b[5]+1e-9&&r[6]>b[6]+1e-9&&r[7]>b[7]+1e-9&&r[8]<b[8]-1e-9)pairs.set(key(r),(pairs.get(key(r))||0)+(r[3]==10?1:2))
+}
+function setup(i){
+ mode=i;sort=-1;page=0
+ $('nav').innerHTML=tabs.map((t,j)=>'<button class="'+(j==mode?'on':'')+'" onclick="setup('+j+')">'+t+'</button>').join('')
+ const win=i==2?[295,297,153,301,6,255]:i==1?[295,153,255,301,191]:[295,153,255,301,6,191]
+ let choices=i==2?['单边','各半组合','骨干 LS50','骨干 L20','骨干 S10','骨干 LONG']:['重点方案','双段双费四项改善','全部组合','混合改造','P6 改造','仓位控制','前序组合']
+ let ctl=opt('group',names(choices))+opt('win',win.map(n=>[n,windows[n]]))
+ if(i<2)ctl+=opt('ref',[['own','各方案所属基准'],['H','统一对混合基准'],['P','统一对 P6 基准']])
+ if(i==1)ctl+=opt('fee',[[10,'主费'],[30,'压力费']])
+ if(i==3)ctl=opt('scope',names(['双费四项同升','全部原表']))+opt('batch',[['','全部批次'],...names([...new Set(R.map(r=>r[0]))].sort())])+opt('phase',names(['全部阶段','validation','test','原表','early','locked','val']))+opt('cost',names(['双费','10','30']))
+ if(i==4)ctl=''
+ $('tools').innerHTML=ctl+search+'<button onclick="setup(mode)">重置</button>'
+ $('tools').oninput=e=>{
+ if(e.target.id=='group'&&mode==2)$('win').value=['骨干 LS50','骨干 L20','骨干 S10'].includes(e.target.value)?297:295
+ if(e.target.id=='win'&&mode==2&&e.target.value=='297'&&$('group').value!='单边')$('group').value='骨干 LS50'
+ if(e.target.id=='win'&&mode<2&&e.target.value=='191')$('group').value='仓位控制'
+ if(e.target.id=='win'&&mode<2&&e.target.value!='191'&&$('group').value=='仓位控制'&&e.target.value!='295')$('group').value='重点方案'
+ if(e.target.id=='batch'&&e.target.value)$('scope').value='全部原表'
+ sort=-1;page=0;render()}
+ render()
+}
+const fmt=(x,k)=>x==null?'—':k=='%'?pct(x):k=='s+'?sg(x,3):k=='+'?sg(x):k=='s'?num(x,3):typeof x=='number'?num(x,k=='i'?0:2):esc(x)
+function grid(cols,rows,line=-1){
+ if(sort>=0)rows.sort((a,b)=>{let x=a.v[sort],y=b.v[sort];return x==null?1:y==null?-1:order*(typeof x=='number'?x-y:String(x).localeCompare(y))})
+ active=rows
+ let html='<table><thead><tr>'+cols.map(([h],i)=>'<th class="'+(i==line?'line':'')+'" onclick="order=sort=='+i+'?-order:-1;sort='+i+';page=0;render()">'+h+(sort==i?(order>0?' ↑':' ↓'):'')+'</th>').join('')+'</tr></thead><tbody>'
+ let start=page*100
+ for(let [j,r] of rows.slice(start,start+100).entries()){
+ html+='<tr class="'+(r.cls||'')+'" style="cursor:pointer" onclick="show('+ (start+j)+')">'+r.v.map((x,i)=>'<td class="'+(line==i?'line':'')+'">'+fmt(x,cols[i][1])+'</td>').join('')+'</tr>'}
+ $('table').innerHTML=html+'</tbody></table>'+(rows.length?'':'<p>此筛选下没有记录。请更换区间、批次或点击重置。</p>')
+ $('table').scrollTop=0
+ $('info').innerHTML+='　共 '+rows.length+' 行　点击列名排序，点击行查看明细。'+(rows.length>100?'<button onclick="page--;render()" '+(!page?'disabled':'')+'>上一页</button> '+(page+1)+' / '+Math.ceil(rows.length/100)+' <button onclick="page++;render()" '+(start+100>=rows.length?'disabled':'')+'>下一页</button>':'')
+}
+function render(){
+ const q=$('q').value.toLowerCase().trim(),hit=x=>x.toLowerCase().includes(q)
+ $('tree').innerHTML='';$('table').hidden=mode==4
+ $('foot').innerHTML=''
+ if(mode==4){
+ let list=N.filter(n=>hit(JSON.stringify(n)))
+ $('info').textContent='共 '+list.length+' 条登记，包含复用、审计、历史试验和未完成项。状态沿用各批记录。'
+ $('tree').innerHTML=list.map(([id,name,status,notes,links])=>'<details><summary>'+esc(name)+'　<small>'+esc(id+' · '+status)+'</small></summary>'+Object.entries(notes).map(([k,v])=>'<div><b>'+esc(k)+'</b>　'+esc(typeof v=='object'?JSON.stringify(v):v)+'</div>').join('')+links.map(p=>link('docs/'+p,p)).join('　')+'</details>').join('');return}
+ if(mode==3){
+ let all=$('scope').value=='全部原表',batch=$('batch').value,phase=$('phase').value,cost=$('cost').value
+ let rs=R.filter(r=>(all||pairs.get(key(r))==3)&&(!batch||batch==r[0])&&(phase=='全部阶段'||phase==r[2])&&(cost=='双费'||cost==r[3])&&hit(r.join(' ')))
+ $('info').textContent='按原表展示。“双费四项同升”比较同批 BASE 的年化、周均、Sharpe 与回撤。仅筛选同阶段双费均改善的行。'
+ $('foot').innerHTML='全表含事后上界、同一策略的重复对照、不同资金分母及其他借券费率。仅可在原批同口径内判断。分组尾数可能为年券费小数，详见原表。<a href="evidence/20261212_baseline_review/inventory.csv">下载批次 CSV</a>'
+ grid([['批次'],['原臂'],['阶段'],['周','i'],['费 bp','i'],['年化','%'],['bp/周'],['Sharpe','s'],['回撤','%'],['换手','%'],['原表分组'],['批次 BASE']],rs.map(r=>({v:[r[0],r[1],r[2],r[4],r[3],...r.slice(5,12)],raw:r})));return}
+ const n=+$('win').value,g=$('group').value,fee=+$('fee')?.value||10,ref=$('ref')?.value
+ let rows=[]
+ for(let o of A){
+ const special=o.group=='单边'||o.group=='各半组合'||o.group.startsWith('骨干')
+ if(special!=(mode==2))continue
+ if(g=='双段双费四项改善'){
+ if(o.group!='对照'&&(!o.base||!['153_10','153_30','295_10','295_30'].every(key=>{
+ const a=o.values[key],b=by[o.base].values[key]
+ return a&&b&&a.a>b.a+1e-9&&a.s>b.s+1e-9&&a.dd<b.dd-1e-9&&a.bp>b.bp+1e-9})))continue
+ }else if(o.group!='对照'&&!(g=='重点方案'?o.top:g=='全部组合'||o.group==g))continue
+ let a=o.values[n+'_10'],b=o.values[n+'_30']
+ if(!a||!hit([o.name,o.group,a.arm,a.src,o.note].join(' ')))continue
+ let base=ref=='own'?o.base:ref=='H'?H:P,k=base==H?'H':base==P?'P':'',m=fee==10?a:b
+ const vals=t=>[n==6?t.cum:t.a,t.bp,t.s,t.dd]
+ let v=[o.name,...vals(a),...vals(b)]
+ if(mode==0)v.push(base||'—',a[k]?.[0],b[k]?.[0])
+ if(mode==2)v.push(a.turn,b.turn)
+ if(mode==1){
+ let t=by[base]?.values[n+'_'+fee],diff=m[k]||[],ci=o.base==base?m.ci:null
+ v=[o.name,base||'—',t?(m.a-t.a)*100:null,t?m.s-t.s:null,t?(t.dd-m.dd)*100:null,diff[0],ci?ci.map(x=>num(x)).join(' ~ '):null,...[1,2,3,4].map(i=>diff[i])]
+ if(n==295)v.push(...(m[k+'yr']||Array(6).fill(null)))}
+ rows.push({v,o,n,cls:o.group=='对照'?'ref':o.name==A[1].name?'best':''})
+ }
+ const block=x=>[[x+(n==6?'累计':'年化'),'%'],['bp/周'],['Sharpe','s'],['最大回撤','%']]
+ const cols=mode==1?[['组合'],['参照'],['年化差 pp','+'],['夏普差','s+'],['回撤改善 pp','+'],['周差 bp','+'],['95% 区间'],...[1,3,5,10].map(i=>['删'+i+'周','+']),...(n==295?[2021,2022,2023,2024,2025,2026].map(y=>[y+' 周差','+']):[])]:[['方案'],...block('主费'),...block('压力'),...(mode==2?[['主费换手','%'],['压力换手','%']]:[['参照'],['主费Δbp','+'],['压力Δbp','+']])]
+ $('info').textContent=mode==1?'以周净差从大到小同步剔除，保留原持仓费用路径。删周及分年列为剩余或当年平均差，单位 bp/周。':'主费 10 bp ＋ 年券费 8.35%　｜　压力费 30 bp ＋ 年券费 12%　｜　纯多无券费。'
+ $('foot').textContent=mode==1?'pp 表示百分点。区间仅展示原配对已发布的周差区间。删周仅诊断收益集中度。':mode==2?'单边账户、多空各半和单种子骨干分开比较。骨干按相同设备及种子读数。':'Δbp 为候选减参照的每周净收益。验证与历史分开起账。若只保留原报告舍入值，周差留空。'
+ if(g=='双段双费四项改善')$('foot').textContent='筛选始终按各方案所属基准、153 与 295 周、双费四指标计算。切换参照只改变显示的差值。未替代各批原验收门。'
+ grid(cols,rows,mode==1?7:5)
+}
+
+function chart(v){
+ let ys=Object.keys(v),mx=Math.max(...Object.values(v).map(Math.abs),.01)
+ return '<svg viewBox="0 0 345 136" role="img" aria-label="逐年累计净收益"><path stroke="#afc4c9" d="M0 58H345"/>'+ys.map((y,i)=>{
+ let x=(i+.5)*345/ys.length,h=44*Math.abs(v[y])/mx
+ return '<rect x="'+(x-14)+'" y="'+(v[y]>0?58-h:58)+'" width="28" height="'+h+'" fill="'+(v[y]>0?'#088570':'#bc542f')+'"/><text text-anchor="middle" x="'+x+'" y="'+(v[y]>0?53-h:72+h)+'">'+(100*v[y]).toFixed(1)+'%</text><text text-anchor="middle" x="'+x+'" y="132">'+y+'</text>'}).join('')+'</svg>'
+}
+function show(j){
+ let {o,n,raw}=active[j],html=''
+ if(raw){
+ let [b,a,ph,f,l,ann,bp,s,d,t,g,base,p]=raw
+ html='<h2>'+esc(a)+'</h2>'+esc([b,ph,g,l+' 周',f+' bp'].join('　'))+'<p>净年化 '+pct(ann)+'　周均 '+num(bp)+' bp　Sharpe '+num(s,3)+'　最大回撤 '+pct(d)+'</p>'+link(p)
+ }else{
+ html='<h2>'+esc(o.name)+'</h2>'+esc(o.note||o.group)+'<section><table><tr><th>周数 / 费档</th><th>净年化</th><th>bp/周</th><th>Sharpe</th><th>最大回撤</th><th>累计净收益</th><th>换手</th><th>最差周</th></tr>'
+ for(let l of [153,255,295,297,191,6,301])for(let f of [10,30]){
+ let m=o.values[l+'_'+f];if(!m)continue
+ html+='<tr class="'+(l==n?'ref':'')+'"><td>'+l+' 周 / '+f+'</td><td>'+pct(m.a)+'</td><td>'+num(m.bp)+'</td><td>'+num(m.s,3)+'</td><td>'+pct(m.dd)+'</td><td>'+pct(m.cum)+'</td><td>'+pct(m.turn)+'</td><td>'+pct(m.worst)+'</td></tr>'}
+ html+='</table></section>'
+ let m=o.values[n+'_10']
+ if(m.years)html+='<div id="chart">'+[10,30].map(f=>'<div>'+f+' bp　分年净收益（未年化）'+chart(o.values[n+'_'+f].years)+'</div>').join('')+'</div>'
+ const ci=[10,30].map(f=>o.values[n+'_'+f].ci).map(c=>c?c.map(x=>num(x)).join(' 至 '):'—')
+ if(ci.some(x=>x!='—'))html+='<p>对'+esc(o.base)+'的周均净差 95% 区间（bp/周）　主费 '+ci[0]+'　压力费 '+ci[1]+'</p>'
+ html+='<p>原臂　'+esc(m.arm)+'　'+esc(windows[n])+'</p>'+link(m.src)
+ }
+ $('inside').innerHTML=html;$('detail').showModal()
+}
+setup(0)
+</script></html>

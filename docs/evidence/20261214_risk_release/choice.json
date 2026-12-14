@@ -1,0 +1,10 @@
+{
+  "selected": [
+    "BOTH"
+  ],
+  "files": {
+    "validation_lock.json": "fe602b07a3a9b9fd7708bb96a2da961a3ee0c938e8c4ae1b5b2b090a8b7bba7d",
+    "validation_weekly.parquet": "34c3971674e215d4c4153b1169c90c6254ec1f9d2ec70313fcfc5c9691609baa",
+    "validation.json": "903110b2ba35a5e8c4e6ed67c1ab0de9f7511867e6a2e1d754c69acc98bd0146"
+  }
+}

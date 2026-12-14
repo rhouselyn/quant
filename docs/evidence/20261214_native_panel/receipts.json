@@ -1,0 +1,42 @@
+{
+  "native_panel_a001_preflight": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797234180.765135,
+      "job_digest": "1a624aa6dc5bed76c1aadfb8e26bca5fb702d6af8ed3f99b596a6988e6a564de"
+    },
+    "log_hash": "89cf981fc3609c0b7d4fb5646bf1636ee29a846ddfa29e0b00c8072c6e3b04fd",
+    "duration": 5.306
+  },
+  "native_panel_a001_observe": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797234211.9290593,
+      "job_digest": "16f5ccd7d9f768cd85dc59eee33d8f8db1dff31b2104db228fb605a9738221d2"
+    },
+    "log_hash": "657153b20f7d1e0e4387397cf8f8f024bca615ab93eed8a361b15b2f01abb338",
+    "duration": 26.543
+  },
+  "native_panel_a001_outcomes": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797234223.901095,
+      "job_digest": "057ce6a5b4d93d74cb2f5468c988fefc2b7d487fe4fa8328e6a60a46a8295c75"
+    },
+    "log_hash": "ba6f3fc118599dcafbdd964d3ac450e00e15aac0c97051c9bfb66e6683ed0d3a",
+    "duration": 8.613
+  },
+  "native_panel_a001_report": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797234232.8865278,
+      "job_digest": "5e756a55891302534be88e85b8d0e870fdf120166d619504155769bdd69a1bfc"
+    },
+    "log_hash": "327fc49e8a50dfa937ae7e7b00155c1d842ae20e90b174d1de0ffb2ba7b36b4b",
+    "duration": 4.774
+  }
+}

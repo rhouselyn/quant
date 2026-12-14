@@ -1,0 +1,62 @@
+{
+  "matched_portfolio_a001_preflight": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797199197.9215174,
+      "job_digest": "0dbb44989ecdc7a737d8ceeb9a92c0bec4767650f69b4d61c852d5bf9943d5f1"
+    },
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "duration": 26.942
+  },
+  "matched_portfolio_a001_plan": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797199229.8590286,
+      "job_digest": "5c1d69ad4a37c1dc0bd024c233999609f609a875175f5dded933cf374ebd995d"
+    },
+    "log_hash": "dda5f3d082216b40896f743598d8f6de3aeb2ce1708da7599a4e6df8be884cb2",
+    "duration": 27.349
+  },
+  "matched_portfolio_a001_validation": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797199305.0594933,
+      "job_digest": "56fe7c9a3a34f2060271cb5dbb32a56fdb87f63723fafc5a4aa165b0dcd465c8"
+    },
+    "log_hash": "7c81213c273a806d16526bf456835a36cfacea9e8d625ef4f996bbcb9f118ca9",
+    "duration": 69.856
+  },
+  "matched_portfolio_a001_conditional": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797199338.785565,
+      "job_digest": "2be4861499d8e4df09d17016f374261998ff2a3322355fc370731a1b14dbff8d"
+    },
+    "log_hash": "10fd1b62f0e23df7e467323cad23fa4b86c4360b7c094f43509a9fdd16e8e8f6",
+    "duration": 28.966
+  },
+  "matched_portfolio_a001_history": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797199459.7000642,
+      "job_digest": "00514dc1c93dc07a868c2925eb1bd08a4a662e096131ff24c915a1679bd421f5"
+    },
+    "log_hash": "273ce9647a354a0464c2fed27b139cd4fb1012537f702ef64731f1be078a2b40",
+    "duration": 116.481
+  },
+  "matched_portfolio_a001_report": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797199484.0389132,
+      "job_digest": "0bc477e8da3f5a82eb11503e063928b53af1d90c565dd7fd021b6343a9192013"
+    },
+    "log_hash": "0a62c1d059b9e28bc9cc22cc27ac3936b4d9b2ca8a1328f6f5067d1f832bd2a4",
+    "duration": 20.138
+  }
+}

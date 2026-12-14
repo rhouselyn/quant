@@ -1,0 +1,12 @@
+{
+  "arms": [
+    "SQUARE",
+    "ROOT",
+    "PROB"
+  ],
+  "files": {
+    "validation_allocation.parquet": "b9ee50203e1456616f7f5262878d18f5169fa03408e01b74a3f80032f8eebe5e",
+    "validation_intents.parquet": "efdb931eb0aa63910239cf66a446a6301210a9059983640770c3e212a7fe1b17",
+    "validation_scenarios.parquet": "d8756b74d512a9fbc28c2d7ed0d391296ca91737dac0a5a3eab6c51cd36685d5"
+  }
+}

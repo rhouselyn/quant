@@ -1,0 +1,21 @@
+{
+  "files": {
+    "pool.parquet": "b643cb6291f48404be04c5d3544752ed17ab1fa49a7363e8e7ea1e522722b283",
+    "orders.parquet": "ab691959f57aeaf17d3839648a5c4b0ce507ef96251f0d24b63794890b5ac769"
+  },
+  "days": 358,
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "parents": {
+    "42": "04fac926de2f62332bac3cb00ab849bc03bd08e207b269fbe551d1b64b57dccd",
+    "43": "0756c49a57862dcecc996dad3c10ea65ecf27f82d18958629e87e7a6f9dfbd1c",
+    "44": "807f759e039d22d24f9f35069bfbb7e3e6995f67b2d77a9927df59ab1625dc87",
+    "45": "226dddb0295b0fd3706c434a82ce2c3abd8485812e005dc3d15dd95f56336daa",
+    "46": "c793f874761c96773f920218e8c7d232ec1e0eb9a2a3670364b1851de535d592"
+  }
+}

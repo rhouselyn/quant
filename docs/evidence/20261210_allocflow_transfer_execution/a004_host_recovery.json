@@ -1,0 +1,70 @@
+{
+  "passed": true,
+  "host": "host_a003",
+  "worker": {
+    "pid": 34100,
+    "create_time": 1796923018.2761765,
+    "attempt": "worker",
+    "heartbeat": 1796923114.9538279,
+    "children": [],
+    "root": "C:\\Users\\14815\\Projects\\quant\\outputs\\research_worker_v1"
+  },
+  "confirmation": {
+    "id": "worker_atomic_upgrade_a003_confirm",
+    "attempt": "worker-atomic-upgrade-confirm-a003",
+    "job_digest": "475ef1c54da68fa3591529caa431d6ee8ec6226b045cfa4dfd422fe30c36b25b",
+    "state": "done",
+    "worker": {
+      "pid": 34100,
+      "create_time": 1796923018.2761765
+    },
+    "heartbeat": 1796923019.7275648,
+    "child": {
+      "pid": 7552,
+      "create_time": 1796923018.96718
+    },
+    "command_index": 0,
+    "exit_codes": [
+      0
+    ],
+    "missing_outputs": [],
+    "finished_at": 1796923019.7265646
+  },
+  "producer": {
+    "id": "allocflow_transfer_recovery_a001_accept",
+    "attempt": "allocflow-transfer-recovery-a001",
+    "job_digest": "2e2d2ec15e9fb3f8bda0ea420d37b1f168d29d2ed441e4ceb9321d4cc65b5d45",
+    "state": "done",
+    "worker": {
+      "pid": 34100,
+      "create_time": 1796923018.2761765
+    },
+    "heartbeat": 1796923064.6021612,
+    "child": {
+      "pid": 38188,
+      "create_time": 1796923023.7195978
+    },
+    "command_index": 0,
+    "exit_codes": [
+      0
+    ],
+    "missing_outputs": [],
+    "finished_at": 1796923064.6011612
+  },
+  "source_heads": [
+    "L_DET_42",
+    "L_DET_43",
+    "L_GAUSS_42",
+    "L_GAUSS_43",
+    "L_FLOW_42"
+  ],
+  "manifest_sha256": "bfa888ddc916d25e4b3e506e8cae7ee87b4d34a5b92f432db6e97eecd4370718",
+  "frozen_members": 514,
+  "old_failed_states_preserved": true,
+  "research_interrupted": false,
+  "tests": {
+    "queue_and_recovery": 26,
+    "policy_native_recovery_runner": 31,
+    "ledger": 16
+  }
+}

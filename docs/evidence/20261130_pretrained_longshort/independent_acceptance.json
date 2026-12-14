@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "heads_reloaded": 48,
+  "metric_rows": 120,
+  "weekly_rows": 11800,
+  "chunk_commits": 740,
+  "all_embedding_and_chunk_hashes": true,
+  "model_randomization_verified": true,
+  "dates_and_member_predictions": true,
+  "independent_net_nav_stats": true,
+  "complete_sha256": "d986e47e8774f01937d776e99e9911943b6c543a012ebfaddc5395126023f33e",
+  "audit_source_sha256": "1ca416c3bd8158b2d02dc8e8371502d3aefdab3a406ec03aa3218216ff3be60e",
+  "post_cutoff_quality_sha256": "7315647c88c1b5c86d2784fe841c0e61182fbd8d9e3c940bcf9e6a68f6ca83c5"
+}

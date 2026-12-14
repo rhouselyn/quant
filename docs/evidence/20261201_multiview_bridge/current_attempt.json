@@ -1,0 +1,8 @@
+{
+  "attempt": "a003",
+  "jobs": "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\jobs.json",
+  "supersedes": [
+    "a001",
+    "a002"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "arms": [
+    "XJOINT",
+    "XTREND",
+    "XVOTE"
+  ],
+  "files": {
+    "validation_scenarios.parquet": "0943deac6b591d577be99337e1841fb17a0d0055738949b29d5b92d6b470c888",
+    "validation_allocation.parquet": "372b935f4913524f5f8d273a7fd67ae476b47ee43ddd3f48eec9e63c627ef6e8",
+    "validation_intents.parquet": "4e8c70c2f5adc2ec336b829e36e532e9d457211dbb2d8a1c353f3843d35223b8"
+  }
+}

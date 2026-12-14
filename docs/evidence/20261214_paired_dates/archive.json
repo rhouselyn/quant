@@ -1,0 +1,14 @@
+{
+  "bands.csv": "13e0a0ee53bfc1efeaf856aa9c1aa06ecb4822d20bb285de581cf19e6c90d73f",
+  "jobs.json": "bad6580913bb425721e82b5da27c3ac35ec3e1c9643364e3fdbacab797bcb44c",
+  "manifest.json": "c51f0d593bb35914bab679e5a7a163e3bb27b0e348bbbb7e629101093316346c",
+  "ready.json": "5829091c38e4d513466612ffface6ee6175a758a9b54e88eeeed474e7097b3fa",
+  "receipts.json": "99aa9212e7e0fc0e6fe75a0fd0790c5793452fb8141e2e94a8183c2dbaa17673",
+  "summary.json": "fd9c8329eb76c9f12fef8930149c9054c4438f43b04f5a35b37ef51fc47398f4",
+  "test.json": "d826a3d7b7a3f02eb4f347c49f64ddba6d6cee91a8803e27c5f5ba185aef0dab",
+  "test_reconciliation.csv": "cce81826c9a400afde63c78df800f440f701897eb6eef611cfeddf975a596ce3",
+  "test_weekly.csv": "fdd8ea140440b3d3c8f15bcf5a2253434c4efff45030df9780946756821cbf93",
+  "validation.json": "e95a24a0d1cb0b02947016c1ff507f254b12a681e205cca454963668be13f1ac",
+  "validation_reconciliation.csv": "5dd0fb46d961b289b03063f27e410af8ae1ab3fd6c85c1a9185e7a4690c7b216",
+  "validation_weekly.csv": "4617dd123d6eb0381284186cc763ac2704166d7658c3fc64869908694e0c59a0"
+}

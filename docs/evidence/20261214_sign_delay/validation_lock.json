@@ -1,0 +1,13 @@
+{
+  "arms": [
+    "DELAY",
+    "HALFSTEP",
+    "FDELAY",
+    "FHALFSTEP"
+  ],
+  "files": {
+    "validation_allocation.parquet": "dbb80454105b35c2ae33827a465d6df26efaab17756e3c486809241282e73886",
+    "validation_intents.parquet": "eb37fffda1221e5c9be20057263979681f635d9178d3a8bee649daae0eaeb6db",
+    "validation_scenarios.parquet": "13c8e30aa81101ddb9a3fdde2faf1fa58c2267c99da396ea107aa602528b173d"
+  }
+}

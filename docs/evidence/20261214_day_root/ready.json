@@ -1,0 +1,10 @@
+{
+  "inputs": 756,
+  "coverage": 580,
+  "overlap": 2320,
+  "prefix": 60,
+  "counts": [
+    457,
+    444
+  ]
+}

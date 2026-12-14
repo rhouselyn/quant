@@ -1,0 +1,98 @@
+{
+  "files": {
+    "s42/lock.json": "21f5a1eedb8ee0a4d58b480f0b35aa77c1f04ba3adb51965f5be064c8a3c3f15",
+    "s42/history.parquet": "62a2e6cfda502a8fa9cff5de753b22fb445592a06ff0657219d09179abd60486",
+    "s42/config.yaml": "fea590f55609fb95362223fef0a237855213bf4425673602fb05ee750fb60228",
+    "s42/preprocessing.json": "87daadcac02dc6a908a0041750cae2abd938efe72f1679c37ac6a426c1852024",
+    "s42/epoch_2.pt": "9413b44e5efa1fde070dddb1661b2d7c93488977e14920b4e9a2966a42ac36e3",
+    "s42/epoch_3.pt": "c34dc96305828c9407128872349a03367f189cdf134a542b46803e6cf251f31a",
+    "s42/epoch_4.pt": "81c6102235c3b2f8bc22761abecaf2ec96661d9ddad8f3e90d4cf1bcdd0b24d4",
+    "s43/lock.json": "336403e8fb07179253302dff257c6a7ad0b877cfc00179302aaf89333ec8c39a",
+    "s43/history.parquet": "c5f3e5b5c6c219290a5fad074eb46dc357775582be68e5a525136900b4c0fa44",
+    "s43/config.yaml": "299b22eb9622b87f040966526d8d591120d19c6bd021998e2ac658102b253cb6",
+    "s43/preprocessing.json": "87daadcac02dc6a908a0041750cae2abd938efe72f1679c37ac6a426c1852024",
+    "s43/epoch_2.pt": "53b085e8688acde2c84bc01ad0e3f3e548501a43b26979f91f73083b9c8e6280",
+    "s43/epoch_3.pt": "4d18e0c0697633662dd16948ab1d1a08b15bdc0059135884250987069f95be51",
+    "s43/epoch_4.pt": "b4e39bfadeb38d509dd90e1f8571f70483afe5193ac6c9fb98f155032aedbca2",
+    "s44/lock.json": "b2802766d280c84e283ce2f9c9320537007a2ec2489ebe30d313e84bb3788ea3",
+    "s44/history.parquet": "657918f2c3a1e50c62e3c1985a94a7cf2f5f4bcb7014deb89dae3960f7b97ff6",
+    "s44/config.yaml": "d5df1da43d3392ca60bf8e8430ee7f12c4352f8026883ec5aa7d7e848289dd16",
+    "s44/preprocessing.json": "87daadcac02dc6a908a0041750cae2abd938efe72f1679c37ac6a426c1852024",
+    "s44/epoch_1.pt": "ff31851d0bbb8f85bb7fa7959c05f9f41c0d4a55135b20e32bc793c1483dad6c",
+    "s44/epoch_2.pt": "49e7ba797ac73ad374467097ba9b3af2ce93aa5855457fea386621f66ced9dd6",
+    "s44/epoch_3.pt": "eb55a23bcba392f7f649984ffbe36f7d99964c14b43a67d0af5b7cccefb5ff37",
+    "s45/lock.json": "0b1f0bdb58e6a3f41f25d655c1d54c45ac7ace6e39acbfafb1e6a3ffb205bef1",
+    "s45/history.parquet": "98aa4265a7d67d65c0403c9643ee28361de1d6e76f349f84fcdfa19d2a890875",
+    "s45/config.yaml": "181f413ff243852e5ea2652f57b5bc49034c9ace96b628ce867f5bfc8f115216",
+    "s45/preprocessing.json": "87daadcac02dc6a908a0041750cae2abd938efe72f1679c37ac6a426c1852024",
+    "s45/epoch_1.pt": "b1e4b44ad930d3a92e1a0fa460bf43d3a8edae218968f1728b3066dff5b73b53",
+    "s45/epoch_2.pt": "844a9f251f9070237b871fdfc80b4ad511a9e800ab2125704ab0fd33b4b8f477",
+    "s45/epoch_3.pt": "4d0b21288a5f22ab5ae27a71d2378580dd9928a0079d061f6fbe12042736ffa4",
+    "s46/lock.json": "0fc59ac96fd3f118750a61a629903e5cee6854b5486de5b38769d592af93d002",
+    "s46/history.parquet": "49e4a584205926aa76a7b7487634a9b41db45643e7a419b01260b5b417d62e78",
+    "s46/config.yaml": "b5d192bfc4d0b42b53cf4a0e48842409ac9c4022b1dca55313c6becd5a837b35",
+    "s46/preprocessing.json": "87daadcac02dc6a908a0041750cae2abd938efe72f1679c37ac6a426c1852024",
+    "s46/epoch_4.pt": "ea4b16d24242c43c0e94222672ce3f6b35563be22fb242de8e90a23e9d481735",
+    "s46/epoch_5.pt": "d50afeacccb8d8c24461939abd92aeabca8ea7e1834d0b36173adcd7da17518b",
+    "s46/epoch_6.pt": "cf54c9615ded00512d73156505d40ee0179f0a596caa1399bcebaa038c463f8e"
+  },
+  "members": [
+    {
+      "seed": 42,
+      "epochs": [
+        2,
+        3,
+        4
+      ],
+      "rows": 881600
+    },
+    {
+      "seed": 43,
+      "epochs": [
+        2,
+        3,
+        4
+      ],
+      "rows": 705280
+    },
+    {
+      "seed": 44,
+      "epochs": [
+        1,
+        2,
+        3
+      ],
+      "rows": 528960
+    },
+    {
+      "seed": 45,
+      "epochs": [
+        1,
+        2,
+        3
+      ],
+      "rows": 1057920
+    },
+    {
+      "seed": 46,
+      "epochs": [
+        4,
+        5,
+        6
+      ],
+      "rows": 1057920
+    }
+  ],
+  "closed": [
+    "2022-02-04",
+    "2022-10-07",
+    "2023-01-27",
+    "2023-10-06",
+    "2024-02-16",
+    "2026-02-20"
+  ],
+  "raw_weeks": 304,
+  "calendar_weeks": 297,
+  "last_raw": "2026-10-30",
+  "supersedes": "t2_retrieve_a001_verify"
+}

@@ -1,0 +1,18 @@
+{
+  "sources": 828,
+  "phases": {
+    "validation": 153,
+    "continuous": 302
+  },
+  "scenarios": [
+    "100",
+    "75",
+    "50",
+    "25",
+    "0",
+    "LIQUID",
+    "THIN",
+    "COOL",
+    "HOT"
+  ]
+}

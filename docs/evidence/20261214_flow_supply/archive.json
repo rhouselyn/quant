@@ -1,0 +1,19 @@
+{
+  "cases.csv": "6943683b29bd1c84286ccd426d50e227012ebacd7b87a2c180d4591fa7e6e78c",
+  "continuous_cases.csv": "7be448876ca1891ab244571591e3ea918a198fc23aba45035247099985ebbd58",
+  "continuous_lock.json": "69f347204c5632907cc2876db8b6fcfa403a37b2b6229dd14071172015b9e093",
+  "continuous_panel.csv": "dd8c80421ac8244ed87a14b5bfb51a1f9c5fd920e3a88347294a280efc1132ed",
+  "continuous_values.json": "2452e3f8cd3a3181445dd952fa55a77f599367cb3e07a8505106e5d3decf89ea",
+  "continuous_weeks.csv": "3c39d65e39843dd3b413fbae1655c01f1d7b92f114e87b4bf47953392c99d2cc",
+  "jobs.json": "91f21efd611661a2fd6074a9f71c5cae707e7e8bbf0fd48577933a4c92f8be58",
+  "manifest.json": "922d99d1b08b48ae1ed6bb38df45f6bbc5396d6582bbe34b965e9b14cd244d89",
+  "matched.csv": "99ca01d8dd9b4348013b326f545f231f6fae8a0a817a23381168ec0e05392640",
+  "ready.json": "27c4a3cf26993a391ba3be3305f047ab9d8a9fa559a0aaa612ec2620b9e3bd2b",
+  "receipts.json": "62f9ecc13441de38ecf6f36b7d8ac21eb7b52857ee2bac46b1fd0bc1187be8da",
+  "summary.json": "ac96ec6151c9dff0a8fbd3bd1bc62a1d8fd5cd622b8cc47032d59c845ef13ba0",
+  "validation_cases.csv": "41de3d14960f55d769f32ec2b9baffc4e02508671cb756fba8d203310e38a7a7",
+  "validation_lock.json": "981119eee55006f68d182fc602d6d2a11370a063ea5debd186667961d2aefcdf",
+  "validation_panel.csv": "fa218700976bfa9213374c966f673b314591fd05ac15fd95c21c1861b7889cb8",
+  "validation_values.json": "997a7b36b838b530c3bc07df8476e62a7d97f365f7b35949fc1e99ee3d65db0b",
+  "validation_weeks.csv": "1309fc298a762b65c453c64a4dbce71fc7845eee02859449c3fef3a13be5027a"
+}

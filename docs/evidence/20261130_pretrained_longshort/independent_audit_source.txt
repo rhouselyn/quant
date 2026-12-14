@@ -1,0 +1,86 @@
+"""Read-only numerical/identity audit plus a derived post-cutoff quality table."""
+from pathlib import Path
+import sys
+import json
+import numpy as np
+import pandas as pd
+
+root = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(root / 'scripts'))
+import run_pretrained_longshort as p
+import torch
+
+torch.set_num_threads(4)
+out = p.OUT
+complete = p.read(out / 'complete.json')
+for filename, expected in complete['files'].items():
+    assert p.sha(filename) == expected
+families = ('kronos', 'kronos_random', 'chronos', 'chronos_random')
+for family in families:
+    folder = out / 'embeddings' / family
+    info = p.read(folder / 'complete.json')
+    assert p.sha(folder / 'vectors.npy') == info['vectors_sha256']
+    chunks = list(folder.glob('chunk_*.json'))
+    assert len(chunks) == 185
+    for path in chunks:
+        assert p.sha(path.with_suffix('.npz')) == p.read(path)['sha256']
+    assert p.read(folder / 'preflight.json')['status'] == 'passed'
+for family in ('kronos', 'chronos'):
+    a = p.read(out / 'embeddings' / family / 'model_identity.json')
+    b = p.read(out / 'embeddings' / (family + '_random') / 'model_identity.json')
+    assert a['model'] != b['model']
+    if family == 'kronos':
+        assert a['tokenizer'] != b['tokenizer']
+
+signals = pd.read_csv(out / 'signals.csv', parse_dates=['date'])
+members = pd.read_csv(out / 'member_logits.csv', parse_dates=['date'])
+rosters = p.rosters()
+for row in p.read(out / 'validation_lock.json')['selections']:
+    cp = torch.load(row['path'], weights_only=True, map_location='cpu')
+    head = p.DirectionBCE().eval()
+    head.load_state_dict(cp['state'])
+    with np.load(out / f'{row["family"]}_data.npz') as data, torch.inference_mode():
+        for phase, key in (('validation', 'vx'), ('test', 'hx')):
+            predictions = head((torch.from_numpy(data[key]) - cp['mu']) / cp['sd']).flatten().numpy()
+            expected = members.loc[members.arm.eq(row['arm']) & members.seed.eq(row['seed']) & members.phase.eq(phase)]
+            np.testing.assert_array_equal(expected.date.to_numpy(), rosters.loc[rosters.phase.eq(phase), 'date'].to_numpy())
+            np.testing.assert_allclose(predictions, expected.logit.to_numpy(), atol=1e-7, rtol=1e-6)
+
+weekly = pd.read_parquet(out / 'weekly.parquet')
+metrics = pd.read_csv(out / 'metrics.csv')
+for row in metrics.itertuples(index=False):
+    week = weekly.loc[weekly.arm.eq(row.arm) & weekly.trade_bps.eq(row.trade_bps)].sort_values('date')
+    if row.period == 'through2025':
+        week = week.loc[week.date.dt.year < 2026]
+    if row.period == 'post202406':
+        week = week.loc[week.date >= '2024-07-01']
+    returns = week.gross_ret.to_numpy() - week.trading_cost.to_numpy() - week.borrow_cost.to_numpy()
+    np.testing.assert_allclose(returns, week.net, atol=1e-12, rtol=0)
+    nav = np.r_[1., np.cumprod(1 + returns)]
+    days = (pd.to_datetime(week.exit_at, utc=True).max() - pd.to_datetime(week.entry_at, utc=True).min()).total_seconds()/86400
+    calculated = dict(cagr=nav[-1]**(365.2425/days)-1,
+        max_drawdown=float((1-nav/np.maximum.accumulate(nav)).max()),
+        sharpe=float(returns.mean()/returns.std(ddof=1)*np.sqrt(52)), mean_turnover=week.turnover.mean())
+    for key, value in calculated.items():
+        np.testing.assert_allclose(value, getattr(row, key), atol=1e-11, rtol=1e-10)
+
+days = pd.DatetimeIndex(rosters.loc[rosters.phase.eq('test'), 'date'])
+labels = np.load(p.PARENT / 'native_s42_data.npz')['hy']
+keep = days >= pd.Timestamp('2024-07-01')
+post = [dict(arm=arm, **p.quality(part.set_index('date').reindex(days).logit.to_numpy()[keep], labels[keep]))
+        for arm, part in signals.loc[signals.phase.eq('test')].groupby('arm')]
+pd.DataFrame(post).to_csv(out / 'post_cutoff_quality.csv', index=False)
+train = np.load(p.PARENT / 'native_s42_data.npz')['y'] > 0
+constant = np.log(train.mean()/(1-train.mean()))
+with np.load(p.PARENT / 'native_s42_data.npz') as data:
+    prior = {phase: p.quality(np.full(len(data[key]), constant), data[key])
+             for phase, key in (('validation', 'vy'), ('test', 'hy'))}
+    p.write(out / 'constant_probability_diagnostic.json', dict(train_positive_rate=float(train.mean()), logit=float(constant), quality=prior))
+
+p.write(out / 'independent_acceptance.json', dict(status='passed', heads_reloaded=48, metric_rows=len(metrics),
+    weekly_rows=len(weekly), chunk_commits=740, all_embedding_and_chunk_hashes=True,
+    model_randomization_verified=True, dates_and_member_predictions=True, independent_net_nav_stats=True,
+    complete_sha256=p.sha(out / 'complete.json'), audit_source_sha256=p.sha(__file__),
+    post_cutoff_quality_sha256=p.sha(out / 'post_cutoff_quality.csv')))
+print(json.dumps(p.read(out / 'independent_acceptance.json'), indent=2))
+print('CONSTANT PROBABILITY', json.dumps(prior))

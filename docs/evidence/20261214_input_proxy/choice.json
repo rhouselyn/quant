@@ -1,0 +1,13 @@
+{
+  "selected": [],
+  "files": {
+    "ready.json": "a93e55297505282e4728d0418f7e13f63f514c5b8e629b60f4c36dbb78775989",
+    "validation.json": "33f8cb6ec8875e6bd2cbfeff560a734bf462142e3fa57c47860eb3d1bc790e5b",
+    "validation_lock.json": "484a11cd6b3063d42c5dd96930f6f5d1fbc2300884b3206e04e22822519407e3",
+    "validation_scenarios.parquet": "87ae627dd38743e28d3f5045deffb405cfb3ec3889acd26918015c0dfbebdeb8",
+    "validation_allocation.parquet": "148670c1b69bcd4053625e5167b243459bc462f862e0392e8249f9fd8a0fec55",
+    "validation_intents.parquet": "619835b82975804975898eed5e9a7ec37444454efce6ea5fb86095cc4121d95e",
+    "validation_weekly.parquet": "750360a269a71e9a5446e63c2d19db6d6062b93b2a47736919bc88f1d83ec50b",
+    "validation_groups.parquet": "7a930288b7da737fa34b9d5db0a29988548fe2bc24ca87106bca5f0514dd0721"
+  }
+}

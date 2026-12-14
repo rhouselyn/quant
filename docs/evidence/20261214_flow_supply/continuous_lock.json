@@ -1,0 +1,31 @@
+{
+  "files": {
+    "samples\\last.json": "f6cda742c92254c8b1a9d1e1f7672f7dbf414dc7366a55ac9de31c01ca48fe8d",
+    "samples\\last.npz": "c04e23ba9fb7c8b3bb15fea5f4ba8a193f319bac2e9387258e622272411d2581",
+    "samples\\last_amount.npz": "26e1889f1b332a8be8dde556106d90b91a8e2633e673f059e8866497ea22f51b",
+    "samples\\last_limit.json": "8015dafccde84cf10dcc599fe1aab0c80507239a0afcc28f3a38fcd88eec6320",
+    "continuous_positions.parquet": "456e08bfd9729c49c1cec8304f5d6a2112b32e23690dd1ae2f021b465a29cff7",
+    "continuous_panel.parquet": "ae06f3d670c9b56beebd1fdb4587f1277b2da959b71eff9fe508db5ed26fa3c7"
+  },
+  "samples": {
+    "last": "2026-11-27"
+  },
+  "n": 76400,
+  "score": 0.0,
+  "errors": {
+    "100": 6.938893903907228e-18,
+    "75": 1.3877787807814457e-17,
+    "50": 1.3877787807814457e-17,
+    "25": 1.3877787807814457e-17,
+    "0": 1.3877787807814457e-17,
+    "LIQUID": 6.938893903907228e-18,
+    "THIN": 1.3877787807814457e-17,
+    "COOL": 6.938893903907228e-18,
+    "HOT": 6.938893903907228e-18,
+    "MATCH_LIQUID": 1.3877787807814457e-17,
+    "MATCH_THIN": 1.3877787807814457e-17,
+    "MATCH_COOL": 1.3877787807814457e-17,
+    "MATCH_HOT": 1.3877787807814457e-17
+  },
+  "max_target": 1.3877787807814457e-17
+}

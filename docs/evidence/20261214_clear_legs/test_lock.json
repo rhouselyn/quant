@@ -1,0 +1,12 @@
+{
+  "arms": [
+    "CLEAR",
+    "CLEAR2"
+  ],
+  "files": {
+    "test_allocation.parquet": "ecec3902d773fc8662177db21349e7dcfedc742b96a8e3a155f762dbce2cce5f",
+    "test_intents.parquet": "04df869338de869a481d08d5edbb18dc5dfe52301f38094965ab206b1461992c",
+    "test_scenarios.parquet": "c7e23ee41625807ea70e158739388d9afc72ad522af7296b9c233d37a5887f6e",
+    "test_contributions.parquet": "4fd9612babb1d88b8f0d3ae4023d5e7d083d746acd09520ed67b4eba9c9c97cd"
+  }
+}

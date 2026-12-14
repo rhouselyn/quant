@@ -1,0 +1,15 @@
+{
+  "selected": [
+    "ONBOOK",
+    "FRESH"
+  ],
+  "files": {
+    "ready.json": "5c100aa103eb706fdf795c2521569f0b74f74b891c66fef78fdd64b3424e8a09",
+    "validation.json": "8b8aa75e95472259196099a05a42015ac38712a73971ad005ce46870c608a1d5",
+    "validation_lock.json": "36921ece64bec6c5600d0438aff4c7360172db5b8ed01a5da1880ba14edd15cb",
+    "validation_scenarios.parquet": "7296ccde5547acb8cd6f7518eacad066f3716669cecca3d69630537ad7ccd544",
+    "validation_allocation.parquet": "0b38d9fa104f56d49b0b422c352099b88ec14be7f761c0fef14127c518efda8d",
+    "validation_intents.parquet": "b1fcdc6d87aad2f24f82e67cc99e75875f4b576c8815c20cd782c5285430cc97",
+    "validation_weekly.parquet": "1d94e7283849168c7a04937cfba608bd4c650d6406f86df64d5025e5b74532b1"
+  }
+}

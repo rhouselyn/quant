@@ -1,0 +1,10 @@
+{
+  "selected": [
+    "TREND"
+  ],
+  "files": {
+    "validation_lock.json": "4c449eaed0751605982a2505da136b9906de6e31f1a3b001ef0be28510fecc14",
+    "validation_weekly.parquet": "8d13dec2d6a5ce90fa8cf9acee39c899de76579948009634bc0a2c0cd36d06b7",
+    "validation.json": "39f70b1a09985e18b9df2addc58b0dabf8ddf4c9df6f072ef9e33a59094fbb39"
+  }
+}

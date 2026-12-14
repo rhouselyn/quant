@@ -1,0 +1,25 @@
+# 集中worker原子状态写入的读锁修复
+
+日期：2026-12-11，Asia/Shanghai。状态：实现和19项队列检查通过，准备自然任务边界切换。关联：[AllocFlow结果](research_20261211_allocflow_transfer_results.md)。
+
+00:38，a003的L_FLOW_seed42被旧worker记为failed，reason为PermissionError(errno13)，但原模型随后完成500步、提交完整checkpoint及完成JSON，真实command result为exit0。原wrapper、child和launcher三份PID/启动时间经系统核对均已退出。五个已完成L头应独立验收复用，不能重训或把旧failed改成done。
+
+已用实际host_a002的atomic_write_json，在临时文件上用Windows原生CreateFileW持有不允许FILE_SHARE_DELETE的读句柄，确定性复现相同WinError5；读者释放后写入成功。旧实现红测3项，修复后5项原子IO测试通过；连同既有队列测试共19项通过。修复只对os.replace的PermissionError作9次有限重试、累计等待2.27秒，永久失败及其它异常继续抛出，原子旧值保护保持。新增异常filename/winerror/traceback以弥补旧reason丢失现场的问题。
+
+本次具体锁文件及持有者没有记录，不能唯一归因于某个观察器。已证实的是无重试状态写入对短时Windows读锁脆弱，并足以把正常训练误标失败。后续观察使用允许删除共享的读句柄。
+
+运行中的host_a002不原地修改。新host_a003冻结修复版源码/环境manifest，沿用现有pythonw隐藏计划任务、自动重启策略和CREATE_NO_WINDOW子进程规则。
+
+维护作业worker_atomic_upgrade_a003_boundary使用priority45、对当前p6dec_long_a001_long只设order_after资源顺序。当前研究作业先自然结束，维护空任务随后占用唯一worker并写ready；它不自行启停进程。只有核对当前worker确实在维护任务、已无原训练子进程后，才把同一QuantResearchWorker任务action切到新host并停止/重启该维护窗口。被中断的是可恢复维护空任务，不能中断真实研究。
+
+新host必须从同一队列接管/重跑该维护任务并给出complete证明，随后独立恢复验收job才接受a003五头及原面板。a004从新验收done产物恢复：五头byte/SHA不变，余七头按原方案继续；总步数、seed、数据、损失和金融门均不变。这是a003控制面恢复，不算新的金融试错。
+
+若边界、宿主或进程身份不明确，保持等待并记录needs_attention；不清未证死的锁，不另起第二worker。所有旧state、manifest、日志和真实exit0证据保留。
+
+## 实际切换验收
+
+01:17（Asia/Shanghai），新host_a003 PID34100接管唯一worker，独立confirm真实exit0、done，并核对宿主源码manifest；QuantResearchWorker仍为同一隐藏任务。原P6训练/评分/选择均自然完成后才停维护树，没有中断研究。第一次维护窗口也被旧宿主同类PermissionError误标失败；第二次维护在人工切换时退出1，均保留原终态。独立确认与恢复生产者不依赖这两个旧维护任务成功。
+
+停止Task后清理已核实维护进程时，CIM查询与Stop-Process之间出现正常进程退出竞态，第一条命令在Cannot find process处停止。随后独立重查原PID/启动时间全部已退出，才提交host_switch_committed和启动Task。根维护脚本已允许此退出竞态并保留清理后身份断言；没有跳过真实训练存活检查。
+
+恢复生产者已真实exit0、done，接受a003五头及23份原字节文件，发布a004的26阶段、514冻结成员。a004 manifest SHA256：bfa888ddc916d25e4b3e506e8cae7ee87b4d34a5b92f432db6e97eecd4370718。新preflight已done。基础设施与恢复相关测试共73项（26队列/接受、31策略/原生分数/恢复接线、16账本）通过。科学函数与a003冻结源AST核对相同，train只增加已验收完成成员的无更新返回。运行证据见[evidence](evidence/20261210_allocflow_transfer_execution/a004_host_recovery.json)。

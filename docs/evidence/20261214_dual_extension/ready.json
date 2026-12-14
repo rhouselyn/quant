@@ -1,0 +1,46 @@
+{
+  "arms": [
+    "BASE",
+    "TAIL",
+    "ROOT",
+    "XBUDGET",
+    "XJOINT",
+    "TREND",
+    "XBOTH",
+    "XSYNC"
+  ],
+  "spec": {
+    "arms": [
+      "BASE",
+      "TAIL",
+      "ROOT",
+      "XBUDGET",
+      "XJOINT",
+      "TREND",
+      "XBOTH",
+      "XSYNC"
+    ],
+    "head": "ROOT",
+    "extra": [],
+    "supplement": [
+      "XBOTH",
+      "XSYNC"
+    ],
+    "group": "dual",
+    "study": "sync_guard"
+  },
+  "n": 302,
+  "checks": {
+    "BASE": "cdbad487269319c441c52128cfdfe1426f805a3e390d4b94c167b6c7a5312f7d",
+    "ROOT": "13d394ea5ba3c6d44d3c50773b812f453a812ba39725261b578cf3291bcb10dd",
+    "TAIL": "17dc1fd14829f23836ef81792968fe988609d8df62eb1bcf0bd475d9419805fa",
+    "TREND": "1d18735cf9a3b6b1239ab1838b76af063796d86d0df5d4c00659f3cc4821fc29",
+    "XBUDGET": "b8f3cdbd708e742f2af228a377f8ea91a1f40a82ad2305574199c53b71b920fd",
+    "XJOINT": "6aee7d68cfc4d4c7153cd58550890a54fa1bc6dcd37db8c3d9558922a004c2a3",
+    "XBOTH": "30ed5c9a4f12963a3c515ca84b3cdc354c978f60b5d7a616137787295f060ce6",
+    "XSYNC": "c4539a3da1af2b77d2cd6b605363ccd718e7b58922159fd32d0169d90147df47"
+  },
+  "panel": "ec07849f8379df067a1c23efafb7edaebd324016407802acedd6dc31b01347dd",
+  "positions": "ccb949e7ebfa5d8e98ac9233f5e033ad301e23e90242991c4ac053126a127370",
+  "path_test": 256
+}

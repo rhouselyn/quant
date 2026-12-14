@@ -1,0 +1,33 @@
+{
+  "files": {
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\hybrid_benchmark_v1\\a001\\manifest.json": "817624120858a2c8a2695e41324e28c36f9b165ae2892d86c0df1a9ba6aec9c3",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_muon_linear_seeds_v1\\orders\\validation\\P6_MUON_SQRELU_linear\\L20.parquet": "6e77c75aa1f4a95dc2919191066a16c1f006ff441ec531275fe8f899e37d3451",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\hybrid_benchmark_v1\\a001\\source\\rank_risk_parent.py": "9742f1c2a887fe8b54b03b8d043f6ea009328b413dbf2ced3bd0a74ff2333da4",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\rank_risk_v1\\a005\\validation_calendar.csv": "639c3bce007b375646a54af867b0b5fdd07c36aee83c7d35d9f4b98172d9b234",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\hybrid_benchmark_v1\\a001\\validation.json": "245928892c830ebe9d36295d9952882e5cad1d5a70f13c18c3fe02b299c20b7f",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\hybrid_benchmark_v1\\a001\\validation_orders.parquet": "ade7276de0cc75fa46a7e73530b953ab981d9a8a3c44245f1a30e170e6e0ef6d",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\hybrid_benchmark_v1\\a001\\validation_weeks.parquet": "09cf3e2992333435c9e1256e732b393c186f9ea71685ed28d2208eca736f9a0c",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\pure_hybrid_rosters_v1\\a001\\complete.json": "fc9efb208efa42222e3904c0692640c7ecaa0f24a4b4d9ed91556dda44e8afe5",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\pure_hybrid_rosters_v1\\a001\\validation_events.parquet": "73a40cd5a500631ff652bade62023cafb2132109294684b2867d274fbdc87463",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\hybrid_weight_bridge_v1\\a001\\complete.json": "a2bae04565a2aee9b79ace2103fe807f018f2015a0c3effe7199a4984837c54e",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\hybrid_weight_bridge_v1\\a001\\validation_weeks.parquet": "af979c60e83384b4d1b2a05152e1eaaf4678078a73f24377309773b99ba724ff",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\scenario_budget_v1\\a001\\summary.json": "820cf43567bc82998d35cdafffa2b88cc28faa62ea32459a8e518232ba60937a",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\scenario_budget_v1\\a001\\signals.parquet": "024dc796b2c0288b83ef00c67c02d6b3343ce7e70c1abb9c5c27553ab4471b48",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\scenario_budget_v1\\a001\\manifest.json": "38ce4e3280de1e1134c56d3445ae3d89bc7852b062761188fc744625c1e4de1c",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\market_bar_v1\\a001\\context.parquet": "2d304a72c95934218c08ef67dc10bd2d641ac5854cb9c512e12675a42e16aa78",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\horizon_mandate_v1\\a001\\source\\hybrid_persistent.py": "28505a604412a38a346cd8f3e9df819d639b751c1a0e9eed85da9a159ff5564b",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\horizon_mandate_v1\\a001\\source\\hybrid_portfolio.py": "e1e13d4fe707fc84580da148070c4fc660e08703e3394f53444d81900bdd8a86",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\horizon_mandate_v1\\a001\\source\\rank_risk_parent.py": "9742f1c2a887fe8b54b03b8d043f6ea009328b413dbf2ced3bd0a74ff2333da4",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\horizon_mandate_v1\\a001\\source\\research_20261213_horizon_mandate_protocol.md": "0a8d2216d45777930ac303a30bfc13160e1110438cd617cec4ff10a74f1352be",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\horizon_mandate_v1\\a001\\source\\run_horizon_mandate.py": "cf54d0c3d5f8e401d078c71ce281b0140c5ef321030f2c91d6b16680ac283c41"
+  },
+  "attempt": "a001",
+  "python": "3.11.7 | packaged by Anaconda, Inc. | (main, Dec 15 2023, 18:05:47) [MSC v.1916 64 bit (AMD64)]",
+  "versions": {
+    "numpy": "1.26.4",
+    "torch": "2.5.1+cu121",
+    "pandas": "2.1.4",
+    "pyarrow": "23.0.1",
+    "PyYAML": "6.0.1"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "arms": [
+    "POOL39",
+    "P1",
+    "P4",
+    "P5",
+    "PM"
+  ],
+  "files": {
+    "validation_allocation.parquet": "3f36e9ba1044bf21b9a5cb6ee00d94d3445bae50cd7c5fe4e1dd24076e6d74c0",
+    "validation_intents.parquet": "58d2c0fbaba474d35031eea6e1d5f546f94a51831c452ba6c46ac96da4ce0703",
+    "validation_scenarios.parquet": "caf5db053959b0b9c61b2bb63c95f6a28516c5788700c4d34113aa6678e1ccff"
+  }
+}

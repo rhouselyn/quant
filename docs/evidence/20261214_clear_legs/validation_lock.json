@@ -1,0 +1,12 @@
+{
+  "arms": [
+    "CLEAR",
+    "CLEAR2"
+  ],
+  "files": {
+    "validation_allocation.parquet": "26e10e57adf812f428b311978f0fbca17e88e4be3b182b068ce46e6b7cd8baa0",
+    "validation_intents.parquet": "c89b2b16e80f8bc6084b7f48fa561d164c0dec3a7099aa66cd55fe5ca712e7fc",
+    "validation_scenarios.parquet": "4e65ee8e39e6d2990e788a35e81b3404edb79bf61bd3739ff58b5576f97b6cbd",
+    "validation_contributions.parquet": "94fe9eb16b50361523c3cb2604f2349980c5b17eb0acc951d7def62e94cd3aa8"
+  }
+}

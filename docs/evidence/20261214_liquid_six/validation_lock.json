@@ -1,0 +1,13 @@
+{
+  "arms": [
+    "FLOWSP",
+    "PULSE6",
+    "FLOWPU"
+  ],
+  "files": {
+    "validation_scenarios.parquet": "47c42c4a59df4a747045470c6276aab57f846e701ffd71892bb8af346a6d3af1",
+    "validation_unit.parquet": "a044024673bfa66f2853da8c02a23a541ef432df8eca7763552f642851d0dbc9",
+    "validation_allocation.parquet": "d2bfd0a146af80afdcfbb3da1e15f6fd26cb0a64fb492e3937a41f5c264d6a1b",
+    "validation_intents.parquet": "b37b7d1e08934ba8f44e98d93e7d357a93cb2b8ece89977f9956dafec841a361"
+  }
+}

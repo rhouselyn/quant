@@ -1,0 +1,108 @@
+[
+  {
+    "id": "b0_origin_a001_preflight",
+    "attempt": "b0_origin-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\b0_origin_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\b0_origin_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\b0_origin_v1\\a001\\source\\run_b0_origin.py",
+        "preflight"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\b0_origin_v1\\a001\\ready.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\b0_origin_v1\\a001\\calendar.npz"
+    ],
+    "needs_states": [
+      "day_root_a001_report",
+      "december_book_a002_report",
+      "pair_kit_a001_report",
+      "q1_december_a001_verify",
+      "sleeve_attribution_a001_report",
+      "pure_long_net_training_a001_history",
+      "pure_hybrid_rosters_a001_extension"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "b0_origin_a001_seal",
+    "attempt": "b0_origin-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\b0_origin_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\b0_origin_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\b0_origin_v1\\a001\\source\\run_b0_origin.py",
+        "seal"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\b0_origin_v1\\a001\\validation_long.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\b0_origin_v1\\a001\\continuous_long.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\b0_origin_v1\\a001\\lock.json"
+    ],
+    "needs_states": [
+      "b0_origin_a001_preflight"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "b0_origin_a001_report",
+    "attempt": "b0_origin-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\b0_origin_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\b0_origin_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\b0_origin_v1\\a001\\source\\run_b0_origin.py",
+        "report"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\b0_origin_v1\\a001\\calendar.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\b0_origin_v1\\a001\\summary.json"
+    ],
+    "needs_states": [
+      "b0_origin_a001_seal"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  }
+]

@@ -1,0 +1,280 @@
+[
+  {
+    "id": "bce_timing_a001_preflight",
+    "attempt": "bce_timing-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_timing_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_timing_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_timing_v1\\a001\\source\\run_bce_timing.py",
+        "preflight"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_timing_v1\\a001\\ready.json"
+    ],
+    "needs_states": [
+      "candidate_paths_a001_report",
+      "net_hedge_a002_report",
+      "additive_weights_a001_report",
+      "daily_marks_a001_report",
+      "paired_risk_a001_report",
+      "sleeve_factorial_a001_report",
+      "gaussian_direction_a001_history"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "bce_timing_a001_validation_plan",
+    "attempt": "bce_timing-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_timing_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_timing_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_timing_v1\\a001\\source\\run_bce_timing.py",
+        "validation_plan"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_timing_v1\\a001\\validation_lock.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_timing_v1\\a001\\validation_signals.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_timing_v1\\a001\\validation_allocation.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_timing_v1\\a001\\validation_intents.parquet"
+    ],
+    "needs_states": [
+      "bce_timing_a001_preflight"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "bce_timing_a001_validation",
+    "attempt": "bce_timing-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_timing_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_timing_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_timing_v1\\a001\\source\\run_bce_timing.py",
+        "validation"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_timing_v1\\a001\\validation.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_timing_v1\\a001\\validation_weekly.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_timing_v1\\a001\\validation_intervals.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_timing_v1\\a001\\validation_years.parquet"
+    ],
+    "needs_states": [
+      "bce_timing_a001_validation_plan"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "bce_timing_a001_validation_random",
+    "attempt": "bce_timing-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_timing_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_timing_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_timing_v1\\a001\\source\\run_bce_timing.py",
+        "validation_random"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_timing_v1\\a001\\validation_random.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_timing_v1\\a001\\validation_null.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_timing_v1\\a001\\validation_effects.parquet"
+    ],
+    "needs_states": [
+      "bce_timing_a001_validation"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "bce_timing_a001_test_plan",
+    "attempt": "bce_timing-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_timing_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_timing_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_timing_v1\\a001\\source\\run_bce_timing.py",
+        "test_plan"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_timing_v1\\a001\\test_lock.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_timing_v1\\a001\\test_signals.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_timing_v1\\a001\\test_allocation.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_timing_v1\\a001\\test_intents.parquet"
+    ],
+    "needs_states": [
+      "bce_timing_a001_validation_random"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "bce_timing_a001_test",
+    "attempt": "bce_timing-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_timing_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_timing_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_timing_v1\\a001\\source\\run_bce_timing.py",
+        "test"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_timing_v1\\a001\\test.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_timing_v1\\a001\\test_weekly.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_timing_v1\\a001\\test_intervals.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_timing_v1\\a001\\test_years.parquet"
+    ],
+    "needs_states": [
+      "bce_timing_a001_test_plan"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "bce_timing_a001_test_random",
+    "attempt": "bce_timing-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_timing_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_timing_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_timing_v1\\a001\\source\\run_bce_timing.py",
+        "test_random"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_timing_v1\\a001\\test_random.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_timing_v1\\a001\\test_null.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_timing_v1\\a001\\test_effects.parquet"
+    ],
+    "needs_states": [
+      "bce_timing_a001_test"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "bce_timing_a001_report",
+    "attempt": "bce_timing-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_timing_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_timing_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_timing_v1\\a001\\source\\run_bce_timing.py",
+        "report"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\bce_timing_v1\\a001\\summary.json"
+    ],
+    "needs_states": [
+      "bce_timing_a001_test_random"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  }
+]

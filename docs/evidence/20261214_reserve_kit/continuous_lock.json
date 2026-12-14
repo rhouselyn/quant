@@ -1,0 +1,9 @@
+{
+  "files": {
+    "continuous_positions.parquet": "9e61b73bd4fe832a2a96cc136866b5be7aeb524aa8afc813f47c80ea6ecf54b7",
+    "continuous_events.parquet": "229c7fdda93347171ae46435775f86a508a43e15898fa037bbfc5168d38c039b",
+    "first_test.json": "3e903d3fe7a72768a5d369be9973207d65d9cbf8b3ad1268c8922f08ac536478"
+  },
+  "positions": 302024,
+  "events": 15100
+}

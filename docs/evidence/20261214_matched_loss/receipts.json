@@ -1,0 +1,92 @@
+{
+  "matched_loss_a001_preflight": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797198595.9782941,
+      "job_digest": "5fdc5e84a763224376afa77677b6196a2618b321b9f073607bc401a422d5837a"
+    },
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "duration": 27.816
+  },
+  "matched_loss_a001_fit_42": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797198645.8400216,
+      "job_digest": "54ad212d2f26aa7851d5b1682f380aa593ad3f111bd2dbb0bb17311e5c42a2d0"
+    },
+    "log_hash": "22b8e7a469db79f488ac126d94fd149ffadeb4ad1006dc1b401f751b3318f6b2",
+    "duration": 43.849
+  },
+  "matched_loss_a001_fit_43": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797198696.3034317,
+      "job_digest": "e39068cfc10242271a79311308d950871fd467d1795fa983f1f2bc8a6f9f40de"
+    },
+    "log_hash": "451db3ca3cd205d6dc65d8fb60bcb6f0e9521a511ecb2163e48b9682b7594459",
+    "duration": 45.785
+  },
+  "matched_loss_a001_fit_44": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797198746.0731182,
+      "job_digest": "82436c48697609270a4b78a6d83c5f99ac16b3138f8def2d5d470b6c7a2e6ca1"
+    },
+    "log_hash": "1171794fa5c8dc6c1869b7e3abd41acda4276a304b93026064fd566fe5a60222",
+    "duration": 41.168
+  },
+  "matched_loss_a001_plan": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797198773.2302938,
+      "job_digest": "7c23b962d0a761186c9927ec07bff531bf1de407bff508637d7d098ab4dff84d"
+    },
+    "log_hash": "cb5b6b31bc87314e1fa9d403616c942952685b567fe171f693be768f1452ea14",
+    "duration": 19.299
+  },
+  "matched_loss_a001_validation": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797198826.0466678,
+      "job_digest": "6a47d842e45865ba1b556ca272203672ef10c18bb50caba0a583b7622d626442"
+    },
+    "log_hash": "1a501691a080759b9da415d1ee735d19da3a28b56455bd6f89c6778966ffa6db",
+    "duration": 47.839
+  },
+  "matched_loss_a001_conditional": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797198845.6168106,
+      "job_digest": "1371e1086e75e123e5aa5a117a98d07a6f8eac90911d13a1358f2122d0eec2a8"
+    },
+    "log_hash": "c2f7f0c03ee3592556a6cd0eb54baadcc0f313e6d59fa3dee2fe403ddec85cd7",
+    "duration": 15.183
+  },
+  "matched_loss_a001_history": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797198920.267095,
+      "job_digest": "162228d72fb5c89b3645ebc0ba5656323f09b23e636cad722f0b39efb72506ec"
+    },
+    "log_hash": "a47fbf8d0beebf91cb957fb0f93747993d0c2ae1d660112bbb836264acc5e751",
+    "duration": 68.781
+  },
+  "matched_loss_a001_report": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797198942.238849,
+      "job_digest": "434b72bc6c7fce759f4f1d3865904d6bf08ff69916ea18f9da7af18bbdf61d54"
+    },
+    "log_hash": "2e6c4b492f6aa137d753824889e2143abcdaece362a5892306ce29da6396db86",
+    "duration": 17.555
+  }
+}

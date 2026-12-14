@@ -1,0 +1,121 @@
+{
+  "cases": [
+    {
+      "arm": "SPLIT",
+      "case": "cash",
+      "date": "2018-01-05",
+      "gross": 0.0,
+      "mode": "basic",
+      "net": 0.0,
+      "reversed": false
+    },
+    {
+      "arm": "SPLIT",
+      "case": "cash",
+      "date": "2018-01-05",
+      "gross": 0.0,
+      "mode": "reserve",
+      "net": 0.0,
+      "reversed": false
+    },
+    {
+      "arm": "SPLIT",
+      "case": "first_validation",
+      "date": "2018-04-06",
+      "gross": 0.0,
+      "mode": "basic",
+      "net": 0.0,
+      "reversed": false
+    },
+    {
+      "arm": "SPLIT",
+      "case": "first_validation",
+      "date": "2018-04-06",
+      "gross": 0.0,
+      "mode": "reserve",
+      "net": 0.0,
+      "reversed": false
+    },
+    {
+      "arm": "SPLIT",
+      "case": "first_test",
+      "date": "2021-01-08",
+      "gross": 1.0000000000000002,
+      "mode": "basic",
+      "net": 1.0000000000000002,
+      "reversed": false
+    },
+    {
+      "arm": "SPLIT",
+      "case": "first_test",
+      "date": "2021-01-08",
+      "gross": 1.0000000000000002,
+      "mode": "reserve",
+      "net": 1.0000000000000002,
+      "reversed": false
+    },
+    {
+      "arm": "SPLIT",
+      "case": "protected_short",
+      "date": "2019-03-15",
+      "gross": 0.19383750273899872,
+      "mode": "basic",
+      "net": 0.19383750273899872,
+      "reversed": true
+    },
+    {
+      "arm": "SPLIT",
+      "case": "protected_short",
+      "date": "2019-03-15",
+      "gross": 0.0,
+      "mode": "reserve",
+      "net": 0.0,
+      "reversed": false
+    },
+    {
+      "arm": "JACK",
+      "case": "jack_extra",
+      "date": "2018-08-24",
+      "gross": 0.9400000000000002,
+      "mode": "basic",
+      "net": 0.9400000000000002,
+      "reversed": false
+    },
+    {
+      "arm": "JACK",
+      "case": "jack_extra",
+      "date": "2018-08-24",
+      "gross": 0.8800000000000002,
+      "mode": "reserve",
+      "net": 0.8800000000000002,
+      "reversed": false
+    }
+  ],
+  "full_supply_rules": 5,
+  "half_supply_jack": true,
+  "invalid_mode": true,
+  "invalid_percent": true,
+  "members": {
+    "README.md": "a112616cfda21b194288c322ac353019b9c56826bfbbc923eda18f8aded47589",
+    "SHA256SUMS": "5bfe49cf63b406eb757be69b1e0b994956fa2739bc337ad28ee49b20144716be",
+    "cash.json": "9de0535d1d2db0fa08164d61933277df06ed5b172761227c95f8b125630082d4",
+    "cash_result.json": "b8f7a860f5b27a7ea7f738ee6e52d1e641e87a451ef81c67b1f7e2b3ca408a62",
+    "first_test.json": "3e903d3fe7a72768a5d369be9973207d65d9cbf8b3ad1268c8922f08ac536478",
+    "first_test_result.json": "cf29351486d17b36b8da40799ad7f5c7636985a2c4778ab3485cf5e984360103",
+    "first_validation.json": "4e10edb51093de18d89a38db579f2d26e2a9a1f2181bbbc8d293eef6856eaf1d",
+    "first_validation_result.json": "46e76990b8f2fda3ad500d9a01575dd2cad00763a0acb34f8e89d993f1c2cd4e",
+    "jack_extra.json": "92a9f74da0f6f24891a94218bc59223f7d26d2f88e611c2d2a3f2dd710b89647",
+    "jack_extra_result.json": "739f0eb120a30f27fbe1c6b501d8f72bcb8922820cf5d7ffb70f122da18fae34",
+    "protected_short.json": "1c218bb0b10501bdd4f0992bf8e1edc4a6ded47f39c23c4c62433f3fb6d1aaf4",
+    "protected_short_result.json": "ea7768ffc6525d6056615cf2d22144e43c7d6f1bc9f86e46d8162cac801d3283",
+    "root_jack.py": "7aa790fbc7882419a345fac274183e2a8d16357befa1b413f94ef8db980955e0",
+    "root_offline.py": "556cea8ba98c67b353d747b3ff4b999d668c8edddc579a4015b8e23ec886e0a4",
+    "root_slim.py": "bcf15ec512a7cec09d38b0a1eba8da899e8dab1dc4b4f3a944fb1768f9dbc552",
+    "weights/s42.json": "4c8e1e7611555c92d33533fc2074f4fbbc3f086de978a18de4e79c0c2273f04d",
+    "weights/s43.json": "42c0dcb2c7d22aba4b92fce5729467efd1acd2b9ef5323ee51bd91969c921dd1",
+    "weights/s44.json": "6a1531b40191f6938665bdabc428bdc16edb4c1c4bf55a84ebe2f1c109c157c3"
+  },
+  "sha256": "1ac7ed76215c1dda65543c3f1cfd4d41a3e19e28253246e2b7906d655c0c2372",
+  "tampering": true,
+  "unexpected_fields": true
+}

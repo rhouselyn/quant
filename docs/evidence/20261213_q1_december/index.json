@@ -1,0 +1,12 @@
+{
+  "available": true,
+  "params": {
+    "indexCode": "399317",
+    "startDate": "2005-02-03",
+    "endDate": "2026-12-11",
+    "frequency": "day"
+  },
+  "rows": 5307,
+  "common": 5262,
+  "sha256": "7d577dd50782bd660a2ae04c09a82d07e1249fe2d15030c2bf464e49ae667c33"
+}

@@ -1,0 +1,27 @@
+{
+  "targets": {
+    "JACK": {
+      "295": "4dee1e471760a2abb8c5f50beca0b674891ac56d45c24356d21b30551d30bcc5",
+      "302": "cb242d5a3145633533fa3fe3e505ae9bd9487d8642fdaa58049064f98523b709",
+      "303": "0795be886ef5ed10670a0d237d53656642eb6891e9fe6087aa97cf8cbeefc5c5",
+      "304": "305c1a189449962cc49078a7021b55b20c9745529c6c6e63e37e262e0afc93c3"
+    }
+  },
+  "created": "2026-12-14T08:00:30.401922+08:00",
+  "before_open": true,
+  "before_label": true,
+  "days": 304,
+  "compare": {
+    "split": 2.0816681711721685e-17,
+    "jack": 6.938893903907228e-18
+  },
+  "reverse": true,
+  "components": {
+    "sealed\\targets.parquet": "c88a44a5c064bc06570ff7750b5e24da369e2788fb16cd02ccbb5d30e4b56a36"
+  },
+  "files": {
+    "sealed\\targets.parquet": "c88a44a5c064bc06570ff7750b5e24da369e2788fb16cd02ccbb5d30e4b56a36",
+    "locked.json": "b898e7e140ba9a8f616890753c911e58ec2ca89dba862f625c6f5bc3496305ff",
+    "ready.json": "cfdb8907f0ed1cc8c46e38ab3c3777bf52cc3925cf0f99c39822ef582b1d595c"
+  }
+}

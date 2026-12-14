@@ -1,0 +1,234 @@
+{
+  "time": "2026-12-02T04:52:05+08:00",
+  "attempts": {
+    "cost_basis": {
+      "manifest_sha256": "95ccfb3f984d7c8d22d69df1a30736062738248ca78aac09788020d233fa9994",
+      "source_hashes": {
+        "rank_risk_parent.py": "9742f1c2a887fe8b54b03b8d043f6ea009328b413dbf2ced3bd0a74ff2333da4",
+        "research_20261202_cost_basis_protocol.md": "1d182470d84949649bb09d3b28da5945f15887c1d41c9eb9824a7ed5fe73970c",
+        "run_cost_basis.py": "e3d55c875b587dfb2bc5494cb76dc3ef5e45c125f937562055c68e78e77dcf75",
+        "run_cross_rank_expert.py": "74263b1b6100f3845d9de69223b3169e7dd629dac8e01e8a8b593f13cb0e8376",
+        "weekly_policy_study.py": "7a55396c79066b8226aed3394f821332490b3153dbfbe6d534be80eff89c6989"
+      },
+      "complete_sha256": "26e6254693b0064dab70a28f75dfab8379e35c58cf54d07894133adc31d3a656",
+      "stages": {
+        "cost_basis_a001_preflight": {
+          "exit_codes": [
+            0
+          ],
+          "job_digest": "2359c96ebae37bb90d2a278d4ca3b070f8977c7411fd54c642a8db4ce5feabda",
+          "finished_at": 1796155489.5280542
+        },
+        "cost_basis_a001_train": {
+          "exit_codes": [
+            0
+          ],
+          "job_digest": "60654dcc38a0f4e2a4a67c51a4c32250d9e9c94bafe128225981361f0514294d",
+          "finished_at": 1796155519.3708272
+        },
+        "cost_basis_a001_validation": {
+          "exit_codes": [
+            0
+          ],
+          "job_digest": "e3c2f1facc12f814fc3e129c0f65a366841cf5726f1da1157eab781c1be38543",
+          "finished_at": 1796155559.925904
+        },
+        "cost_basis_a001_history": {
+          "exit_codes": [
+            0
+          ],
+          "job_digest": "231611e96f278efb30669de11e535046afccd2d90cf175d59db265edc1cadd86",
+          "finished_at": 1796155603.9401019
+        }
+      }
+    },
+    "residual_path": {
+      "manifest_sha256": "1c3bed27e835530daf079de017229c95ade0ec687dd01e693604dd47c78e51d1",
+      "source_hashes": {
+        "rank_risk_parent.py": "9742f1c2a887fe8b54b03b8d043f6ea009328b413dbf2ced3bd0a74ff2333da4",
+        "research_20261202_residual_path_protocol.md": "a660997aaed387449bd668aaaaae08144d864e42ee8b27170fbcaeaf23d107c1",
+        "run_cross_rank_expert.py": "74263b1b6100f3845d9de69223b3169e7dd629dac8e01e8a8b593f13cb0e8376",
+        "run_residual_path.py": "7cc2c1e2f64bfb444c6aa4a9f293339f28a3e25710beb9bbd8e87fe20fa9637c",
+        "weekly_policy_study.py": "b2acbb4d977e5c679be8e8302cf353f45c68e6c55db03ec54dbcfda492af2008"
+      },
+      "complete_sha256": "a6077964a72233f49bcf8a004a74e23b345225242950052c937017700dbc6298",
+      "stages": {
+        "residual_path_a001_preflight": {
+          "exit_codes": [
+            0
+          ],
+          "job_digest": "916c7c40914f7960e7060bd8bb66d638ea6d400bc81e71eed8a44448afed12ba",
+          "finished_at": 1796157279.553786
+        },
+        "residual_path_a001_seed42": {
+          "exit_codes": [
+            0
+          ],
+          "job_digest": "c2c95c038f5bb5646e98ce98e5599bf3cc88341580c9a815bc93be86fe677f34",
+          "finished_at": 1796157306.780379
+        },
+        "residual_path_a001_seed43": {
+          "exit_codes": [
+            0
+          ],
+          "job_digest": "38a5a9526e458e4b7b8e82a0766c68c6a5842f724f9b5cd1bee8f6f5405a22c5",
+          "finished_at": 1796157332.4834256
+        },
+        "residual_path_a001_validation": {
+          "exit_codes": [
+            0
+          ],
+          "job_digest": "1587876a00bea943f44dcb847a3adc1e30a51ad21fb9965c52ae7ea69b5326c4",
+          "finished_at": 1796157370.2435834
+        },
+        "residual_path_a001_history": {
+          "exit_codes": [
+            0
+          ],
+          "job_digest": "18baf09adc522e6fbaf5fc407098d79964f97f81b6a17162c83351ad6de439f9",
+          "finished_at": 1796157406.1278176
+        }
+      }
+    },
+    "cost_reserve": {
+      "manifest_sha256": "21399275f2b0f5b9efc6dde67007beff8e790c0871a7f3b1cf98e9f74d7c6f00",
+      "source_hashes": {
+        "rank_risk_parent.py": "9742f1c2a887fe8b54b03b8d043f6ea009328b413dbf2ced3bd0a74ff2333da4",
+        "research_20261202_cost_reserve_protocol.md": "e954bdd0101d26ae5ef63d1987650eac7014c378fed3135c206464f9baa0e090",
+        "run_cost_reserve.py": "44a00f49102fdc4a1341369c4480e0a0ad5c3f16521827dae280ba80eda798d4",
+        "run_cross_rank_expert.py": "74263b1b6100f3845d9de69223b3169e7dd629dac8e01e8a8b593f13cb0e8376",
+        "weekly_policy_study.py": "9cedf964ba5c4353adf0677ffec9423516f6b1eb733460f07baec71a8b56581a"
+      },
+      "complete_sha256": "25e2958e7210bc6af4bb61c3f7715e7f11d1e63aa38c6935852206097d7ad4cd",
+      "stages": {
+        "cost_reserve_a001_preflight": {
+          "exit_codes": [
+            0
+          ],
+          "job_digest": "70cd76c4756487bd6e1becb7df9456ece646b124c336c4feaac8097279efb905",
+          "finished_at": 1796157743.5194795
+        },
+        "cost_reserve_a001_train": {
+          "exit_codes": [
+            0
+          ],
+          "job_digest": "d2c95c4cf124b45a4f21e820496e7dd9a01a28561176ad40c8f14034efc85b69",
+          "finished_at": 1796157754.7435038
+        },
+        "cost_reserve_a001_validation": {
+          "exit_codes": [
+            0
+          ],
+          "job_digest": "4b5ab7913cb313cccc08cc116155e8992c6118a1c1d3e78d669321cfaceef697",
+          "finished_at": 1796157782.970325
+        },
+        "cost_reserve_a001_history": {
+          "exit_codes": [
+            0
+          ],
+          "job_digest": "c0617e528fbefd4622fff378ba7f955043bb0f0822b2cda9a1cfac71d85baf7f",
+          "finished_at": 1796157839.2273128
+        }
+      }
+    },
+    "side_reserve": {
+      "manifest_sha256": "35b0dba394157c7067354de2ee12204d11f0d65b4e09d2dd394d303deaab3bb0",
+      "source_hashes": {
+        "rank_risk_parent.py": "9742f1c2a887fe8b54b03b8d043f6ea009328b413dbf2ced3bd0a74ff2333da4",
+        "research_20261202_side_reserve_protocol.md": "7d1e5e7f82dc216a74b69315faa85a60c3b13fe2bc3e619132e3a7543b7c8094",
+        "run_cost_reserve.py": "ee73d8cf825e438764a3a2d2372199e60fbd8319dcf8f64e6b73159cd53d574f",
+        "run_cross_rank_expert.py": "74263b1b6100f3845d9de69223b3169e7dd629dac8e01e8a8b593f13cb0e8376",
+        "run_side_reserve.py": "6f859af875a65f936af8479b6b0ac893f4d15cdc0911298bc1e6393073e0a03b",
+        "weekly_policy_study.py": "9cedf964ba5c4353adf0677ffec9423516f6b1eb733460f07baec71a8b56581a"
+      },
+      "complete_sha256": "c5e58db5b8d4b95467ef510c9379461ff73b3c33a3c06c9d6fcb242fbfc34648",
+      "stages": {
+        "side_reserve_a001_preflight": {
+          "exit_codes": [
+            0
+          ],
+          "job_digest": "ce283c3f5c53744d38414a0e6b7ebce7f1d516551a5454569aaa38a3f0ea56eb",
+          "finished_at": 1796157976.3705866
+        },
+        "side_reserve_a001_train": {
+          "exit_codes": [
+            0
+          ],
+          "job_digest": "492d283a108510f6788942952630674dbd51291356d2eee4ad538d58c5b617de",
+          "finished_at": 1796157987.4820724
+        },
+        "side_reserve_a001_validation": {
+          "exit_codes": [
+            0
+          ],
+          "job_digest": "900e30b19f6f00540719b3a11d5af1502bae8f5fc8a91cf0cf3e57c560047f72",
+          "finished_at": 1796158018.110506
+        },
+        "side_reserve_a001_history": {
+          "exit_codes": [
+            0
+          ],
+          "job_digest": "dd80da9abd544a380d5593c32348e61748384104db70c784cb8c753cb266f918",
+          "finished_at": 1796158065.9914055
+        }
+      }
+    },
+    "reserve_extension": {
+      "manifest_sha256": "4847d99ee5477a9b8d4bc71f3377918cf695999a1305707b43dedf4cbb8f7309",
+      "source_hashes": {
+        "mature_extension.py": "be7962979d28a74355d363f787ef632b79f0f5c0598c7d55223e318c00110fc1",
+        "rank_risk_parent.py": "9742f1c2a887fe8b54b03b8d043f6ea009328b413dbf2ced3bd0a74ff2333da4",
+        "research_20261202_mature_extension_protocol.md": "ccceadf6ba35c6a7b13be57d8c221771507558c58f5dd7175466ee79f9349393",
+        "run_cost_basis.py": "e3d55c875b587dfb2bc5494cb76dc3ef5e45c125f937562055c68e78e77dcf75",
+        "run_cross_rank_expert.py": "74263b1b6100f3845d9de69223b3169e7dd629dac8e01e8a8b593f13cb0e8376",
+        "run_reserve_extension.py": "48be70cdf42aa7cdbcb3a641e35813737bf313dab4f422beb1aa7893435f4d72",
+        "run_residual_path.py": "7cc2c1e2f64bfb444c6aa4a9f293339f28a3e25710beb9bbd8e87fe20fa9637c",
+        "weekly_policy_study.py": "9cedf964ba5c4353adf0677ffec9423516f6b1eb733460f07baec71a8b56581a"
+      },
+      "complete_sha256": "442cfaf660830a278dcef3b3a432c5057d2dcebbc414ed2e525e7d6715f739ea",
+      "stages": {
+        "reserve_extension_a001_preflight": {
+          "exit_codes": [
+            0
+          ],
+          "job_digest": "8d910d6c8d7dcaf6c0bb3228df7812c976c06f767c384806db03bcb5141cd62d",
+          "finished_at": 1796158131.0138595
+        },
+        "reserve_extension_a001_score": {
+          "exit_codes": [
+            0
+          ],
+          "job_digest": "9483481908958991e6dfd415567ca25465a6aaed6ba2c620a11191c464c083e1",
+          "finished_at": 1796158159.5856745
+        },
+        "reserve_extension_a001_settle": {
+          "exit_codes": [
+            0
+          ],
+          "job_digest": "65d7ee1fc1270961d41fb36304381fa706c7166bfc07ad7500849875b9680248",
+          "finished_at": 1796158205.8346004
+        }
+      }
+    }
+  },
+  "extension": {
+    "selected": "RESERVED",
+    "parent_history_sha": "c5e58db5b8d4b95467ef510c9379461ff73b3c33a3c06c9d6fcb242fbfc34648",
+    "reproduced_weeks_per_arm_and_fee": 295,
+    "additional_weeks": 2,
+    "verified_rows": 16,
+    "independent_max_abs_error": 6.661338147750939e-16,
+    "files": {
+      "signals.csv": "d317b9a69be50ab3141248da7d25abccc4b34160c4c73a97cce81da2abffdc82",
+      "ready.json": "59ca659437ea1a20a59f04b73676ca57a5858fd4efeb1405325cea3ba810dcae",
+      "bridge.json": "be5d0ebe0c58d7e6185cfef32ff727f06280d1b57cf6193dbc561d100af3fbaf",
+      "orders.parquet": "21f83bf54b1c0df252f10068d209237d0ad7b10664a9d767cb28f0fc6018f29f",
+      "extension_weeks.csv": "7cffc72a2e04da2d1939830fd7a9b5c0b7ba71017c216fae4ad1a0efeb4d92c3"
+    }
+  },
+  "bridge": {
+    "order_count": 40,
+    "max_abs_weight_error": 0.0
+  },
+  "baseline_definition": "p6-linear-old-bce-v1"
+}

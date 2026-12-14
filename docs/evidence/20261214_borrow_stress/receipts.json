@@ -1,0 +1,42 @@
+{
+  "borrow_stress_a001_preflight": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797200744.1866186,
+      "job_digest": "bfa21d6da80f31a4115dc0f60f9277552914fe5a9766aa54d4cd2e38b2c4d9fb"
+    },
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "duration": 8.303
+  },
+  "borrow_stress_a001_validation": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797200840.8564067,
+      "job_digest": "cbf02f07ce2bdf69d662ef6737d90aeaf6a2bac8dbf623bf39b627345f8591d4"
+    },
+    "log_hash": "aac93e72084adab511723d2d2037d907b95f425af95ec465c1be1aac44faa9ee",
+    "duration": 92.597
+  },
+  "borrow_stress_a001_continuous": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797200957.5823028,
+      "job_digest": "4aada5b486c401fba84941a80b830e446b2fc81a662b626cbb8cfa91d4319bb1"
+    },
+    "log_hash": "eac7e5b8d8d205749a56e36d423890b13b4fb19d2e722571137e72c3f7d75dd7",
+    "duration": 112.25
+  },
+  "borrow_stress_a001_report": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797200978.5173306,
+      "job_digest": "e6ec98a9b9dcb39ac5f305641bd9e70d36d1b279e5e1d78f1bf9a2535132d2ea"
+    },
+    "log_hash": "29543ce4090363a030ba025e51d3cfe07dc22f7e31bd714f7d5cb7fa60d9cc20",
+    "duration": 17.381
+  }
+}

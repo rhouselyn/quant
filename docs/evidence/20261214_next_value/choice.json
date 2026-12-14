@@ -1,0 +1,10 @@
+{
+  "selected": [
+    "PLAN"
+  ],
+  "files": {
+    "validation_lock.json": "cda2cf2ac8181bb5391c165b9810e39835b3b45d7ae9e3cda31f2d781c2f01bc",
+    "validation_weekly.parquet": "dda3524729c565b64557d6a6e577da3967116e12000481f037ab4ccd12e40230",
+    "validation.json": "9de98fbc7e416b47b46522bd0aaf4bed0b976196c371304e7bbf4a41f403f26a"
+  }
+}

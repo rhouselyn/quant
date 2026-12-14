@@ -1,0 +1,250 @@
+{
+  "basic": {
+    "date": "2018-04-06",
+    "active": true,
+    "arm": "SPLIT",
+    "percent": 0,
+    "mode": "basic",
+    "decision": {
+      "score": -0.11819522143457017,
+      "main_long": false,
+      "heads": [
+        {
+          "seed": 42,
+          "step": 100,
+          "long": 0.06040383612650459,
+          "short": -0.10969305042476984,
+          "bias": -0.1117754802107811,
+          "score": -0.16106469450904637
+        },
+        {
+          "seed": 43,
+          "step": 14,
+          "long": 0.43046425740169536,
+          "short": -0.47815716434018796,
+          "bias": 0.01848720572888851,
+          "score": -0.029205701209604085
+        },
+        {
+          "seed": 44,
+          "step": 81,
+          "long": 0.07708592288644565,
+          "short": -0.2985106107279545,
+          "bias": 0.057109419256448746,
+          "score": -0.16431526858506007
+        }
+      ],
+      "flips": 0,
+      "omit": [
+        {
+          "rank": 1,
+          "side": -1,
+          "symbol": "600391.SS",
+          "score_without": -0.08537123970486328,
+          "difference": -0.032823981729706894,
+          "flip": false
+        },
+        {
+          "rank": 35,
+          "side": 1,
+          "symbol": "300471.SZ",
+          "score_without": -0.09125262350237573,
+          "difference": -0.026942597932194445,
+          "flip": false
+        },
+        {
+          "rank": 7,
+          "side": -1,
+          "symbol": "600600.SS",
+          "score_without": -0.14268285067166084,
+          "difference": 0.024487629237090663,
+          "flip": false
+        },
+        {
+          "rank": 1,
+          "side": 1,
+          "symbol": "002605.SZ",
+          "score_without": -0.14242953591483376,
+          "difference": 0.024234314480263586,
+          "flip": false
+        },
+        {
+          "rank": 10,
+          "side": -1,
+          "symbol": "600775.SS",
+          "score_without": -0.09473876294161925,
+          "difference": -0.02345645849295093,
+          "flip": false
+        }
+      ]
+    },
+    "facts": {
+      "slow_signed": 0.0012774681744082699,
+      "opposed": false,
+      "five": {
+        "observed": 0.011706565712486232,
+        "limit": 0.01458452985834873,
+        "high": false,
+        "hedge": 0.0
+      },
+      "twenty": {
+        "observed": 0.010159607938130477,
+        "limit": 0.011995051237312858,
+        "high": false,
+        "hedge": 0.0
+      },
+      "loss": 0.059789964402467866,
+      "budget": 0.09882002893763131,
+      "minimum": 0.041430750042343756,
+      "at_depth": 0.059789964402467866,
+      "reason": "within_budget",
+      "protect": {
+        "PULSE": 0.0,
+        "DEPTH": 0.0,
+        "UNION": 0.0,
+        "SPLIT": 0.0,
+        "JACK": 0.0
+      },
+      "through": "2018-04-04",
+      "new_names": 0,
+      "t2_blend": 0.0,
+      "short_shift": 0.0,
+      "jack_floor": 0.0,
+      "protection_before_supply": 0.0
+    },
+    "targets": [],
+    "full_long": 0.0,
+    "full_short": 1.0,
+    "long": 0.0,
+    "short": 0.0,
+    "gross": 0.0,
+    "net": 0.0,
+    "cash": 1.0,
+    "reversed": false,
+    "neutral": true
+  },
+  "reserve": {
+    "date": "2018-04-06",
+    "active": true,
+    "arm": "SPLIT",
+    "percent": 0,
+    "mode": "reserve",
+    "decision": {
+      "score": -0.11819522143457017,
+      "main_long": false,
+      "heads": [
+        {
+          "seed": 42,
+          "step": 100,
+          "long": 0.06040383612650459,
+          "short": -0.10969305042476984,
+          "bias": -0.1117754802107811,
+          "score": -0.16106469450904637
+        },
+        {
+          "seed": 43,
+          "step": 14,
+          "long": 0.43046425740169536,
+          "short": -0.47815716434018796,
+          "bias": 0.01848720572888851,
+          "score": -0.029205701209604085
+        },
+        {
+          "seed": 44,
+          "step": 81,
+          "long": 0.07708592288644565,
+          "short": -0.2985106107279545,
+          "bias": 0.057109419256448746,
+          "score": -0.16431526858506007
+        }
+      ],
+      "flips": 0,
+      "omit": [
+        {
+          "rank": 1,
+          "side": -1,
+          "symbol": "600391.SS",
+          "score_without": -0.08537123970486328,
+          "difference": -0.032823981729706894,
+          "flip": false
+        },
+        {
+          "rank": 35,
+          "side": 1,
+          "symbol": "300471.SZ",
+          "score_without": -0.09125262350237573,
+          "difference": -0.026942597932194445,
+          "flip": false
+        },
+        {
+          "rank": 7,
+          "side": -1,
+          "symbol": "600600.SS",
+          "score_without": -0.14268285067166084,
+          "difference": 0.024487629237090663,
+          "flip": false
+        },
+        {
+          "rank": 1,
+          "side": 1,
+          "symbol": "002605.SZ",
+          "score_without": -0.14242953591483376,
+          "difference": 0.024234314480263586,
+          "flip": false
+        },
+        {
+          "rank": 10,
+          "side": -1,
+          "symbol": "600775.SS",
+          "score_without": -0.09473876294161925,
+          "difference": -0.02345645849295093,
+          "flip": false
+        }
+      ]
+    },
+    "facts": {
+      "slow_signed": 0.0012774681744082699,
+      "opposed": false,
+      "five": {
+        "observed": 0.011706565712486232,
+        "limit": 0.01458452985834873,
+        "high": false,
+        "hedge": 0.0
+      },
+      "twenty": {
+        "observed": 0.010159607938130477,
+        "limit": 0.011995051237312858,
+        "high": false,
+        "hedge": 0.0
+      },
+      "loss": 0.059789964402467866,
+      "budget": 0.09882002893763131,
+      "minimum": 0.041430750042343756,
+      "at_depth": 0.059789964402467866,
+      "reason": "within_budget",
+      "protect": {
+        "PULSE": 0.0,
+        "DEPTH": 0.0,
+        "UNION": 0.0,
+        "SPLIT": 0.0,
+        "JACK": 0.0
+      },
+      "through": "2018-04-04",
+      "new_names": 0,
+      "t2_blend": 0.0,
+      "short_shift": 0.0,
+      "jack_floor": 0.0,
+      "protection_before_supply": 0.0
+    },
+    "targets": [],
+    "full_long": 0.0,
+    "full_short": 1.0,
+    "long": 0.0,
+    "short": 0.0,
+    "gross": 0.0,
+    "net": 0.0,
+    "cash": 1.0,
+    "reversed": false,
+    "neutral": true
+  }
+}

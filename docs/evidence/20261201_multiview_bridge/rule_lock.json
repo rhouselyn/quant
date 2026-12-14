@@ -1,0 +1,30 @@
+{
+  "arms": [
+    "FREE_K",
+    "FREE_C",
+    "STATE",
+    "FUSION",
+    "NO_STATE",
+    "MEAN",
+    "BASE_STATE",
+    "BASE_FUSION"
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "steps": 100,
+  "train": 473,
+  "validation": 123,
+  "history": 295,
+  "augmentation": 708,
+  "loss": "BCE plus 0.1 delta squared for residual arms",
+  "threshold": 0,
+  "parameters": 112177,
+  "new_adapter_free": true,
+  "projection": 128,
+  "pca": false,
+  "history_days": 256,
+  "microbatch": 64
+}

@@ -4,6 +4,14 @@
 
 ## 写到哪里
 
+### 维护超过基准或有潜力的改进
+
+每次新增、完成、补充证据、改变状态或更正实验时，按[长期合集](improvement_candidates.md)同步评审。先列出变更 ID，逐项或按同一批次记录保留、加入、降级、替代、暂不收录和理由。只在有数据时写指标。保留原始证据及对照，补充新样本与局限。仅计划的研究写待验证，不提前作为收益候选。判决与下一步写入合集的“变更记录”。不相关的非研究工作无需重签。
+
+在维护实验树及原有 HTML 校验之后运行 `python scripts/check_improvement_candidates.py`。若列出差异，人工复核本轮各节点及跨会话遗留项，更新合集及日志，再运行 `python scripts/check_improvement_candidates.py --record` 和 `python scripts/check_improvement_candidates.py`。随归档保留 `docs/improvement_review.json`。检查比对每个节点与上次日志的摘要，不能替代证据审核。若其它会话的实验尚未核实，保留待复核提示，切勿为了通过检查直接覆盖对照或确认未知项。
+
+每个可比较的新账户还需接入 [同窗视图](strategy_comparison.html)。在 scripts/render_improvement_view.py 声明证据源、账户和方向依赖，保留同期对照及原始费率。运行 python -B scripts/render_improvement_view.py，连同生成的 HTML 和 [CSV](evidence/20261213_strategy_view/comparison.csv) 一并归档。归档后执行 python -B scripts/render_improvement_view.py --check。原始周账复算须核对日期序列、净收益恒等式、费用与指标。窗口不足八周时只报累计、周均和段内回撤等，不年化或计算周夏普。若口径不同，单列或写清缺证，不能按周数相同强行合并。周结回撤与加入每日收盘的联合回撤分别记录。
+
 | 内容 | 位置 | 维护方式 |
 | --- | --- | --- |
 | 阅读入口与当前协议指针 | `docs/INDEX.md` | 只改导航和带日期快照 |

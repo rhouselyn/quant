@@ -1,0 +1,11 @@
+{
+  "arms": [
+    "SINGLE",
+    "PAIRSAFE"
+  ],
+  "files": {
+    "validation_allocation.parquet": "6a849c1b85227bd376177a79294fc78a75499470076468c720081e3bcc8ca455",
+    "validation_intents.parquet": "34eda8539844d14469e8a6fcaf06a095ced0658f5ab9d46bc97281caa09aab0a",
+    "validation_scenarios.parquet": "e767e4fc7e4e9f2a50cea7280a4c3d79137d3c75f5bab540c6ceb4dd34260eb3"
+  }
+}

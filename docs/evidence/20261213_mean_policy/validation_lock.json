@@ -1,0 +1,14 @@
+{
+  "arms": [
+    "UTILITY",
+    "STEP",
+    "BLEND",
+    "RAW",
+    "HALF"
+  ],
+  "files": {
+    "fit.json": "5ae23ea872c5ab8ec9bddf0eafce0145967303aff8422807f924541816c125c8",
+    "validation_allocation.parquet": "08387240f024fa74bf5b8ae87c6d8e95c3cda7ba7817a9d5610c4cb7c4c687dd",
+    "validation_signals.parquet": "c45bf955b533e48ccade0913e223320f83140284585763604e320659654bbe13"
+  }
+}

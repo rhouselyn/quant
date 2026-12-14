@@ -1,0 +1,28 @@
+{
+  "resume": {
+    "SQUARE": {
+      "gradient": 0.0,
+      "resume": true
+    },
+    "ROOT": {
+      "gradient": 1.1102230246251565e-16,
+      "resume": true
+    },
+    "PROB": {
+      "gradient": 2.7755575615628914e-17,
+      "resume": true
+    }
+  },
+  "methods": [
+    "selected",
+    "last"
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "fit_count": 234,
+  "map_hash": "71eaa1b022fbad17ed1093b320f9401fcafffb04112c793668d53192070b876d",
+  "paths": 256
+}

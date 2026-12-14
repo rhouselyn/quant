@@ -1,0 +1,45 @@
+{
+  "kind": "action_space_feasibility_only",
+  "returns_read": false,
+  "panel_sha256": "f4cbdefe514ca7f2f5946c208bfb4040b39848ff06c3908f3862c185adeceaa7",
+  "validation_candidate_output_exists": false,
+  "arms": {
+    "L_TAIL40": {
+      "weeks": 153,
+      "outside_old_weeks": 0,
+      "median_min_ratio": 0.5846901335898903,
+      "median_max_ratio": 1.3432019935410073,
+      "min_ratio": 0.49999999999999967,
+      "max_ratio": 1.4465101728673668,
+      "mean_floor_mass": 1.1564823173178713e-18,
+      "mean_ceiling_mass": 0.0,
+      "below_new_floor_slots": 0
+    },
+    "S_DIRECT90": {
+      "weeks": 140,
+      "outside_old_weeks": 140,
+      "median_min_ratio": 0.2840793918918919,
+      "median_max_ratio": 2.481980814104226,
+      "min_ratio": 0.18590398365679267,
+      "max_ratio": 3.9252336448598126,
+      "mean_floor_mass": 0.0318780749078463,
+      "mean_ceiling_mass": 0.11338322474086697,
+      "below_new_floor_slots": 0
+    },
+    "S_STATIC90": {
+      "weeks": 140,
+      "outside_old_weeks": 139,
+      "median_min_ratio": 0.3130352437417655,
+      "median_max_ratio": 2.45548509976076,
+      "min_ratio": 0.18782249742002066,
+      "max_ratio": 3.96116504854369,
+      "mean_floor_mass": 0.026454501627353043,
+      "mean_ceiling_mass": 0.10266042087370791,
+      "below_new_floor_slots": 0
+    }
+  },
+  "write_guard": {
+    "manifests": 4,
+    "hits": []
+  }
+}

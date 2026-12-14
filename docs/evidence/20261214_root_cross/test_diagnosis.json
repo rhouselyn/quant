@@ -1,0 +1,41 @@
+{
+  "shares": {
+    "CROSS_ROOT": {
+      "295": {
+        "n": 295,
+        "squared": {
+          "encoder": 1.1064200329239933,
+          "initial": 0.6269599714059461,
+          "interaction": 1.7019026813468217
+        },
+        "share": {
+          "encoder": 0.3220753964548991,
+          "initial": 0.18250607847209321,
+          "interaction": 0.4954185250730077
+        },
+        "unstable": 106,
+        "against_original": 26
+      },
+      "255": {
+        "n": 255,
+        "squared": {
+          "encoder": 0.960614574249214,
+          "initial": 0.5777231232097114,
+          "interaction": 1.5430728749389457
+        },
+        "share": {
+          "encoder": 0.31174507637964305,
+          "initial": 0.18748657786298914,
+          "interaction": 0.5007683457573677
+        },
+        "unstable": 95,
+        "against_original": 21
+      }
+    }
+  },
+  "files": {
+    "test_detail.parquet": "db7faa76d6c9aea3ae4d7535edb83fe0cdeec9a08c0e027f440e7d1a2ea3705b",
+    "test_permutations.parquet": "50c92764be3a97298ae234831a759c134db63e7e5dbf9d0651f554f0811b3a0e",
+    "test_events.parquet": "8f404966060b105fbba579ed93b22a6d936165e1196f4f5e118298870b2579fe"
+  }
+}

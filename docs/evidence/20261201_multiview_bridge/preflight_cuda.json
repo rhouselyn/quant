@@ -1,0 +1,14 @@
+{
+  "status": "complete",
+  "attempt": "a003",
+  "arms": [
+    "FUSION",
+    "NO_STATE",
+    "MEAN",
+    "BASE_FUSION"
+  ],
+  "finite_forward_backward": true,
+  "cpu_cuda_tolerance": 3e-05,
+  "permutation_tolerance": 3e-05,
+  "files": {}
+}

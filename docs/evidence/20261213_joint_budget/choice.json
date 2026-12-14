@@ -1,0 +1,11 @@
+{
+  "selected": [
+    "JOINT",
+    "LINK"
+  ],
+  "files": {
+    "validation_lock.json": "10c49c58a2863543ebf973a1d244d9bb07bfed3c2976752e01fde793d201ece9",
+    "validation_weekly.parquet": "91d7a84bebdbcd1ea2df39d799dd790bf49383eebaaa847f8882fb0a0d2a5219",
+    "validation.json": "2972e37e45ee55faf289d989e3108782a8243a70a794cc27bfc171d106c22ab5"
+  }
+}

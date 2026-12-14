@@ -1,0 +1,11 @@
+{
+  "arms": [
+    "PULSE",
+    "DEPTH",
+    "UNION",
+    "SPLIT"
+  ],
+  "reverse": true,
+  "stateless": true,
+  "price_cutoff": true
+}

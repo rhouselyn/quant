@@ -1,0 +1,33 @@
+{
+  "files": {
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\hybrid_oof_v1\\a001\\manifest.json": "452a37c15a726514f7c47c02fee31b0e4d37a4d03ea48bb303d2699a44d12612",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\hybrid_oof_v1\\a001\\jobs.json": "fa6fcda54f1f8d91b91758acaee4f6ee93421b168a1f18efe952c970de813c15",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\hybrid_oof_v1\\a001\\preflight.json": "f7cf7034c9890b94e487085ec1c0aaeaa1d7e2ea5ac174b3017742a78ead1c4f",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\hybrid_benchmark_v1\\a001\\manifest.json": "817624120858a2c8a2695e41324e28c36f9b165ae2892d86c0df1a9ba6aec9c3",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\hybrid_benchmark_v1\\a001\\validation.json": "245928892c830ebe9d36295d9952882e5cad1d5a70f13c18c3fe02b299c20b7f",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\tail_rerank_v1\\oof_source.parquet": "e255c3618bd768bae512d01a13eb83f070d776226f1c52d8a37382257c1e934c",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_muon_linear_seeds_v1\\P6_MUON_SQRELU\\seed42\\oof_source.parquet": "32344163ce575e062ab72051c9bab6830331d0185c736fe44be233fac774a1ff",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_muon_linear_seeds_v1\\P6_MUON_SQRELU\\seed43\\oof_source.parquet": "004c200df51a4a9c30b48e42e5aaab1a9311ddc9d1b51934ab6a870dffcfe72b",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_muon_linear_seeds_v1\\P6_MUON_SQRELU\\seed44\\oof_source.parquet": "c09e8f3882afead8ff021c673a33a23bbbf6df690201bbe3370d7011273fe3d5",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_muon_linear_seeds_v1\\P6_MUON_SQRELU\\seed45\\oof_source.parquet": "29f153254ba21845d7fff1d6ccb73e253cb2b138b89b51839d3216bc3a658017",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_muon_linear_seeds_v1\\P6_MUON_SQRELU\\seed46\\oof_source.parquet": "1b8bba10480a318d60c69b830f2bf7c84bd91f99376be574a26b69e1790bf1da",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_muon_linear_seeds_v1\\orders\\validation\\P6_MUON_SQRELU_linear\\L20.parquet": "6e77c75aa1f4a95dc2919191066a16c1f006ff441ec531275fe8f899e37d3451",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\rank_risk_v1\\a005\\validation_calendar.csv": "639c3bce007b375646a54af867b0b5fdd07c36aee83c7d35d9f4b98172d9b234",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\hybrid_benchmark_v1\\a001\\source\\rank_risk_parent.py": "9742f1c2a887fe8b54b03b8d043f6ea009328b413dbf2ced3bd0a74ff2333da4",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\hybrid_benchmark_v1\\a001\\validation_weeks.parquet": "09cf3e2992333435c9e1256e732b393c186f9ea71685ed28d2208eca736f9a0c",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\hybrid_benchmark_v1\\a001\\validation_orders.parquet": "ade7276de0cc75fa46a7e73530b953ab981d9a8a3c44245f1a30e170e6e0ef6d",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\hybrid_independent_v1\\a001\\source\\hybrid_persistent.py": "af4c881f0a86037d46749cc469d7bbf3780cce87b1b8c1e4bec85795c19980a7",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\hybrid_independent_v1\\a001\\source\\rank_risk_parent.py": "9742f1c2a887fe8b54b03b8d043f6ea009328b413dbf2ced3bd0a74ff2333da4",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\hybrid_independent_v1\\a001\\source\\research_20261213_hybrid_oof_protocol.md": "ee3eb74007df3abe917bd238ccb7034c5c1b32eccd3fe106899c1eec0f68b31a",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\hybrid_independent_v1\\a001\\source\\run_hybrid_independent.py": "5f3cd0eeed1e04a6849a9e315c3494ad79b154a0fae5588df9c1917d52281293"
+  },
+  "attempt": "a001",
+  "python": "3.11.7 | packaged by Anaconda, Inc. | (main, Dec 15 2023, 18:05:47) [MSC v.1916 64 bit (AMD64)]",
+  "versions": {
+    "numpy": "1.26.4",
+    "torch": "2.5.1+cu121",
+    "pandas": "2.1.4",
+    "pyarrow": "23.0.1",
+    "PyYAML": "6.0.1"
+  }
+}

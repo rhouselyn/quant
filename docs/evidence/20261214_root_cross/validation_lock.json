@@ -1,0 +1,10 @@
+{
+  "arms": [
+    "CROSS_ROOT"
+  ],
+  "files": {
+    "validation_allocation.parquet": "606dbcb1cbad89b25d5bba5ec183126c92167d2823af18f37bd58db68f0f27f6",
+    "validation_intents.parquet": "f7185f62665594ea1c21ecb976b16d846a39642741ad57a2e1ce2be962012fbd",
+    "validation_scenarios.parquet": "31f60cb016119407dab2af719154090bfcde58f9c0ee762f0a6fa23531902810"
+  }
+}

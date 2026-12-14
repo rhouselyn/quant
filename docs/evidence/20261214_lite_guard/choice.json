@@ -1,0 +1,10 @@
+{
+  "selected": [
+    "PLAIN6"
+  ],
+  "files": {
+    "validation_lock.json": "19923dbc80f615d005144c04c615bd6ca078e441ca9dfcf23b5b0c4a073b7417",
+    "validation_weekly.parquet": "fe22ce4dae8e12c3e020bbe23929e6241cd0903b0353d61b7df0f4e9f55f2177",
+    "validation.json": "2b9b3a1fba47b04be8c15747d3beb41e8f7a460a73845355aba6f78471d10b5c"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "cases": {
+    "both_risks": {
+      "active": true,
+      "date": "2021-06-04",
+      "orders": 124,
+      "targets": 4
+    },
+    "first_test": {
+      "active": true,
+      "date": "2021-01-08",
+      "orders": 80,
+      "targets": 4
+    },
+    "first_validation": {
+      "active": true,
+      "date": "2018-04-06",
+      "orders": 40,
+      "targets": 4
+    },
+    "one_risk": {
+      "active": true,
+      "date": "2021-06-18",
+      "orders": 104,
+      "targets": 4
+    }
+  },
+  "deterministic": true,
+  "extra_inputs_rejected": true,
+  "members": {
+    "README.md": "daf236b0f6b67517fdbab8098588d9fd88f2bc0903e07bd593fb2eabd9c9cf5d",
+    "SHA256SUMS": "18e7969bf78c2ab1ba2c9b31047581d00f034371adbc4b50f6cf0bacd92db9de",
+    "both_risks.json": "0386343793db6f76d6fa9ccd4e9f264722e7c4abc010ab97dde60293e7ec00da",
+    "first_test.json": "3e903d3fe7a72768a5d369be9973207d65d9cbf8b3ad1268c8922f08ac536478",
+    "first_validation.json": "4e10edb51093de18d89a38db579f2d26e2a9a1f2181bbbc8d293eef6856eaf1d",
+    "one_risk.json": "acd13a85d5d3724a0a73043d7eb248fcf01fdc8ec0790fe610ed8e08615a7069",
+    "root_slim.py": "bcf15ec512a7cec09d38b0a1eba8da899e8dab1dc4b4f3a944fb1768f9dbc552",
+    "weights/s42.json": "4c8e1e7611555c92d33533fc2074f4fbbc3f086de978a18de4e79c0c2273f04d",
+    "weights/s43.json": "42c0dcb2c7d22aba4b92fce5729467efd1acd2b9ef5323ee51bd91969c921dd1",
+    "weights/s44.json": "6a1531b40191f6938665bdabc428bdc16edb4c1c4bf55a84ebe2f1c109c157c3"
+  },
+  "package": "ROOT_slim.zip",
+  "reference_dates": 448,
+  "sha256": "f8b933bda74feb9488a8d5fdf22ccb51535b1dfb54f0abd264600dd301743bcc",
+  "weights_tamper_rejected": true
+}

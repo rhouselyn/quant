@@ -1,0 +1,14 @@
+{
+  "files": {
+    "input_manifest.json": "c8998eb068352ab4b27ebbaf66f343bb68e99dcfd7292c6185007ddcfa164ee7",
+    "rule_lock.json": "10c5f49eb5381ae86bcb459041966acf5139f6e4497908480e693546cadba88c",
+    "tests.json": "107cd50aa4eea2a279f6d212a958fee51bd658e23ec0ac1bd53bce308261bb60",
+    "task_audit.json": "070c903fa357393a395399072acd064414b3deac5b231b59f12f0cf3593ede86",
+    "windows.json": "5ff7557c83daaf21a8e26f7a0c3ea9f4cc0d29aad946d83807338071b1029b90",
+    "window_reuse.json": "c41f83ba8fb2402f9870e43e93ea4a06753ee30bfc3080a532b1168f6a5e3d9f",
+    "book_preflight.json": "0da2ba2816f5eecb7f7f079cc05b45077fe9f0d10ca24a789797bde4b8470fe0",
+    "baseline_signal_difference.csv": "f336498bf85468bfd047801c20097cc064c3265af750b4c91e176d995ba1c2e4",
+    "cpu_heads.json": "fc620d166f372fe715104364e4510d4b779f6cd4641d146535b345be55b07e06",
+    "runtime.json": "033844be48231216a8afb2eef29dd7db8d9f172f229d7c3354e0f5c4758922fd"
+  }
+}

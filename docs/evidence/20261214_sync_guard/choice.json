@@ -1,0 +1,11 @@
+{
+  "selected": [
+    "XBOTH",
+    "XSYNC"
+  ],
+  "files": {
+    "validation_lock.json": "540ee7c2b52ffad03db0349961a3018c2a0bda5bc9e1920c855f37de84ae2490",
+    "validation_weekly.parquet": "d020c36ddef2fef74d9e52421a9d9757af1e07351575458ff2e942da70738c22",
+    "validation.json": "1bf7ce6ca723732b4d5109746997e03ed0786f747370feb0dc2fdec9be7c5b53"
+  }
+}

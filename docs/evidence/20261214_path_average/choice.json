@@ -1,0 +1,12 @@
+{
+  "selected": [
+    "AVGS"
+  ],
+  "files": {
+    "ready.json": "2efdf3b59f4811c3245e8f55602a18c98083055bf8c1766190e1c41f6e800b6f",
+    "validation.json": "ef22163e99a47ceb929ab52e2f102c141b8f140c6c0f5c7148979f722b114100",
+    "validation_lock.json": "206161c4f5b292b605656745ac3d0af00e3957bb46d471bbd89c3e1ecce073c5",
+    "validation_scenarios.parquet": "eb6810f6d59c65d429ec8b3b8bf3453d5655621b151336d4327523ea49f861ff",
+    "validation_weekly.parquet": "72d9277cce3f4108da19b33f31182dc2a4239fa0081a0694b236da0190ac18ba"
+  }
+}

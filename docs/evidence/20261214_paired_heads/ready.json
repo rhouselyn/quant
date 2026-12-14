@@ -1,0 +1,19 @@
+{
+  "method": "SQUARE",
+  "n": 39,
+  "paths": 256,
+  "tests": {
+    "SQUARE": {
+      "gradient": 0.0,
+      "resume": true
+    },
+    "ROOT": {
+      "gradient": 1.1102230246251565e-16,
+      "resume": true
+    },
+    "PROB": {
+      "gradient": 2.7755575615628914e-17,
+      "resume": true
+    }
+  }
+}

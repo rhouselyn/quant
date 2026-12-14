@@ -1,0 +1,103 @@
+[
+  {
+    "id": "tail_t2_extension_a002_restore",
+    "attempt": "tail_t2_extension-a002",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\tail_t2_extension_v1\\a002\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\tail_t2_extension_v1\\a002\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\tail_t2_extension_v1\\a002\\source\\run_tail_t2_extension.py",
+        "restore"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\tail_t2_extension_v1\\a002\\ready.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\tail_t2_extension_v1\\a002\\shorts.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\tail_t2_extension_v1\\a002\\lock.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\tail_t2_extension_v1\\a002\\scores.json"
+    ],
+    "needs_states": [
+      "tail_t2_extension_a001_plan",
+      "b0_long_transfer_extension_a001_replay"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "tail_t2_extension_a002_replay",
+    "attempt": "tail_t2_extension-a002",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\tail_t2_extension_v1\\a002\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\tail_t2_extension_v1\\a002\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\tail_t2_extension_v1\\a002\\source\\run_tail_t2_extension.py",
+        "replay"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\tail_t2_extension_v1\\a002\\weekly.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\tail_t2_extension_v1\\a002\\checks.json"
+    ],
+    "needs_states": [
+      "tail_t2_extension_a002_restore"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "tail_t2_extension_a002_report",
+    "attempt": "tail_t2_extension-a002",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\tail_t2_extension_v1\\a002\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\tail_t2_extension_v1\\a002\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\tail_t2_extension_v1\\a002\\source\\run_tail_t2_extension.py",
+        "report"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\tail_t2_extension_v1\\a002\\summary.json"
+    ],
+    "needs_states": [
+      "tail_t2_extension_a002_replay"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  }
+]

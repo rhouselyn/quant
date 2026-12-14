@@ -1,0 +1,12 @@
+{
+  "arms": [
+    "EDGE",
+    "HIT",
+    "DUAL"
+  ],
+  "files": {
+    "validation_allocation.parquet": "6c30a53bb8815114a2c517865a3b175cacad8e08157ac0d5661b2cfbdf065e6b",
+    "validation_intents.parquet": "ab7622a887c5ee9de108f005b3a23da94de721a5805759dfd2c06887253fbaa1",
+    "validation_scenarios.parquet": "b854266d25d26725604c661eebc1c5f172a89b98a2b1e3956a5986c61c4f4828"
+  }
+}

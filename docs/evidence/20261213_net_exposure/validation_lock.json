@@ -1,0 +1,12 @@
+{
+  "arms": [
+    "NET",
+    "CLEAN",
+    "SCALED"
+  ],
+  "files": {
+    "validation_allocation.parquet": "2907bbbc41db5b20b2bfd7c4e89032d7876577604685c36ff0412f01e94f04d5",
+    "validation_intents.parquet": "cb70a1b307ac1c984f2a2bad9db519b6d054f1273de3c3fa97409228a33562ee",
+    "validation_scenarios.parquet": "fc75895afa0831f7484125ba396bbdfc088073f394dafa0cf9771255a4ab5fb6"
+  }
+}

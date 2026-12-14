@@ -1,0 +1,13 @@
+{
+  "arms": [
+    "SHARE",
+    "MOVE",
+    "LIMIT",
+    "MAJ"
+  ],
+  "files": {
+    "validation_allocation.parquet": "eeaa511afab233a4fc4554ac65f398d489e5e96b139531993f80494e9f71ff0c",
+    "validation_intents.parquet": "1ba111914b0cba1ae1663a5727720234ce54a07c072c46ea077754e5b5eabd9c",
+    "validation_scenarios.parquet": "1ce76f0610884232c8c3c2962879c79079e6e3539d829ecc839f8775fb5640bd"
+  }
+}

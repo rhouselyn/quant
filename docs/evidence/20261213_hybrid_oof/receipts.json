@@ -1,0 +1,62 @@
+{
+  "hybrid_oof_a001_preflight": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797092483.3455691,
+      "job_digest": "9a75e387e5cfef1a1b0efafabd437af9307427b5bbe55642adae6132c397b1ce"
+    },
+    "log_sha256": "d27094d24578e6ad056b7d46ba98f1970ca72dbe21c7aa2cb7d1021d53d3b144",
+    "elapsed_seconds": 124.19
+  },
+  "hybrid_oof_a001_restore": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797094895.9182715,
+      "job_digest": "349225910e7a546d9472e4a46daeb9b052b388a1c2943b9d894160ae040ab211"
+    },
+    "log_sha256": "88a31b2036ee49a2a79abf257dabe6c23e9c05a38afcdb7be347341a3f19c8ce",
+    "elapsed_seconds": 2409.26
+  },
+  "hybrid_independent_a001_preflight": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797094940.890045,
+      "job_digest": "3e0455a17074874ce960feb5a27cb09a4853e1c613235d0118322562ccedb77a"
+    },
+    "log_sha256": "aef21e8f9707a85ba600269c18778d0970c7aa3d2165b76bd75b0be3abd5c6ca",
+    "elapsed_seconds": 37.66
+  },
+  "hybrid_independent_a001_estimate": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797094963.0807517,
+      "job_digest": "e7bc8c71f402e4e363053974fad441a909c7c954de04a71fa0936bca54630d0a"
+    },
+    "log_sha256": "96a0f8bf111e49120c88b4491ebeccf9679a80671bb04630e04eb9b96f140ccc",
+    "elapsed_seconds": 17.13
+  },
+  "hybrid_independent_a001_evaluate": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797095038.7545156,
+      "job_digest": "e203da6cebe75f640c13162c78759f11918ad590e27fd5d019c0454036f79106"
+    },
+    "log_sha256": "0e4508a8e2a380c4d07344e6886c91a5fc4571cdae0cda6e00ec6a2c0fd92d8e",
+    "elapsed_seconds": 69.97
+  },
+  "hybrid_independent_a001_report": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797095057.9354177,
+      "job_digest": "18e656e83e20bb5daff0b5ea0a5673355e48330be438fac3aa7d19cf5b6db6b0"
+    },
+    "log_sha256": "3b241f5ce807ba377353a95c5bb5343b00891f14b00a6c230d8a042a73bceb08",
+    "elapsed_seconds": 13.79
+  }
+}

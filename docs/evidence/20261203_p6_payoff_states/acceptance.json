@@ -1,0 +1,48 @@
+{
+  "weekly_rows": 1814,
+  "max_abs_error": 1.5543122344752192e-15,
+  "manifest_sha": "daff13cfc6b39e8fe458969e20799e1724025204131afd6463b324d768668966",
+  "complete_sha": "bd97b3cd779525f46e4db54eba138e8b90ed8bf1ac0d33dc2a893fe6ff52edbc",
+  "selection": {
+    "selected": "BASE",
+    "eligible": [],
+    "metrics": "ae31dd30dc67a14fa1cb23c1ee51f92da4a7e2d921a537a4055e3b944cc7197c",
+    "fit": "3061208fe6b8b37c2630e199f6150bc742c0f168f09d00c60a7f2a6c45538206"
+  },
+  "result": {
+    "selected": "BASE",
+    "historical_gate": false,
+    "files": {
+      "fit.json": "3061208fe6b8b37c2630e199f6150bc742c0f168f09d00c60a7f2a6c45538206",
+      "selection.json": "0f8a6d2b557bf52ad596484b8faed1c5e2b5acfe77af5a62e729cfe219e5758c",
+      "test_events.parquet": "9df9aaad30f998bf220c1cb37225a59530cc967cc92a05838769517f8b86b729",
+      "test_metrics.csv": "477dcb5d12a1b25e9153661710749d2bb97541ba6ce032efc3d56793e0d4d344",
+      "test_weeks.parquet": "31af15cde26e67f94032c7099c3ebe042219eeb153555107e4207e825684fa90",
+      "training_payoffs.parquet": "ddb7c1fdf06a91058a7f06838a94a4b2ac953031cbfe8ff22577bec17f444b32",
+      "validation_events.parquet": "88ab53c2349fe1ef8b7ab92052f63c0148f8c803500f4c5199e0abec97000c4d",
+      "validation_metrics.csv": "ae31dd30dc67a14fa1cb23c1ee51f92da4a7e2d921a537a4055e3b944cc7197c",
+      "validation_signals.csv": "cdf5c0eea9b82a3092e9073353c3549b1f5c7753aacccfc58da38a4ad6173246",
+      "validation_weeks.parquet": "c53cde180f4cedc662aefaa565425e975df58131edb2c0bd0d306a4f4eab433c"
+    }
+  },
+  "validation_state_scores": {
+    "FACTORED": {
+      "weeks": 140,
+      "market_auc": 0.47932022932022933,
+      "stock_auc": 0.49768713204373416,
+      "correct_raw": 67
+    },
+    "JOINT": {
+      "weeks": 140,
+      "market_auc": 0.5102375102375103,
+      "stock_auc": 0.4650967199327166,
+      "correct_raw": 61
+    },
+    "TRANSITION": {
+      "weeks": 140,
+      "market_auc": 0.5104422604422605,
+      "stock_auc": 0.4663582842724979,
+      "correct_raw": 61
+    }
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "weeks": 123,
+  "members": 369,
+  "token_bridge": 1.8378098802507292e-07,
+  "decomposition_error": 0.0,
+  "individual": {
+    "original": {
+      "short": 59,
+      "long": 310,
+      "changed_from_old": 0
+    },
+    "cut_old20": {
+      "short": 46,
+      "long": 323,
+      "changed_from_old": 25
+    },
+    "own_long": {
+      "short": 32,
+      "long": 337,
+      "changed_from_old": 43
+    },
+    "own_short": {
+      "short": 29,
+      "long": 340,
+      "changed_from_old": 44
+    },
+    "both": {
+      "short": 7,
+      "long": 362,
+      "changed_from_old": 62
+    }
+  },
+  "ensemble": {
+    "original": {
+      "short": 18,
+      "long": 105,
+      "changed_from_old": 0
+    },
+    "cut_old20": {
+      "short": 11,
+      "long": 112,
+      "changed_from_old": 7
+    },
+    "own_long": {
+      "short": 5,
+      "long": 118,
+      "changed_from_old": 13
+    },
+    "own_short": {
+      "short": 4,
+      "long": 119,
+      "changed_from_old": 14
+    },
+    "both": {
+      "short": 0,
+      "long": 123,
+      "changed_from_old": 18
+    }
+  },
+  "means": {
+    "size": 0.02340428549342039,
+    "rerank": 0.028330441836903735,
+    "eligibility_and_rank": 0.07717943046151138,
+    "long_common": 14.146341463414634,
+    "short_common": 4.5528455284552845,
+    "long_n": 20.0,
+    "short_n": 10.0
+  },
+  "files": {
+    "outputs\\bce_old_roster_vectors_v1\\common_baskets.csv": "70f725f01ba2862f4ad4b6cbc3aa32580fcde42c0196b7a57ec9b60d419c0226",
+    "outputs\\bce_old_roster_vectors_v1\\dates.json": "87477c8113ed0218aff67b1459d50936635c28556a0f192d9baef8450dedad7f",
+    "outputs\\self_priced_accounts_v1\\a001\\validation_accounts.parquet": "3683cb3d3c2ad2bd5f0e3503de54ef5dc494a0ac633ebc8101a231acce6839e3",
+    "outputs\\self_priced_accounts_v1\\a001\\validation_books.parquet": "9a956125d6ca603e5e800f28d4a7c07e365651139dc5d120b0a79d6263b0a251",
+    "outputs\\bce_old_roster_vectors_v1\\old_s42_data.npz": "1c4e070f95545e20d0de94792280ec6283ac5da0822ffe458af10ce1170116a3",
+    "outputs\\bce_resample_low_grid_v1\\fixed_5_42.pt": "db21acd2219e3f66444c4afd34698d3bd5fa982d67b602ccbfa219ea1ad4a534",
+    "outputs\\bce_old_roster_vectors_v1\\old_s43_data.npz": "0eff9d7a82cf4559440dbf9971cb98b2e58beb7882d906397aecd59e721d8d97",
+    "outputs\\bce_resample_low_grid_v1\\fixed_5_43.pt": "a1cad5b067da73839d79e367bfb4f7e5aa5e9964fcc140f60612fc0ee6eb90e8",
+    "outputs\\bce_old_roster_vectors_v1\\old_s44_data.npz": "6259d160892cf0daaa8ebbabb15909e4a6b032bb26cd1ea1e0d33c3e2734afa5",
+    "outputs\\bce_resample_low_grid_v1\\fixed_5_44.pt": "7c29fb1ad30360261b265bc8b557140fc19e00a2c128020eeb3a745559d45af6",
+    "outputs\\rank_risk_v1\\a005\\validation_calendar.csv": "639c3bce007b375646a54af867b0b5fdd07c36aee83c7d35d9f4b98172d9b234",
+    "docs\\evidence\\20261203_native_roster_shift\\members.csv": "f985a2f4b74944851ad173bc43720c32c8b8f69be2377b5b7a94c7870e0acf32",
+    "scripts\\audit_native_roster_shift.py": "5c2cffc7798dcef61e66f332b92860d8adc71c16943d61cf7e0a3455bb6ae87c"
+  }
+}

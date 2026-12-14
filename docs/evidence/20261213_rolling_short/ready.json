@@ -1,0 +1,7 @@
+{
+  "clock": "2010-12-27T18:00:00+08:00",
+  "sample_week_count": 50,
+  "exact_future_invariance": true,
+  "exact_shuffle": true,
+  "exact_zero": true
+}

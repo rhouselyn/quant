@@ -1,0 +1,52 @@
+{
+  "dual_extension_a001_preflight": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797209105.3784513,
+      "job_digest": "cf15c2184e79a4bd200e491297eb54b887b102434ab38ae7b077d5ce2cb5ed1d"
+    },
+    "log_hash": "89da00deaf7054d4eb68d0fc5293a96260ea6c820d06bb16d55db6fdbe7583df",
+    "duration": 5.237
+  },
+  "dual_extension_a001_settle": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797209180.269086,
+      "job_digest": "012d1c59c700ff0359a5d5d81f78edde70fd01a67f99510fb8ed02f7b0e866e4"
+    },
+    "log_hash": "9c0dee8e377a1735618af3093096d407fd25d1d57b9792757a7c19bf7bc19a8f",
+    "duration": 68.483
+  },
+  "dual_extension_a001_prices": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797209206.241369,
+      "job_digest": "897ff6f3a648f54c24f280a5a6432d0f3b9fb0274bb945a0fa9a84ef56fd6c91"
+    },
+    "log_hash": "e4a5eff771e7f551e1d1f667d39dc7855873413785e913eb0345fa451d1a41a7",
+    "duration": 22.393
+  },
+  "dual_extension_a001_audit": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797209242.0555236,
+      "job_digest": "e7b7df7ef3bb92b9d6780d897fc995f6990afa3e1522e2a5c690f44b440fe6ee"
+    },
+    "log_hash": "6ac341bb950007f74ff4aed379383efe6ea39ea8dda6ff8d54733d85b94999b3",
+    "duration": 31.621
+  },
+  "dual_extension_a001_report": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797209249.6581194,
+      "job_digest": "413f202db0c8078f27fb736b07c518a4c8b72761a1e38aeba65cb252052ccf4c"
+    },
+    "log_hash": "58a3b92b93da6fa6fca176200458fc52f0fce9d30a89d2d2e5b00ed35ca518c2",
+    "duration": 4.281
+  }
+}

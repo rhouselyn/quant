@@ -1,0 +1,4 @@
+{
+  "status": "failed",
+  "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\14815\\Projects\\quant\\scripts\\report_pretrained_old_bce128.py\", line 290, in <module>\n    main(args.wait)\n  File \"C:\\Users\\14815\\Projects\\quant\\scripts\\report_pretrained_old_bce128.py\", line 270, in main\n    raise RuntimeError('Training failed: see supervisor.err.log and state.json')\nRuntimeError: Training failed: see supervisor.err.log and state.json\n"
+}

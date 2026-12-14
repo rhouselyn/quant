@@ -1,0 +1,57 @@
+{
+  "record_id": "industry-cluster-moe-v1-a002",
+  "status": "complete",
+  "accepted_at": "2026-12-02T18:47:18+08:00",
+  "scope": "seed42, eight epochs, last Transformer block FFN, two frozen industry families, routed widths 4/64/384",
+  "jobs": [
+    {"id": "industry_cluster_moe_a002_preflight_cpu", "state": "done", "exit_codes": [0], "missing_outputs": []},
+    {"id": "industry_cluster_moe_a002_preflight_cuda", "state": "done", "exit_codes": [0], "missing_outputs": []},
+    {"id": "industry_cluster_moe_a002_train_4", "state": "done", "exit_codes": [0], "missing_outputs": []},
+    {"id": "industry_cluster_moe_a002_train_64", "state": "done", "exit_codes": [0], "missing_outputs": []},
+    {"id": "industry_cluster_moe_a002_train_384", "state": "done", "exit_codes": [0], "missing_outputs": []},
+    {"id": "industry_cluster_moe_a002_report", "state": "done", "exit_codes": [0], "missing_outputs": []}
+  ],
+  "preflight": {
+    "cpu_pass": true,
+    "cuda_pass": true,
+    "cuda_device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "max_abs_output_error": {"4": 1.1920928955078125e-7, "64": 2.980232238769531e-7, "384": 2.384185791015625e-7},
+    "finite_gradients": {"4": true, "64": true, "384": true}
+  },
+  "clustering": {
+    "training_rows": 142943,
+    "eligible_stocks": 543,
+    "industries": 29,
+    "selected_k": 2,
+    "industry_counts": [21, 8],
+    "stock_counts": [420, 160],
+    "silhouette": 0.23433618670533293,
+    "split_ari": 0.20653533458411508
+  },
+  "main_ls50_10bps": {
+    "validation": {
+      "weeks": 153,
+      "P6_MUON_SQRELU": {"cagr": 0.1513059458722772, "sharpe": 1.2430450158345587, "max_drawdown": 0.1796034434464379},
+      "IC2_FFN4_L4": {"cagr": 0.1677431250435343, "sharpe": 1.373210047422181, "max_drawdown": 0.1703832099147111},
+      "IC2_FFN64_L4": {"cagr": 0.1485912522687711, "sharpe": 1.2240667653663129, "max_drawdown": 0.1599828163015273},
+      "IC2_FFN384_L4": {"cagr": 0.1311745944743136, "sharpe": 1.1718208620825066, "max_drawdown": 0.1244469295430081}
+    },
+    "test": {
+      "weeks": 297,
+      "P6_MUON_SQRELU": {"cagr": 0.2139403531863327, "sharpe": 1.5668924814465015, "max_drawdown": 0.1390196814452737},
+      "IC2_FFN4_L4": {"cagr": 0.207707364425937, "sharpe": 1.5186578178143664, "max_drawdown": 0.1331204011621786},
+      "IC2_FFN64_L4": {"cagr": 0.2013842727656734, "sharpe": 1.458976129994743, "max_drawdown": 0.1577259908730407},
+      "IC2_FFN384_L4": {"cagr": 0.1245042871708445, "sharpe": 0.8979132431559088, "max_drawdown": 0.1990750124487925}
+    }
+  },
+  "artifacts": {
+    "outputs/industry_cluster_moe_v1/complete.json": "1fe63c6207b87b95407cae1782c59c68400417f0f48b241e5c17a8305982809e",
+    "outputs/industry_cluster_moe_v1/preflight_cpu.json": "372a0af8b95792067edda5599703fd0af966d8aa0003c5e9890f92af4d38f3c1",
+    "outputs/industry_cluster_moe_v1/preflight_cuda.json": "dce664f3bf7a6a1db2da1f1488914b05630a2a24919f441558958486adac3d53",
+    "outputs/industry_cluster_moe_v1/report/metrics.csv": "6863023e88a7fd82d9ea235b77710a37983768a99259638386ae839d4ec484dc",
+    "outputs/industry_cluster_moe_v1/report/weekly.parquet": "63081748421ba75d4397d9e3defeac2aaf8f9b647512339a9a9f66e500473053",
+    "outputs/industry_cluster_moe_v1/report/paired_comparisons.csv": "01499a689127e5fa98fb633070c533b0e96fd9c5a8cc718fe698c1f56b5f7d2c",
+    "outputs/industry_cluster_moe_v1/report/paired_comparisons.json": "ab5831a0bffac08343e5acf97b08c7cf015df96f37fd7113ed523fed9f36d292"
+  },
+  "decision": "do_not_promote; keep baseline unchanged; do not expand to full Transformer-block experts"
+}

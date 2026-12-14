@@ -1,0 +1,14 @@
+{
+  "selected": [],
+  "files": {
+    "fit_42.json": "647d8482ea91978a89a9654592e88ff95318cca3689671d5581d1649dab930df",
+    "fit_43.json": "73b6bc26472b41732760eaff6eadd477e211b3893107c90c79a06c2260e72544",
+    "fit_44.json": "c4b23d885e1c9a433b1b352dc204155a253267a3cd1daa07c6648536bb8281b9",
+    "ready.json": "3595e5a1daebcdc339137cb5ffd5ab9c3e422eeb5987cedb3ed619db2f7493fd",
+    "supervision.parquet": "b34deb18562dbea710ccde1ff089d1c89cb6bfb5f32cd0ad0e1be4ed0d18e66c",
+    "validation.json": "4887bde838593e5c05fee6c50913fdf59b2a921483ff9a9ee9c9de4aa6f036c4",
+    "validation_lock.json": "da6f7ce1835f470b5f4ee92b69ec1db52cf4c9d49ef198b7a091e108f10c05f9",
+    "validation_scenarios.parquet": "1471582978a13c44f3bdec68763c83eb413d6e3607ae3f4431388682ec280caf",
+    "validation_weekly.parquet": "a41b388006d1152ab526d6d1aa8fa381b8220f9ef90b11ee70db71d9c9235acd"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "arms": [
+    "COVER",
+    "REAL_COVER",
+    "BOUND_COVER",
+    "CASH"
+  ],
+  "files": {
+    "validation_intents.parquet": "1cb0b5f3fbb747e507c96e3f4df81f476373cc38ff3127bdf9efc3807d880251",
+    "validation_allocation.parquet": "ded5839e862efdde52f6dae900da671c7b305deb3800ec8e8bbe77ee3fb6a16d",
+    "validation_scenarios.parquet": "fdafb687fe1ee103337d17a258a23944f91f864041ebbc8440911005375a4371"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "checked": {
+    "validation_SQUARE": 140,
+    "validation_ROOT": 140,
+    "validation_PROB": 140,
+    "test_SQUARE": 295,
+    "test_ROOT": 295,
+    "test_PROB": 295
+  },
+  "target_count": 23350,
+  "inference_error": 2.7853615880424343e-07,
+  "attribution_error": 9.080829421748149e-10
+}

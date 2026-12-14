@@ -1,0 +1,50 @@
+{
+  "before": {
+    "pid": 22100,
+    "create_time": 1796104256.7755983,
+    "attempt": "worker",
+    "heartbeat": 1796104682.8915548,
+    "children": [],
+    "root": "C:\\Users\\14815\\Projects\\quant\\outputs\\research_worker_v1"
+  },
+  "chain": [
+    {
+      "pid": 22100,
+      "name": "python.exe",
+      "command": [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\research_worker_v1\\host_a001\\durable_research_worker.py",
+        "--root",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\research_worker_v1",
+        "--gpu-lock",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\dataset_v2\\gpu.lock"
+      ]
+    },
+    {
+      "pid": 31660,
+      "name": "python.exe",
+      "command": [
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\venv\\Scripts\\python.exe",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\research_worker_v1\\host_a001\\durable_research_worker.py",
+        "--root",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\research_worker_v1",
+        "--gpu-lock",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\dataset_v2\\gpu.lock"
+      ]
+    }
+  ],
+  "killed_at": 1796104684.541844,
+  "purpose": "idle worker crash; scheduled host must restart",
+  "after": {
+    "pid": 10560,
+    "create_time": 1796104686.6853497,
+    "attempt": "worker",
+    "heartbeat": 1796104892.524438,
+    "children": [],
+    "root": "C:\\Users\\14815\\Projects\\quant\\outputs\\research_worker_v1"
+  },
+  "restarted_without_manual_start": true,
+  "restart_delay_seconds": 2.143505811691284
+}

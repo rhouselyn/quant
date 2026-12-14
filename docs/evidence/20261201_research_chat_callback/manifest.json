@@ -1,0 +1,13 @@
+{
+  "files": {
+    "config.json": "583de622f7ed36d788dd745b32ea16d8d3c6d4951caaccee23b7c99edff7940a",
+    "job.json": "e815ba9a5a8fab372a8b5fa00603dcce71270c26e06c406b73c4a06e867497c8",
+    "input_manifest.json": "a9acfe8ecb61a7200add24d9cf25b27e06a54f673c1501dced630d6f1d46248c",
+    "prompt.txt": "b2b0a2a8aada3c10517f070169c3856759acad6f116607eaeb54c93a189443d3",
+    "registration_checks.json": "2be6b87dd26c7e38ef3f11b2fe4784d898cb7fbd7a4e7b20d2331de7fe1f369e",
+    "resume_research_chat.py": "aada2fa2e1ac153f3925843c7933906ac35d37b5d3d1a3925dc3616a7e410d72",
+    "transport_result.json": "65021b088e9bb846b58a18e0bd329b58ef9743ede03346fbc616295db06ddec4",
+    "thread_read.json": "6cfb34c79c9a784c8298b2e7c130b8ea5ba3fda5cc321cadbdc877510f1422e1",
+    "test_resume_research_chat.py": "8a7377aea4463f137e02f08546e6edc2e2b12d28f0177c3114baab8aca8d71a1"
+  }
+}

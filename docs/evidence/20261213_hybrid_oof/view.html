@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>独立择向复验 · 2018–2020</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f6;color:#17313b;font:15px/1.55 "Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1180px;margin:auto;padding:32px 3vw}h1{font-size:clamp(25px,4vw,38px);margin:6px 0}h2{font-size:18px;margin:0}p{margin:7px 0;color:#48616b}
+section{background:white;border:1px solid #d7e3e5;border-radius:13px;padding:20px;margin-top:19px}small,b{color:#00796c}small{letter-spacing:1px;font-weight:bold}
+.head{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+select{font:inherit;color:inherit;padding:5px;border:1px solid #bacdd3;border-radius:5px;background:white}
+.scroll{overflow:auto;margin:12px 0}table{border-collapse:collapse;width:100%;white-space:nowrap;text-align:right;font-size:14px}th,td{border-bottom:1px solid #e1e9ec;padding:9px}
+th{color:#496574;font-weight:500;background:#f5f8f9}tr>:first-child{text-align:left;position:sticky;left:0;background:#f7f9fa}tr.focus td{background:#e4f6f2;font-weight:bold;color:#005e53}tr.base td{background:#eaf2fd;color:#255183}
+.controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center}#chart{width:100%;display:block;min-width:550px}#tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:10px;margin:14px 0}
+#tiles div{border-top:2px solid #a6bec6;background:#f6f9fa;padding:10px}strong{display:block;font-size:21px}.neg{color:#a04b25}a{color:#006c68}footer{padding:20px 0;font-size:14px}
+</style>
+<main>
+<small>HYBRID　/　2018–2020　·　已读验证期</small>
+<h1>不用旧 BCE，能否选对方向？</h1>
+<p>同一套 B0 前 20 与 P6 线性后 10 订单。153 个决策周，前 13 周没有可用空头，所有方案共同留现。训练用 P6 直接排名及流动性代理，缺少当时真实线性名单与可借证据。</p>
+<section>
+<div class="head"><h2>扣费后账户对照</h2><div class="controls">
+<select id="fee" aria-label="费用"><option value="10">主费 · 10 bp + 年券费 8.35%</option><option value="30">压力 · 30 bp + 年券费 12%</option></select>
+<select id="period" aria-label="决策年"><option value="0">全部 153 周</option><option>2018</option><option>2019</option><option>2020</option></select>
+</div></div>
+<div class="scroll"><table><thead><tr><th>方向规则</th><th>净年化</th><th>净 bp/周</th><th>Sharpe</th><th>最大回撤</th><th>周换手</th><th>多头等效周</th><th>相对旧头 bp/周</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p id="ci"></p><p>日历复合年化，周夏普乘 √52，最大回撤为周净值损失。分年沿用实际跨年持仓与成本，按决策年重置净值。固定配比每周按目标再平衡。</p>
+</section>
+<section>
+<div class="head"><h2>净值路径</h2><div class="controls"><span style="color:#255183">━ 旧 BCE</span><b>━ 对照方案</b><select id="arm" aria-label="对照方案"></select></div></div>
+<div class="scroll"><svg id="chart" viewBox="0 0 1000 240" role="img" aria-label="扣费后净值对比"></svg></div>
+</section>
+<section>
+<div class="head"><h2>完整模型的每周判断　·　bp</h2><select id="week" aria-label="决策周"></select></div>
+<div id="tiles"></div><p id="choice"></p>
+<p>前三项合成毛收益差，加节省券费，减预计交易费差。正值选多，其余选空。事前按 7 天和主费估算，同一方向按两套实际费用结算。事后毛差仅供复核。</p>
+</section>
+<footer>训练仅使用 2018 年前已成熟的周。代理检验不能证明真实折外可交易性。旧方向只用于对照。<a href="baseline_review_20261212.html">查看原项目历史对比</a></footer>
+</main>
+<script>
+const data=__PAYLOAD__;
+const names={BCE:'旧 BCE',full:'独立完整',no_market:'去市场项',no_baskets:'去名单项',no_switch:'去换仓约束',half:'各半',frequency:'训练占比',long_only:'恒多'};
+const el=id=>document.getElementById(id),fmt=(v,n=2)=>v.toFixed(n),pct=v=>fmt(v*100)+'%',signed=v=>(v>0?'+':'')+fmt(v);
+const option=(v,t)=>'<option value="'+v+'">'+t+'</option>';
+el('arm').innerHTML=Object.keys(names).slice(1).map(k=>option(k,names[k])).join('');
+function explain(){
+ const i=+el('week').value,r=data.weeks[i],active=r.both;
+ const parts={'市场':r.market,'多头残差':r.long,'空头残差':r.short,'节省券费':r.borrow_bp,'换仓影响':-r.switch_bp,'预计净差':r.edge_bp,'事后毛差':r.real_long_bp+r.real_short_bp};
+ el('tiles').innerHTML=Object.entries(parts).map(([k,v])=>'<div>'+k+'<strong class="'+(active&&v<0?'neg':'')+'">'+(active?signed(v):'—')+'</strong></div>').join('');
+ const a=data.net[el('fee').value];
+ el('choice').textContent=active?'独立模型选'+(r.target_long?'多':'空')+'，旧 BCE 选'+(r.old_long?'多':'空')+'。该周净收益分别为 '+pct(a.full[i])+' 和 '+pct(a.BCE[i])+'。':'没有合格空头订单，本周留现。';
+}
+function render(){
+ const fee=+el('fee').value,year=+el('period').value,k=el('arm').value;
+ const rs=data.results.filter(r=>r.fee===fee&&r.year===year),find=s=>rs.find(r=>r.arm===s),base=find('BCE');
+ el('rows').innerHTML=Object.keys(names).map(s=>{
+ const r=find(s);
+ return '<tr class="'+(s==='BCE'?'base':s===k?'focus':'')+'">'+[names[s],pct(r.cagr),fmt(r.weekly_bps),fmt(r.sharpe,3),pct(r.max_drawdown),pct(r.mean_turnover),fmt(r.long_equivalent,1),s==='BCE'?'—':signed(r.weekly_bps-base.weekly_bps)].map(x=>'<td>'+x+'</td>').join('')+'</tr>';
+ }).join('');
+ el('ci').textContent=year?'分年只做归因，不单独选模型。':names[k]+' 相对旧头的周均差，95% 配对区间 ['+find(k).ci.map(x=>signed(x)).join(', ')+'] bp。8 周循环区块，5,000 次。';
+ const ix=data.weeks.map((r,i)=>i).filter(i=>!year||data.weeks[i].date.startsWith(String(year)));
+ const before=+el('week').value;
+ el('week').innerHTML=ix.map(i=>option(i,data.weeks[i].date)).join('');
+ el('week').value=ix.includes(before)&&before>0?before:ix.find(i=>data.weeks[i].both);
+ const paths=['BCE',k].map(a=>{let z=1;return [1,...ix.map(i=>z*=1+data.net[fee][a][i])]});
+ const lo=Math.min(...paths.flat())-.04,hi=Math.max(...paths.flat())+.04,x=i=>63+920*i/ix.length,y=v=>205-(v-lo)/(hi-lo)*184;
+ let svg='';
+ for(let j=0;j<=4;j++){let v=lo+(hi-lo)*j/4;svg+='<path stroke="#dce7ec" d="M63 '+y(v)+'H983"/><text fill="#536977" x="7" y="'+(y(v)+5)+'">'+fmt(v)+'</text>'}
+ paths.forEach((a,j)=>{svg+='<polyline fill="none" stroke-width="2.5" stroke="'+['#255183','#00796c'][j]+'" points="'+a.map((v,i)=>x(i)+','+y(v)).join(' ')+'"/>'});
+ svg+='<text x="63" y="232">'+data.weeks[ix[0]].date+'</text><text text-anchor="end" x="983" y="232">'+data.weeks[ix.at(-1)].date+'</text>';
+ el('chart').innerHTML=svg;explain();
+}
+['period','fee','arm'].forEach(id=>el(id).onchange=render);el('week').onchange=explain;render();
+</script></html>

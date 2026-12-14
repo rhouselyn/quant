@@ -1,0 +1,11 @@
+{
+  "arms": [
+    "GUARD",
+    "RESERVE"
+  ],
+  "files": {
+    "validation_allocation.parquet": "27e61dd5b17ae71f776d9f07be8484216a18b421860425023e656f848ba9a4a0",
+    "validation_intents.parquet": "0e262453d7b251e9dda73e40779c177b2b6548ff336ddff4806e952520fd0aaa",
+    "validation_scenarios.parquet": "4099b6940474ad445e9153680fe5dee5d750221bf6bbc75f2305bd1930ccd765"
+  }
+}

@@ -1,0 +1,66 @@
+[
+  {
+    "seed": 42,
+    "year": 2010,
+    "rows": 1158,
+    "weeks": 4,
+    "error": 6.780028343200684e-07,
+    "top20_swaps": 0
+  },
+  {
+    "seed": 43,
+    "year": 2010,
+    "rows": 1158,
+    "weeks": 4
+  },
+  {
+    "seed": 44,
+    "year": 2010,
+    "rows": 1158,
+    "weeks": 4
+  },
+  {
+    "seed": 45,
+    "year": 2010,
+    "rows": 1158,
+    "weeks": 4
+  },
+  {
+    "seed": 46,
+    "year": 2010,
+    "rows": 1158,
+    "weeks": 4
+  },
+  {
+    "seed": 42,
+    "year": 2014,
+    "rows": 1659,
+    "weeks": 4,
+    "error": 1.3113021850585938e-06,
+    "top20_swaps": 0
+  },
+  {
+    "seed": 43,
+    "year": 2014,
+    "rows": 1659,
+    "weeks": 4
+  },
+  {
+    "seed": 44,
+    "year": 2014,
+    "rows": 1659,
+    "weeks": 4
+  },
+  {
+    "seed": 45,
+    "year": 2014,
+    "rows": 1659,
+    "weeks": 4
+  },
+  {
+    "seed": 46,
+    "year": 2014,
+    "rows": 1659,
+    "weeks": 4
+  }
+]

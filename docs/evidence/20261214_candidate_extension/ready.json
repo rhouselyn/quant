@@ -1,0 +1,47 @@
+{
+  "arms": [
+    "BASE",
+    "TAIL",
+    "T2",
+    "TAIL_T2",
+    "QUORUM",
+    "BUDGET",
+    "JOINT",
+    "TREND",
+    "SCALED",
+    "ROOT",
+    "XTAIL",
+    "XBUDGET",
+    "XJOINT",
+    "XVOTE"
+  ],
+  "n": 302,
+  "spec": {
+    "head": "ROOT",
+    "role": "compatible",
+    "extra": [
+      "XTAIL",
+      "XBUDGET",
+      "XJOINT",
+      "XVOTE"
+    ],
+    "arms": [
+      "BASE",
+      "TAIL",
+      "T2",
+      "TAIL_T2",
+      "QUORUM",
+      "BUDGET",
+      "JOINT",
+      "TREND",
+      "SCALED",
+      "ROOT",
+      "XTAIL",
+      "XBUDGET",
+      "XJOINT",
+      "XVOTE"
+    ]
+  },
+  "targets": "f353e4178e0b765d42f01259258fb72c9b7a38f5a3bfed6f3004eb9c78a52171",
+  "path_test": 256
+}

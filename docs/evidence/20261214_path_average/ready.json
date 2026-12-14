@@ -1,0 +1,12 @@
+{
+  "files": {
+    "average_42.json": "57478e2c6708b43b23f8c87012f8fb3117f061d99a941b43a7ff17ba9b76ca0d",
+    "average_43.json": "d7e978e98b86a3fea97b45503a5911ff5e7d52dab7069a482c492957836d475d",
+    "average_44.json": "d4cbc148cfa6347fd60ba0dc399c055962fd7ecbd1c86cf23b042ad09a572930"
+  },
+  "inputs": 733,
+  "arms": [
+    "AVGD",
+    "AVGS"
+  ]
+}

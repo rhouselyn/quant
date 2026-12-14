@@ -1,0 +1,13 @@
+{
+  "arms": [
+    "PULSE",
+    "DEPTH",
+    "UNION",
+    "SPLIT"
+  ],
+  "files": {
+    "validation_scenarios.parquet": "6dc279b6d04d6465ff3da109781729c285e2262d532cd8ca64f84a99ef1add46",
+    "validation_allocation.parquet": "471e07d826c05c88b4716e2590e15ea8a1e63cf1ea218be361bd60cf43a6be70",
+    "validation_intents.parquet": "894ffc58d0184339beadfaff11612180a6b604e774210b5b54fb4f484d4d2a7c"
+  }
+}

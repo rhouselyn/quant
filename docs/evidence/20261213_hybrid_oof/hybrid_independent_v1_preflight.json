@@ -1,0 +1,14 @@
+{
+  "arms": [
+    "full",
+    "no_market",
+    "no_baskets",
+    "no_switch",
+    "half",
+    "frequency",
+    "long_only",
+    "BCE"
+  ],
+  "both": 140,
+  "cash": 13
+}

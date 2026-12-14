@@ -1,0 +1,449 @@
+[
+  {
+    "id": "name_supply_a001_preflight",
+    "attempt": "name_supply-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\name_supply_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\name_supply_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\name_supply_v1\\a001\\source\\run_name_supply.py",
+        "preflight"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\name_supply_v1\\a001\\ready.json"
+    ],
+    "needs_states": [
+      "sync_guard_a001_report",
+      "dual_extension_a001_report",
+      "candidate_extension_a001_report",
+      "borrow_stress_a001_report",
+      "matched_portfolio_a001_report",
+      "q1_december_a001_verify",
+      "dual_supply_a001_report",
+      "fragile_root_a001_report",
+      "jack_extension_a001_report",
+      "jack_supply_a001_report",
+      "plain_guard_a001_report",
+      "plain_extension_a001_report",
+      "plain_supply_a001_report",
+      "root_kit_a001_report",
+      "dual_lock_a001_report"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "name_supply_a001_seal",
+    "attempt": "name_supply-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\name_supply_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\name_supply_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\name_supply_v1\\a001\\source\\run_name_supply.py",
+        "seal"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\name_supply_v1\\a001\\target_lock.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\name_supply_v1\\a001\\validation_goals.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\name_supply_v1\\a001\\validation_amounts.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\name_supply_v1\\a001\\validation_screens.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\name_supply_v1\\a001\\continuous_goals.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\name_supply_v1\\a001\\continuous_amounts.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\name_supply_v1\\a001\\continuous_screens.parquet"
+    ],
+    "needs_states": [
+      "name_supply_a001_preflight"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "name_supply_a001_validation_half",
+    "attempt": "name_supply-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\name_supply_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\name_supply_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\name_supply_v1\\a001\\source\\run_name_supply.py",
+        "validation_half"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\name_supply_v1\\a001\\validation_HALF.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\name_supply_v1\\a001\\validation_HALF.parquet"
+    ],
+    "needs_states": [
+      "name_supply_a001_seal"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "name_supply_a001_validation_liquid",
+    "attempt": "name_supply-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\name_supply_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\name_supply_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\name_supply_v1\\a001\\source\\run_name_supply.py",
+        "validation_liquid"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\name_supply_v1\\a001\\validation_LIQUID.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\name_supply_v1\\a001\\validation_LIQUID.parquet"
+    ],
+    "needs_states": [
+      "name_supply_a001_validation_half"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "name_supply_a001_validation_thin",
+    "attempt": "name_supply-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\name_supply_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\name_supply_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\name_supply_v1\\a001\\source\\run_name_supply.py",
+        "validation_thin"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\name_supply_v1\\a001\\validation_THIN.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\name_supply_v1\\a001\\validation_THIN.parquet"
+    ],
+    "needs_states": [
+      "name_supply_a001_validation_liquid"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "name_supply_a001_validation_cool",
+    "attempt": "name_supply-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\name_supply_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\name_supply_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\name_supply_v1\\a001\\source\\run_name_supply.py",
+        "validation_cool"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\name_supply_v1\\a001\\validation_COOL.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\name_supply_v1\\a001\\validation_COOL.parquet"
+    ],
+    "needs_states": [
+      "name_supply_a001_validation_thin"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "name_supply_a001_validation_hot",
+    "attempt": "name_supply-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\name_supply_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\name_supply_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\name_supply_v1\\a001\\source\\run_name_supply.py",
+        "validation_hot"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\name_supply_v1\\a001\\validation_HOT.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\name_supply_v1\\a001\\validation_HOT.parquet"
+    ],
+    "needs_states": [
+      "name_supply_a001_validation_cool"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "name_supply_a001_continuous_half",
+    "attempt": "name_supply-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\name_supply_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\name_supply_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\name_supply_v1\\a001\\source\\run_name_supply.py",
+        "continuous_half"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\name_supply_v1\\a001\\continuous_HALF.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\name_supply_v1\\a001\\continuous_HALF.parquet"
+    ],
+    "needs_states": [
+      "name_supply_a001_validation_hot"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "name_supply_a001_continuous_liquid",
+    "attempt": "name_supply-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\name_supply_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\name_supply_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\name_supply_v1\\a001\\source\\run_name_supply.py",
+        "continuous_liquid"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\name_supply_v1\\a001\\continuous_LIQUID.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\name_supply_v1\\a001\\continuous_LIQUID.parquet"
+    ],
+    "needs_states": [
+      "name_supply_a001_continuous_half"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "name_supply_a001_continuous_thin",
+    "attempt": "name_supply-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\name_supply_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\name_supply_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\name_supply_v1\\a001\\source\\run_name_supply.py",
+        "continuous_thin"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\name_supply_v1\\a001\\continuous_THIN.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\name_supply_v1\\a001\\continuous_THIN.parquet"
+    ],
+    "needs_states": [
+      "name_supply_a001_continuous_liquid"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "name_supply_a001_continuous_cool",
+    "attempt": "name_supply-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\name_supply_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\name_supply_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\name_supply_v1\\a001\\source\\run_name_supply.py",
+        "continuous_cool"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\name_supply_v1\\a001\\continuous_COOL.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\name_supply_v1\\a001\\continuous_COOL.parquet"
+    ],
+    "needs_states": [
+      "name_supply_a001_continuous_thin"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "name_supply_a001_continuous_hot",
+    "attempt": "name_supply-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\name_supply_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\name_supply_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\name_supply_v1\\a001\\source\\run_name_supply.py",
+        "continuous_hot"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\name_supply_v1\\a001\\continuous_HOT.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\name_supply_v1\\a001\\continuous_HOT.parquet"
+    ],
+    "needs_states": [
+      "name_supply_a001_continuous_cool"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "name_supply_a001_report",
+    "attempt": "name_supply-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\name_supply_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\name_supply_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\name_supply_v1\\a001\\source\\run_name_supply.py",
+        "report"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\name_supply_v1\\a001\\cases.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\name_supply_v1\\a001\\summary.json"
+    ],
+    "needs_states": [
+      "name_supply_a001_continuous_hot"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  }
+]

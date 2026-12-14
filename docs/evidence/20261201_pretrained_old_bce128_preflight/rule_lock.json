@@ -1,0 +1,33 @@
+{
+  "train": 473,
+  "validation": 123,
+  "history": 295,
+  "augmentation": 708,
+  "heads": 24,
+  "steps": 100,
+  "pca": false,
+  "projection": 128,
+  "freeze_adapter_and_original_proj_after": 10,
+  "select": "minimum validation BCE; earliest tie",
+  "ensemble": "mean raw logits > 0",
+  "optimizer": {
+    "name": "Adam",
+    "lr": 0.001,
+    "weight_decay": 0.01
+  },
+  "fees": [
+    [
+      10,
+      0.0835
+    ],
+    [
+      30,
+      0.12
+    ]
+  ],
+  "books": [
+    "old20_10",
+    "current_baseline"
+  ],
+  "historical_exploratory": true
+}

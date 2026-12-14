@@ -21,15 +21,26 @@ MIXTURE = 'shared_location_scale_mixture_log'
 NORMAL = 'normal_log'
 VERSION = 'shared_location_v1'
 CONTRIBUTIONS = ('market_log', 'industry_log', 'alpha_log')
+CS_DIAGNOSTICS = ('cs_within_log', 'cs_industry_log')
+POOL_DIAGNOSTICS = ('industry_pool_weight',)
 PROBABILITY_COLUMNS = ('mu_log', 'scale_log', 'effective_group', 'available',
-                       'distribution_family', 'distribution_version', 'score_semantics', *CONTRIBUTIONS)
+                       'distribution_family', 'distribution_version', 'score_semantics',
+                       *CONTRIBUTIONS, *CS_DIAGNOSTICS, *POOL_DIAGNOSTICS)
 
 
 def is_financial(cfg):
-    return cfg.get('model_type') == MODEL_TYPE
+    return cfg.get('model_type') in (MODEL_TYPE, 'financial_return_v2_cs')
 
 
 def validate_config(cfg):
+    if cfg.get('model_type') != 'financial_return_v2_cs' and (
+        cfg.get('stock_norm_variant', 'layernorm') != 'layernorm'
+        or cfg.get('financial_cs_mapping', 'none') != 'none'
+        or cfg.get('financial_industry_pooling', 'mean') != 'mean'
+    ):
+        raise ValueError('DyT/CS/industry pooling options require financial_return_v2_cs')
+    if cfg.get('financial_industry_pooling', 'mean') not in ('mean', 'bounded_attention'):
+        raise ValueError('unsupported financial_industry_pooling')
     history = cfg.get('market_history')
     frozen_gru = cfg.get('market_history_checkpoint')
     if history not in (None, 'summary', 'gru', 'adaln') or (
@@ -136,7 +147,15 @@ def distribution_metadata(cfg, preprocessing):
 
 def build_model(cfg, industry_ids, preprocessing=None):
     if is_financial(cfg):
-        return FinancialReturnModel(cfg, industry_ids, preprocessing)
+        model = FinancialReturnModel(cfg, industry_ids, preprocessing)
+        if cfg.get('temporal_ffn_activation', 'gelu') == 'squared_relu':
+            from .cross_section import SquaredReLU
+            for block in model.encoder.blocks:
+                block.ffn[1] = SquaredReLU()
+        if cfg.get('model_type') == 'financial_return_v2_cs':
+            from .cross_section import configure
+            model = configure(model, cfg)
+        return model
     if cfg.get('model_type', 'hierarchical_market') != 'hierarchical_market':
         raise ValueError(f'unsupported model_type: {cfg["model_type"]}')
     from .hierarchy import HierarchicalRanker
@@ -166,9 +185,19 @@ class FinancialReturnModel(nn.Module):
         self.encoder = AttentionEncoder(cfg['n_features'], d_model=cfg['d_model'], embedding_dim=dim,
             n_layers=cfg['n_layers'], n_heads=cfg.get('temporal_heads', 4),
             ffn_mult=cfg.get('attn_ffn_mult', 3), dropout=cfg.get('dropout', .1),
-            causal=cfg.get('temporal_causal', True))
+            causal=cfg.get('temporal_causal', True),
+            attention_sink_token=cfg.get('attention_sink_token', False))
         self.encoder.activation_checkpointing = cfg.get('activation_checkpointing', False)
         self.final_norm = nn.LayerNorm(dim)
+        self.industry_pooling = cfg.get('financial_industry_pooling', 'mean')
+        self.industry_pool_score = None
+        if self.industry_pooling == 'bounded_attention':
+            # A zero score gives uniform weights exactly.  The residual form in
+            # _industry_pool preserves the existing mean-pool forward path at
+            # initialisation while retaining gradients for this scorer.
+            with torch.random.fork_rng(devices=[]):
+                self.industry_pool_score = nn.Linear(dim, 1, bias=False)
+            nn.init.zeros_(self.industry_pool_score.weight)
         self.decision_head = None
         if cfg.get('decision_residual_head', False):
             with torch.random.fork_rng(devices=[]):
@@ -231,6 +260,22 @@ class FinancialReturnModel(nn.Module):
                 raise ValueError(f'financial checkpoint {key} differs from frozen preprocessing')
         return super().load_state_dict(state_dict, strict=strict, **kwargs)
 
+    def _industry_pool(self, values, inverse, count):
+        groups = len(count)
+        mean = values.new_zeros((groups, values.size(-1))).index_add(0, inverse, values)
+        mean = mean / count[:, None].clamp_min(1)
+        uniform = count[inverse].reciprocal()
+        if self.industry_pool_score is None:
+            return mean, uniform
+        logits = self.industry_pool_score(values).squeeze(-1).tanh()
+        weights = logits.new_zeros(logits.shape)
+        for group in range(groups):
+            positions = torch.where(inverse.eq(group))[0]
+            weights = weights.index_copy(0, positions, logits[positions].softmax(0))
+        residual = values.new_zeros(mean.shape).index_add(
+            0, inverse, (weights - uniform)[:, None] * values)
+        return mean + residual, weights
+
     def forward(self, windows, daily, market, available):
         if daily is not None:
             raise ValueError('financial_return_v1 has no daily branch')
@@ -260,14 +305,17 @@ class FinancialReturnModel(nn.Module):
                              for i, chunk in enumerate(flat.split(self.chunk_size))])
         z = F.normalize(self.final_norm(encoded), dim=-1).reshape(b, n, -1)
         z = z.masked_fill(~available[..., None], 0)
+        cs_delta = self.cs_refiner(z, available) if hasattr(self, 'cs_refiner') else None
         c = self.state_head(market)
         if adjustment is not None:
             c = c + adjustment
         q = self.state_projection(z)
         mean_state = self.variant != 'decomposed_no_mean_state'
-        outputs = {k: [] for k in ('mu_log', 'scale_log', 'effective_group')}
+        outputs = {k: [] for k in ('mu_log', 'scale_log', 'effective_group', *POOL_DIAGNOSTICS)}
         if self.variant != 'flat_state':
             outputs.update({k: [] for k in CONTRIBUTIONS})
+            if cs_delta is not None:
+                outputs.update({k: [] for k in CS_DIAGNOSTICS})
         for t in range(b):
             mask = available[t]
             ids = self.industry_ids
@@ -278,8 +326,7 @@ class FinancialReturnModel(nn.Module):
             _, inv = torch.unique(effective[mask], return_inverse=True)
             count = torch.bincount(inv).to(z.dtype)
             groups = len(count)
-            cg = z.new_zeros((groups, z.size(-1))).index_add(0, inv, z[t, mask])
-            cg = cg / count[:, None].clamp_min(1)
+            cg, pool_weight = self._industry_pool(z[t, mask], inv, count)
             cm = z[t, mask].sum(0) / mask.sum().clamp_min(1)
             qg = self.state_projection(cg)
             dm = (self.market_gain * c[t]).sum() if mean_state else c[t].sum() * 0
@@ -293,8 +340,24 @@ class FinancialReturnModel(nn.Module):
                 d = self.industry_head(torch.cat((cg, cm.expand(groups, -1)), -1)).squeeze(-1) + dg
                 delta = d - (d * count).sum() / count.sum().clamp_min(1)
                 a = self.alpha_head(z[t, mask]).squeeze(-1) + da
-                a_mean = a.new_zeros(groups).index_add(0, inv, a) / count.clamp_min(1)
-                alpha = a - a_mean[inv]
+                if cs_delta is None or self.cs_industry_gain == 0:
+                    if cs_delta is not None:
+                        a = a + cs_delta[t, mask]
+                    a_mean = a.new_zeros(groups).index_add(0, inv, a) / count.clamp_min(1)
+                    alpha = a - a_mean[inv]
+                else:
+                    a_mean = a.new_zeros(groups).index_add(0, inv, a) / count.clamp_min(1)
+                    alpha = a - a_mean[inv]
+                if cs_delta is not None:
+                    r = cs_delta[t, mask]
+                    rg = r.new_zeros(groups).index_add(0, inv, r) / count.clamp_min(1)
+                    within = r - rg[inv]
+                    industry = rg - (rg * count).sum() / count.sum().clamp_min(1)
+                    if self.cs_industry_gain != 0:
+                        alpha = alpha + within
+                        delta = delta + self.cs_industry_gain * industry
+                    for key, value in zip(CS_DIAGNOSTICS, (within, industry[inv])):
+                        outputs[key].append(z.new_full((n,), float('nan')).masked_scatter(mask, value * self.s_ref))
                 mu = m + delta[inv] + alpha
                 for key, value in zip(CONTRIBUTIONS, (m.expand_as(mu), delta[inv], alpha)):
                     outputs[key].append(z.new_full((n,), float('nan')).masked_scatter(mask, value * self.s_ref))
@@ -304,6 +367,8 @@ class FinancialReturnModel(nn.Module):
             outputs['mu_log'].append(z.new_full((n,), float('nan')).masked_scatter(mask, mu * self.s_ref))
             outputs['scale_log'].append(z.new_full((n,), float('nan')).masked_scatter(mask, s))
             outputs['effective_group'].append(effective.masked_fill(~mask, -1))
+            outputs['industry_pool_weight'].append(
+                z.new_full((n,), float('nan')).masked_scatter(mask, pool_weight))
         result = {**{key: torch.stack(values) for key, values in outputs.items()}, 'available': available}
         if self.decision_head is not None:
             residual = self.decision_head(z).squeeze(-1).masked_fill(~available, float('nan'))

@@ -1,0 +1,23 @@
+{
+  "files": {
+    "samples\\first_test.json": "aa15d4449a1503d55a9f78fd16d934e483ba923f1ce93addd50b99c3e357e513",
+    "samples\\first_test.npz": "fe69451cc7735e64ec6251335dd20a796388bca6300ff751b7c04348f27b6e3a",
+    "samples\\first_test_limit.json": "e076e9a3243aa286d70acdb0fa58522f4d6164b5e5d233d3850417e7d211b6ce",
+    "samples\\first_test_six.json": "3aa9d6b7ab5920964c4a2abaf5e096dc76b9cfed15ecedb6b31fced40f692657",
+    "samples\\first_test_six_limit.json": "5c4bde9e953999af941109d3e51c0f900f027c4aeb11e6d9915c2f9d74cde8ec",
+    "samples\\last.json": "a0ddd09182036f6bcdd26748a4cc4765d6a7a6a1a5f95a5e5ed48655a6d46904",
+    "samples\\last.npz": "c04e23ba9fb7c8b3bb15fea5f4ba8a193f319bac2e9387258e622272411d2581",
+    "samples\\last_limit.json": "d158be3872f6809cc92d7ec4c2732319d8ecbb4d717734a6b6f37e757a062e3c",
+    "samples\\last_six.json": "5baf2cc54a068238a65f3d96a4b6d2fa2080a704b41e7039f7de33bb9f654e27",
+    "samples\\last_six_limit.json": "8015dafccde84cf10dcc599fe1aab0c80507239a0afcc28f3a38fcd88eec6320",
+    "continuous_positions.parquet": "b732c86ce74a1ec7bfe1d6bf0917a8e019629c52de816c3e0b9de5cbaf2abbbf",
+    "continuous_panel.parquet": "1f6a1f6eda9fab441e3ee391130477b9b8ec39a1831df28595a8170d9e321bf7"
+  },
+  "samples": {
+    "first_test": "2021-01-08",
+    "last": "2026-11-27"
+  },
+  "count": 270444,
+  "head_error": 0.0,
+  "shock_error": 5.551115123125783e-17
+}

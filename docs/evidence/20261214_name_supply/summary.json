@@ -1,0 +1,126 @@
+{
+  "cases": 270,
+  "checks": 200,
+  "error": 8.881784197001252e-16,
+  "judgments": {
+    "XBUDGET": {
+      "scenarios": {
+        "LIQUID": {
+          "full": 2,
+          "risk": 0
+        },
+        "THIN": {
+          "full": 2,
+          "risk": 0
+        },
+        "COOL": {
+          "full": 2,
+          "risk": 0
+        },
+        "HOT": {
+          "full": 2,
+          "risk": 0
+        }
+      },
+      "full": false,
+      "risk": false
+    },
+    "SPLIT": {
+      "scenarios": {
+        "LIQUID": {
+          "full": 6,
+          "risk": 4
+        },
+        "THIN": {
+          "full": 3,
+          "risk": 4
+        },
+        "COOL": {
+          "full": 5,
+          "risk": 4
+        },
+        "HOT": {
+          "full": 6,
+          "risk": 4
+        }
+      },
+      "full": false,
+      "risk": false
+    },
+    "XBOTH": {
+      "scenarios": {
+        "LIQUID": {
+          "full": 6,
+          "risk": 4
+        },
+        "THIN": {
+          "full": 6,
+          "risk": 4
+        },
+        "COOL": {
+          "full": 6,
+          "risk": 4
+        },
+        "HOT": {
+          "full": 6,
+          "risk": 4
+        }
+      },
+      "full": true,
+      "risk": false
+    },
+    "JACK": {
+      "scenarios": {
+        "LIQUID": {
+          "full": 6,
+          "risk": 4
+        },
+        "THIN": {
+          "full": 3,
+          "risk": 4
+        },
+        "COOL": {
+          "full": 3,
+          "risk": 4
+        },
+        "HOT": {
+          "full": 6,
+          "risk": 4
+        }
+      },
+      "full": false,
+      "risk": false
+    }
+  },
+  "files": {
+    "validation_screens.parquet": "bb6153015bb93040ae8a12c3461e472941995a3af757f30577fc5adedcc9af84",
+    "validation_amounts.parquet": "dedf2c25ed3ac3c132f44e2895291a665d86da80fd61e8145960a06d583082a2",
+    "validation_goals.parquet": "baac7b21c7fb2aec120bc68a231d2c07c8225cfbb4d2607021c6bf68f2b91382",
+    "continuous_screens.parquet": "6b44dfc1fa9ff096a0d09ffab3d69845fd0bac69cb836cdf1e33273bd98674e8",
+    "continuous_amounts.parquet": "d39d2cbcfecff5c9cad232d7c205d367e5ad09fd1b10a4d17907f884a73a99b0",
+    "continuous_goals.parquet": "29a031b0b40062cdd58e69162101185f5341cf3ad47654880cf3e1d2fe6cb9f4",
+    "ready.json": "01bdb5d6695812acc62163af437332e3d5d617f7bc7e178c9c4b39e5ad0f80e0",
+    "target_lock.json": "096c9c250c85d6b2c87cb47bbd864378d3b166a550b4d8e00f38fe57a0048b9f",
+    "validation_HALF.parquet": "37cbac17b5f24ea21dc358ba46cd6d1b110e749be3f5db069d293a0e46fd2e0c",
+    "validation_HALF.json": "e320fa4e52be39c3c5cb6c8e81f94f8ede08eecf77698e937f73c9179ae2a4c5",
+    "validation_LIQUID.parquet": "4774a629ce5f861cce3c7082fb9d60ec3d727331ec517eed8a66994dfc00642a",
+    "validation_LIQUID.json": "4b68e69f235a00f04d7853f01f42d0ef3542034b1fcfb4091bc780b0928be743",
+    "validation_THIN.parquet": "1e31ce8fafbc0eaf393615bf5a2bd541eb17231177feedfde44874a76cb5f9a5",
+    "validation_THIN.json": "2b79697bd91c5b8e37d4b63f659fd5297d5c71df44e97d2e1ca07c63e4bf6e8e",
+    "validation_COOL.parquet": "76aa0dd80039ab4049c4f73f8e20b9a238c9496666f7f10dee18e3a9b693fcb0",
+    "validation_COOL.json": "bd3e309cac08fecb67a0ed28773804f0bd7e5323d5d0b5f3f18481c9ba180be1",
+    "validation_HOT.parquet": "f291217335a39a049beea4cb3d4d9a0ac9a51c667b620bc96f51a07c639164a0",
+    "validation_HOT.json": "930ee8fda6b23e8da16ed94012cf11dc866a0ae0044a36190438ff5235c5eeaf",
+    "continuous_HALF.parquet": "36c25600bc9f53f6abbd2c4c1f53a5ce17447ebf99c226c567ed62070bf3fe55",
+    "continuous_HALF.json": "3fa9c83d32b565fa766532d9aba2b35ac834ec3cd8feabbf42ed2b6aa9059590",
+    "continuous_LIQUID.parquet": "5f63eeaeb8140d326577f9abdcf4efa434df782a8063fc4e5441a63b9ad68de7",
+    "continuous_LIQUID.json": "feabdefa7c122891f9e67267dad66d4697e8105a386ff1ca46a7113ed5dcd887",
+    "continuous_THIN.parquet": "8a523027cf666a8415db810416372ab1460b50b82a890102e454a412eb05a329",
+    "continuous_THIN.json": "90313662a0ff733cd19fe030e7a0e503fca700c639a17cfca0ff19e161f1a191",
+    "continuous_COOL.parquet": "8ee027a867a106bf6186e6a4fc558869f0def741df44facfea4b74438dece2c2",
+    "continuous_COOL.json": "a114a3e53b9c70e7c3411dc9b0aa43108e0ba0bada2869ac54c8f35138e220ee",
+    "continuous_HOT.parquet": "263875a7a18f17a77e493e24e5ffc4e19cffc27c722ed8c25a6f7aed12aad9f7",
+    "continuous_HOT.json": "9e4ee012968bb9a16f014398e4c6b77d5925dcb2aec2972cca7e2dff1b45dc5b",
+    "cases.parquet": "0a0154fdc7190a5d8913d020a86c66f8db2c3df62d92f4b345979e0fdb642d63"
+  }
+}

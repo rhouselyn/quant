@@ -1,0 +1,15 @@
+{
+  "arms": [
+    "HOLD",
+    "LONG",
+    "DIRECT",
+    "MARKET",
+    "NO_FEE",
+    "FIXED"
+  ],
+  "files": {
+    "fit.json": "2b536d78d28c21a98a67a5d0c6a3e13fd3f400c3b7ecee35b50fa44f3b28a6f3",
+    "validation_allocation.parquet": "641dae86ca98a7fd12ae9afd21a76fb95e9a80f82758803bc4a52c7a26c2b541",
+    "validation_signals.parquet": "246626df90f2a4c31eef59b15c04a9030640f210b3cb16f5c981c82da6c96ee2"
+  }
+}

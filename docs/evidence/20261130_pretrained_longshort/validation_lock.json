@@ -1,0 +1,440 @@
+{
+  "input_manifest": "033130189f161b3f34dd0f4dc47f940eb5707e84b2bdf76220c975becb3dda3c",
+  "selections": [
+    {
+      "arm": "local_plain",
+      "family": "local",
+      "seed": 42,
+      "step": 2,
+      "val_bce": 0.7006788849830627,
+      "path": "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\local_plain_s42.pt"
+    },
+    {
+      "arm": "local_plain",
+      "family": "local",
+      "seed": 43,
+      "step": 2,
+      "val_bce": 0.6924236416816711,
+      "path": "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\local_plain_s43.pt"
+    },
+    {
+      "arm": "local_plain",
+      "family": "local",
+      "seed": 44,
+      "step": 1,
+      "val_bce": 0.6950097680091858,
+      "path": "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\local_plain_s44.pt"
+    },
+    {
+      "arm": "local_fixed5",
+      "family": "local",
+      "seed": 42,
+      "step": 2,
+      "val_bce": 0.7006928324699402,
+      "path": "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\local_fixed5_s42.pt"
+    },
+    {
+      "arm": "local_fixed5",
+      "family": "local",
+      "seed": 43,
+      "step": 2,
+      "val_bce": 0.6923931837081909,
+      "path": "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\local_fixed5_s43.pt"
+    },
+    {
+      "arm": "local_fixed5",
+      "family": "local",
+      "seed": 44,
+      "step": 1,
+      "val_bce": 0.6950247287750244,
+      "path": "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\local_fixed5_s44.pt"
+    },
+    {
+      "arm": "simple_plain",
+      "family": "simple",
+      "seed": 42,
+      "step": 1,
+      "val_bce": 0.6920698881149292,
+      "path": "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\simple_plain_s42.pt"
+    },
+    {
+      "arm": "simple_plain",
+      "family": "simple",
+      "seed": 43,
+      "step": 4,
+      "val_bce": 0.6893263459205627,
+      "path": "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\simple_plain_s43.pt"
+    },
+    {
+      "arm": "simple_plain",
+      "family": "simple",
+      "seed": 44,
+      "step": 3,
+      "val_bce": 0.6856813430786133,
+      "path": "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\simple_plain_s44.pt"
+    },
+    {
+      "arm": "simple_fixed5",
+      "family": "simple",
+      "seed": 42,
+      "step": 1,
+      "val_bce": 0.6920782327651978,
+      "path": "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\simple_fixed5_s42.pt"
+    },
+    {
+      "arm": "simple_fixed5",
+      "family": "simple",
+      "seed": 43,
+      "step": 4,
+      "val_bce": 0.6893904805183411,
+      "path": "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\simple_fixed5_s43.pt"
+    },
+    {
+      "arm": "simple_fixed5",
+      "family": "simple",
+      "seed": 44,
+      "step": 3,
+      "val_bce": 0.685749888420105,
+      "path": "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\simple_fixed5_s44.pt"
+    },
+    {
+      "arm": "kronos_plain",
+      "family": "kronos",
+      "seed": 42,
+      "step": 1,
+      "val_bce": 0.7012944221496582,
+      "path": "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\kronos_plain_s42.pt"
+    },
+    {
+      "arm": "kronos_plain",
+      "family": "kronos",
+      "seed": 43,
+      "step": 1,
+      "val_bce": 0.6915603876113892,
+      "path": "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\kronos_plain_s43.pt"
+    },
+    {
+      "arm": "kronos_plain",
+      "family": "kronos",
+      "seed": 44,
+      "step": 1,
+      "val_bce": 0.6876811385154724,
+      "path": "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\kronos_plain_s44.pt"
+    },
+    {
+      "arm": "kronos_fixed5",
+      "family": "kronos",
+      "seed": 42,
+      "step": 1,
+      "val_bce": 0.701362669467926,
+      "path": "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\kronos_fixed5_s42.pt"
+    },
+    {
+      "arm": "kronos_fixed5",
+      "family": "kronos",
+      "seed": 43,
+      "step": 1,
+      "val_bce": 0.6915916800498962,
+      "path": "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\kronos_fixed5_s43.pt"
+    },
+    {
+      "arm": "kronos_fixed5",
+      "family": "kronos",
+      "seed": 44,
+      "step": 1,
+      "val_bce": 0.6877380013465881,
+      "path": "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\kronos_fixed5_s44.pt"
+    },
+    {
+      "arm": "kronos_random_plain",
+      "family": "kronos_random",
+      "seed": 42,
+      "step": 25,
+      "val_bce": 0.6919590830802917,
+      "path": "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\kronos_random_plain_s42.pt"
+    },
+    {
+      "arm": "kronos_random_plain",
+      "family": "kronos_random",
+      "seed": 43,
+      "step": 7,
+      "val_bce": 0.6938212513923645,
+      "path": "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\kronos_random_plain_s43.pt"
+    },
+    {
+      "arm": "kronos_random_plain",
+      "family": "kronos_random",
+      "seed": 44,
+      "step": 38,
+      "val_bce": 0.6992207765579224,
+      "path": "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\kronos_random_plain_s44.pt"
+    },
+    {
+      "arm": "kronos_random_fixed5",
+      "family": "kronos_random",
+      "seed": 42,
+      "step": 27,
+      "val_bce": 0.6917310953140259,
+      "path": "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\kronos_random_fixed5_s42.pt"
+    },
+    {
+      "arm": "kronos_random_fixed5",
+      "family": "kronos_random",
+      "seed": 43,
+      "step": 7,
+      "val_bce": 0.6937037110328674,
+      "path": "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\kronos_random_fixed5_s43.pt"
+    },
+    {
+      "arm": "kronos_random_fixed5",
+      "family": "kronos_random",
+      "seed": 44,
+      "step": 42,
+      "val_bce": 0.6987537741661072,
+      "path": "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\kronos_random_fixed5_s44.pt"
+    },
+    {
+      "arm": "kronos_shuffle_plain",
+      "family": "kronos_shuffle",
+      "seed": 42,
+      "step": 1,
+      "val_bce": 0.6955634355545044,
+      "path": "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\kronos_shuffle_plain_s42.pt"
+    },
+    {
+      "arm": "kronos_shuffle_plain",
+      "family": "kronos_shuffle",
+      "seed": 43,
+      "step": 1,
+      "val_bce": 0.6980616450309753,
+      "path": "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\kronos_shuffle_plain_s43.pt"
+    },
+    {
+      "arm": "kronos_shuffle_plain",
+      "family": "kronos_shuffle",
+      "seed": 44,
+      "step": 1,
+      "val_bce": 0.6897316575050354,
+      "path": "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\kronos_shuffle_plain_s44.pt"
+    },
+    {
+      "arm": "kronos_shuffle_fixed5",
+      "family": "kronos_shuffle",
+      "seed": 42,
+      "step": 1,
+      "val_bce": 0.6955661177635193,
+      "path": "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\kronos_shuffle_fixed5_s42.pt"
+    },
+    {
+      "arm": "kronos_shuffle_fixed5",
+      "family": "kronos_shuffle",
+      "seed": 43,
+      "step": 1,
+      "val_bce": 0.6980187296867371,
+      "path": "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\kronos_shuffle_fixed5_s43.pt"
+    },
+    {
+      "arm": "kronos_shuffle_fixed5",
+      "family": "kronos_shuffle",
+      "seed": 44,
+      "step": 1,
+      "val_bce": 0.6897723078727722,
+      "path": "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\kronos_shuffle_fixed5_s44.pt"
+    },
+    {
+      "arm": "chronos_plain",
+      "family": "chronos",
+      "seed": 42,
+      "step": 12,
+      "val_bce": 0.6961013674736023,
+      "path": "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\chronos_plain_s42.pt"
+    },
+    {
+      "arm": "chronos_plain",
+      "family": "chronos",
+      "seed": 43,
+      "step": 6,
+      "val_bce": 0.7017055749893188,
+      "path": "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\chronos_plain_s43.pt"
+    },
+    {
+      "arm": "chronos_plain",
+      "family": "chronos",
+      "seed": 44,
+      "step": 3,
+      "val_bce": 0.696333646774292,
+      "path": "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\chronos_plain_s44.pt"
+    },
+    {
+      "arm": "chronos_fixed5",
+      "family": "chronos",
+      "seed": 42,
+      "step": 12,
+      "val_bce": 0.6965177059173584,
+      "path": "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\chronos_fixed5_s42.pt"
+    },
+    {
+      "arm": "chronos_fixed5",
+      "family": "chronos",
+      "seed": 43,
+      "step": 6,
+      "val_bce": 0.7018921375274658,
+      "path": "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\chronos_fixed5_s43.pt"
+    },
+    {
+      "arm": "chronos_fixed5",
+      "family": "chronos",
+      "seed": 44,
+      "step": 3,
+      "val_bce": 0.6964471936225891,
+      "path": "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\chronos_fixed5_s44.pt"
+    },
+    {
+      "arm": "chronos_random_plain",
+      "family": "chronos_random",
+      "seed": 42,
+      "step": 1,
+      "val_bce": 0.7064571380615234,
+      "path": "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\chronos_random_plain_s42.pt"
+    },
+    {
+      "arm": "chronos_random_plain",
+      "family": "chronos_random",
+      "seed": 43,
+      "step": 1,
+      "val_bce": 0.700421154499054,
+      "path": "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\chronos_random_plain_s43.pt"
+    },
+    {
+      "arm": "chronos_random_plain",
+      "family": "chronos_random",
+      "seed": 44,
+      "step": 1,
+      "val_bce": 0.6908535361289978,
+      "path": "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\chronos_random_plain_s44.pt"
+    },
+    {
+      "arm": "chronos_random_fixed5",
+      "family": "chronos_random",
+      "seed": 42,
+      "step": 1,
+      "val_bce": 0.706436038017273,
+      "path": "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\chronos_random_fixed5_s42.pt"
+    },
+    {
+      "arm": "chronos_random_fixed5",
+      "family": "chronos_random",
+      "seed": 43,
+      "step": 1,
+      "val_bce": 0.7004180550575256,
+      "path": "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\chronos_random_fixed5_s43.pt"
+    },
+    {
+      "arm": "chronos_random_fixed5",
+      "family": "chronos_random",
+      "seed": 44,
+      "step": 1,
+      "val_bce": 0.6908786296844482,
+      "path": "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\chronos_random_fixed5_s44.pt"
+    },
+    {
+      "arm": "chronos_shuffle_plain",
+      "family": "chronos_shuffle",
+      "seed": 42,
+      "step": 1,
+      "val_bce": 0.7023969888687134,
+      "path": "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\chronos_shuffle_plain_s42.pt"
+    },
+    {
+      "arm": "chronos_shuffle_plain",
+      "family": "chronos_shuffle",
+      "seed": 43,
+      "step": 1,
+      "val_bce": 0.7087854146957397,
+      "path": "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\chronos_shuffle_plain_s43.pt"
+    },
+    {
+      "arm": "chronos_shuffle_plain",
+      "family": "chronos_shuffle",
+      "seed": 44,
+      "step": 1,
+      "val_bce": 0.6994274854660034,
+      "path": "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\chronos_shuffle_plain_s44.pt"
+    },
+    {
+      "arm": "chronos_shuffle_fixed5",
+      "family": "chronos_shuffle",
+      "seed": 42,
+      "step": 1,
+      "val_bce": 0.7024165391921997,
+      "path": "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\chronos_shuffle_fixed5_s42.pt"
+    },
+    {
+      "arm": "chronos_shuffle_fixed5",
+      "family": "chronos_shuffle",
+      "seed": 43,
+      "step": 1,
+      "val_bce": 0.7087911367416382,
+      "path": "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\chronos_shuffle_fixed5_s43.pt"
+    },
+    {
+      "arm": "chronos_shuffle_fixed5",
+      "family": "chronos_shuffle",
+      "seed": 44,
+      "step": 1,
+      "val_bce": 0.6994386911392212,
+      "path": "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\chronos_shuffle_fixed5_s44.pt"
+    }
+  ],
+  "heads": {
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\local_plain_s42.pt": "f5b57721e0e4f155e856f4a7a9c8b613e3a99fe641f25f96d29ce0950055365e",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\local_plain_s43.pt": "0c7e9e6feb67b96619fc8ca88b2df924771c95c11ef0f40da994b7f07578c8e3",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\local_plain_s44.pt": "e1e6662ad6b3d33e0a433c2c1d724d9ed137ab87c346cef60beada22412a96b8",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\local_fixed5_s42.pt": "0c04dc120f22d29fa29a8bca1bb95fe56152ca817259611187d3238030f9e2ad",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\local_fixed5_s43.pt": "81d7c7fa1a299dfd77345920cbb1acf4e1ab92057f4faadaaf6478fbfa1aac61",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\local_fixed5_s44.pt": "225d520b103c902f7199b631860917c6b2c4586c8da400d9d8f00e605bc9ba27",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\simple_plain_s42.pt": "96a49300e4cce01331136caf673c4ec35285098f01a4f64d2b475cd424d67246",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\simple_plain_s43.pt": "57d477c9ceb7b6a6eadd89d05ed8811adea19d51fd8a9d1215ab0ffab318e852",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\simple_plain_s44.pt": "769540b0d36709fcd3c5a947c3509600ef486e275d6bd71cfb96fe264d7e9edf",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\simple_fixed5_s42.pt": "4fe6d22338ac35123b3d81ed5cba33af15749ccf96b89f39b226cbd7130ff71e",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\simple_fixed5_s43.pt": "a50da76744b5ba2c6d36053a39667d9a85ea934d728b069d7fcc4ba97f53e415",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\simple_fixed5_s44.pt": "e85755596699567e40aced2758039ecab87c27f05f70bfc608700d4fd908348f",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\kronos_plain_s42.pt": "aac3d8f9dd90187ad251155f94ae719e653b1ad9b25eb9efe30f801186a117c2",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\kronos_plain_s43.pt": "3dba8204fce36bf9a1a3a2da2929a9be55c6dcc31ccda02954adc438963030b3",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\kronos_plain_s44.pt": "2da6a6445d573960b98ff855a29977fe369e76ee837e74a92f2c14e6a1e9a3c9",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\kronos_fixed5_s42.pt": "f7925691b99858ac8871c23924c7ee70275b55118a21f3c7c89ee1f1fe333719",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\kronos_fixed5_s43.pt": "b68757c5c5dcc0baebbb32dc931b3e87266f589618f1ded0c3c1f5c42565f73e",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\kronos_fixed5_s44.pt": "bcc01509039cf6974321de699235169407e1bbc88f49bfefc66268884b70439a",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\kronos_random_plain_s42.pt": "0d49adc1af0224ffb0298b6fb5c3c9bebec3e5764a95ae54dbe5da16757ae120",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\kronos_random_plain_s43.pt": "3b119311858d9b32cbdcf4eda1e4d5438e9132261fe4db5306875c38e2547cfc",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\kronos_random_plain_s44.pt": "defb36b0b30ee4af401f27dbf5734b79593b4c62c24d122f359e46a98c32da6d",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\kronos_random_fixed5_s42.pt": "991893a8f1a71783e81588224136bf1f31155468ab9f9abed17da041c2b6bf91",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\kronos_random_fixed5_s43.pt": "b07435db9f9752a0141bccc9f5cb5e645c12bf66a0c3daac857ffcf31e4bfb80",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\kronos_random_fixed5_s44.pt": "1d0872c50337067d0d3edbeb4f77ce241c4d6351641037deed6d63761dad8419",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\kronos_shuffle_plain_s42.pt": "1d784b3adeb45d90f66fb661bfef1c4694e3b44228aa53654e2b052acb7eab89",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\kronos_shuffle_plain_s43.pt": "43c77546992db256e13e02ba2591e371f9629c71965d5a05e7074e5ccd60d7e7",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\kronos_shuffle_plain_s44.pt": "ef69d99b59ee67834ecec0368d0e47b510a5f48e8f3a6704ca8d77e915e404c1",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\kronos_shuffle_fixed5_s42.pt": "efb985a0d40b537de74488008c1f7d84d872ecfc25ce1da1c54663b6cbe29b2f",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\kronos_shuffle_fixed5_s43.pt": "4c3f71abfdaa1d33a1c1a020ec5b2e4b6f5de8edbd2f802e522aa51cad87ab30",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\kronos_shuffle_fixed5_s44.pt": "54374f51acea2f5f7edb687a97f6303062856dc96f22290b95e953973badaa90",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\chronos_plain_s42.pt": "b36e81a4311dfae0202e2f8c57af0e0afccd6dd299e25fa38916c7a5d632004a",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\chronos_plain_s43.pt": "ea0d27530c69f17abff6ef5cfc82f7d2ed4da5e60b4bf944fb60f2c1fd0b1d51",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\chronos_plain_s44.pt": "a0cb7baf39f7413c5b5bc7e2eff2bf5a070db50c5fcb8ce27cf37f408c4bbb68",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\chronos_fixed5_s42.pt": "050948d492d92a09e9a75fb5888c94cb2d9588ed69b7df8d90ac2f51b048ddc3",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\chronos_fixed5_s43.pt": "5121159377e3e99804f0a550875ff8d4c3e3bcec78131d030acbef3b2eccdd51",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\chronos_fixed5_s44.pt": "3e98fff6e7201a8fb50be7c631c0f4e669c63e71022669dfbffb296a312fabfe",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\chronos_random_plain_s42.pt": "e46a0a6b4e038d62f2728474ee5e1b81a9f01f40ecce7a116b21b5a1ab112444",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\chronos_random_plain_s43.pt": "dc5657ac6d4546beaf9fb0bbc08e181ab42c7951ee12113736a215f4ed64405b",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\chronos_random_plain_s44.pt": "645bc9ab544591b622ade2c21344dd8cbbed3cf55ed2d8b097d76cd85876edbb",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\chronos_random_fixed5_s42.pt": "1a6a85013c49a2200af325049822dacd480b311fd31344d5f59a9dd24d404869",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\chronos_random_fixed5_s43.pt": "7a20f8f0adb8868600cb3ba2d7aa819bd6a7664a9200b49b581b3fb4fdf0d99c",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\chronos_random_fixed5_s44.pt": "519f107aa16f4eb90e1163c53244b0604b407670b2d95d2d4ef241703cb0742c",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\chronos_shuffle_plain_s42.pt": "bbb7492d0a038cbdfc53cae6ba39b6b81591b24fc833d6ba29ed771cf3963186",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\chronos_shuffle_plain_s43.pt": "3cdc009516f9293a0eacd661452a68774d0ae28c5137c0ca567bad777185ebd2",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\chronos_shuffle_plain_s44.pt": "b0fc0886b05d3484a4328df18da9cd2b48a91845179ffdee0c44db1628362313",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\chronos_shuffle_fixed5_s42.pt": "93980d35f251876131c492ac81b3539280d7f0fa67e505f49f7cb33502c32a99",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\chronos_shuffle_fixed5_s43.pt": "9c0084187a86c2f0f238ec8841f16f03767d7e79010330f9aa5b7868fdbe105f",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\heads\\chronos_shuffle_fixed5_s44.pt": "a14bb45b45c56fe1bad8ba6030b761eac9f9600ced907a19752954fe8e1b39db"
+  },
+  "trace": "46cd0e828a517f1133375cd46eff657b77d9583f9033749e90be14eb3ab1d6dd"
+}

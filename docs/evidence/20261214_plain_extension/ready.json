@@ -1,0 +1,50 @@
+{
+  "arms": [
+    "BASE",
+    "TAIL",
+    "ROOT",
+    "XBUDGET",
+    "XJOINT",
+    "TREND",
+    "DEPTH",
+    "UNION",
+    "SPLIT"
+  ],
+  "spec": {
+    "arms": [
+      "BASE",
+      "TAIL",
+      "ROOT",
+      "XBUDGET",
+      "XJOINT",
+      "TREND",
+      "DEPTH",
+      "UNION",
+      "SPLIT"
+    ],
+    "head": "ROOT",
+    "extra": [],
+    "supplement": [
+      "DEPTH",
+      "UNION",
+      "SPLIT"
+    ],
+    "group": "plain",
+    "study": "plain_guard"
+  },
+  "n": 302,
+  "checks": {
+    "BASE": "cdbad487269319c441c52128cfdfe1426f805a3e390d4b94c167b6c7a5312f7d",
+    "ROOT": "13d394ea5ba3c6d44d3c50773b812f453a812ba39725261b578cf3291bcb10dd",
+    "TAIL": "17dc1fd14829f23836ef81792968fe988609d8df62eb1bcf0bd475d9419805fa",
+    "TREND": "1d18735cf9a3b6b1239ab1838b76af063796d86d0df5d4c00659f3cc4821fc29",
+    "XBUDGET": "b8f3cdbd708e742f2af228a377f8ea91a1f40a82ad2305574199c53b71b920fd",
+    "XJOINT": "6aee7d68cfc4d4c7153cd58550890a54fa1bc6dcd37db8c3d9558922a004c2a3",
+    "DEPTH": "86923bfa525509ebe1c8d29575096114a7713c22fb30f02c9dbd9557c9db5393",
+    "SPLIT": "079514dbcd2d0e9805973600fa2bdff364dcb4e2c54110b889d0e03f954559b7",
+    "UNION": "039c6c2bad1882e9f8c86d20999ff7ecfb8a2871a3094010f14a39bfea3e48bb"
+  },
+  "panel": "ec07849f8379df067a1c23efafb7edaebd324016407802acedd6dc31b01347dd",
+  "positions": "821d630359896c2dfdc9ca17711d582a3b6c027f3b8e4c2e567e708f9f9e6398",
+  "path_test": 256
+}

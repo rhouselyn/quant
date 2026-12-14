@@ -1,0 +1,16 @@
+{
+  "head": "ROOT",
+  "arms": [
+    "ROOT",
+    "XTAIL",
+    "XBUDGET",
+    "XJOINT",
+    "XTREND",
+    "XVOTE"
+  ],
+  "weights": {
+    "s42.json": "4c8e1e7611555c92d33533fc2074f4fbbc3f086de978a18de4e79c0c2273f04d",
+    "s43.json": "42c0dcb2c7d22aba4b92fce5729467efd1acd2b9ef5323ee51bd91969c921dd1",
+    "s44.json": "6a1531b40191f6938665bdabc428bdc16edb4c1c4bf55a84ebe2f1c109c157c3"
+  }
+}

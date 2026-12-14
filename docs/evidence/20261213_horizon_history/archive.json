@@ -1,0 +1,13 @@
+{
+  "allocation.csv": "9896288d71fc8aa1a99d6353398bd69103db0c9d32889fdec65f0aabf8abed6b",
+  "checks.json": "f88f3902177f80bab7ee484f0ec78823f28c1d4f08862717c77bfc2747c63f96",
+  "jobs.json": "a352b8a66a546b495bdb571fe8c942c48ccbfffff0961d4892fe79aa21c87270",
+  "lock.json": "c44acf1a9158286569534bca12495241fa563eba1fdfb5d102f6e01b211c4867",
+  "manifest.json": "c69e667ad47f3086b1082ebfd602581df55658c0c534facbf7d0aebaa207b707",
+  "ready.json": "e2a7a50a0c3389528cee38218fa080ee84a765286a1654aec90a54295f7e3953",
+  "receipts.json": "87ccd4c52d3bd6ccc7851adc5df4ee33e2ba3653097d1713abbdf9b1f8e1c388",
+  "signals.csv": "387ac2198f4306f3135ce76859f8c78950c22f500ac3e27eae843ef94646e5ae",
+  "smoke.csv": "9896288d71fc8aa1a99d6353398bd69103db0c9d32889fdec65f0aabf8abed6b",
+  "summary.json": "09fcc1ce5313ce5ef7f9459c3ead2e71dc4715a48dccecf4d394caad313c4f2f",
+  "weekly.csv": "11ffabae4a6dbdcaeb3a891a8aef9fd7bd578a7178b5678ec12fb74e4615da09"
+}

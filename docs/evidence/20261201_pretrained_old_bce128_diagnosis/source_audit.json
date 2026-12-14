@@ -1,0 +1,13 @@
+{
+  "files": {
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\vendor\\Kronos\\model\\kronos.py": "638a56e035856c600c9848b368be087cb706a61603a0790124968c95b8c69f3a",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\venv\\Lib\\site-packages\\chronos\\chronos2\\model.py": "2aaab2f90cc9bb486d69483cb1f0d11b593643ce54c97f4902958a7776905782",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\venv\\Lib\\site-packages\\chronos\\chronos2\\pipeline.py": "9fad1e4fb7251471463a40408a32d25d31b23b7afb88069911f095071b9b0599",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\abl2000_base\\config.yaml": "c440e769ae99f05059bd46c15217a65bd4be0a3dc85f167184a6d8f05d20382c"
+  },
+  "urls": [
+    "https://github.com/shiyu-coder/Kronos/blob/67b630e67f6a18c9e9be918d9b4337c960db1e9a/model/kronos.py",
+    "https://github.com/amazon-science/chronos-forecasting/blob/v2.3.2/src/chronos/chronos2/pipeline.py",
+    "https://github.com/amazon-science/chronos-forecasting/blob/v2.3.2/src/chronos/chronos2/model.py"
+  ]
+}

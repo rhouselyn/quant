@@ -1,0 +1,391 @@
+[
+  {
+    "id": "seed_cross_a001_preflight",
+    "attempt": "seed_cross-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\seed_cross_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\seed_cross_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\seed_cross_v1\\a001\\source\\run_seed_cross.py",
+        "preflight"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\seed_cross_v1\\a001\\ready.json"
+    ],
+    "needs_states": [
+      "candidate_paths_a001_report",
+      "net_hedge_a002_report",
+      "additive_weights_a001_report",
+      "daily_marks_a001_report",
+      "paired_risk_a001_report",
+      "bce_retrain_null_a002_report",
+      "matched_loss_a001_report"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "seed_cross_a001_fit_42",
+    "attempt": "seed_cross-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\seed_cross_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\seed_cross_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\seed_cross_v1\\a001\\source\\run_seed_cross.py",
+        "fit_42"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\seed_cross_v1\\a001\\fit_42.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\seed_cross_v1\\a001\\CROSS_BCE_42_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\seed_cross_v1\\a001\\CROSS_BCE_42_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\seed_cross_v1\\a001\\CROSS_BCE_42_44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\seed_cross_v1\\a001\\CROSS_ALT_42_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\seed_cross_v1\\a001\\CROSS_ALT_42_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\seed_cross_v1\\a001\\CROSS_ALT_42_44.pt"
+    ],
+    "needs_states": [
+      "seed_cross_a001_preflight"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "seed_cross_a001_fit_43",
+    "attempt": "seed_cross-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\seed_cross_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\seed_cross_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\seed_cross_v1\\a001\\source\\run_seed_cross.py",
+        "fit_43"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\seed_cross_v1\\a001\\fit_43.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\seed_cross_v1\\a001\\CROSS_BCE_43_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\seed_cross_v1\\a001\\CROSS_BCE_43_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\seed_cross_v1\\a001\\CROSS_BCE_43_44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\seed_cross_v1\\a001\\CROSS_ALT_43_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\seed_cross_v1\\a001\\CROSS_ALT_43_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\seed_cross_v1\\a001\\CROSS_ALT_43_44.pt"
+    ],
+    "needs_states": [
+      "seed_cross_a001_fit_42"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "seed_cross_a001_fit_44",
+    "attempt": "seed_cross-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\seed_cross_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\seed_cross_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\seed_cross_v1\\a001\\source\\run_seed_cross.py",
+        "fit_44"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\seed_cross_v1\\a001\\fit_44.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\seed_cross_v1\\a001\\CROSS_BCE_44_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\seed_cross_v1\\a001\\CROSS_BCE_44_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\seed_cross_v1\\a001\\CROSS_BCE_44_44.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\seed_cross_v1\\a001\\CROSS_ALT_44_42.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\seed_cross_v1\\a001\\CROSS_ALT_44_43.pt",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\seed_cross_v1\\a001\\CROSS_ALT_44_44.pt"
+    ],
+    "needs_states": [
+      "seed_cross_a001_fit_43"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "seed_cross_a001_plan",
+    "attempt": "seed_cross-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\seed_cross_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\seed_cross_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\seed_cross_v1\\a001\\source\\run_seed_cross.py",
+        "plan"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\seed_cross_v1\\a001\\validation_lock.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\seed_cross_v1\\a001\\validation_allocation.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\seed_cross_v1\\a001\\validation_intents.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\seed_cross_v1\\a001\\validation_scenarios.parquet"
+    ],
+    "needs_states": [
+      "seed_cross_a001_fit_44"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "seed_cross_a001_validation",
+    "attempt": "seed_cross-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\seed_cross_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\seed_cross_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\seed_cross_v1\\a001\\source\\run_seed_cross.py",
+        "validation"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\seed_cross_v1\\a001\\validation.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\seed_cross_v1\\a001\\choice.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\seed_cross_v1\\a001\\validation_weekly.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\seed_cross_v1\\a001\\validation_intervals.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\seed_cross_v1\\a001\\validation_years.parquet"
+    ],
+    "needs_states": [
+      "seed_cross_a001_plan"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "seed_cross_a001_conditional",
+    "attempt": "seed_cross-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\seed_cross_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\seed_cross_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\seed_cross_v1\\a001\\source\\run_seed_cross.py",
+        "conditional"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\seed_cross_v1\\a001\\test_lock.json"
+    ],
+    "needs_states": [
+      "seed_cross_a001_validation"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "seed_cross_a001_history",
+    "attempt": "seed_cross-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\seed_cross_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\seed_cross_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\seed_cross_v1\\a001\\source\\run_seed_cross.py",
+        "history"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\seed_cross_v1\\a001\\test.json"
+    ],
+    "needs_states": [
+      "seed_cross_a001_conditional"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "seed_cross_a001_contrast_validation",
+    "attempt": "seed_cross-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\seed_cross_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\seed_cross_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\seed_cross_v1\\a001\\source\\run_seed_cross.py",
+        "contrast_validation"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\seed_cross_v1\\a001\\validation_diagnosis.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\seed_cross_v1\\a001\\validation_detail.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\seed_cross_v1\\a001\\validation_permutations.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\seed_cross_v1\\a001\\validation_events.parquet"
+    ],
+    "needs_states": [
+      "seed_cross_a001_history"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "seed_cross_a001_contrast_test",
+    "attempt": "seed_cross-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\seed_cross_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\seed_cross_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\seed_cross_v1\\a001\\source\\run_seed_cross.py",
+        "contrast_test"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\seed_cross_v1\\a001\\test_diagnosis.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\seed_cross_v1\\a001\\test_detail.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\seed_cross_v1\\a001\\test_permutations.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\seed_cross_v1\\a001\\test_events.parquet"
+    ],
+    "needs_states": [
+      "seed_cross_a001_contrast_validation"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "seed_cross_a001_report",
+    "attempt": "seed_cross-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\seed_cross_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\seed_cross_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\seed_cross_v1\\a001\\source\\run_seed_cross.py",
+        "report"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\seed_cross_v1\\a001\\summary.json"
+    ],
+    "needs_states": [
+      "seed_cross_a001_contrast_test"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  }
+]

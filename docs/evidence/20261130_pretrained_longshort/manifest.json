@@ -1,0 +1,23 @@
+{
+  "id": "pretrained-longshort",
+  "status": "complete",
+  "files": {
+    "acceptance.json": "4d71f66012e895a66c79f949b38c6af0c1f21701177c329739bc4580a7b223a4",
+    "complete.json": "d986e47e8774f01937d776e99e9911943b6c543a012ebfaddc5395126023f33e",
+    "constant_probability_diagnostic.json": "a297a841083f9126f04802922991bab232284f040ae40b3d9709313344f6b90b",
+    "cuts.csv": "8f6b064060ad675b1c28aff2755f138c2e9a02150bfa41061ea6470f1c765352",
+    "independent_acceptance.json": "38af15c9fdbb75269cdd299981c8926c0bd1c4134cb96c75a86c4b402b554730",
+    "independent_audit_source.txt": "1ca416c3bd8158b2d02dc8e8371502d3aefdab3a406ec03aa3218216ff3be60e",
+    "input_manifest.json": "033130189f161b3f34dd0f4dc47f940eb5707e84b2bdf76220c975becb3dda3c",
+    "metrics.csv": "88b24d5434a2a4f03305a21156ce57f57af25d51d544fa05582576a669e6df09",
+    "paired.csv": "cc2550ce0c44b4d86b318bb6ba096ef4add776b457f84d589c8c6237738b67c2",
+    "post_cutoff_quality.csv": "7315647c88c1b5c86d2784fe841c0e61182fbd8d9e3c940bcf9e6a68f6ca83c5",
+    "quality.csv": "36bcb2faba7b2f62fdb7df4ccc8e065a00e4dbe652d12ddbb6d56a1313160fb7",
+    "rope_recovery_transition.json": "d3238cce9dae9ab14318b4d70b990471b4eba3b1868b2ecd1939b824dde90839",
+    "rule_lock.json": "25e2bb6385f804f7aad74406315ef495bdc952a953539f0a9f7412cdc6c67dc5",
+    "validation_lock.json": "de2f4b986ec67a3919e23776dd2fe93b78533bee5f8579046bf06057de0179a6",
+    "windows.json": "03fde812cbd948e0752c8381a96388fec21fe82e3b8b54db36fe5e9f72e25ec8",
+    "yearly.csv": "9287ed44273ffe6b85623a26c1a654d29be776cca9973be648ecf12c0147aade"
+  },
+  "raw_data_and_weights": "local only; offsite backup unverified"
+}

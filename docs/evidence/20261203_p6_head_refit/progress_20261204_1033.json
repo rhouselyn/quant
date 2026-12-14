@@ -1,0 +1,581 @@
+{
+  "as_of": "2026-12-04T10:30:46+08:00",
+  "counts": {
+    "done": 27,
+    "not_started": 24,
+    "waiting_gpu": 11
+  },
+  "model_checks": {
+    "prefix_models": 18,
+    "reranker_heads": 16,
+    "bce_heads": 3
+  },
+  "states": [
+    {
+      "id": "p6_head_refit_a001_preflight_cpu",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "child": {
+        "pid": 26564,
+        "create_time": 1796278013.2234664
+      },
+      "finished_at": 1796278079.8868766
+    },
+    {
+      "id": "p6_head_refit_a001_preflight_cuda",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "child": null,
+      "finished_at": 1796278159.4947455
+    },
+    {
+      "id": "p6_head_refit_a001_prefix_M30_42",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "child": {
+        "pid": 25492,
+        "create_time": 1796339130.9501836
+      },
+      "finished_at": 1796341990.6166
+    },
+    {
+      "id": "p6_head_refit_a001_linear_M30_42",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "child": {
+        "pid": 28384,
+        "create_time": 1796342005.6412396
+      },
+      "finished_at": 1796342253.691782
+    },
+    {
+      "id": "p6_head_refit_a001_prefix_M30_43",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "child": {
+        "pid": 35660,
+        "create_time": 1796342269.9631085
+      },
+      "finished_at": 1796345135.1878836
+    },
+    {
+      "id": "p6_head_refit_a001_linear_M30_43",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "child": {
+        "pid": 24384,
+        "create_time": 1796345151.4365387
+      },
+      "finished_at": 1796345395.5284462
+    },
+    {
+      "id": "p6_head_refit_a001_prefix_M30_44",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "child": {
+        "pid": 18028,
+        "create_time": 1796345405.9629335
+      },
+      "finished_at": 1796348261.32223
+    },
+    {
+      "id": "p6_head_refit_a001_linear_M30_44",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "child": {
+        "pid": 25408,
+        "create_time": 1796348277.1905384
+      },
+      "finished_at": 1796348520.766333
+    },
+    {
+      "id": "p6_head_refit_a001_prefix_M30_45",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "child": {
+        "pid": 12156,
+        "create_time": 1796348530.945334
+      },
+      "finished_at": 1796350882.7191923
+    },
+    {
+      "id": "p6_head_refit_a001_linear_M30_45",
+      "state": "not_started",
+      "exit_codes": null,
+      "child": null,
+      "finished_at": null
+    },
+    {
+      "id": "p6_head_refit_a001_prefix_M30_46",
+      "state": "waiting_gpu",
+      "exit_codes": null,
+      "child": null,
+      "finished_at": null
+    },
+    {
+      "id": "p6_head_refit_a001_linear_M30_46",
+      "state": "not_started",
+      "exit_codes": null,
+      "child": null,
+      "finished_at": null
+    },
+    {
+      "id": "p6_head_refit_a001_cache_M30",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "child": {
+        "pid": 5736,
+        "create_time": 1796279250.7993956
+      },
+      "finished_at": 1796284338.358867
+    },
+    {
+      "id": "p6_head_refit_a001_baskets_M30",
+      "state": "not_started",
+      "exit_codes": null,
+      "child": null,
+      "finished_at": null
+    },
+    {
+      "id": "p6_head_refit_a001_bce_M30",
+      "state": "not_started",
+      "exit_codes": null,
+      "child": null,
+      "finished_at": null
+    },
+    {
+      "id": "p6_head_refit_a001_prefix_SECTOR_42",
+      "state": "waiting_gpu",
+      "exit_codes": null,
+      "child": null,
+      "finished_at": null
+    },
+    {
+      "id": "p6_head_refit_a001_linear_SECTOR_42",
+      "state": "not_started",
+      "exit_codes": null,
+      "child": null,
+      "finished_at": null
+    },
+    {
+      "id": "p6_head_refit_a001_prefix_SECTOR_43",
+      "state": "waiting_gpu",
+      "exit_codes": null,
+      "child": null,
+      "finished_at": null
+    },
+    {
+      "id": "p6_head_refit_a001_linear_SECTOR_43",
+      "state": "not_started",
+      "exit_codes": null,
+      "child": null,
+      "finished_at": null
+    },
+    {
+      "id": "p6_head_refit_a001_prefix_SECTOR_44",
+      "state": "waiting_gpu",
+      "exit_codes": null,
+      "child": null,
+      "finished_at": null
+    },
+    {
+      "id": "p6_head_refit_a001_linear_SECTOR_44",
+      "state": "not_started",
+      "exit_codes": null,
+      "child": null,
+      "finished_at": null
+    },
+    {
+      "id": "p6_head_refit_a001_prefix_SECTOR_45",
+      "state": "waiting_gpu",
+      "exit_codes": null,
+      "child": null,
+      "finished_at": null
+    },
+    {
+      "id": "p6_head_refit_a001_linear_SECTOR_45",
+      "state": "not_started",
+      "exit_codes": null,
+      "child": null,
+      "finished_at": null
+    },
+    {
+      "id": "p6_head_refit_a001_prefix_SECTOR_46",
+      "state": "waiting_gpu",
+      "exit_codes": null,
+      "child": null,
+      "finished_at": null
+    },
+    {
+      "id": "p6_head_refit_a001_linear_SECTOR_46",
+      "state": "not_started",
+      "exit_codes": null,
+      "child": null,
+      "finished_at": null
+    },
+    {
+      "id": "p6_head_refit_a001_cache_SECTOR",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "child": {
+        "pid": 19284,
+        "create_time": 1796296142.947688
+      },
+      "finished_at": 1796297411.6282313
+    },
+    {
+      "id": "p6_head_refit_a001_baskets_SECTOR",
+      "state": "not_started",
+      "exit_codes": null,
+      "child": null,
+      "finished_at": null
+    },
+    {
+      "id": "p6_head_refit_a001_bce_SECTOR",
+      "state": "not_started",
+      "exit_codes": null,
+      "child": null,
+      "finished_at": null
+    },
+    {
+      "id": "p6_head_refit_a001_prefix_RELATIVE_42",
+      "state": "waiting_gpu",
+      "exit_codes": null,
+      "child": null,
+      "finished_at": null
+    },
+    {
+      "id": "p6_head_refit_a001_linear_RELATIVE_42",
+      "state": "not_started",
+      "exit_codes": null,
+      "child": null,
+      "finished_at": null
+    },
+    {
+      "id": "p6_head_refit_a001_prefix_RELATIVE_43",
+      "state": "waiting_gpu",
+      "exit_codes": null,
+      "child": null,
+      "finished_at": null
+    },
+    {
+      "id": "p6_head_refit_a001_linear_RELATIVE_43",
+      "state": "not_started",
+      "exit_codes": null,
+      "child": null,
+      "finished_at": null
+    },
+    {
+      "id": "p6_head_refit_a001_prefix_RELATIVE_44",
+      "state": "waiting_gpu",
+      "exit_codes": null,
+      "child": null,
+      "finished_at": null
+    },
+    {
+      "id": "p6_head_refit_a001_linear_RELATIVE_44",
+      "state": "not_started",
+      "exit_codes": null,
+      "child": null,
+      "finished_at": null
+    },
+    {
+      "id": "p6_head_refit_a001_prefix_RELATIVE_45",
+      "state": "waiting_gpu",
+      "exit_codes": null,
+      "child": null,
+      "finished_at": null
+    },
+    {
+      "id": "p6_head_refit_a001_linear_RELATIVE_45",
+      "state": "not_started",
+      "exit_codes": null,
+      "child": null,
+      "finished_at": null
+    },
+    {
+      "id": "p6_head_refit_a001_prefix_RELATIVE_46",
+      "state": "waiting_gpu",
+      "exit_codes": null,
+      "child": null,
+      "finished_at": null
+    },
+    {
+      "id": "p6_head_refit_a001_linear_RELATIVE_46",
+      "state": "not_started",
+      "exit_codes": null,
+      "child": null,
+      "finished_at": null
+    },
+    {
+      "id": "p6_head_refit_a001_cache_RELATIVE",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "child": {
+        "pid": 29564,
+        "create_time": 1796284639.616092
+      },
+      "finished_at": 1796285152.6444345
+    },
+    {
+      "id": "p6_head_refit_a001_baskets_RELATIVE",
+      "state": "not_started",
+      "exit_codes": null,
+      "child": null,
+      "finished_at": null
+    },
+    {
+      "id": "p6_head_refit_a001_bce_RELATIVE",
+      "state": "not_started",
+      "exit_codes": null,
+      "child": null,
+      "finished_at": null
+    },
+    {
+      "id": "p6_head_refit_a001_prefix_BETA_42",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "child": {
+        "pid": 39368,
+        "create_time": 1796298219.3760242
+      },
+      "finished_at": 1796301049.914814
+    },
+    {
+      "id": "p6_head_refit_a001_linear_BETA_42",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "child": {
+        "pid": 4404,
+        "create_time": 1796305519.8365664
+      },
+      "finished_at": 1796305724.6007087
+    },
+    {
+      "id": "p6_head_refit_a001_prefix_BETA_43",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "child": {
+        "pid": 29568,
+        "create_time": 1796305737.5378056
+      },
+      "finished_at": 1796308567.3034317
+    },
+    {
+      "id": "p6_head_refit_a001_linear_BETA_43",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "child": {
+        "pid": 12440,
+        "create_time": 1796317483.7515123
+      },
+      "finished_at": 1796317718.4725943
+    },
+    {
+      "id": "p6_head_refit_a001_prefix_BETA_44",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "child": null,
+      "finished_at": 1796332257.4193869
+    },
+    {
+      "id": "p6_head_refit_a001_linear_BETA_44",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "child": {
+        "pid": 11224,
+        "create_time": 1796332273.459004
+      },
+      "finished_at": 1796332533.6590848
+    },
+    {
+      "id": "p6_head_refit_a001_prefix_BETA_45",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "child": {
+        "pid": 38496,
+        "create_time": 1796332550.3537033
+      },
+      "finished_at": 1796335424.1944606
+    },
+    {
+      "id": "p6_head_refit_a001_linear_BETA_45",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "child": {
+        "pid": 13092,
+        "create_time": 1796335441.1801498
+      },
+      "finished_at": 1796335701.658379
+    },
+    {
+      "id": "p6_head_refit_a001_prefix_BETA_46",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "child": {
+        "pid": 36600,
+        "create_time": 1796335716.8889546
+      },
+      "finished_at": 1796338581.3558156
+    },
+    {
+      "id": "p6_head_refit_a001_linear_BETA_46",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "child": {
+        "pid": 31152,
+        "create_time": 1796338597.4668608
+      },
+      "finished_at": 1796338845.4665117
+    },
+    {
+      "id": "p6_head_refit_a001_cache_BETA",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "child": {
+        "pid": 8876,
+        "create_time": 1796278376.5220547
+      },
+      "finished_at": 1796279039.4595795
+    },
+    {
+      "id": "p6_head_refit_a001_baskets_BETA",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "child": {
+        "pid": 32544,
+        "create_time": 1796338856.146283
+      },
+      "finished_at": 1796339076.513011
+    },
+    {
+      "id": "p6_head_refit_a001_bce_BETA",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "child": {
+        "pid": 12388,
+        "create_time": 1796339089.2819529
+      },
+      "finished_at": 1796339121.4951394
+    },
+    {
+      "id": "p6_head_refit_a001_cache_BASE",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "child": {
+        "pid": 18832,
+        "create_time": 1796278169.656746
+      },
+      "finished_at": 1796278222.9852839
+    },
+    {
+      "id": "p6_head_refit_a001_baskets_BASE",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "child": {
+        "pid": 21708,
+        "create_time": 1796278233.1215098
+      },
+      "finished_at": 1796278367.7779834
+    },
+    {
+      "id": "p6_head_refit_a001_locks",
+      "state": "not_started",
+      "exit_codes": null,
+      "child": null,
+      "finished_at": null
+    },
+    {
+      "id": "p6_head_refit_a001_history_cache_M30",
+      "state": "not_started",
+      "exit_codes": null,
+      "child": null,
+      "finished_at": null
+    },
+    {
+      "id": "p6_head_refit_a001_history_cache_SECTOR",
+      "state": "not_started",
+      "exit_codes": null,
+      "child": null,
+      "finished_at": null
+    },
+    {
+      "id": "p6_head_refit_a001_history_cache_RELATIVE",
+      "state": "not_started",
+      "exit_codes": null,
+      "child": null,
+      "finished_at": null
+    },
+    {
+      "id": "p6_head_refit_a001_history_cache_BETA",
+      "state": "not_started",
+      "exit_codes": null,
+      "child": null,
+      "finished_at": null
+    },
+    {
+      "id": "p6_head_refit_a001_report",
+      "state": "not_started",
+      "exit_codes": null,
+      "child": null,
+      "finished_at": null
+    }
+  ],
+  "final_report_exists": false,
+  "remaining_estimate": "11 prefix pairs × about47min +12 scalar pairs × about4min + downstream, about9–11 active hours, other queue/sleep extra",
+  "correction": "Previous23:03 estimate of78min per scalar pair and40h total used log intervals that included queue time. Actual job start/finish receipts give3.4–4.3min per scalar pair."
+}

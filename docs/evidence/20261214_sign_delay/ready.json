@@ -1,0 +1,11 @@
+{
+  "parents": {
+    "DELAY": "SPLIT",
+    "HALFSTEP": "SPLIT",
+    "FDELAY": "FLAT",
+    "FHALFSTEP": "FLAT"
+  },
+  "inputs": 752,
+  "omissions": 50,
+  "reset": true
+}

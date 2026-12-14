@@ -1,0 +1,12 @@
+{
+  "arms": [
+    "REAL",
+    "TRACE"
+  ],
+  "files": {
+    "fit.json": "7b419147bae0ad0b32917c0631e4b6f86a205dff56ac580a51a595b8c587ebb4",
+    "test_allocation.parquet": "448e469f3cd656d6b778cd2808731c43a59852d110f09244b2f22f924f35d108",
+    "test_weights.parquet": "0e3ef3b7185f6fea98176df613b0709f6c0c1832156247df37dbaa4d47f2e430",
+    "test_terms.parquet": "bec304dccd1c760692b38a9cbdc4f30f57461d910ed4aa1b52d1698c5adbb6f8"
+  }
+}

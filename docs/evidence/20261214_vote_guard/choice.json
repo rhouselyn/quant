@@ -1,0 +1,14 @@
+{
+  "selected": [
+    "EQUAL",
+    "W5",
+    "M1",
+    "W4",
+    "W1"
+  ],
+  "files": {
+    "validation_lock.json": "56360044f06dc3fc0bcc2f2b93974cbaab92e4f43bdea98fc018bc46ada5626c",
+    "validation_weekly.parquet": "aabc6fbaca5e58441cad79ee97682f4b730f17c70a0b19cea330d948fb34baf0",
+    "validation.json": "123c44e00dbc7f62849b0dfc2d53647c735ac86eaa9dbf5d8ec13f577ba1c03f"
+  }
+}

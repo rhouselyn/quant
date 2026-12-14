@@ -1,0 +1,9 @@
+{
+  "checked_at": "2026-12-04T03:06:11.541200+08:00",
+  "write_guard": "9 active manifests checked before edits, all write targets outside frozen members",
+  "tests": "11 passed in 20.06s",
+  "parent": "payoff_gate_v1/a002",
+  "retrain": false,
+  "rule": "argmax; tie order loss/gain/mixed",
+  "jobs": "C:\\Users\\14815\\Projects\\quant\\outputs\\payoff_argmax_v1\\a001\\jobs.json"
+}

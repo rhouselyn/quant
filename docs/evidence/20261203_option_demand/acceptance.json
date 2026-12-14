@@ -1,0 +1,28 @@
+{
+  "weekly_rows": 2120,
+  "max_abs_error": 2.6645352591003757e-15,
+  "manifest_sha": "9bdac59d5dea5497fba606293e226ce2e2e14ddb3e3b42d6d99c233e29e08e59",
+  "complete_sha": "7cf426595a417b3d18928f5618d9204cfb4d616e28b5be6af25b84310998fc99",
+  "selection": {
+    "selected": "BASE",
+    "eligible": [],
+    "metrics": "86f4c04553cfcb0980dd5fcecd28906126023cd7ba59f5573436d9469e9eaaed",
+    "fit": "c3602fcc01d78fa46e0f01d4f706e705e8dfdef8f703e564ccf36324ff304856"
+  },
+  "result": {
+    "selected": "BASE",
+    "historical_gate": false,
+    "files": {
+      "fit.json": "c3602fcc01d78fa46e0f01d4f706e705e8dfdef8f703e564ccf36324ff304856",
+      "option_counts.parquet": "30fe9c37ce80344d9d17670f0f17c3f353231e972171ddf07c44d4a8c16b6316",
+      "selection.json": "9148db5b38099ed2800e3d99ea5ef99196a01a805708b76cda6470ac88cdbe2f",
+      "test_events.parquet": "9df9aaad30f998bf220c1cb37225a59530cc967cc92a05838769517f8b86b729",
+      "test_metrics.csv": "477dcb5d12a1b25e9153661710749d2bb97541ba6ce032efc3d56793e0d4d344",
+      "test_weeks.parquet": "31af15cde26e67f94032c7099c3ebe042219eeb153555107e4207e825684fa90",
+      "validation_events.parquet": "bba8a8f727420ee68973ac7550079f50b4737cb07b5748f2b11f50e72070285d",
+      "validation_metrics.csv": "86f4c04553cfcb0980dd5fcecd28906126023cd7ba59f5573436d9469e9eaaed",
+      "validation_signals.csv": "d4e8c541805ff08a012c977d51756a7989911ed418407e90b89de8adce44d910",
+      "validation_weeks.parquet": "e256d326e81d126f8611e584b26467a8e9eff1f9bec002105585fd5e2e9613ed"
+    }
+  }
+}

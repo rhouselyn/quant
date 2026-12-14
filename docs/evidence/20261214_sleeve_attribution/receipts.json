@@ -1,0 +1,72 @@
+{
+  "sleeve_attribution_a001_preflight": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797210608.074211,
+      "job_digest": "4b4f11d05a4f18eb030b5e143e17993279aced754ee3038b525f270c7852c6b6"
+    },
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "duration": 4.777
+  },
+  "sleeve_attribution_a001_lock_validation": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797210617.9275334,
+      "job_digest": "eca6e60416d98d1d224a051d9b2a10b90fc60d5ba32834500de6a1c922a07bd9"
+    },
+    "log_hash": "f9b24d17f4fed5b6797b3981d656bb62656ea5d88887125f69f47c9c488bfdda",
+    "duration": 4.233
+  },
+  "sleeve_attribution_a001_lock_test": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797210628.9797928,
+      "job_digest": "bdc1ed32b055fb385f0e2b35909d387bc2117430833114328041af8728429ee4"
+    },
+    "log_hash": "23ced5abbbac8234892153f88be1d1aec0d7248e0d109df5faaefacf041a63a4",
+    "duration": 6.337
+  },
+  "sleeve_attribution_a001_price_153": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797210667.8343172,
+      "job_digest": "72fa4861e4d4c814634fb6a8c0e59fddc0ab712d12d4e22b63b1a1824ff66512"
+    },
+    "log_hash": "f3379efb461270a59e4ab699897340fc20a06e49b913c94937b7b3cefab0537e",
+    "duration": 34.368
+  },
+  "sleeve_attribution_a001_price_295": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797210731.1628015,
+      "job_digest": "fe8700eddc2c2b163e34f2e05f8b0bfc2a9ab667e81ec1d73b5a8f98dab982ad"
+    },
+    "log_hash": "0c7b89d226647438f3e42628cde7e982ed881c3ff14b240489d72cf0268957d4",
+    "duration": 58.961
+  },
+  "sleeve_attribution_a001_price_255": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797210792.7584271,
+      "job_digest": "cb77c48cd310813b395681c023e01c6fb4de66a6357601bde19bc191a9c0129e"
+    },
+    "log_hash": "2106f810bee9ef2fc275d0778660900884059bbda36bf6114d1817fa767a9e98",
+    "duration": 56.421
+  },
+  "sleeve_attribution_a001_report": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797210804.0856426,
+      "job_digest": "789f3118527570815ace7436a6ef11021fb0701ec38b916804f133fe00e6eb09"
+    },
+    "log_hash": "7b0baa168baf79f4438740d0766059c7bb58d1223727da953aeba01efc1907c8",
+    "duration": 6.476
+  }
+}

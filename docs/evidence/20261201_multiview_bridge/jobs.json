@@ -1,0 +1,1170 @@
+{
+  "attempt": "a003",
+  "jobs": [
+    {
+      "id": "multiview_a003_preflight",
+      "attempt": "multiview-a003",
+      "priority": 10,
+      "resource": "cpu",
+      "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\source",
+      "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\input_manifest.json",
+      "resume_safe": true,
+      "commands": [
+        [
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\venv\\Scripts\\python.exe",
+          "-B",
+          "-u",
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\source\\scripts\\run_multiview_bridge.py",
+          "preflight"
+        ]
+      ],
+      "outputs": [
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\preflight_cpu.json"
+      ],
+      "needs_states": [],
+      "order_after_paths": [],
+      "env": {
+        "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+        "USE_TF": "0",
+        "USE_FLAX": "0",
+        "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      }
+    },
+    {
+      "id": "multiview_a003_data",
+      "attempt": "multiview-a003",
+      "priority": 20,
+      "resource": "cpu",
+      "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\source",
+      "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\input_manifest.json",
+      "resume_safe": true,
+      "commands": [
+        [
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\venv\\Scripts\\python.exe",
+          "-B",
+          "-u",
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\source\\scripts\\run_multiview_bridge.py",
+          "data"
+        ]
+      ],
+      "outputs": [
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\data_complete.json"
+      ],
+      "needs_states": [
+        "multiview_a003_preflight"
+      ],
+      "order_after_paths": [],
+      "env": {
+        "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+        "USE_TF": "0",
+        "USE_FLAX": "0",
+        "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      }
+    },
+    {
+      "id": "multiview_a003_FREE_K_42",
+      "attempt": "multiview-a003",
+      "priority": 30,
+      "resource": "cpu",
+      "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\source",
+      "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\input_manifest.json",
+      "resume_safe": true,
+      "commands": [
+        [
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\venv\\Scripts\\python.exe",
+          "-B",
+          "-u",
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\source\\scripts\\run_multiview_bridge.py",
+          "train",
+          "--arm",
+          "FREE_K",
+          "--seed",
+          "42"
+        ]
+      ],
+      "outputs": [
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\heads\\FREE_K_s42.json"
+      ],
+      "needs_states": [
+        "multiview_a003_data"
+      ],
+      "order_after_paths": [],
+      "env": {
+        "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+        "USE_TF": "0",
+        "USE_FLAX": "0",
+        "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      }
+    },
+    {
+      "id": "multiview_a003_FREE_K_43",
+      "attempt": "multiview-a003",
+      "priority": 30,
+      "resource": "cpu",
+      "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\source",
+      "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\input_manifest.json",
+      "resume_safe": true,
+      "commands": [
+        [
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\venv\\Scripts\\python.exe",
+          "-B",
+          "-u",
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\source\\scripts\\run_multiview_bridge.py",
+          "train",
+          "--arm",
+          "FREE_K",
+          "--seed",
+          "43"
+        ]
+      ],
+      "outputs": [
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\heads\\FREE_K_s43.json"
+      ],
+      "needs_states": [
+        "multiview_a003_data"
+      ],
+      "order_after_paths": [],
+      "env": {
+        "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+        "USE_TF": "0",
+        "USE_FLAX": "0",
+        "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      }
+    },
+    {
+      "id": "multiview_a003_FREE_K_44",
+      "attempt": "multiview-a003",
+      "priority": 30,
+      "resource": "cpu",
+      "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\source",
+      "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\input_manifest.json",
+      "resume_safe": true,
+      "commands": [
+        [
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\venv\\Scripts\\python.exe",
+          "-B",
+          "-u",
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\source\\scripts\\run_multiview_bridge.py",
+          "train",
+          "--arm",
+          "FREE_K",
+          "--seed",
+          "44"
+        ]
+      ],
+      "outputs": [
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\heads\\FREE_K_s44.json"
+      ],
+      "needs_states": [
+        "multiview_a003_data"
+      ],
+      "order_after_paths": [],
+      "env": {
+        "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+        "USE_TF": "0",
+        "USE_FLAX": "0",
+        "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      }
+    },
+    {
+      "id": "multiview_a003_FREE_C_42",
+      "attempt": "multiview-a003",
+      "priority": 30,
+      "resource": "cpu",
+      "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\source",
+      "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\input_manifest.json",
+      "resume_safe": true,
+      "commands": [
+        [
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\venv\\Scripts\\python.exe",
+          "-B",
+          "-u",
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\source\\scripts\\run_multiview_bridge.py",
+          "train",
+          "--arm",
+          "FREE_C",
+          "--seed",
+          "42"
+        ]
+      ],
+      "outputs": [
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\heads\\FREE_C_s42.json"
+      ],
+      "needs_states": [
+        "multiview_a003_data"
+      ],
+      "order_after_paths": [],
+      "env": {
+        "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+        "USE_TF": "0",
+        "USE_FLAX": "0",
+        "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      }
+    },
+    {
+      "id": "multiview_a003_FREE_C_43",
+      "attempt": "multiview-a003",
+      "priority": 30,
+      "resource": "cpu",
+      "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\source",
+      "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\input_manifest.json",
+      "resume_safe": true,
+      "commands": [
+        [
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\venv\\Scripts\\python.exe",
+          "-B",
+          "-u",
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\source\\scripts\\run_multiview_bridge.py",
+          "train",
+          "--arm",
+          "FREE_C",
+          "--seed",
+          "43"
+        ]
+      ],
+      "outputs": [
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\heads\\FREE_C_s43.json"
+      ],
+      "needs_states": [
+        "multiview_a003_data"
+      ],
+      "order_after_paths": [],
+      "env": {
+        "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+        "USE_TF": "0",
+        "USE_FLAX": "0",
+        "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      }
+    },
+    {
+      "id": "multiview_a003_FREE_C_44",
+      "attempt": "multiview-a003",
+      "priority": 30,
+      "resource": "cpu",
+      "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\source",
+      "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\input_manifest.json",
+      "resume_safe": true,
+      "commands": [
+        [
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\venv\\Scripts\\python.exe",
+          "-B",
+          "-u",
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\source\\scripts\\run_multiview_bridge.py",
+          "train",
+          "--arm",
+          "FREE_C",
+          "--seed",
+          "44"
+        ]
+      ],
+      "outputs": [
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\heads\\FREE_C_s44.json"
+      ],
+      "needs_states": [
+        "multiview_a003_data"
+      ],
+      "order_after_paths": [],
+      "env": {
+        "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+        "USE_TF": "0",
+        "USE_FLAX": "0",
+        "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      }
+    },
+    {
+      "id": "multiview_a003_STATE_42",
+      "attempt": "multiview-a003",
+      "priority": 30,
+      "resource": "cpu",
+      "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\source",
+      "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\input_manifest.json",
+      "resume_safe": true,
+      "commands": [
+        [
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\venv\\Scripts\\python.exe",
+          "-B",
+          "-u",
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\source\\scripts\\run_multiview_bridge.py",
+          "train",
+          "--arm",
+          "STATE",
+          "--seed",
+          "42"
+        ]
+      ],
+      "outputs": [
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\heads\\STATE_s42.json"
+      ],
+      "needs_states": [
+        "multiview_a003_data"
+      ],
+      "order_after_paths": [],
+      "env": {
+        "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+        "USE_TF": "0",
+        "USE_FLAX": "0",
+        "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      }
+    },
+    {
+      "id": "multiview_a003_STATE_43",
+      "attempt": "multiview-a003",
+      "priority": 30,
+      "resource": "cpu",
+      "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\source",
+      "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\input_manifest.json",
+      "resume_safe": true,
+      "commands": [
+        [
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\venv\\Scripts\\python.exe",
+          "-B",
+          "-u",
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\source\\scripts\\run_multiview_bridge.py",
+          "train",
+          "--arm",
+          "STATE",
+          "--seed",
+          "43"
+        ]
+      ],
+      "outputs": [
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\heads\\STATE_s43.json"
+      ],
+      "needs_states": [
+        "multiview_a003_data"
+      ],
+      "order_after_paths": [],
+      "env": {
+        "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+        "USE_TF": "0",
+        "USE_FLAX": "0",
+        "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      }
+    },
+    {
+      "id": "multiview_a003_STATE_44",
+      "attempt": "multiview-a003",
+      "priority": 30,
+      "resource": "cpu",
+      "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\source",
+      "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\input_manifest.json",
+      "resume_safe": true,
+      "commands": [
+        [
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\venv\\Scripts\\python.exe",
+          "-B",
+          "-u",
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\source\\scripts\\run_multiview_bridge.py",
+          "train",
+          "--arm",
+          "STATE",
+          "--seed",
+          "44"
+        ]
+      ],
+      "outputs": [
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\heads\\STATE_s44.json"
+      ],
+      "needs_states": [
+        "multiview_a003_data"
+      ],
+      "order_after_paths": [],
+      "env": {
+        "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+        "USE_TF": "0",
+        "USE_FLAX": "0",
+        "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      }
+    },
+    {
+      "id": "multiview_a003_BASE_STATE_42",
+      "attempt": "multiview-a003",
+      "priority": 30,
+      "resource": "cpu",
+      "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\source",
+      "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\input_manifest.json",
+      "resume_safe": true,
+      "commands": [
+        [
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\venv\\Scripts\\python.exe",
+          "-B",
+          "-u",
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\source\\scripts\\run_multiview_bridge.py",
+          "train",
+          "--arm",
+          "BASE_STATE",
+          "--seed",
+          "42"
+        ]
+      ],
+      "outputs": [
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\heads\\BASE_STATE_s42.json"
+      ],
+      "needs_states": [
+        "multiview_a003_data"
+      ],
+      "order_after_paths": [],
+      "env": {
+        "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+        "USE_TF": "0",
+        "USE_FLAX": "0",
+        "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      }
+    },
+    {
+      "id": "multiview_a003_BASE_STATE_43",
+      "attempt": "multiview-a003",
+      "priority": 30,
+      "resource": "cpu",
+      "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\source",
+      "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\input_manifest.json",
+      "resume_safe": true,
+      "commands": [
+        [
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\venv\\Scripts\\python.exe",
+          "-B",
+          "-u",
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\source\\scripts\\run_multiview_bridge.py",
+          "train",
+          "--arm",
+          "BASE_STATE",
+          "--seed",
+          "43"
+        ]
+      ],
+      "outputs": [
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\heads\\BASE_STATE_s43.json"
+      ],
+      "needs_states": [
+        "multiview_a003_data"
+      ],
+      "order_after_paths": [],
+      "env": {
+        "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+        "USE_TF": "0",
+        "USE_FLAX": "0",
+        "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      }
+    },
+    {
+      "id": "multiview_a003_BASE_STATE_44",
+      "attempt": "multiview-a003",
+      "priority": 30,
+      "resource": "cpu",
+      "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\source",
+      "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\input_manifest.json",
+      "resume_safe": true,
+      "commands": [
+        [
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\venv\\Scripts\\python.exe",
+          "-B",
+          "-u",
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\source\\scripts\\run_multiview_bridge.py",
+          "train",
+          "--arm",
+          "BASE_STATE",
+          "--seed",
+          "44"
+        ]
+      ],
+      "outputs": [
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\heads\\BASE_STATE_s44.json"
+      ],
+      "needs_states": [
+        "multiview_a003_data"
+      ],
+      "order_after_paths": [],
+      "env": {
+        "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+        "USE_TF": "0",
+        "USE_FLAX": "0",
+        "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      }
+    },
+    {
+      "id": "multiview_a003_extract",
+      "attempt": "multiview-a003",
+      "priority": 60,
+      "resource": "gpu",
+      "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\source",
+      "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\input_manifest.json",
+      "resume_safe": true,
+      "commands": [
+        [
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\venv\\Scripts\\python.exe",
+          "-B",
+          "-u",
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\source\\scripts\\run_multiview_bridge.py",
+          "extract"
+        ]
+      ],
+      "outputs": [
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\tokens_complete.json"
+      ],
+      "needs_states": [
+        "multiview_a003_data"
+      ],
+      "order_after_paths": [
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\dyt_cs_soft_industry_v1\\state.json"
+      ],
+      "env": {
+        "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+        "USE_TF": "0",
+        "USE_FLAX": "0",
+        "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      }
+    },
+    {
+      "id": "multiview_a003_cuda",
+      "attempt": "multiview-a003",
+      "priority": 70,
+      "resource": "gpu",
+      "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\source",
+      "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\input_manifest.json",
+      "resume_safe": true,
+      "commands": [
+        [
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\venv\\Scripts\\python.exe",
+          "-B",
+          "-u",
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\source\\scripts\\run_multiview_bridge.py",
+          "cuda"
+        ]
+      ],
+      "outputs": [
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\preflight_cuda.json"
+      ],
+      "needs_states": [
+        "multiview_a003_extract"
+      ],
+      "order_after_paths": [
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\dyt_cs_soft_industry_v1\\state.json"
+      ],
+      "env": {
+        "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+        "USE_TF": "0",
+        "USE_FLAX": "0",
+        "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      }
+    },
+    {
+      "id": "multiview_a003_FUSION_42",
+      "attempt": "multiview-a003",
+      "priority": 80,
+      "resource": "gpu",
+      "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\source",
+      "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\input_manifest.json",
+      "resume_safe": true,
+      "commands": [
+        [
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\venv\\Scripts\\python.exe",
+          "-B",
+          "-u",
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\source\\scripts\\run_multiview_bridge.py",
+          "train",
+          "--arm",
+          "FUSION",
+          "--seed",
+          "42",
+          "--device",
+          "cuda"
+        ]
+      ],
+      "outputs": [
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\heads\\FUSION_s42.json"
+      ],
+      "needs_states": [
+        "multiview_a003_cuda"
+      ],
+      "order_after_paths": [
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\dyt_cs_soft_industry_v1\\state.json"
+      ],
+      "env": {
+        "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+        "USE_TF": "0",
+        "USE_FLAX": "0",
+        "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      }
+    },
+    {
+      "id": "multiview_a003_FUSION_43",
+      "attempt": "multiview-a003",
+      "priority": 80,
+      "resource": "gpu",
+      "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\source",
+      "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\input_manifest.json",
+      "resume_safe": true,
+      "commands": [
+        [
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\venv\\Scripts\\python.exe",
+          "-B",
+          "-u",
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\source\\scripts\\run_multiview_bridge.py",
+          "train",
+          "--arm",
+          "FUSION",
+          "--seed",
+          "43",
+          "--device",
+          "cuda"
+        ]
+      ],
+      "outputs": [
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\heads\\FUSION_s43.json"
+      ],
+      "needs_states": [
+        "multiview_a003_cuda"
+      ],
+      "order_after_paths": [
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\dyt_cs_soft_industry_v1\\state.json"
+      ],
+      "env": {
+        "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+        "USE_TF": "0",
+        "USE_FLAX": "0",
+        "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      }
+    },
+    {
+      "id": "multiview_a003_FUSION_44",
+      "attempt": "multiview-a003",
+      "priority": 80,
+      "resource": "gpu",
+      "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\source",
+      "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\input_manifest.json",
+      "resume_safe": true,
+      "commands": [
+        [
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\venv\\Scripts\\python.exe",
+          "-B",
+          "-u",
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\source\\scripts\\run_multiview_bridge.py",
+          "train",
+          "--arm",
+          "FUSION",
+          "--seed",
+          "44",
+          "--device",
+          "cuda"
+        ]
+      ],
+      "outputs": [
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\heads\\FUSION_s44.json"
+      ],
+      "needs_states": [
+        "multiview_a003_cuda"
+      ],
+      "order_after_paths": [
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\dyt_cs_soft_industry_v1\\state.json"
+      ],
+      "env": {
+        "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+        "USE_TF": "0",
+        "USE_FLAX": "0",
+        "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      }
+    },
+    {
+      "id": "multiview_a003_NO_STATE_42",
+      "attempt": "multiview-a003",
+      "priority": 80,
+      "resource": "gpu",
+      "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\source",
+      "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\input_manifest.json",
+      "resume_safe": true,
+      "commands": [
+        [
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\venv\\Scripts\\python.exe",
+          "-B",
+          "-u",
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\source\\scripts\\run_multiview_bridge.py",
+          "train",
+          "--arm",
+          "NO_STATE",
+          "--seed",
+          "42",
+          "--device",
+          "cuda"
+        ]
+      ],
+      "outputs": [
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\heads\\NO_STATE_s42.json"
+      ],
+      "needs_states": [
+        "multiview_a003_cuda"
+      ],
+      "order_after_paths": [
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\dyt_cs_soft_industry_v1\\state.json"
+      ],
+      "env": {
+        "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+        "USE_TF": "0",
+        "USE_FLAX": "0",
+        "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      }
+    },
+    {
+      "id": "multiview_a003_NO_STATE_43",
+      "attempt": "multiview-a003",
+      "priority": 80,
+      "resource": "gpu",
+      "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\source",
+      "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\input_manifest.json",
+      "resume_safe": true,
+      "commands": [
+        [
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\venv\\Scripts\\python.exe",
+          "-B",
+          "-u",
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\source\\scripts\\run_multiview_bridge.py",
+          "train",
+          "--arm",
+          "NO_STATE",
+          "--seed",
+          "43",
+          "--device",
+          "cuda"
+        ]
+      ],
+      "outputs": [
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\heads\\NO_STATE_s43.json"
+      ],
+      "needs_states": [
+        "multiview_a003_cuda"
+      ],
+      "order_after_paths": [
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\dyt_cs_soft_industry_v1\\state.json"
+      ],
+      "env": {
+        "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+        "USE_TF": "0",
+        "USE_FLAX": "0",
+        "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      }
+    },
+    {
+      "id": "multiview_a003_NO_STATE_44",
+      "attempt": "multiview-a003",
+      "priority": 80,
+      "resource": "gpu",
+      "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\source",
+      "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\input_manifest.json",
+      "resume_safe": true,
+      "commands": [
+        [
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\venv\\Scripts\\python.exe",
+          "-B",
+          "-u",
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\source\\scripts\\run_multiview_bridge.py",
+          "train",
+          "--arm",
+          "NO_STATE",
+          "--seed",
+          "44",
+          "--device",
+          "cuda"
+        ]
+      ],
+      "outputs": [
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\heads\\NO_STATE_s44.json"
+      ],
+      "needs_states": [
+        "multiview_a003_cuda"
+      ],
+      "order_after_paths": [
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\dyt_cs_soft_industry_v1\\state.json"
+      ],
+      "env": {
+        "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+        "USE_TF": "0",
+        "USE_FLAX": "0",
+        "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      }
+    },
+    {
+      "id": "multiview_a003_MEAN_42",
+      "attempt": "multiview-a003",
+      "priority": 80,
+      "resource": "gpu",
+      "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\source",
+      "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\input_manifest.json",
+      "resume_safe": true,
+      "commands": [
+        [
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\venv\\Scripts\\python.exe",
+          "-B",
+          "-u",
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\source\\scripts\\run_multiview_bridge.py",
+          "train",
+          "--arm",
+          "MEAN",
+          "--seed",
+          "42",
+          "--device",
+          "cuda"
+        ]
+      ],
+      "outputs": [
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\heads\\MEAN_s42.json"
+      ],
+      "needs_states": [
+        "multiview_a003_cuda"
+      ],
+      "order_after_paths": [
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\dyt_cs_soft_industry_v1\\state.json"
+      ],
+      "env": {
+        "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+        "USE_TF": "0",
+        "USE_FLAX": "0",
+        "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      }
+    },
+    {
+      "id": "multiview_a003_MEAN_43",
+      "attempt": "multiview-a003",
+      "priority": 80,
+      "resource": "gpu",
+      "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\source",
+      "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\input_manifest.json",
+      "resume_safe": true,
+      "commands": [
+        [
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\venv\\Scripts\\python.exe",
+          "-B",
+          "-u",
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\source\\scripts\\run_multiview_bridge.py",
+          "train",
+          "--arm",
+          "MEAN",
+          "--seed",
+          "43",
+          "--device",
+          "cuda"
+        ]
+      ],
+      "outputs": [
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\heads\\MEAN_s43.json"
+      ],
+      "needs_states": [
+        "multiview_a003_cuda"
+      ],
+      "order_after_paths": [
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\dyt_cs_soft_industry_v1\\state.json"
+      ],
+      "env": {
+        "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+        "USE_TF": "0",
+        "USE_FLAX": "0",
+        "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      }
+    },
+    {
+      "id": "multiview_a003_MEAN_44",
+      "attempt": "multiview-a003",
+      "priority": 80,
+      "resource": "gpu",
+      "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\source",
+      "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\input_manifest.json",
+      "resume_safe": true,
+      "commands": [
+        [
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\venv\\Scripts\\python.exe",
+          "-B",
+          "-u",
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\source\\scripts\\run_multiview_bridge.py",
+          "train",
+          "--arm",
+          "MEAN",
+          "--seed",
+          "44",
+          "--device",
+          "cuda"
+        ]
+      ],
+      "outputs": [
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\heads\\MEAN_s44.json"
+      ],
+      "needs_states": [
+        "multiview_a003_cuda"
+      ],
+      "order_after_paths": [
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\dyt_cs_soft_industry_v1\\state.json"
+      ],
+      "env": {
+        "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+        "USE_TF": "0",
+        "USE_FLAX": "0",
+        "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      }
+    },
+    {
+      "id": "multiview_a003_BASE_FUSION_42",
+      "attempt": "multiview-a003",
+      "priority": 80,
+      "resource": "gpu",
+      "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\source",
+      "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\input_manifest.json",
+      "resume_safe": true,
+      "commands": [
+        [
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\venv\\Scripts\\python.exe",
+          "-B",
+          "-u",
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\source\\scripts\\run_multiview_bridge.py",
+          "train",
+          "--arm",
+          "BASE_FUSION",
+          "--seed",
+          "42",
+          "--device",
+          "cuda"
+        ]
+      ],
+      "outputs": [
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\heads\\BASE_FUSION_s42.json"
+      ],
+      "needs_states": [
+        "multiview_a003_cuda"
+      ],
+      "order_after_paths": [
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\dyt_cs_soft_industry_v1\\state.json"
+      ],
+      "env": {
+        "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+        "USE_TF": "0",
+        "USE_FLAX": "0",
+        "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      }
+    },
+    {
+      "id": "multiview_a003_BASE_FUSION_43",
+      "attempt": "multiview-a003",
+      "priority": 80,
+      "resource": "gpu",
+      "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\source",
+      "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\input_manifest.json",
+      "resume_safe": true,
+      "commands": [
+        [
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\venv\\Scripts\\python.exe",
+          "-B",
+          "-u",
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\source\\scripts\\run_multiview_bridge.py",
+          "train",
+          "--arm",
+          "BASE_FUSION",
+          "--seed",
+          "43",
+          "--device",
+          "cuda"
+        ]
+      ],
+      "outputs": [
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\heads\\BASE_FUSION_s43.json"
+      ],
+      "needs_states": [
+        "multiview_a003_cuda"
+      ],
+      "order_after_paths": [
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\dyt_cs_soft_industry_v1\\state.json"
+      ],
+      "env": {
+        "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+        "USE_TF": "0",
+        "USE_FLAX": "0",
+        "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      }
+    },
+    {
+      "id": "multiview_a003_BASE_FUSION_44",
+      "attempt": "multiview-a003",
+      "priority": 80,
+      "resource": "gpu",
+      "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\source",
+      "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\input_manifest.json",
+      "resume_safe": true,
+      "commands": [
+        [
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\venv\\Scripts\\python.exe",
+          "-B",
+          "-u",
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\source\\scripts\\run_multiview_bridge.py",
+          "train",
+          "--arm",
+          "BASE_FUSION",
+          "--seed",
+          "44",
+          "--device",
+          "cuda"
+        ]
+      ],
+      "outputs": [
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\heads\\BASE_FUSION_s44.json"
+      ],
+      "needs_states": [
+        "multiview_a003_cuda"
+      ],
+      "order_after_paths": [
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\dyt_cs_soft_industry_v1\\state.json"
+      ],
+      "env": {
+        "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+        "USE_TF": "0",
+        "USE_FLAX": "0",
+        "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      }
+    },
+    {
+      "id": "multiview_a003_lock",
+      "attempt": "multiview-a003",
+      "priority": 90,
+      "resource": "cpu",
+      "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\source",
+      "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\input_manifest.json",
+      "resume_safe": true,
+      "commands": [
+        [
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\venv\\Scripts\\python.exe",
+          "-B",
+          "-u",
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\source\\scripts\\run_multiview_bridge.py",
+          "lock"
+        ]
+      ],
+      "outputs": [
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\validation_lock.json"
+      ],
+      "needs_states": [
+        "multiview_a003_FREE_K_42",
+        "multiview_a003_FREE_K_43",
+        "multiview_a003_FREE_K_44",
+        "multiview_a003_FREE_C_42",
+        "multiview_a003_FREE_C_43",
+        "multiview_a003_FREE_C_44",
+        "multiview_a003_STATE_42",
+        "multiview_a003_STATE_43",
+        "multiview_a003_STATE_44",
+        "multiview_a003_FUSION_42",
+        "multiview_a003_FUSION_43",
+        "multiview_a003_FUSION_44",
+        "multiview_a003_NO_STATE_42",
+        "multiview_a003_NO_STATE_43",
+        "multiview_a003_NO_STATE_44",
+        "multiview_a003_MEAN_42",
+        "multiview_a003_MEAN_43",
+        "multiview_a003_MEAN_44",
+        "multiview_a003_BASE_STATE_42",
+        "multiview_a003_BASE_STATE_43",
+        "multiview_a003_BASE_STATE_44",
+        "multiview_a003_BASE_FUSION_42",
+        "multiview_a003_BASE_FUSION_43",
+        "multiview_a003_BASE_FUSION_44"
+      ],
+      "order_after_paths": [],
+      "env": {
+        "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+        "USE_TF": "0",
+        "USE_FLAX": "0",
+        "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      }
+    },
+    {
+      "id": "multiview_a003_predict",
+      "attempt": "multiview-a003",
+      "priority": 100,
+      "resource": "cpu",
+      "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\source",
+      "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\input_manifest.json",
+      "resume_safe": true,
+      "commands": [
+        [
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\venv\\Scripts\\python.exe",
+          "-B",
+          "-u",
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\source\\scripts\\run_multiview_bridge.py",
+          "predict"
+        ]
+      ],
+      "outputs": [
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\predictions_complete.json"
+      ],
+      "needs_states": [
+        "multiview_a003_lock"
+      ],
+      "order_after_paths": [],
+      "env": {
+        "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+        "USE_TF": "0",
+        "USE_FLAX": "0",
+        "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      }
+    },
+    {
+      "id": "multiview_a003_report",
+      "attempt": "multiview-a003",
+      "priority": 110,
+      "resource": "cpu",
+      "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\source",
+      "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\input_manifest.json",
+      "resume_safe": true,
+      "commands": [
+        [
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\pretrained_longshort_v1\\venv\\Scripts\\python.exe",
+          "-B",
+          "-u",
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\source\\scripts\\run_multiview_bridge.py",
+          "report"
+        ]
+      ],
+      "outputs": [
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\complete.json"
+      ],
+      "needs_states": [
+        "multiview_a003_predict"
+      ],
+      "order_after_paths": [],
+      "env": {
+        "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+        "USE_TF": "0",
+        "USE_FLAX": "0",
+        "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      }
+    }
+  ],
+  "supersedes": [
+    "a001",
+    "a002"
+  ]
+}

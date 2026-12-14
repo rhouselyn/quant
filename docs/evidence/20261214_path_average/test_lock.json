@@ -1,0 +1,10 @@
+{
+  "arms": [
+    "AVGS"
+  ],
+  "files": {
+    "test_allocation.parquet": "0a5adb647c5b073bc67225969facddd76299b2c19674845b2059c0101d1321cd",
+    "test_intents.parquet": "436e8e725b3322d725223e10c63ce7d8c55b888581f9962bd7281983758234ea",
+    "test_scenarios.parquet": "31d1301e6deaaec1f15ad1facfa9dba64621d4f3f55b155d20147600b7d24755"
+  }
+}

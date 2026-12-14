@@ -1,0 +1,7 @@
+{
+  "files": {
+    "validation_weekly.parquet": "04ff0dad55c38a69b59d616b519294cf0bc17b2d35979ec4687fcb2f07f292e3",
+    "validation_reconciliation.parquet": "9466e821c19c3301a84bdc01b800f73d405e079c7b226246c4595a798c0529fa"
+  },
+  "keys": 366
+}

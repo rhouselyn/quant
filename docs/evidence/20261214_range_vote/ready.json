@@ -1,0 +1,11 @@
+{
+  "method": {
+    "RANGE": "FLAT",
+    "R1": "W1",
+    "R4": "W4",
+    "R5": "W5",
+    "RM": "M1"
+  },
+  "matched": "0b342ef2930aedcbf1f6922024c7cf67b05de3fafc151aa39f94ab5aeb76944d",
+  "paths": 256
+}

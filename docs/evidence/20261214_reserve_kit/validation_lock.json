@@ -1,0 +1,12 @@
+{
+  "files": {
+    "validation_positions.parquet": "6ad0e80a948aecc2813d86bd9e4985df82174ed0806705edb93b23a32e19a774",
+    "validation_events.parquet": "24f44ed88560c64da2230e74a6ffcd856b61118ebf1dd54e97b963ec4a320273",
+    "cash.json": "9de0535d1d2db0fa08164d61933277df06ed5b172761227c95f8b125630082d4",
+    "first_validation.json": "4e10edb51093de18d89a38db579f2d26e2a9a1f2181bbbc8d293eef6856eaf1d",
+    "jack_extra.json": "92a9f74da0f6f24891a94218bc59223f7d26d2f88e611c2d2a3f2dd710b89647",
+    "protected_short.json": "1c218bb0b10501bdd4f0992bf8e1edc4a6ded47f39c23c4c62433f3fb6d1aaf4"
+  },
+  "positions": 133296,
+  "events": 7650
+}

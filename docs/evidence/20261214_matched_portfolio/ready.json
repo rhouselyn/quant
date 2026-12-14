@@ -1,0 +1,9 @@
+{
+  "selection": "ROOT",
+  "paths": 256,
+  "rules": [
+    "XJOINT",
+    "XTREND",
+    "XVOTE"
+  ]
+}

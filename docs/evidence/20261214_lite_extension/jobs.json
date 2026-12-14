@@ -1,0 +1,184 @@
+[
+  {
+    "id": "lite_extension_a001_preflight",
+    "attempt": "lite_extension-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\lite_extension_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\lite_extension_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\lite_extension_v1\\a001\\source\\run_lite_extension.py",
+        "preflight"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\lite_extension_v1\\a001\\positions.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\lite_extension_v1\\a001\\ready.json"
+    ],
+    "needs_states": [
+      "december_lock_a002_report",
+      "lite_lock_a001_report",
+      "lite_guard_a001_report",
+      "candidate_extension_a001_report",
+      "q1_december_a001_verify"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "lite_extension_a001_settle",
+    "attempt": "lite_extension-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\lite_extension_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\lite_extension_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\lite_extension_v1\\a001\\source\\run_lite_extension.py",
+        "settle"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\lite_extension_v1\\a001\\continuous_weekly.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\lite_extension_v1\\a001\\weekly_check.json"
+    ],
+    "needs_states": [
+      "lite_extension_a001_preflight"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "lite_extension_a001_prices",
+    "attempt": "lite_extension-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\lite_extension_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\lite_extension_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\lite_extension_v1\\a001\\source\\run_lite_extension.py",
+        "prices"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\lite_extension_v1\\a001\\marks.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\lite_extension_v1\\a001\\continuous_BASE_10.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\lite_extension_v1\\a001\\continuous_BASE_30.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\lite_extension_v1\\a001\\continuous_TAIL_10.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\lite_extension_v1\\a001\\continuous_TAIL_30.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\lite_extension_v1\\a001\\continuous_ROOT_10.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\lite_extension_v1\\a001\\continuous_ROOT_30.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\lite_extension_v1\\a001\\continuous_XBUDGET_10.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\lite_extension_v1\\a001\\continuous_XBUDGET_30.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\lite_extension_v1\\a001\\continuous_XJOINT_10.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\lite_extension_v1\\a001\\continuous_XJOINT_30.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\lite_extension_v1\\a001\\continuous_TREND_10.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\lite_extension_v1\\a001\\continuous_TREND_30.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\lite_extension_v1\\a001\\continuous_PLAIN6_10.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\lite_extension_v1\\a001\\continuous_PLAIN6_30.parquet"
+    ],
+    "needs_states": [
+      "lite_extension_a001_settle"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "lite_extension_a001_audit",
+    "attempt": "lite_extension-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\lite_extension_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\lite_extension_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\lite_extension_v1\\a001\\source\\run_lite_extension.py",
+        "audit"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\lite_extension_v1\\a001\\continuous_intervals.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\lite_extension_v1\\a001\\continuous_years.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\lite_extension_v1\\a001\\audit.json"
+    ],
+    "needs_states": [
+      "lite_extension_a001_prices"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "lite_extension_a001_report",
+    "attempt": "lite_extension-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\lite_extension_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\lite_extension_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\lite_extension_v1\\a001\\source\\run_lite_extension.py",
+        "report"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\lite_extension_v1\\a001\\summary.json"
+    ],
+    "needs_states": [
+      "lite_extension_a001_audit"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  }
+]

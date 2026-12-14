@@ -1,0 +1,39 @@
+{
+  "status": "complete",
+  "rows": 12544,
+  "files": {
+    "signals.csv": "140b17c4dd670d4cd39cebde111cee3abdd10a41e422d0ca5c23da003fc515e2",
+    "test_events.parquet": "5d2323fea09e27aecde303a1947b1ebf615f893e8d040aa80d2de5f301f4048b",
+    "test_metrics.csv": "6c8ae7d3d1f1f806ab22b708b98001af2bc8941f779712ee316d0f9511715fe7",
+    "test_weeks.parquet": "2c96166c32c180b1c5849cf1fc8ea602616d66ebd534e23e30259e69d06fe5f2",
+    "validation_events.parquet": "5df398d42b28e3ba7b2091e232a664b15638babd74e6f0590d4da45694410974",
+    "validation_metrics.csv": "8559d011ba43deff15fee3b9bfd1edfceb485d8ae2dd4edd9710575799b094f6",
+    "validation_weeks.parquet": "4b13fcae1fa95e956ec9ae04e31d10ccde92e8392fa08f10f4b46e564b6b1361"
+  },
+  "historical_gates": {
+    "M30_NN": false,
+    "SECTOR_NN": false,
+    "RELATIVE_NN": false,
+    "BETA_NN": false
+  },
+  "locks": "64c98cd15c1392128ce6da31cbbfbd245d1348be737a72111eb8138d2ef9cd0b",
+  "policies": [
+    "BASE",
+    "BASE_NATIVE",
+    "M30_OO",
+    "M30_NO",
+    "M30_NN",
+    "SECTOR_OO",
+    "SECTOR_NO",
+    "SECTOR_NN",
+    "RELATIVE_OO",
+    "RELATIVE_NO",
+    "RELATIVE_NN",
+    "BETA_OO",
+    "BETA_NO",
+    "BETA_NN"
+  ],
+  "prefixes": 40,
+  "reranker_heads": 40,
+  "bce_heads": 12
+}

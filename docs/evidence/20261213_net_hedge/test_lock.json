@@ -1,0 +1,10 @@
+{
+  "arms": [
+    "BOUND"
+  ],
+  "files": {
+    "fit.json": "f010d798286e2cb49b3d140c5daabb50acf6497fceaf1ecc29debff9f88397e2",
+    "test_allocation.parquet": "233351dbff973b35092757bd6dd57beeb78f5d0954c87bd6f84e2bb16a2b71a3",
+    "test_signals.parquet": "ccf7c458113c09ca5bddeae5e2dfde14d4b6378b1a962c08ec03b0c756ac151b"
+  }
+}

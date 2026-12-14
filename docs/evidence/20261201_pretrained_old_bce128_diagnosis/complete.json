@@ -1,0 +1,15 @@
+{
+  "status": "complete",
+  "read_only": true,
+  "heads": 12,
+  "new_optimizer_updates": 0,
+  "no_new_test_predictions": true,
+  "files": {
+    "scope.json": "191dd85a1772d11524a7e4f4a990358bc07236bbdeb47c57e4897ffa9a330075",
+    "input_manifest.json": "6a07a33db7fa65f1f32a111a8516a6e2d550c17dde6d6c6d817cb4578f97fab6",
+    "logits.csv": "30ae1da91d7814d7f99a636c60a386df2726c98e1969e4f40f23fa9e722d36c3",
+    "geometry.csv": "36b8720215767205ac4b6eec64d09687ce1d272f9d7be0d542594d37fde9c3e5",
+    "local_gradients.csv": "ed99887fcfc562ac294d46d504d106c9f62cd9eccbe3429d8591715be2c3669e",
+    "effective_maps.csv": "5cfbb516f9a521ccedad02f6e6282f0e72c6007e7556e016b3593e145146b2b9"
+  }
+}

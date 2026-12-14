@@ -322,19 +322,28 @@ class AttentionEncoder(nn.Module):
                  block_size: int = 0, block_learn: bool = False,
                  weekly_residual_width: int = 0, attn_swiglu_width: int = 0,
                  weekly_dw_kernel: int = 0, fox_forget: bool | str = False,
-                 differential_attention: bool = False, **_: object):
+                 differential_attention: bool = False,
+                 attention_sink_token: bool = False, **_: object):
         super().__init__()
+        if not isinstance(attention_sink_token, bool):
+            raise ValueError('attention_sink_token must be boolean')
         self.using_mamba = False
         self.block_size = int(block_size or 0)
         self.input_dim = int(input_dim)
         self.input_proj = nn.Sequential(nn.Linear(input_dim, d_model), nn.LayerNorm(d_model))
         self.blocks = nn.ModuleList(
             _GatedSelfAttentionBlock(d_model, n_heads, ffn_mult, dropout,
+                                     max_len=513 if attention_sink_token else 512,
                                      causal=causal,
                                      swiglu_width=int(attn_swiglu_width or 0))
             for _ in range(n_layers))
         self.norm = nn.LayerNorm(d_model)
         self.embedding = nn.Linear(d_model, embedding_dim)
+        self.sink_token = None
+        if attention_sink_token:
+            # Keep every shared parameter and later module on the baseline RNG stream.
+            with torch.random.fork_rng(devices=[]):
+                self.sink_token = nn.Parameter(torch.randn(1, 1, d_model) * .02)
         if not isinstance(differential_attention, bool):
             raise ValueError('differential_attention must be boolean')
         if differential_attention:
@@ -456,6 +465,10 @@ class AttentionEncoder(nn.Module):
             # block so both the student and the teacher read the same stem.
             signal = F.pad(h.transpose(1, 2), (self.weekly_dw.kernel_size[0] - 1, 0))
             h = h + self.weekly_dw(signal).transpose(1, 2)
+        if self.sink_token is not None:
+            h = torch.cat((self.sink_token.expand(h.shape[0], -1, -1), h), dim=1)
+            if positions is not None:
+                positions = torch.cat((positions.new_zeros(1), positions + 1))
         anchor_from = None if anchor_query_from is None else int(anchor_query_from)
         if anchor_from is not None and modulation is not None:
             raise ValueError('market modulation requires the full attention path')
@@ -496,6 +509,8 @@ class AttentionEncoder(nn.Module):
             raise ValueError('anchor query path cannot return the full sequence')
         h = self._forward_hidden(x, anchor_query_from=anchor_query_from, modulation=modulation)
         if return_sequence:
+            if self.sink_token is not None:
+                h = h[:, 1:]
             z = self.embedding(h)
             return F.normalize(z, dim=-1) if normalize else z
         z = self.embedding(h[:, -1])

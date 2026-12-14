@@ -1,0 +1,146 @@
+{
+  "checked_at": "2026-12-04T02:53:55.393064+08:00",
+  "attempt": "a002",
+  "execution_complete": true,
+  "economic_gate_passed": false,
+  "jobs": [
+    {
+      "id": "payoff_gate_a002_preflight",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796319321.418309
+    },
+    {
+      "id": "payoff_gate_a002_export_42",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796319408.7794626
+    },
+    {
+      "id": "payoff_gate_a002_export_43",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796320194.15816
+    },
+    {
+      "id": "payoff_gate_a002_export_44",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796320933.821815
+    },
+    {
+      "id": "payoff_gate_a002_export_45",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796321658.5547087
+    },
+    {
+      "id": "payoff_gate_a002_export_46",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796322390.2943957
+    },
+    {
+      "id": "payoff_gate_a002_labels",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796322839.7011962
+    },
+    {
+      "id": "payoff_gate_a002_prepare",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796322869.4019036
+    },
+    {
+      "id": "payoff_gate_a002_train_42",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796322891.2122393
+    },
+    {
+      "id": "payoff_gate_a002_train_43",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796322908.5929873
+    },
+    {
+      "id": "payoff_gate_a002_train_44",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796322923.0926762
+    },
+    {
+      "id": "payoff_gate_a002_validation",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796322947.748953
+    },
+    {
+      "id": "payoff_gate_a002_history",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796322964.8070614
+    },
+    {
+      "id": "payoff_gate_a002_report",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796322975.440121
+    }
+  ],
+  "frozen_input_files_verified": 108,
+  "manifest_sha256": "34ba206384d459fd758683fc666445a6f59214e77d083f698d6cf2d32beda0c2",
+  "published_data_hashes_verified": 22,
+  "complete_sha256": "b490a499e2009d70123d6dd2158077c04c4312389a606e60858249e3d3229133",
+  "report_sha256": "3bd681f067f10b79a6e4e0574ef4e5a1b67c9880768b8e5d4c32b1d30a25ebf3",
+  "all_required_outputs_readable": true,
+  "logs_stable": true,
+  "live_attempt_processes": [],
+  "ledger_exact_errors": {
+    "CASH": 0.0,
+    "CASH_HALF": 0.0
+  },
+  "base_both_phases_exact": true,
+  "candidate_history_not_generated": true,
+  "active_manifests_checked": 8,
+  "write_target_hits": {
+    "C:\\Users\\14815\\Projects\\quant\\docs\\INDEX.md": [],
+    "C:\\Users\\14815\\Projects\\quant\\docs\\experiment_ledger.md": [],
+    "C:\\Users\\14815\\Projects\\quant\\docs\\experiment_tree.json": [],
+    "C:\\Users\\14815\\Projects\\quant\\docs\\experiment_tree.html": [],
+    "C:\\Users\\14815\\Projects\\quant\\docs\\research_20261204_payoff_gate_status.md": [],
+    "C:\\Users\\14815\\Projects\\quant\\docs\\research_20261204_payoff_gate_results.md": [],
+    "C:\\Users\\14815\\Projects\\quant\\docs\\evidence\\20261204_payoff_gate\\acceptance.json": []
+  },
+  "new_tests_run": false,
+  "existing_tests": "18 passed; source unchanged since frozen launch"
+}

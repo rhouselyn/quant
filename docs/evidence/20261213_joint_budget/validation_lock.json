@@ -1,0 +1,11 @@
+{
+  "arms": [
+    "JOINT",
+    "LINK"
+  ],
+  "files": {
+    "validation_intents.parquet": "b398a677348247348293022518b7c0739c4bf1f8afdc7883f504702a957181bc",
+    "validation_allocation.parquet": "dd8ccc265a130b81eab93dcd6a7b5cec797b8f298bee672c5d6b8d12834fdb1b",
+    "validation_signals.parquet": "c1fbef3c0fc71dc035c488feb77f7883a241c925562872593a0a160c6d53c3c7"
+  }
+}

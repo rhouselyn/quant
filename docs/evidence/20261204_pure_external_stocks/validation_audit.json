@@ -1,0 +1,14 @@
+{
+  "weekly_rows": 4284,
+  "max_abs_error": 8.881784197001252e-16,
+  "selected": {
+    "L": null,
+    "S": null
+  },
+  "files": {
+    "selection.json": "b2b0f868aee81ae3cccc51e8716bcd1f9e4281dbab6dc200645e0c0574742ffe",
+    "validation_metrics.csv": "8d95712d52b6451462e901812b99b2eb114f9014008ca90a50748f5bea46b0e1",
+    "validation_weeks.parquet": "1537276a5e8f4fe00f85a9f566a4fe92b9a73c593ddfa009083193b2db2e5932",
+    "validation_events.parquet": "77de4b8acd7278dbdbf160ee3b2452ed5b1a3dd5a906ba732d4160277a24c62a"
+  }
+}

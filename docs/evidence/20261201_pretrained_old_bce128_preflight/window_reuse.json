@@ -1,0 +1,6 @@
+{
+  "input_manifest": "c8998eb068352ab4b27ebbaf66f343bb68e99dcfd7292c6185007ddcfa164ee7",
+  "source_input_manifest": "550cc4a551f24801bde5ff86ae008e4d0481957dd32a4e4d5d1ecebf8c06f5a2",
+  "windows_sha256": "5ff7557c83daaf21a8e26f7a0c3ea9f4cc0d29aad946d83807338071b1029b90",
+  "reason": "CUDA visibility recovery only; all source data and window code unchanged"
+}

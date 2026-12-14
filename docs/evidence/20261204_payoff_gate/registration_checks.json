@@ -1,0 +1,330 @@
+{
+  "checked_at": "2026-12-04T01:27:48.415828+08:00",
+  "central_active_jobs": [
+    {
+      "id": "m6_member_recovery_a001_FROZEN_43",
+      "state": "queued",
+      "manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\m6_member_recovery_v1\\a001\\manifest.json"
+    },
+    {
+      "id": "m6_member_recovery_a001_FROZEN_44",
+      "state": "queued",
+      "manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\m6_member_recovery_v1\\a001\\manifest.json"
+    },
+    {
+      "id": "m6_member_recovery_a001_GRU_43",
+      "state": "waiting_gpu",
+      "manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\m6_member_recovery_v1\\a001\\manifest.json"
+    },
+    {
+      "id": "m6_member_recovery_a001_GRU_44",
+      "state": "waiting_gpu",
+      "manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\m6_member_recovery_v1\\a001\\manifest.json"
+    },
+    {
+      "id": "m6_member_recovery_a001_verify",
+      "state": "queued",
+      "manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\m6_member_recovery_v1\\a001\\manifest.json"
+    },
+    {
+      "id": "p6_head_refit_a001_baskets_BETA",
+      "state": "queued",
+      "manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_head_refit_v1\\attempts\\a001\\input_manifest.json"
+    },
+    {
+      "id": "p6_head_refit_a001_baskets_M30",
+      "state": "queued",
+      "manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_head_refit_v1\\attempts\\a001\\input_manifest.json"
+    },
+    {
+      "id": "p6_head_refit_a001_baskets_RELATIVE",
+      "state": "queued",
+      "manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_head_refit_v1\\attempts\\a001\\input_manifest.json"
+    },
+    {
+      "id": "p6_head_refit_a001_baskets_SECTOR",
+      "state": "queued",
+      "manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_head_refit_v1\\attempts\\a001\\input_manifest.json"
+    },
+    {
+      "id": "p6_head_refit_a001_bce_BETA",
+      "state": "queued",
+      "manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_head_refit_v1\\attempts\\a001\\input_manifest.json"
+    },
+    {
+      "id": "p6_head_refit_a001_bce_M30",
+      "state": "queued",
+      "manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_head_refit_v1\\attempts\\a001\\input_manifest.json"
+    },
+    {
+      "id": "p6_head_refit_a001_bce_RELATIVE",
+      "state": "queued",
+      "manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_head_refit_v1\\attempts\\a001\\input_manifest.json"
+    },
+    {
+      "id": "p6_head_refit_a001_bce_SECTOR",
+      "state": "queued",
+      "manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_head_refit_v1\\attempts\\a001\\input_manifest.json"
+    },
+    {
+      "id": "p6_head_refit_a001_history_cache_BETA",
+      "state": "queued",
+      "manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_head_refit_v1\\attempts\\a001\\input_manifest.json"
+    },
+    {
+      "id": "p6_head_refit_a001_history_cache_M30",
+      "state": "queued",
+      "manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_head_refit_v1\\attempts\\a001\\input_manifest.json"
+    },
+    {
+      "id": "p6_head_refit_a001_history_cache_RELATIVE",
+      "state": "queued",
+      "manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_head_refit_v1\\attempts\\a001\\input_manifest.json"
+    },
+    {
+      "id": "p6_head_refit_a001_history_cache_SECTOR",
+      "state": "queued",
+      "manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_head_refit_v1\\attempts\\a001\\input_manifest.json"
+    },
+    {
+      "id": "p6_head_refit_a001_linear_BETA_44",
+      "state": "queued",
+      "manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_head_refit_v1\\attempts\\a001\\input_manifest.json"
+    },
+    {
+      "id": "p6_head_refit_a001_linear_BETA_45",
+      "state": "queued",
+      "manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_head_refit_v1\\attempts\\a001\\input_manifest.json"
+    },
+    {
+      "id": "p6_head_refit_a001_linear_BETA_46",
+      "state": "queued",
+      "manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_head_refit_v1\\attempts\\a001\\input_manifest.json"
+    },
+    {
+      "id": "p6_head_refit_a001_linear_M30_42",
+      "state": "queued",
+      "manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_head_refit_v1\\attempts\\a001\\input_manifest.json"
+    },
+    {
+      "id": "p6_head_refit_a001_linear_M30_43",
+      "state": "queued",
+      "manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_head_refit_v1\\attempts\\a001\\input_manifest.json"
+    },
+    {
+      "id": "p6_head_refit_a001_linear_M30_44",
+      "state": "queued",
+      "manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_head_refit_v1\\attempts\\a001\\input_manifest.json"
+    },
+    {
+      "id": "p6_head_refit_a001_linear_M30_45",
+      "state": "queued",
+      "manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_head_refit_v1\\attempts\\a001\\input_manifest.json"
+    },
+    {
+      "id": "p6_head_refit_a001_linear_M30_46",
+      "state": "queued",
+      "manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_head_refit_v1\\attempts\\a001\\input_manifest.json"
+    },
+    {
+      "id": "p6_head_refit_a001_linear_RELATIVE_42",
+      "state": "queued",
+      "manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_head_refit_v1\\attempts\\a001\\input_manifest.json"
+    },
+    {
+      "id": "p6_head_refit_a001_linear_RELATIVE_43",
+      "state": "queued",
+      "manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_head_refit_v1\\attempts\\a001\\input_manifest.json"
+    },
+    {
+      "id": "p6_head_refit_a001_linear_RELATIVE_44",
+      "state": "queued",
+      "manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_head_refit_v1\\attempts\\a001\\input_manifest.json"
+    },
+    {
+      "id": "p6_head_refit_a001_linear_RELATIVE_45",
+      "state": "queued",
+      "manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_head_refit_v1\\attempts\\a001\\input_manifest.json"
+    },
+    {
+      "id": "p6_head_refit_a001_linear_RELATIVE_46",
+      "state": "queued",
+      "manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_head_refit_v1\\attempts\\a001\\input_manifest.json"
+    },
+    {
+      "id": "p6_head_refit_a001_linear_SECTOR_42",
+      "state": "queued",
+      "manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_head_refit_v1\\attempts\\a001\\input_manifest.json"
+    },
+    {
+      "id": "p6_head_refit_a001_linear_SECTOR_43",
+      "state": "queued",
+      "manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_head_refit_v1\\attempts\\a001\\input_manifest.json"
+    },
+    {
+      "id": "p6_head_refit_a001_linear_SECTOR_44",
+      "state": "queued",
+      "manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_head_refit_v1\\attempts\\a001\\input_manifest.json"
+    },
+    {
+      "id": "p6_head_refit_a001_linear_SECTOR_45",
+      "state": "queued",
+      "manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_head_refit_v1\\attempts\\a001\\input_manifest.json"
+    },
+    {
+      "id": "p6_head_refit_a001_linear_SECTOR_46",
+      "state": "queued",
+      "manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_head_refit_v1\\attempts\\a001\\input_manifest.json"
+    },
+    {
+      "id": "p6_head_refit_a001_locks",
+      "state": "queued",
+      "manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_head_refit_v1\\attempts\\a001\\input_manifest.json"
+    },
+    {
+      "id": "p6_head_refit_a001_prefix_BETA_44",
+      "state": "waiting_gpu",
+      "manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_head_refit_v1\\attempts\\a001\\input_manifest.json"
+    },
+    {
+      "id": "p6_head_refit_a001_prefix_BETA_45",
+      "state": "waiting_gpu",
+      "manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_head_refit_v1\\attempts\\a001\\input_manifest.json"
+    },
+    {
+      "id": "p6_head_refit_a001_prefix_BETA_46",
+      "state": "waiting_gpu",
+      "manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_head_refit_v1\\attempts\\a001\\input_manifest.json"
+    },
+    {
+      "id": "p6_head_refit_a001_prefix_M30_42",
+      "state": "waiting_gpu",
+      "manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_head_refit_v1\\attempts\\a001\\input_manifest.json"
+    },
+    {
+      "id": "p6_head_refit_a001_prefix_M30_43",
+      "state": "waiting_gpu",
+      "manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_head_refit_v1\\attempts\\a001\\input_manifest.json"
+    },
+    {
+      "id": "p6_head_refit_a001_prefix_M30_44",
+      "state": "waiting_gpu",
+      "manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_head_refit_v1\\attempts\\a001\\input_manifest.json"
+    },
+    {
+      "id": "p6_head_refit_a001_prefix_M30_45",
+      "state": "waiting_gpu",
+      "manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_head_refit_v1\\attempts\\a001\\input_manifest.json"
+    },
+    {
+      "id": "p6_head_refit_a001_prefix_M30_46",
+      "state": "waiting_gpu",
+      "manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_head_refit_v1\\attempts\\a001\\input_manifest.json"
+    },
+    {
+      "id": "p6_head_refit_a001_prefix_RELATIVE_42",
+      "state": "waiting_gpu",
+      "manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_head_refit_v1\\attempts\\a001\\input_manifest.json"
+    },
+    {
+      "id": "p6_head_refit_a001_prefix_RELATIVE_43",
+      "state": "waiting_gpu",
+      "manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_head_refit_v1\\attempts\\a001\\input_manifest.json"
+    },
+    {
+      "id": "p6_head_refit_a001_prefix_RELATIVE_44",
+      "state": "waiting_gpu",
+      "manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_head_refit_v1\\attempts\\a001\\input_manifest.json"
+    },
+    {
+      "id": "p6_head_refit_a001_prefix_RELATIVE_45",
+      "state": "waiting_gpu",
+      "manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_head_refit_v1\\attempts\\a001\\input_manifest.json"
+    },
+    {
+      "id": "p6_head_refit_a001_prefix_RELATIVE_46",
+      "state": "waiting_gpu",
+      "manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_head_refit_v1\\attempts\\a001\\input_manifest.json"
+    },
+    {
+      "id": "p6_head_refit_a001_prefix_SECTOR_42",
+      "state": "waiting_gpu",
+      "manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_head_refit_v1\\attempts\\a001\\input_manifest.json"
+    },
+    {
+      "id": "p6_head_refit_a001_prefix_SECTOR_43",
+      "state": "waiting_gpu",
+      "manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_head_refit_v1\\attempts\\a001\\input_manifest.json"
+    },
+    {
+      "id": "p6_head_refit_a001_prefix_SECTOR_44",
+      "state": "waiting_gpu",
+      "manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_head_refit_v1\\attempts\\a001\\input_manifest.json"
+    },
+    {
+      "id": "p6_head_refit_a001_prefix_SECTOR_45",
+      "state": "waiting_gpu",
+      "manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_head_refit_v1\\attempts\\a001\\input_manifest.json"
+    },
+    {
+      "id": "p6_head_refit_a001_prefix_SECTOR_46",
+      "state": "waiting_gpu",
+      "manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_head_refit_v1\\attempts\\a001\\input_manifest.json"
+    },
+    {
+      "id": "p6_head_refit_a001_report",
+      "state": "queued",
+      "manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\p6_head_refit_v1\\attempts\\a001\\input_manifest.json"
+    },
+    {
+      "id": "short_extension_scores_a002_D44",
+      "state": "queued",
+      "manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\short_extension_scores_v1\\a002\\manifest.json"
+    },
+    {
+      "id": "short_extension_scores_a002_execution",
+      "state": "queued",
+      "manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\short_extension_scores_v1\\a002\\manifest.json"
+    },
+    {
+      "id": "short_extension_scores_a002_history",
+      "state": "queued",
+      "manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\short_extension_scores_v1\\a002\\manifest.json"
+    },
+    {
+      "id": "short_extension_scores_a002_M42",
+      "state": "queued",
+      "manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\short_extension_scores_v1\\a002\\manifest.json"
+    },
+    {
+      "id": "short_extension_scores_a002_M43",
+      "state": "queued",
+      "manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\short_extension_scores_v1\\a002\\manifest.json"
+    },
+    {
+      "id": "short_extension_scores_a002_M44",
+      "state": "queued",
+      "manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\short_extension_scores_v1\\a002\\manifest.json"
+    },
+    {
+      "id": "short_extension_scores_a002_preflight",
+      "state": "queued",
+      "manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\short_extension_scores_v1\\a002\\manifest.json"
+    }
+  ],
+  "manifest_count": 3,
+  "target_hits": {
+    "C:\\Users\\14815\\Projects\\quant\\docs\\INDEX.md": [],
+    "C:\\Users\\14815\\Projects\\quant\\docs\\experiment_ledger.md": [],
+    "C:\\Users\\14815\\Projects\\quant\\docs\\experiment_tree.json": [],
+    "C:\\Users\\14815\\Projects\\quant\\docs\\experiment_tree.html": [],
+    "C:\\Users\\14815\\Projects\\quant\\scripts\\run_payoff_gate.py": [],
+    "C:\\Users\\14815\\Projects\\quant\\scripts\\payoff_gate_labels.py": [],
+    "C:\\Users\\14815\\Projects\\quant\\tests\\test_payoff_gate.py": [],
+    "C:\\Users\\14815\\Projects\\quant\\docs\\research_20261204_payoff_gate_protocol.md": []
+  },
+  "test_command": "python -B -m pytest tests/test_payoff_gate.py tests/test_durable_research_worker.py tests/test_followup_queue.py -q",
+  "tests": "17 passed in 19.42s",
+  "host": "QuantResearchWorker; Hidden=true; restart every PT1M, 999 retries",
+  "external_active": "Existing DyT GPU chain and another worktree CPU task observed; their executing source paths are distinct from these new files and docs. No existing job interrupted."
+}

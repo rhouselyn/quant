@@ -1,0 +1,213 @@
+[
+  {
+    "id": "epoch_short_a002_preflight",
+    "attempt": "epoch_short-a002",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\epoch_short_v1\\a002\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\epoch_short_v1\\a002\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\epoch_short_v1\\a002\\source\\run_epoch_short.py",
+        "preflight"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\epoch_short_v1\\a002\\ready.json"
+    ],
+    "needs_states": [
+      "candidate_paths_a001_report",
+      "net_hedge_a002_report",
+      "additive_weights_a001_report",
+      "daily_marks_a001_report",
+      "paired_risk_a001_report",
+      "root_kit_a001_report",
+      "plain_guard_a001_report",
+      "lite_guard_a001_report",
+      "day_root_a001_report",
+      "member_rotation_a001_report",
+      "member_tilt_a001_report"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "epoch_short_a002_plan_validation",
+    "attempt": "epoch_short-a002",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\epoch_short_v1\\a002\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\epoch_short_v1\\a002\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\epoch_short_v1\\a002\\source\\run_epoch_short.py",
+        "plan_validation"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\epoch_short_v1\\a002\\validation_lock.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\epoch_short_v1\\a002\\validation_scenarios.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\epoch_short_v1\\a002\\validation_intents.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\epoch_short_v1\\a002\\validation_allocation.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\epoch_short_v1\\a002\\validation_shadows.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\epoch_short_v1\\a002\\validation_p6_audit.parquet"
+    ],
+    "needs_states": [
+      "epoch_short_a002_preflight"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "epoch_short_a002_settle_validation",
+    "attempt": "epoch_short-a002",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\epoch_short_v1\\a002\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\epoch_short_v1\\a002\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\epoch_short_v1\\a002\\source\\run_epoch_short.py",
+        "settle_validation"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\epoch_short_v1\\a002\\validation.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\epoch_short_v1\\a002\\choice.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\epoch_short_v1\\a002\\validation_weekly.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\epoch_short_v1\\a002\\validation_intervals.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\epoch_short_v1\\a002\\validation_years.parquet"
+    ],
+    "needs_states": [
+      "epoch_short_a002_plan_validation"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "epoch_short_a002_plan_test",
+    "attempt": "epoch_short-a002",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\epoch_short_v1\\a002\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\epoch_short_v1\\a002\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\epoch_short_v1\\a002\\source\\run_epoch_short.py",
+        "plan_test"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\epoch_short_v1\\a002\\test_lock.json"
+    ],
+    "needs_states": [
+      "epoch_short_a002_settle_validation"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "epoch_short_a002_settle_test",
+    "attempt": "epoch_short-a002",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\epoch_short_v1\\a002\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\epoch_short_v1\\a002\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\epoch_short_v1\\a002\\source\\run_epoch_short.py",
+        "settle_test"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\epoch_short_v1\\a002\\test.json"
+    ],
+    "needs_states": [
+      "epoch_short_a002_plan_test"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "epoch_short_a002_report",
+    "attempt": "epoch_short-a002",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\epoch_short_v1\\a002\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\epoch_short_v1\\a002\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\epoch_short_v1\\a002\\source\\run_epoch_short.py",
+        "report"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\epoch_short_v1\\a002\\summary.json"
+    ],
+    "needs_states": [
+      "epoch_short_a002_settle_test"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  }
+]

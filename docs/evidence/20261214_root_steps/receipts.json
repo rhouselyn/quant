@@ -1,0 +1,72 @@
+{
+  "root_steps_a002_preflight": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797206175.2299774,
+      "job_digest": "71cd9b495020909135267e79ecb316cb16a560966743bbb1ffdf222d5e2173f9"
+    },
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "duration": 30.196
+  },
+  "root_steps_a002_recover": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797206219.8524342,
+      "job_digest": "2e33780cebd47f8ccb176488d8bbdd12d6db5be2da15aa6c81544f950c40a83c"
+    },
+    "log_hash": "8fb3701a2e2a91c47c0a335dfd9bf0bf02f3537caeeb06c60c82f0e36d9b74c2",
+    "duration": 37.513
+  },
+  "root_steps_a002_settle_validation": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797206302.9641857,
+      "job_digest": "af324a0bcb408876d01ad233b8bcc616552586f4ced50f8e99e630f88e65d1cb"
+    },
+    "log_hash": "aa865375f590308b63c3d742bd132d734b2a9247e72ecaa5694408bb8823fc80",
+    "duration": 75.395
+  },
+  "root_steps_a002_shadow_test": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797206343.7469149,
+      "job_digest": "5fa1c2abcb05ec8cd555843267cb38f46177c4750c14aa14436a8f3a3b764655"
+    },
+    "log_hash": "2ac3dd824d92ed959f6631c73d89cf6ef52c16fc9d1136b3727c16ec0309ffe2",
+    "duration": 33.774
+  },
+  "root_steps_a002_plan_test": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797206379.807786,
+      "job_digest": "d4ec957863a6f67c329b222fedcf5866a20606f9486a1873a362157eace60e67"
+    },
+    "log_hash": "11f7c61a01a390edcaafacabacf280f1e756c8141710dc423b794f84101878a2",
+    "duration": 27.9
+  },
+  "root_steps_a002_settle_test": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797206562.6127307,
+      "job_digest": "b496dcb25b3b002b9bbe663fcf32e1f18240e5b4eb6c3c4f14ad83f97e9dd187"
+    },
+    "log_hash": "ab6e93377f87a3edd1fee8230061c69495f359373cd1d4c73c41dc7a0aa66536",
+    "duration": 105.149
+  },
+  "root_steps_a002_report": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797207099.573632,
+      "job_digest": "af1f3e512cf1ba1c7c53c4a0bd7ab3712d4d7629a377af44651a244edef86edb"
+    },
+    "log_hash": "3135e91faa2a43cf6f574fcff0d3030166409993f42d4b71b2c1ab67c522c577",
+    "duration": 23.715
+  }
+}

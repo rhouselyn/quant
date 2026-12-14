@@ -1,0 +1,349 @@
+[
+  {
+    "id": "december_book_a002_resume",
+    "attempt": "december_book-a002",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\december_book_v1\\a002\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\december_book_v1\\a002\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\december_book_v1\\a002\\source\\run_december_book.py",
+        "resume"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\december_book_v1\\a002\\ready.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\december_book_v1\\a002\\known.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\december_book_v1\\a002\\eligibility.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\december_book_v1\\a002\\linear\\execution.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\december_book_v1\\a002\\linear\\execution.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\december_book_v1\\a002\\short\\execution.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\december_book_v1\\a002\\short\\execution.json"
+    ],
+    "needs_states": [
+      "q1_december_a001_verify",
+      "legacy_extension_a001_verify",
+      "b0_weight_extension_a002_replay",
+      "p6_reference_extension_a002_replay",
+      "tail_t2_extension_a002_report",
+      "horizon_history_a001_report",
+      "sleeve_factorial_a001_report",
+      "market_bar_a001_build",
+      "side_experts_a001_history",
+      "december_book_a001_known"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "december_book_a002_legacy",
+    "attempt": "december_book-a002",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\december_book_v1\\a002\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\december_book_v1\\a002\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\december_book_v1\\a002\\source\\run_december_book.py",
+        "legacy"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\december_book_v1\\a002\\old.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\december_book_v1\\a002\\old\\complete.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\december_book_v1\\a002\\old\\built.json"
+    ],
+    "needs_states": [
+      "december_book_a002_resume"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "december_book_a002_signals",
+    "attempt": "december_book-a002",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\december_book_v1\\a002\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\december_book_v1\\a002\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\december_book_v1\\a002\\source\\run_december_book.py",
+        "signals"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\december_book_v1\\a002\\directions.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\december_book_v1\\a002\\directions.parquet"
+    ],
+    "needs_states": [
+      "december_book_a002_legacy"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "december_book_a002_long",
+    "attempt": "december_book-a002",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\december_book_v1\\a002\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\december_book_v1\\a002\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\december_book_v1\\a002\\source\\run_december_book.py",
+        "long"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\december_book_v1\\a002\\b0.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\december_book_v1\\a002\\b0.parquet"
+    ],
+    "needs_states": [
+      "december_book_a002_signals"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "december_book_a002_linear",
+    "attempt": "december_book-a002",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\december_book_v1\\a002\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\december_book_v1\\a002\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\december_book_v1\\a002\\source\\run_december_book.py",
+        "linear"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\december_book_v1\\a002\\p6.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\december_book_v1\\a002\\p6.parquet"
+    ],
+    "needs_states": [
+      "december_book_a002_long"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "december_book_a002_t2",
+    "attempt": "december_book-a002",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\december_book_v1\\a002\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\december_book_v1\\a002\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\december_book_v1\\a002\\source\\run_december_book.py",
+        "t2"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\december_book_v1\\a002\\t2.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\december_book_v1\\a002\\t2.parquet"
+    ],
+    "needs_states": [
+      "december_book_a002_linear"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "december_book_a002_plan",
+    "attempt": "december_book-a002",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\december_book_v1\\a002\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\december_book_v1\\a002\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\december_book_v1\\a002\\source\\run_december_book.py",
+        "plan"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\december_book_v1\\a002\\lock.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\december_book_v1\\a002\\allocation.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\december_book_v1\\a002\\signals.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\december_book_v1\\a002\\targets.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\december_book_v1\\a002\\sealed.parquet"
+    ],
+    "needs_states": [
+      "december_book_a002_t2"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "december_book_a002_execute",
+    "attempt": "december_book-a002",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\december_book_v1\\a002\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\december_book_v1\\a002\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\december_book_v1\\a002\\source\\run_december_book.py",
+        "execute"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\december_book_v1\\a002\\execution.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\december_book_v1\\a002\\execution.json"
+    ],
+    "needs_states": [
+      "december_book_a002_plan"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "december_book_a002_settle",
+    "attempt": "december_book-a002",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\december_book_v1\\a002\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\december_book_v1\\a002\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\december_book_v1\\a002\\source\\run_december_book.py",
+        "settle"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\december_book_v1\\a002\\checks.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\december_book_v1\\a002\\weekly.parquet"
+    ],
+    "needs_states": [
+      "december_book_a002_execute"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "december_book_a002_report",
+    "attempt": "december_book-a002",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\december_book_v1\\a002\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\december_book_v1\\a002\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\december_book_v1\\a002\\source\\run_december_book.py",
+        "report"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\december_book_v1\\a002\\summary.json"
+    ],
+    "needs_states": [
+      "december_book_a002_settle"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  }
+]

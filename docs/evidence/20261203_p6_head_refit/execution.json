@@ -1,0 +1,69 @@
+{
+  "as_of": "2026-12-03T14:15:16+08:00",
+  "jobs_registered": 62,
+  "frozen_files": 1478,
+  "queue_tests": "14 passed in 10.41s",
+  "states": [
+    {
+      "id": "p6_head_refit_a001_baskets_BASE",
+      "state": "done",
+      "child": {
+        "pid": 21708,
+        "create_time": 1796278233.1215098
+      },
+      "heartbeat": 1796278367.7779834,
+      "exit_codes": [
+        0
+      ],
+      "missing_outputs": []
+    },
+    {
+      "id": "p6_head_refit_a001_cache_BASE",
+      "state": "done",
+      "child": {
+        "pid": 18832,
+        "create_time": 1796278169.656746
+      },
+      "heartbeat": 1796278222.9862616,
+      "exit_codes": [
+        0
+      ],
+      "missing_outputs": []
+    },
+    {
+      "id": "p6_head_refit_a001_cache_BETA",
+      "state": "running",
+      "child": {
+        "pid": 37832,
+        "create_time": 1796278376.5035274
+      },
+      "heartbeat": 1796278515.8470683,
+      "exit_codes": [],
+      "missing_outputs": null
+    },
+    {
+      "id": "p6_head_refit_a001_preflight_cpu",
+      "state": "done",
+      "child": {
+        "pid": 26564,
+        "create_time": 1796278013.2234664
+      },
+      "heartbeat": 1796278079.8878775,
+      "exit_codes": [
+        0
+      ],
+      "missing_outputs": []
+    },
+    {
+      "id": "p6_head_refit_a001_preflight_cuda",
+      "state": "done",
+      "child": null,
+      "heartbeat": 1796278159.4957538,
+      "exit_codes": [
+        0
+      ],
+      "missing_outputs": []
+    }
+  ],
+  "result": "partial; no new-head return or drawdown yet"
+}

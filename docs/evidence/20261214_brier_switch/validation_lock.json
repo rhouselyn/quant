@@ -1,0 +1,11 @@
+{
+  "arms": [
+    "RATIO",
+    "RESID"
+  ],
+  "files": {
+    "validation_allocation.parquet": "05983c2059a50e2bed1d6da417c84de5e9e3a3ebae4b6a38e1f4ba87f68074eb",
+    "validation_intents.parquet": "8ed4c285d8e94885ea325d6b2a9a71ffe44b41fe2a98bfa1a41823ad2cc795d3",
+    "validation_scenarios.parquet": "e8a38605d85e176b4ffa7f9e1e044d23c920287e8bce0c4dd49305e3e16f6727"
+  }
+}

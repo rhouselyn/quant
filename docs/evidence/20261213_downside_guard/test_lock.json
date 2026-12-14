@@ -1,0 +1,10 @@
+{
+  "arms": [
+    "TREND"
+  ],
+  "files": {
+    "test_allocation.parquet": "47d6ec9e5158fc5a42ce7aecb3c523e5bfc3819ef617127956596469e2ac8900",
+    "test_intents.parquet": "1d00b14ed3540b73afd1a4208e7763315d3b9ab8c60d9f01eb78867204efc580",
+    "test_scenarios.parquet": "7f5d8967f7ca806d102673852f16122807e3140b56d843efcfcb93bdd0dc3e6a"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "files": {
+    "test_weekly.parquet": "23dde7e11766a78256321e3e37ed30b3fcda73ed11edcfb1be28705606e0ab27",
+    "test_reconciliation.parquet": "a7b1c0ea51cf3f0fdd23e523c8334a058db3ef182451a80fb56b9976e5f16fc0"
+  },
+  "keys": 420
+}

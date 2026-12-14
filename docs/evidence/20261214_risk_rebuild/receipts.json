@@ -1,0 +1,82 @@
+{
+  "risk_rebuild_a002_preflight": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797186869.8768976,
+      "job_digest": "a137e763f30bd4bee937993f5027d73e712eb9ee817986df541466f2f0dc9c02"
+    },
+    "log_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "duration": 6.103
+  },
+  "risk_rebuild_a002_validation_plan": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797186885.221824,
+      "job_digest": "87ea2c04a93562e5beb5855b24b96dc6a212b2396e51bff2e4d0d82e5bac9b1c"
+    },
+    "log_hash": "f7afce099d73a917cc344c125be0de777662ff73f971c2bf05aa14ed491f4d1e",
+    "duration": 10.449
+  },
+  "risk_rebuild_a002_validation": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797186899.9468498,
+      "job_digest": "b6db95ba95edf4ed74dfc62217d9eea1ab0d64ad99c0ee6ec4af839f851ab5d2"
+    },
+    "log_hash": "19e8927bc22189cd18dfcf4f078164df126ab5b7cba497d75fc32e58b1258622",
+    "duration": 8.612
+  },
+  "risk_rebuild_a002_continuous_plan": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797186926.6646857,
+      "job_digest": "073a40a0bad2b15f65cbc77b3173e06b99c784b5616e15c836f13f27838a96d0"
+    },
+    "log_hash": "41609dc55a69b0125b212f9c34fe9cd6dbec6ae748b7f6be0329045f030c114e",
+    "duration": 21.543
+  },
+  "risk_rebuild_a002_continuous": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797186945.6177185,
+      "job_digest": "ed2069702d0b5cf361aa755d45ee82eaa6f5e6d7930baf4b2f89bad45e4092d6"
+    },
+    "log_hash": "10a5a49b3f3b9c091f19c0bfbbd34be0abad36399591c587708d4d903b3eb139",
+    "duration": 12.147
+  },
+  "risk_rebuild_a002_prices": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797186972.957063,
+      "job_digest": "eb12b504b29f6af8e14b22de1d78becfa295b2d562680fb40e8523fa8f8f0a83"
+    },
+    "log_hash": "6ed3352e009dc51b60c35b5387027998fddccb72b931ca9d6fcc7c8b31392ff9",
+    "duration": 22.586
+  },
+  "risk_rebuild_a002_audit": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797187004.1256752,
+      "job_digest": "9dd4b8a1bde27a4e134f715a1951527e62f58c6f4dff538ffbb71c9ab66981b2"
+    },
+    "log_hash": "dd10d942666281ad3606304b67849ae5253db7d8f5a2e25cca07ea090af7a742",
+    "duration": 26.608
+  },
+  "risk_rebuild_a002_report": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797187012.351107,
+      "job_digest": "b4e5d14127aa8f00444121fae755d4509167b42e747451b2d4a06ca1ae0857cf"
+    },
+    "log_hash": "c88e9a9503e9b71d38a27accb7b487d34b8838fab649fc92f10a6de4f2bde004",
+    "duration": 3.424
+  }
+}

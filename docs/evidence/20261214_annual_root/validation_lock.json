@@ -1,0 +1,11 @@
+{
+  "arms": [
+    "PROXYROLL",
+    "LEGROLL"
+  ],
+  "files": {
+    "validation_allocation.parquet": "d45401727e57a45577f7b24680ede2e852b438a90de42d9b7ab467839ea0dea4",
+    "validation_intents.parquet": "7500b54578e6b9a4d86ec3a6a026d5b2d0413c0616cbe89013ad793655e01fbb",
+    "validation_scenarios.parquet": "8c61fb69f2ff6a0350a138ed039ec832eb237fe519314ed9e16686aac4783efe"
+  }
+}

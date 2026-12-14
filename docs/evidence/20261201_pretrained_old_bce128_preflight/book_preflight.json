@@ -1,0 +1,26 @@
+{
+  "status": "passed",
+  "only_previously_published_signals": true,
+  "old_weekly_rows": 1180,
+  "current_baseline_weekly_rows": 590,
+  "current_baseline": [
+    {
+      "trade_bps": 10,
+      "cagr": 0.6001287007095248,
+      "cumulative": 14.056456094254475,
+      "max_drawdown": 0.24957597656243669,
+      "sharpe": 1.761583022232226,
+      "mean_turnover": 1.6970170021377908
+    },
+    {
+      "trade_bps": 30,
+      "cagr": 0.33454515817937347,
+      "cumulative": 4.2846817526832,
+      "max_drawdown": 0.31956181363183167,
+      "sharpe": 1.1360445724108288,
+      "mean_turnover": 1.6998457170200587
+    }
+  ],
+  "old708_vs_registered634_changed_direction": 1,
+  "leg_attribution_checked": true
+}

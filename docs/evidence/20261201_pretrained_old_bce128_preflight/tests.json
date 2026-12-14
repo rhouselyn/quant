@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "passed": 6,
+  "command": "outputs/pretrained_longshort_v1/venv/Scripts/python.exe -m pytest tests/test_projected_leg_pool.py tests/test_pretrained_direction.py tests/test_pretrained_old_bce128_pipeline.py -q",
+  "elapsed_s": 21.7,
+  "completed_at": "2026-12-01T00:49:37.814455+08:00",
+  "files": {
+    "tests\\test_projected_leg_pool.py": "4e2d40376d1f804509c299275cca7e80ebd5e5ae0fb014042e0e2b366798e606",
+    "tests\\test_pretrained_direction.py": "d2cbcf1628e8b7bf489a4b13e5295ee0e01263db4383d45d6a7f5fbf34b0c8b0",
+    "tests\\test_pretrained_old_bce128_pipeline.py": "6146c5590b216e4fea0f444a4fe2ead53fea4c4b9ae1cacf56e2194737cf087a"
+  }
+}

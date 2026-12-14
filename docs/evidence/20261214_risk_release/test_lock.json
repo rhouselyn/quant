@@ -1,0 +1,10 @@
+{
+  "arms": [
+    "BOTH"
+  ],
+  "files": {
+    "test_scenarios.parquet": "6735a72fcb93ac700130f6cb03af397079d3ff3f9849689dd3ce09d32a3a3ea7",
+    "test_allocation.parquet": "9dcc1d2b475f78d51971c0d2e52f6f167767d13fbbf277fe30614248569a97a7",
+    "test_intents.parquet": "119040499b4fb38eced9f99dde02d7d37c92db58a6d591e84d1ddc0f04ad3a24"
+  }
+}

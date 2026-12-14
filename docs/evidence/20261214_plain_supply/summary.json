@@ -1,0 +1,323 @@
+{
+  "design": {
+    "group": "plain",
+    "study": "plain_guard",
+    "source": "plain_extension",
+    "added": [
+      "DEPTH",
+      "UNION",
+      "SPLIT"
+    ],
+    "arms": [
+      "BASE",
+      "XBUDGET",
+      "DEPTH",
+      "UNION",
+      "SPLIT"
+    ],
+    "cash": [
+      "CASH_DEPTH",
+      "CASH_UNION",
+      "CASH_SPLIT"
+    ]
+  },
+  "accounts": 8,
+  "cases": 240,
+  "checks": {
+    "validation": 8.881784197001252e-16,
+    "continuous": 8.881784197001252e-16
+  },
+  "files": {
+    "ledger\\validation_BASE_100.parquet": "ef1b26f494b535994700c91a115ee231306d511c349a5a9e768c3775226e79aa",
+    "ledger\\validation_BASE_75.parquet": "f4fff038cc3d7fa63cfe2fb810db3c17a2a93db6ea62ef48828c755f2f2a8866",
+    "ledger\\validation_BASE_50.parquet": "4135daf2ab0edfc2b33f4f2f40ac6fc4b5f77850e5ab2dfd544b5c7389657b87",
+    "ledger\\validation_BASE_25.parquet": "b42eb1b958c5a757dee86cadea29d4b58cfb6de8ed9bc2f619b5dee0c2d6107a",
+    "ledger\\validation_BASE_0.parquet": "feaac4e0032f70a02c42ca6dcc8ede9e7ae8e14a54be9d51d4931cdc57a73373",
+    "ledger\\validation_XBUDGET_100.parquet": "e68edd22cf9f4009a9d029ace6c7440420a510e9aa51ba5058c52a32209c4cc5",
+    "ledger\\validation_XBUDGET_75.parquet": "2811ada71e8cf7a6506325bf0ff73edc41380912780562325ce5e702ee5ba4a0",
+    "ledger\\validation_XBUDGET_50.parquet": "d5670453209f0764df840485d1f7e2a63aa6401baeef4356697d3513f6d4ff05",
+    "ledger\\validation_XBUDGET_25.parquet": "7952220cb7329b341014e0f15389a00543f8b7273c8c67b5f8df8a6f600fabaf",
+    "ledger\\validation_XBUDGET_0.parquet": "05cc06cda6a282ded388c886b14b6e35a0cd2c520742757e63ac60ba994636bb",
+    "ledger\\validation_DEPTH_100.parquet": "a75c4eb8be1f8764cc1d732dfaf43d24d1811c8146d7450469b391d025f2efa8",
+    "ledger\\validation_DEPTH_75.parquet": "5a6fc9c651b84679a9556e7ccdaddf7e1550825872d533bef3458580bde5c6c8",
+    "ledger\\validation_DEPTH_50.parquet": "73fe690cd073cb2ff60177ccf25a4de8fd744d37273bd6ab43edd55c3f5e981c",
+    "ledger\\validation_DEPTH_25.parquet": "01226be00481dd54d9e59f27c2db1e68bf8903c46f5bd82fdf5b52cbdc855632",
+    "ledger\\validation_DEPTH_0.parquet": "5a76088729d0db58f340c2ffbd18a9de399cad642277811246720e4692792236",
+    "ledger\\validation_UNION_100.parquet": "9e2c83a661ee97a2843f3acae954888c072eed5a2ccd451c1135eef218531dd4",
+    "ledger\\validation_UNION_75.parquet": "82ea685259238107139fe805bc08bf33aeed86b63dbc9e0e0a2941c8d49ea5b0",
+    "ledger\\validation_UNION_50.parquet": "cc9654ae18c17123e752b63012d5fdab3813169c100c143b4487189aa968994e",
+    "ledger\\validation_UNION_25.parquet": "098f28b87868297c408e92d2606c53168e9aa65f7d90c6793080d890fbe19bb1",
+    "ledger\\validation_UNION_0.parquet": "24b9eb34f0dc247044704ac5b562ea19c80749fa3f6b7fc737309682b0b1fba6",
+    "ledger\\validation_SPLIT_100.parquet": "9dfe14cc9881e3344d2ed6712fae9dbfeec0a93ca7d1ccec897a15c5cc1c8f17",
+    "ledger\\validation_SPLIT_75.parquet": "3a0a68f2facdb6eee97725635d07fe22a52eb29fa51a2ed92ed9a32453704665",
+    "ledger\\validation_SPLIT_50.parquet": "de20c76d384249f82c3ec60d3cc45bf0326ea0e6c9e92c2b3f717af8ebfd9a13",
+    "ledger\\validation_SPLIT_25.parquet": "788f8e085a70409ad511766b368c8a3a23fe4bdf25d94d2d6266103f34e4c3a9",
+    "ledger\\validation_SPLIT_0.parquet": "fc4291cb510c129d165b98ca7374ba0907ea4bfc7caef1cce0ad1764cdfae685",
+    "ledger\\validation_CASH_DEPTH_100.parquet": "c8c9aab348dacc8578bf05b88066b0893a7f4a7371a6f6d4cdf2db65842cb236",
+    "ledger\\validation_CASH_DEPTH_75.parquet": "56b03c95072c4c96c816147c26f5b73ffa6b31e924fbb3d31b265ae1b1f2867b",
+    "ledger\\validation_CASH_DEPTH_50.parquet": "a4e7414b870ee509a950085177bceae50331c03a3063033a84e73ce673e58be2",
+    "ledger\\validation_CASH_DEPTH_25.parquet": "bdea5d100019f00ea937a5445f217fca427f3f3abe71a910d1187079d78c81d8",
+    "ledger\\validation_CASH_DEPTH_0.parquet": "5e8f9c35a9381a5a00f60d968816ef46f118b1822c5a9417b267da1a49361591",
+    "ledger\\validation_CASH_UNION_100.parquet": "0dcfc2e08b1759fdfbd1144f63c601b96878a700d8fba78e7c9ffe25f2ca8f53",
+    "ledger\\validation_CASH_UNION_75.parquet": "911f29a2ed65756d6557efbb16375f28b14cfbdb41f521c9bc8d48072195917b",
+    "ledger\\validation_CASH_UNION_50.parquet": "3d6ee23eb55780570120eab3e3081a1e909c11e555e28a971235acd00b037afb",
+    "ledger\\validation_CASH_UNION_25.parquet": "70aecf05c5d1dd591ff0b0bbac6c1a034a7cbc15390a1c4d0d7299ace6e014d2",
+    "ledger\\validation_CASH_UNION_0.parquet": "90fa204e0a5daa02e84438aa53a7cfebf73eb075592946bd73b38f118ea57205",
+    "ledger\\validation_CASH_SPLIT_100.parquet": "9d9d711a186f548eb360ed608c8d295b18d22e4f70829cfd4eb71e5ed87128ee",
+    "ledger\\validation_CASH_SPLIT_75.parquet": "7af85b658cd454437a30d04994d628031c0ca9f6c5f25ed2ae4853989be4c808",
+    "ledger\\validation_CASH_SPLIT_50.parquet": "20efc9a437c76e2bffbd90420e83f8c7ead46898863e05af83a6c4574d6a2311",
+    "ledger\\validation_CASH_SPLIT_25.parquet": "9a676d063919a5a6a274db6dd2c2f5df064fbb060147b046db12ea679417ab54",
+    "ledger\\validation_CASH_SPLIT_0.parquet": "eda66b80072a8ca2def8a20d78dfbec940cebc6eb244e1192b6ee8367f32e612",
+    "ledger\\continuous_BASE_100.parquet": "f6e752f57a800d3a7d3b84aac4c20c8a6642ca4f3cfe9dd5624b9ae9a407f4fa",
+    "ledger\\continuous_BASE_75.parquet": "1bf4390cdbd587ef808a5b139b03c3c8531c5e418b3807f28950ad75750e48e4",
+    "ledger\\continuous_BASE_50.parquet": "f449c9d5f6f1e6964f42d13dcc4b46c654c2574fc69c8ecc9ce1446d09657ed2",
+    "ledger\\continuous_BASE_25.parquet": "46730edf93641a00001b16fb14e9bc1ad5c1dd5dd52e4215d2d72e89878feea2",
+    "ledger\\continuous_BASE_0.parquet": "d97974dbde0f3d6df43e5aa46057890a79b0ad6ddf0ac7dd0960370a3a5aa8cd",
+    "ledger\\continuous_XBUDGET_100.parquet": "fb12fddffd3488fa54d8a23c984adf6503b378055aab3ca7170683ec0fe7140e",
+    "ledger\\continuous_XBUDGET_75.parquet": "48aad026a5dede9a99060b57dcaec59a141ef9b9fa936b5ea215a69d5c500b79",
+    "ledger\\continuous_XBUDGET_50.parquet": "60cb3734f1ec31b9685fb00b118080a951947d3778a7b274f78d3a0b745d510f",
+    "ledger\\continuous_XBUDGET_25.parquet": "3087723fe265ec8bed11c01b0271bdd76f227978cc4596fbbdad13a3ea3ab51e",
+    "ledger\\continuous_XBUDGET_0.parquet": "810cd8445e7342ef7ee7858386f6039d9b19d1b0f5c51c1ad9659e62821b1658",
+    "ledger\\continuous_DEPTH_100.parquet": "06bad27b5e0d31b4013414b1e5320c4cadcb4e84a39a3f15b05986bb8527a5ac",
+    "ledger\\continuous_DEPTH_75.parquet": "d08bb9206cb1bd05554ddbbdb149ccd6b877798f4a969075643a6f9879eb2898",
+    "ledger\\continuous_DEPTH_50.parquet": "bd1bfce01fc3e10e42bad8e3ae440767cc0d89ec7929875bfe716473f5a82677",
+    "ledger\\continuous_DEPTH_25.parquet": "87e050a9b881d0a74855a960789e9213d2e03357b4f1f48d8507e176a0c80708",
+    "ledger\\continuous_DEPTH_0.parquet": "32b01e0c1c79dccd7ff3d71587c66191a0ce0fb7c70e29066c18f66b0fc18da4",
+    "ledger\\continuous_UNION_100.parquet": "c577211896035c1d926b0dd23d7d054b86862d56e4f9f8895211120310edcce2",
+    "ledger\\continuous_UNION_75.parquet": "bfe16a44b1258575187c0f3bcf06519bbe0a052c9bec768b4e306c2a079bc6e3",
+    "ledger\\continuous_UNION_50.parquet": "f4976bd09cc412e822c5d67bb7aac118343e2cc6a12dfddaddbccf621b5bb1ec",
+    "ledger\\continuous_UNION_25.parquet": "1e826e7c272ca8c76c79011ce6f2c0bfaa8242326615e59de48fdc7b0a38e0aa",
+    "ledger\\continuous_UNION_0.parquet": "6b729ea502cc9e0a775e8bf8626f32c26cb143a5202ae6dbafbbdb7fa7506185",
+    "ledger\\continuous_SPLIT_100.parquet": "5fd3d2813a0267b3a8c80dbb3bfe35b44ed78f61c92e95f9e980009e3e5a255f",
+    "ledger\\continuous_SPLIT_75.parquet": "9c0851eecfcfcf628718dbd94c7992125e1146b6a6a4b90412168c2f205c04a9",
+    "ledger\\continuous_SPLIT_50.parquet": "56b34e800c0aafccc99c675e62a32674e3792ef09bb82c1e62fabb8646c755ca",
+    "ledger\\continuous_SPLIT_25.parquet": "0342243d473e0607cd414dee4984327a0d2c0ba06ae439296797ce9f97274aa7",
+    "ledger\\continuous_SPLIT_0.parquet": "a3b8972d5a21ea0bd3f58903ddc63eda3f3c9b600ba4230e8c027d4b980a7ab9",
+    "ledger\\continuous_CASH_DEPTH_100.parquet": "4a01bc8c82260b5025db1bd44eb5460aca21f51871595c3b9f9fae43f666663b",
+    "ledger\\continuous_CASH_DEPTH_75.parquet": "49259540623b5a815a4179df389f3b90b98b4cd51ad7eac41265a01dc063090f",
+    "ledger\\continuous_CASH_DEPTH_50.parquet": "6ca754def08b37d2e1dac4c0e518ec346605288c52552072c77e2de935f26f26",
+    "ledger\\continuous_CASH_DEPTH_25.parquet": "a1654ed092bbe52385021e004d57221d78d2f67293104f4c63df7d1aea9dd7b0",
+    "ledger\\continuous_CASH_DEPTH_0.parquet": "3630ccd0bed32801b1ff4ca10d0cdfa05e287eaecaac7554f5f0bab61133f46f",
+    "ledger\\continuous_CASH_UNION_100.parquet": "ec4adcfe7cdb7cb58cd736e5fdff4910aa1f16031025571925079e4c5b6371a0",
+    "ledger\\continuous_CASH_UNION_75.parquet": "43e0857e56e0f0376f3d88461943a6d40cfd812aeee760d2512f099068f31421",
+    "ledger\\continuous_CASH_UNION_50.parquet": "0e5c4a434629ffa9c5a9f2a9e526417571b1a14ac8a5d46111367f976633940e",
+    "ledger\\continuous_CASH_UNION_25.parquet": "32b4a8149439efd48df8fa00c1f7a036a4dad9bbff1a34a3c6ca75fa2f5990eb",
+    "ledger\\continuous_CASH_UNION_0.parquet": "87199e63868fb34e8bf999e6415b646fcc5fb03d5d079c6b30c46ff6c02b1eb0",
+    "ledger\\continuous_CASH_SPLIT_100.parquet": "4e079640eb7a5a9b7de3fd39876039978d1e009478d6f011a07345929bcac0f6",
+    "ledger\\continuous_CASH_SPLIT_75.parquet": "07af63198b93fd99c12b4f451d7676b40b0309654671783cbff359e4fd3bf4c7",
+    "ledger\\continuous_CASH_SPLIT_50.parquet": "51f0995cc07d153107f38f17cd911cc01d4476f3d8fbbbc688b2b461d93142fb",
+    "ledger\\continuous_CASH_SPLIT_25.parquet": "cf0397501422fc6a1a2d1e78a5fbfcc1b27ca858f56f6c7ebbaa82a6dcb97bfc",
+    "ledger\\continuous_CASH_SPLIT_0.parquet": "687a8050f809153125539a924f2fe7e8efbec635775e0924532a7f6a6a45bba1",
+    "cases.parquet": "e3da186a9a14b452187ebf87decda43f15cddebb6adba1752f1ff8220342717c",
+    "validation.json": "d1176f7b9521fb8c3efc233f5c8b12eb0075457ac8da552c5708720d25cdb2ff",
+    "continuous.json": "05c25048f1e2efd3c72a82a21d90e8142a5a091b7d3f77088b3445182c475950",
+    "ready.json": "4a60dc537ae60dfbc45cacc8824e9eb9a193ce55dd1ece90b5934c825a7ca2bc"
+  },
+  "judgments": {
+    "CASH_DEPTH": {
+      "schedule": {
+        "100": {
+          "full": false,
+          "risk": false
+        },
+        "75": {
+          "full": false,
+          "risk": false
+        },
+        "50": {
+          "full": false,
+          "risk": false
+        },
+        "25": {
+          "full": false,
+          "risk": false
+        },
+        "0": {
+          "full": false,
+          "risk": false
+        }
+      },
+      "full": false,
+      "risk": false
+    },
+    "CASH_SPLIT": {
+      "schedule": {
+        "100": {
+          "full": true,
+          "risk": false
+        },
+        "75": {
+          "full": true,
+          "risk": false
+        },
+        "50": {
+          "full": true,
+          "risk": false
+        },
+        "25": {
+          "full": true,
+          "risk": false
+        },
+        "0": {
+          "full": false,
+          "risk": false
+        }
+      },
+      "full": false,
+      "risk": false
+    },
+    "CASH_UNION": {
+      "schedule": {
+        "100": {
+          "full": false,
+          "risk": false
+        },
+        "75": {
+          "full": false,
+          "risk": false
+        },
+        "50": {
+          "full": false,
+          "risk": false
+        },
+        "25": {
+          "full": false,
+          "risk": false
+        },
+        "0": {
+          "full": false,
+          "risk": false
+        }
+      },
+      "full": false,
+      "risk": false
+    },
+    "DEPTH": {
+      "schedule": {
+        "100": {
+          "full": false,
+          "risk": false
+        },
+        "75": {
+          "full": false,
+          "risk": false
+        },
+        "50": {
+          "full": true,
+          "risk": false
+        },
+        "25": {
+          "full": true,
+          "risk": false
+        },
+        "0": {
+          "full": true,
+          "risk": false
+        }
+      },
+      "full": false,
+      "risk": false
+    },
+    "SPLIT": {
+      "schedule": {
+        "100": {
+          "full": true,
+          "risk": false
+        },
+        "75": {
+          "full": true,
+          "risk": false
+        },
+        "50": {
+          "full": true,
+          "risk": false
+        },
+        "25": {
+          "full": true,
+          "risk": false
+        },
+        "0": {
+          "full": true,
+          "risk": false
+        }
+      },
+      "full": true,
+      "risk": false
+    },
+    "UNION": {
+      "schedule": {
+        "100": {
+          "full": false,
+          "risk": false
+        },
+        "75": {
+          "full": false,
+          "risk": false
+        },
+        "50": {
+          "full": true,
+          "risk": false
+        },
+        "25": {
+          "full": true,
+          "risk": false
+        },
+        "0": {
+          "full": true,
+          "risk": false
+        }
+      },
+      "full": false,
+      "risk": false
+    },
+    "XBUDGET": {
+      "schedule": {
+        "100": {
+          "full": false,
+          "risk": false
+        },
+        "75": {
+          "full": false,
+          "risk": false
+        },
+        "50": {
+          "full": false,
+          "risk": false
+        },
+        "25": {
+          "full": false,
+          "risk": false
+        },
+        "0": {
+          "full": false,
+          "risk": false
+        }
+      },
+      "full": false,
+      "risk": false
+    }
+  },
+  "reserve": {
+    "CASH_DEPTH": {
+      "scored": {
+        "50": false,
+        "0": false
+      },
+      "passed": false
+    },
+    "CASH_UNION": {
+      "scored": {
+        "50": false,
+        "0": false
+      },
+      "passed": false
+    },
+    "CASH_SPLIT": {
+      "scored": {
+        "50": false,
+        "0": false
+      },
+      "passed": false
+    }
+  }
+}

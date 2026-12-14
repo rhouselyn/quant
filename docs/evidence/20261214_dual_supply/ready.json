@@ -1,0 +1,26 @@
+{
+  "spec": {
+    "group": "dual",
+    "study": "sync_guard",
+    "source": "dual_extension",
+    "added": [
+      "XBOTH",
+      "XSYNC"
+    ],
+    "arms": [
+      "BASE",
+      "XBUDGET",
+      "XBOTH",
+      "XSYNC"
+    ],
+    "cash": [
+      "CASH_XBOTH",
+      "CASH_XSYNC"
+    ]
+  },
+  "inputs": 68,
+  "counts": {
+    "validation": 10708,
+    "continuous": 23424
+  }
+}

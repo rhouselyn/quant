@@ -1,0 +1,19 @@
+{
+  "arms": [
+    "PEH_W1",
+    "PEH_W4",
+    "PEH_W5",
+    "PEH_M1",
+    "PEE_W1",
+    "PEE_W4",
+    "PEE_W5",
+    "PEE_M1"
+  ],
+  "files": {
+    "validation_allocation.parquet": "182efd04c84910a5f6324dfd612578607a62eafd9d0e4276c80e90e821679672",
+    "validation_intents.parquet": "22c5fbb35941fc6389f82fac62f69aa3df783272352f2adecfc2aa8f5b49c456",
+    "validation_scenarios.parquet": "7e8fe52f229bdc09ddf241e9bea3c99cda30292ab2205ec47e9060767ab44eb8",
+    "validation_p6_audit.parquet": "f13b235ba64bba402183728cb56321fc5fcf3964bb4668d89cf02bebff72233c",
+    "validation_shadows.parquet": "1752ead767e351f8dc7ea14ab845ede81f86746d1ebef03c22270e3bcc0f8df1"
+  }
+}

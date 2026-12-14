@@ -1,0 +1,591 @@
+{
+  "as_of": "2026-12-10T16:03:29+08:00",
+  "status": "complete",
+  "attempt": "a001",
+  "finished_at": "2026-12-04T23:24:49.182126+08:00",
+  "jobs": 62,
+  "done": 62,
+  "all_exit_zero": true,
+  "outputs_present": true,
+  "model_budgets": {
+    "prefix_models": 40,
+    "prefix_epochs_each": 8,
+    "reranker_heads": 40,
+    "reranker_epochs_each": 12,
+    "reranker_updates_each": 4896,
+    "bce_heads": 12,
+    "bce_steps_each": 100
+  },
+  "initial_manifest_sha256": "b696611009e076b5fcc7f358bddf673e7e7426ef077553885c71b969722ceaae",
+  "initial_files_verified": 1478,
+  "head_locks_verified": true,
+  "locks_before_history": true,
+  "current_metric_recalculation": "All 56 phase/arm/fee CAGR and MDD values agree within 1e-12",
+  "cached_fill_audit": {
+    "rows": 12544,
+    "max_abs_error": 1.7763568394002505e-15,
+    "complete_sha256": "def29f1f21436fc78e8a096cf45b351b1f349e5665d926455140804e33f0f81f"
+  },
+  "remaining_attempt_processes": [],
+  "gpu_lock_present": false,
+  "logs": [
+    {
+      "id": "p6_head_refit_a001_preflight_cpu",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796278079.8868766,
+      "log_modified_at": 1796278042.7102199
+    },
+    {
+      "id": "p6_head_refit_a001_preflight_cuda",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796278159.4947455,
+      "log_modified_at": 1796278156.9893615
+    },
+    {
+      "id": "p6_head_refit_a001_prefix_M30_42",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796341990.6166,
+      "log_modified_at": 1796341958.1016548
+    },
+    {
+      "id": "p6_head_refit_a001_linear_M30_42",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796342253.691782,
+      "log_modified_at": 1796342252.5524516
+    },
+    {
+      "id": "p6_head_refit_a001_prefix_M30_43",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796345135.1878836,
+      "log_modified_at": 1796345103.8589933
+    },
+    {
+      "id": "p6_head_refit_a001_linear_M30_43",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796345395.5284462,
+      "log_modified_at": 1796345394.1038194
+    },
+    {
+      "id": "p6_head_refit_a001_prefix_M30_44",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796348261.32223,
+      "log_modified_at": 1796348228.8628342
+    },
+    {
+      "id": "p6_head_refit_a001_linear_M30_44",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796348520.766333,
+      "log_modified_at": 1796348519.4257653
+    },
+    {
+      "id": "p6_head_refit_a001_prefix_M30_45",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796350882.7191923,
+      "log_modified_at": 1796350859.9458194
+    },
+    {
+      "id": "p6_head_refit_a001_linear_M30_45",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796351759.3318837,
+      "log_modified_at": 1796351758.1292253
+    },
+    {
+      "id": "p6_head_refit_a001_prefix_M30_46",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796357594.8484168,
+      "log_modified_at": 1796357574.7631311
+    },
+    {
+      "id": "p6_head_refit_a001_linear_M30_46",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796357810.5352216,
+      "log_modified_at": 1796357809.401148
+    },
+    {
+      "id": "p6_head_refit_a001_cache_M30",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796284338.358867,
+      "log_modified_at": 1796284333.3742568
+    },
+    {
+      "id": "p6_head_refit_a001_baskets_M30",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796358045.934918,
+      "log_modified_at": 1796357866.9689252
+    },
+    {
+      "id": "p6_head_refit_a001_bce_M30",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796358636.817617,
+      "log_modified_at": 1796358602.282869
+    },
+    {
+      "id": "p6_head_refit_a001_prefix_SECTOR_42",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796371908.560562,
+      "log_modified_at": 1796371891.1734574
+    },
+    {
+      "id": "p6_head_refit_a001_linear_SECTOR_42",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796372168.658824,
+      "log_modified_at": 1796372167.2913597
+    },
+    {
+      "id": "p6_head_refit_a001_prefix_SECTOR_43",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796373366.789797,
+      "log_modified_at": 1796373347.6897402
+    },
+    {
+      "id": "p6_head_refit_a001_linear_SECTOR_43",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796373565.3237922,
+      "log_modified_at": 1796373563.952389
+    },
+    {
+      "id": "p6_head_refit_a001_prefix_SECTOR_44",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796392068.340831,
+      "log_modified_at": 1796392050.3231728
+    },
+    {
+      "id": "p6_head_refit_a001_linear_SECTOR_44",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796392309.6447244,
+      "log_modified_at": 1796392308.4763122
+    },
+    {
+      "id": "p6_head_refit_a001_prefix_SECTOR_45",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796393451.3988194,
+      "log_modified_at": 1796393431.4783254
+    },
+    {
+      "id": "p6_head_refit_a001_linear_SECTOR_45",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796393657.08219,
+      "log_modified_at": 1796393655.836327
+    },
+    {
+      "id": "p6_head_refit_a001_prefix_SECTOR_46",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796394821.8716607,
+      "log_modified_at": 1796394802.9979405
+    },
+    {
+      "id": "p6_head_refit_a001_linear_SECTOR_46",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796395040.3512626,
+      "log_modified_at": 1796395038.975473
+    },
+    {
+      "id": "p6_head_refit_a001_cache_SECTOR",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796297411.6282313,
+      "log_modified_at": 1796297403.9505997
+    },
+    {
+      "id": "p6_head_refit_a001_baskets_SECTOR",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796395214.1025326,
+      "log_modified_at": 1796395050.6198218
+    },
+    {
+      "id": "p6_head_refit_a001_bce_SECTOR",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796395249.3260658,
+      "log_modified_at": 1796395222.931954
+    },
+    {
+      "id": "p6_head_refit_a001_prefix_RELATIVE_42",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796361494.1008024,
+      "log_modified_at": 1796361462.4099278
+    },
+    {
+      "id": "p6_head_refit_a001_linear_RELATIVE_42",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796362443.8249528,
+      "log_modified_at": 1796362442.3747063
+    },
+    {
+      "id": "p6_head_refit_a001_prefix_RELATIVE_43",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796366007.19005,
+      "log_modified_at": 1796365985.1908894
+    },
+    {
+      "id": "p6_head_refit_a001_linear_RELATIVE_43",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796366263.8618524,
+      "log_modified_at": 1796366262.5015628
+    },
+    {
+      "id": "p6_head_refit_a001_prefix_RELATIVE_44",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796367450.0096836,
+      "log_modified_at": 1796367427.6880088
+    },
+    {
+      "id": "p6_head_refit_a001_linear_RELATIVE_44",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796367740.067398,
+      "log_modified_at": 1796367738.7601259
+    },
+    {
+      "id": "p6_head_refit_a001_prefix_RELATIVE_45",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796368879.3105888,
+      "log_modified_at": 1796368858.5114803
+    },
+    {
+      "id": "p6_head_refit_a001_linear_RELATIVE_45",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796369098.3186967,
+      "log_modified_at": 1796369096.3791516
+    },
+    {
+      "id": "p6_head_refit_a001_prefix_RELATIVE_46",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796370348.922693,
+      "log_modified_at": 1796370328.684263
+    },
+    {
+      "id": "p6_head_refit_a001_linear_RELATIVE_46",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796370560.422047,
+      "log_modified_at": 1796370559.3622355
+    },
+    {
+      "id": "p6_head_refit_a001_cache_RELATIVE",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796285152.6444345,
+      "log_modified_at": 1796285149.287903
+    },
+    {
+      "id": "p6_head_refit_a001_baskets_RELATIVE",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796370753.7722206,
+      "log_modified_at": 1796370577.0895348
+    },
+    {
+      "id": "p6_head_refit_a001_bce_RELATIVE",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796370798.7026217,
+      "log_modified_at": 1796370767.2346563
+    },
+    {
+      "id": "p6_head_refit_a001_prefix_BETA_42",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796301049.914814,
+      "log_modified_at": 1796301017.0782595
+    },
+    {
+      "id": "p6_head_refit_a001_linear_BETA_42",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796305724.6007087,
+      "log_modified_at": 1796305723.452736
+    },
+    {
+      "id": "p6_head_refit_a001_prefix_BETA_43",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796308567.3034317,
+      "log_modified_at": 1796308534.070421
+    },
+    {
+      "id": "p6_head_refit_a001_linear_BETA_43",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796317718.4725943,
+      "log_modified_at": 1796317717.4202106
+    },
+    {
+      "id": "p6_head_refit_a001_prefix_BETA_44",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796332257.4193869,
+      "log_modified_at": 1796332222.4882998
+    },
+    {
+      "id": "p6_head_refit_a001_linear_BETA_44",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796332533.6590848,
+      "log_modified_at": 1796332532.3579466
+    },
+    {
+      "id": "p6_head_refit_a001_prefix_BETA_45",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796335424.1944606,
+      "log_modified_at": 1796335390.1083565
+    },
+    {
+      "id": "p6_head_refit_a001_linear_BETA_45",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796335701.658379,
+      "log_modified_at": 1796335700.2835004
+    },
+    {
+      "id": "p6_head_refit_a001_prefix_BETA_46",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796338581.3558156,
+      "log_modified_at": 1796338547.827197
+    },
+    {
+      "id": "p6_head_refit_a001_linear_BETA_46",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796338845.4665117,
+      "log_modified_at": 1796338844.2284396
+    },
+    {
+      "id": "p6_head_refit_a001_cache_BETA",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796279039.4595795,
+      "log_modified_at": 1796279035.0461972
+    },
+    {
+      "id": "p6_head_refit_a001_baskets_BETA",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796339076.513011,
+      "log_modified_at": 1796338856.1417384
+    },
+    {
+      "id": "p6_head_refit_a001_bce_BETA",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796339121.4951394,
+      "log_modified_at": 1796339089.277885
+    },
+    {
+      "id": "p6_head_refit_a001_cache_BASE",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796278222.9852839,
+      "log_modified_at": 1796278219.157312
+    },
+    {
+      "id": "p6_head_refit_a001_baskets_BASE",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796278367.7779834,
+      "log_modified_at": 1796278233.11613
+    },
+    {
+      "id": "p6_head_refit_a001_locks",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796395267.052368,
+      "log_modified_at": 1796395256.305591
+    },
+    {
+      "id": "p6_head_refit_a001_history_cache_M30",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796395401.8509035,
+      "log_modified_at": 1796395397.8473163
+    },
+    {
+      "id": "p6_head_refit_a001_history_cache_SECTOR",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796395664.319795,
+      "log_modified_at": 1796395654.473319
+    },
+    {
+      "id": "p6_head_refit_a001_history_cache_RELATIVE",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796395530.074111,
+      "log_modified_at": 1796395520.1567886
+    },
+    {
+      "id": "p6_head_refit_a001_history_cache_BETA",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796395334.316535,
+      "log_modified_at": 1796395329.922254
+    },
+    {
+      "id": "p6_head_refit_a001_report",
+      "state": "done",
+      "exit_codes": [
+        0
+      ],
+      "finished_at": 1796397889.182126,
+      "log_modified_at": 1796397869.310036
+    }
+  ]
+}

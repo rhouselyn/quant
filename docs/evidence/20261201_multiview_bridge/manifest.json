@@ -1,0 +1,21 @@
+{
+  "files": {
+    "validation_lock.json": "b24630d92efae1cb36ff64e42f555c5053b45b29938e61e6b6678380712fb0c7",
+    "training_loss.csv": "c26734dcf88e1f151c12eee87ad70e59e76c8dee739946d3a058d098131d6972",
+    "signals.csv": "dfda48e0587d72fcdca26d4f5b146bc02f346649c6007a28d47e46f11453e686",
+    "member_logits.csv": "4aecd2fd5b10ef3478fb1b47b8a36272b72a3e40a9fcddf3053a6c99cd0b09b4",
+    "quality.csv": "fde8ef722c9c7170b0a112006540f01110caea79734aa59433b0613c1641fe6a",
+    "weekly.parquet": "5cda4cbe37b7d3af35d7c275055e528ed189233652e572c258c9502af78de2c7",
+    "metrics.csv": "9ae7aa38a893f07dcd5f99cf7c377913668478c2a59000bf96b585f1a35449d1",
+    "yearly.csv": "bfa2176e87bce8ee5250d3da61504c30c975f34a57948d77ab603eb5b6a8898b",
+    "paired.csv": "f3858027ffe44d4d3c2df464ccdaa7c6241aa8c2acb0fc100b4acb5eadcd14b5",
+    "cuts.csv": "8727efa7ca002c521cfc225be57598f47ba21091c13dffbbed869795273d43e2",
+    "audit.json": "e0f01a7eee84d805fe5fe597698e49f82f56584aa6efb6480e0b105dac006255",
+    "current_attempt.json": "67513d687d752ab57792024c67df82db2dd25cd95cb47651ddc88ce7ddb05a49",
+    "preflight_cpu.json": "1908f5b7004ad5792856acfa5071bfda280dccd8e7033dae48b8fc14a1e40b5c",
+    "preflight_cuda.json": "16e63f4c8320741197befeb3237c108564f2b9d50022d4ada807e4efdb7a4218",
+    "input_manifest.json": "ff3ce1591a09cc44eecc73b87140aada145048d618687311283e03616df4a9c4",
+    "rule_lock.json": "00612d19219695a09ad26cfb4f56d507d7a40eee3b3959e26850e31c3f7f99a5",
+    "jobs.json": "dc9d1cd91bbc7eb252d59047f230fce099c4ab98e5cfe409201d4f6224ddadd2"
+  }
+}

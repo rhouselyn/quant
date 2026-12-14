@@ -1,0 +1,10 @@
+{
+  "checked": {
+    "validation_RATIO": 140,
+    "validation_RESID": 140,
+    "test_RESID": 295
+  },
+  "target_count": 10420,
+  "inference_error": 2.8403321539194337e-07,
+  "attribution_error": 9.811459700248548e-10
+}

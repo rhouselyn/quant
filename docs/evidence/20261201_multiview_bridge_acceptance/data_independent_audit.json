@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "fit_rows": 473,
+  "validation_rows": 123,
+  "history_rows": 295,
+  "augmentation_rows": 1181,
+  "original_labels_weights_exact": true,
+  "train_only_state_normalization_exact": true,
+  "baseline_base_aug_prefix": true,
+  "state_dimensions": 30,
+  "state_stock_weeks": 48971,
+  "new_predictions": 0,
+  "completed_at": "2026-12-01T16:23:15.844158+08:00",
+  "files": {
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\indices.npz": "e4251ce288fd57a595e8ab57668bf1478c7538146b7cf44c959dfe7f02b4aa67",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\state_norm.npz": "2ed0539188a1dd81e0a9a4fc3cf36e797b4e2799013da2df6e5178e98e87c758",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\state.npy": "e3727de87e9d28910738e6de34ce092aaccc444ab80c07d89fa236ec0f7264ad",
+    "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\labels.npz": "7d2d92311ce318bbc43c477564da7d255682a3894839f05fb393b3af60c89b9f"
+  }
+}

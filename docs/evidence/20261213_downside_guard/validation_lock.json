@@ -1,0 +1,12 @@
+{
+  "arms": [
+    "DOWNSIDE",
+    "TREND",
+    "CASH"
+  ],
+  "files": {
+    "validation_allocation.parquet": "31d405e73a279de5ae1389f4e084d54faf5a11bd7fd147a41fc1d6ff8cb201fb",
+    "validation_intents.parquet": "7004fd3f6f6d1b944fa9548e7baaad3ba2d7c2fe5bc04f0b63407e898b5d1a0a",
+    "validation_scenarios.parquet": "4d246bae621c8d7c5e2bee5080a41ca522c7f870087c3748d6815ba6fcca7cb3"
+  }
+}

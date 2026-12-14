@@ -1,0 +1,136 @@
+[
+  {
+    "id": "hybrid_independent_a001_preflight",
+    "attempt": "hybrid_independent-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\hybrid_independent_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\hybrid_independent_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\hybrid_independent_v1\\a001\\source\\run_hybrid_independent.py",
+        "preflight"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\hybrid_independent_v1\\a001\\preflight.json"
+    ],
+    "needs_states": [
+      "hybrid_benchmark_a001_validation",
+      "hybrid_oof_a001_preflight"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "hybrid_independent_a001_estimate",
+    "attempt": "hybrid_independent-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\hybrid_independent_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\hybrid_independent_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\hybrid_independent_v1\\a001\\source\\run_hybrid_independent.py",
+        "estimate"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\hybrid_independent_v1\\a001\\upstream.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\hybrid_independent_v1\\a001\\availability.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\hybrid_independent_v1\\a001\\proxy_orders.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\hybrid_independent_v1\\a001\\fit.json"
+    ],
+    "needs_states": [
+      "hybrid_independent_a001_preflight",
+      "hybrid_oof_a001_restore"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "hybrid_independent_a001_evaluate",
+    "attempt": "hybrid_independent-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\hybrid_independent_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\hybrid_independent_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\hybrid_independent_v1\\a001\\source\\run_hybrid_independent.py",
+        "evaluate"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\hybrid_independent_v1\\a001\\weekly.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\hybrid_independent_v1\\a001\\explanation.parquet"
+    ],
+    "needs_states": [
+      "hybrid_independent_a001_estimate"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "hybrid_independent_a001_report",
+    "attempt": "hybrid_independent-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\hybrid_independent_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\hybrid_independent_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\hybrid_independent_v1\\a001\\source\\run_hybrid_independent.py",
+        "report"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\hybrid_independent_v1\\a001\\summary.json"
+    ],
+    "needs_states": [
+      "hybrid_independent_a001_evaluate"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  }
+]

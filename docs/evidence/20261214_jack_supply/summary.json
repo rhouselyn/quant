@@ -1,0 +1,159 @@
+{
+  "design": {
+    "group": "jack",
+    "study": "fragile_root",
+    "source": "jack_extension",
+    "added": [
+      "JACK"
+    ],
+    "arms": [
+      "BASE",
+      "XBUDGET",
+      "JACK"
+    ],
+    "cash": [
+      "CASH_JACK"
+    ]
+  },
+  "accounts": 4,
+  "cases": 120,
+  "checks": {
+    "validation": 8.881784197001252e-16,
+    "continuous": 8.881784197001252e-16
+  },
+  "files": {
+    "ledger\\validation_BASE_100.parquet": "ef1b26f494b535994700c91a115ee231306d511c349a5a9e768c3775226e79aa",
+    "ledger\\validation_BASE_75.parquet": "f4fff038cc3d7fa63cfe2fb810db3c17a2a93db6ea62ef48828c755f2f2a8866",
+    "ledger\\validation_BASE_50.parquet": "4135daf2ab0edfc2b33f4f2f40ac6fc4b5f77850e5ab2dfd544b5c7389657b87",
+    "ledger\\validation_BASE_25.parquet": "b42eb1b958c5a757dee86cadea29d4b58cfb6de8ed9bc2f619b5dee0c2d6107a",
+    "ledger\\validation_BASE_0.parquet": "feaac4e0032f70a02c42ca6dcc8ede9e7ae8e14a54be9d51d4931cdc57a73373",
+    "ledger\\validation_XBUDGET_100.parquet": "e68edd22cf9f4009a9d029ace6c7440420a510e9aa51ba5058c52a32209c4cc5",
+    "ledger\\validation_XBUDGET_75.parquet": "2811ada71e8cf7a6506325bf0ff73edc41380912780562325ce5e702ee5ba4a0",
+    "ledger\\validation_XBUDGET_50.parquet": "d5670453209f0764df840485d1f7e2a63aa6401baeef4356697d3513f6d4ff05",
+    "ledger\\validation_XBUDGET_25.parquet": "7952220cb7329b341014e0f15389a00543f8b7273c8c67b5f8df8a6f600fabaf",
+    "ledger\\validation_XBUDGET_0.parquet": "05cc06cda6a282ded388c886b14b6e35a0cd2c520742757e63ac60ba994636bb",
+    "ledger\\validation_JACK_100.parquet": "975191763fac5e5883a1b273d2d21a324d4e25fb7b4770754f76aec5a5c0690d",
+    "ledger\\validation_JACK_75.parquet": "f7f3bc97daf1f5373511b7680cf2b7882e5e792036bcb29e5c35d2eb9afe422e",
+    "ledger\\validation_JACK_50.parquet": "544d39f20ec0903d6114dea28bd26f7ff5d6f61a57c7af0ae21aaf0449fd7fd3",
+    "ledger\\validation_JACK_25.parquet": "64853bbd97d8f732de903b61289e8cbffa348a39137c82410cb5e6a1ffaf040a",
+    "ledger\\validation_JACK_0.parquet": "48f3f9287f7b3a3fe1929b132bc7ed97413d8cf59efac386c801bf21b3311a9b",
+    "ledger\\validation_CASH_JACK_100.parquet": "292b2883526d3ad4e40c094213597175c79a84a7ed2c567170bf50645b0c67ed",
+    "ledger\\validation_CASH_JACK_75.parquet": "494747733804e4d7656a9790a9b4d5df02a06246c4f0ef794240b2921290e01e",
+    "ledger\\validation_CASH_JACK_50.parquet": "ce1d50a9173bb511f0085bff74c3104d739eb2bcc0895ef08dc3f50ab90cd86d",
+    "ledger\\validation_CASH_JACK_25.parquet": "b45633843136549e330c61c8dfeda5d8dbcd89078518ea98db43bc89f47d2097",
+    "ledger\\validation_CASH_JACK_0.parquet": "7c20a8fba2177285a6261ab8ea82545f8c1ba173a26bd40790ec314db31c50d1",
+    "ledger\\continuous_BASE_100.parquet": "f6e752f57a800d3a7d3b84aac4c20c8a6642ca4f3cfe9dd5624b9ae9a407f4fa",
+    "ledger\\continuous_BASE_75.parquet": "1bf4390cdbd587ef808a5b139b03c3c8531c5e418b3807f28950ad75750e48e4",
+    "ledger\\continuous_BASE_50.parquet": "f449c9d5f6f1e6964f42d13dcc4b46c654c2574fc69c8ecc9ce1446d09657ed2",
+    "ledger\\continuous_BASE_25.parquet": "46730edf93641a00001b16fb14e9bc1ad5c1dd5dd52e4215d2d72e89878feea2",
+    "ledger\\continuous_BASE_0.parquet": "d97974dbde0f3d6df43e5aa46057890a79b0ad6ddf0ac7dd0960370a3a5aa8cd",
+    "ledger\\continuous_XBUDGET_100.parquet": "fb12fddffd3488fa54d8a23c984adf6503b378055aab3ca7170683ec0fe7140e",
+    "ledger\\continuous_XBUDGET_75.parquet": "48aad026a5dede9a99060b57dcaec59a141ef9b9fa936b5ea215a69d5c500b79",
+    "ledger\\continuous_XBUDGET_50.parquet": "60cb3734f1ec31b9685fb00b118080a951947d3778a7b274f78d3a0b745d510f",
+    "ledger\\continuous_XBUDGET_25.parquet": "3087723fe265ec8bed11c01b0271bdd76f227978cc4596fbbdad13a3ea3ab51e",
+    "ledger\\continuous_XBUDGET_0.parquet": "810cd8445e7342ef7ee7858386f6039d9b19d1b0f5c51c1ad9659e62821b1658",
+    "ledger\\continuous_JACK_100.parquet": "c53d81046ce5c23ce45d5937f014ab1c1c2b54a08bdff26b571ac134d823d28c",
+    "ledger\\continuous_JACK_75.parquet": "3283524173420e64860f265efd6a7cad6bd7d68e0ef019566628285c14455ed9",
+    "ledger\\continuous_JACK_50.parquet": "ac1de41533770bd8bb330e6d34fe4e91ca85ae1bf76951c31eef755af8644bde",
+    "ledger\\continuous_JACK_25.parquet": "8d2e7bb860518ec0c23b42eff3d746d85d982cceebf5e286caf09f4b0c1211e6",
+    "ledger\\continuous_JACK_0.parquet": "947484bce21f2c7e9626d8adbcb296a607302b6e74b369a33f34b5c67d7fd97b",
+    "ledger\\continuous_CASH_JACK_100.parquet": "fa5772042f2263e6b87c355c79f861486abf5bfb0e2921aa074b9b8a10d6cab1",
+    "ledger\\continuous_CASH_JACK_75.parquet": "f473df3039901a5ea96154872bafd9cf217e815ce0ae691386580ce71cd76653",
+    "ledger\\continuous_CASH_JACK_50.parquet": "c770d2caa2edbfebade42d5247e6c40b60fb9694d23e4ca904d6556eea4cce8b",
+    "ledger\\continuous_CASH_JACK_25.parquet": "e9e6919656b185380da6d7392c9699efdfdcb0c97d1a0cad7b849a3988dd9713",
+    "ledger\\continuous_CASH_JACK_0.parquet": "8078b22aebc8aea1fd8b8a736f14c0d8c7c3782e7b282b2e48c020480c4c9f7d",
+    "cases.parquet": "0c654386b76f350d6d31a03d1c7694a7a0a4c3dc8d6f3386c7917a75991c2f38",
+    "validation.json": "713a0619a171e8d4f862d380c27161458273cf41330b8954fe20a6e35b3ae195",
+    "continuous.json": "1d1c8738a7b8f790dda17d29aeaa918b30296ba2054d787bc3c7beecb42dedef",
+    "ready.json": "3cac8e4eda9d689b15117faf4cf36f08dbd41654c0a065dc0ba23c4cee11d7e5"
+  },
+  "judgments": {
+    "CASH_JACK": {
+      "schedule": {
+        "100": {
+          "full": true,
+          "risk": false
+        },
+        "75": {
+          "full": true,
+          "risk": false
+        },
+        "50": {
+          "full": false,
+          "risk": false
+        },
+        "25": {
+          "full": false,
+          "risk": false
+        },
+        "0": {
+          "full": false,
+          "risk": false
+        }
+      },
+      "full": false,
+      "risk": false
+    },
+    "JACK": {
+      "schedule": {
+        "100": {
+          "full": true,
+          "risk": false
+        },
+        "75": {
+          "full": true,
+          "risk": false
+        },
+        "50": {
+          "full": true,
+          "risk": false
+        },
+        "25": {
+          "full": true,
+          "risk": false
+        },
+        "0": {
+          "full": true,
+          "risk": false
+        }
+      },
+      "full": true,
+      "risk": false
+    },
+    "XBUDGET": {
+      "schedule": {
+        "100": {
+          "full": false,
+          "risk": false
+        },
+        "75": {
+          "full": false,
+          "risk": false
+        },
+        "50": {
+          "full": false,
+          "risk": false
+        },
+        "25": {
+          "full": false,
+          "risk": false
+        },
+        "0": {
+          "full": false,
+          "risk": false
+        }
+      },
+      "full": false,
+      "risk": false
+    }
+  },
+  "reserve": {
+    "CASH_JACK": {
+      "scored": {
+        "50": false,
+        "0": false
+      },
+      "passed": false
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "files": {
+    "dispatch.json": "bf19097552cdc2202c2c60abb6773c5a153f098c6e8abc196ab203b9542d0e73",
+    "result.json": "671c714750aae8adcfd3c74cb401bb23e014acddfd4f7142cb7f9571ef98760f",
+    "stderr.log": "b5bb7f19cc27e0828fa10c3f512ec0dbcebad0887edae2b1a45ab5465e31d5bc",
+    "stdout.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "followup.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "worker_state.json": "7018373b42f07c2454986b5b8c915d2b3bae9184db93f51b32ddee574695799a",
+    "command_result.json": "13d1e31900d106d254318429afab0de3800216682b716b21c45663771f4aa1a0"
+  }
+}

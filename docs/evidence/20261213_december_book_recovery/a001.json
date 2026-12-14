@@ -1,0 +1,212 @@
+{
+  "jobs_hash": "225385d32fccbfc648e07d0018e338d16b46571f279224511ad0c8d952943136",
+  "manifest": "6197eaaa0acd200eeeffd6ac546c89ab671f0281191ddd06e8b717bc8f5efcb8",
+  "receipts": {
+    "december_book_a001_preflight": {
+      "state": {
+        "id": "december_book_a001_preflight",
+        "attempt": "december_book-a001",
+        "job_digest": "4138681a0901894c61d2212d1c1d5c3ff77dfea1a72319a29e0d1ddb1a0534ef",
+        "state": "done",
+        "worker": {
+          "pid": 34100,
+          "create_time": 1796923018.2761765
+        },
+        "heartbeat": 1797106615.3310182,
+        "child": {
+          "pid": 47200,
+          "create_time": 1797106599.2060769
+        },
+        "command_index": 0,
+        "exit_codes": [
+          0
+        ],
+        "missing_outputs": [],
+        "finished_at": 1797106615.3289847
+      },
+      "log_sha256": "89a98ce207197980e6c31d8444e24af302c4d2e81dbe30cd16a3a80a9b16ca19",
+      "receipt": {
+        "exit_code": 0,
+        "finished_at": 1797106615.1980774,
+        "job_digest": "4138681a0901894c61d2212d1c1d5c3ff77dfea1a72319a29e0d1ddb1a0534ef"
+      },
+      "outputs": {
+        "ready.json": "5a42203199b35ba4cc69fc4d7af7f518c43ccdcacbf307eb3e08eea00b9cc782"
+      }
+    },
+    "december_book_a001_known": {
+      "state": {
+        "id": "december_book_a001_known",
+        "attempt": "december_book-a001",
+        "job_digest": "2f533d5a3d547f8e85633521299412c28bb378616602d5c5843353d83bcaa91c",
+        "state": "done",
+        "worker": {
+          "pid": 34100,
+          "create_time": 1796923018.2761765
+        },
+        "heartbeat": 1797106643.8595006,
+        "child": null,
+        "command_index": 0,
+        "exit_codes": [
+          0
+        ],
+        "missing_outputs": [],
+        "finished_at": 1797106643.858995
+      },
+      "log_sha256": "2dcc6abc76c2176bfc5edb4cd91d2c0a566badaea15d3e412c47549e71a32b48",
+      "receipt": {
+        "exit_code": 0,
+        "finished_at": 1797106643.5378778,
+        "job_digest": "2f533d5a3d547f8e85633521299412c28bb378616602d5c5843353d83bcaa91c"
+      },
+      "outputs": {
+        "known.json": "037528e1d85d4367d11615aec05cca169fd47ddb68f0e2d4987ef6cb0fcc45a6",
+        "eligibility.parquet": "35099a641eb5efa85578f441393c3f89d2d15649b19192a74944e2118f226465",
+        "linear\\execution.parquet": "881281a6146b023861839628ef61d60cbe54ba8c4cf574f15b5c249bac5d3b54",
+        "short\\execution.parquet": "881281a6146b023861839628ef61d60cbe54ba8c4cf574f15b5c249bac5d3b54"
+      }
+    },
+    "december_book_a001_legacy": {
+      "state": {
+        "id": "december_book_a001_legacy",
+        "attempt": "december_book-a001",
+        "job_digest": "476b10b641da76c2ca28fd82e70283d6d707e7a0e39d4b9c7b67e1479860bcc9",
+        "state": "failed",
+        "worker": {
+          "pid": 34100,
+          "create_time": 1796923018.2761765
+        },
+        "heartbeat": 1797107370.3153613,
+        "child": {
+          "pid": 38988,
+          "create_time": 1797107370.0496864
+        },
+        "command_index": 0,
+        "exit_codes": [],
+        "command_restart_count": 3,
+        "reason": "RuntimeError('command repeatedly exited without a receipt; see job log')",
+        "finished_at": 1797107370.3066053,
+        "error_type": "RuntimeError",
+        "error_errno": null,
+        "error_winerror": null,
+        "error_filename": null,
+        "error_filename2": null,
+        "error_traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\14815\\Projects\\quant\\outputs\\research_worker_v1\\host_a003\\durable_research_worker.py\", line 384, in run_once\n    codes = run_job(root, job, gpu_lock if gpu else None, poll)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\14815\\Projects\\quant\\outputs\\research_worker_v1\\host_a003\\durable_research_worker.py\", line 334, in run_job\n    return run_job(root, job, gpu_lock, poll)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\14815\\Projects\\quant\\outputs\\research_worker_v1\\host_a003\\durable_research_worker.py\", line 334, in run_job\n    return run_job(root, job, gpu_lock, poll)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\14815\\Projects\\quant\\outputs\\research_worker_v1\\host_a003\\durable_research_worker.py\", line 334, in run_job\n    return run_job(root, job, gpu_lock, poll)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\14815\\Projects\\quant\\outputs\\research_worker_v1\\host_a003\\durable_research_worker.py\", line 332, in run_job\n    raise RuntimeError('command repeatedly exited without a receipt; see job log')\nRuntimeError: command repeatedly exited without a receipt; see job log\n"
+      },
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "exception": []
+    },
+    "december_book_a001_signals": {
+      "state": {
+        "id": "december_book_a001_signals",
+        "attempt": "december_book-a001",
+        "job_digest": "9cebac3b2eb51f234d6f31fb317a8eaad700a3f7830fdfca98e32947d8943db9",
+        "state": "BLOCKED",
+        "worker": {
+          "pid": 15140,
+          "create_time": 1797107530.643854
+        },
+        "heartbeat": 1797107551.8651168,
+        "reason": "dependency failed"
+      }
+    },
+    "december_book_a001_long": {
+      "state": {
+        "id": "december_book_a001_long",
+        "attempt": "december_book-a001",
+        "job_digest": "7c4e2e4a8c14f3c639c64aca81c308b6447b658da493d894e12ba956c4194b74",
+        "state": "BLOCKED",
+        "worker": {
+          "pid": 15140,
+          "create_time": 1797107530.643854
+        },
+        "heartbeat": 1797107620.9123929,
+        "reason": "dependency failed"
+      }
+    },
+    "december_book_a001_linear": {
+      "state": {
+        "id": "december_book_a001_linear",
+        "attempt": "december_book-a001",
+        "job_digest": "39b17370e1faf49bad642191c60e80abb39c903b6874534e3ccf873c8c208231",
+        "state": "BLOCKED",
+        "worker": {
+          "pid": 15140,
+          "create_time": 1797107530.643854
+        },
+        "heartbeat": 1797107744.980281,
+        "reason": "dependency failed"
+      }
+    },
+    "december_book_a001_t2": {
+      "state": {
+        "id": "december_book_a001_t2",
+        "attempt": "december_book-a001",
+        "job_digest": "83e3c588b42ab7f4107f912ca13616bac614741e27c465137c1e7895ac133f34",
+        "state": "BLOCKED",
+        "worker": {
+          "pid": 15140,
+          "create_time": 1797107530.643854
+        },
+        "heartbeat": 1797107744.994258,
+        "reason": "dependency failed"
+      }
+    },
+    "december_book_a001_plan": {
+      "state": {
+        "id": "december_book_a001_plan",
+        "attempt": "december_book-a001",
+        "job_digest": "609421c2087b9d7f61a787938449c12a6124b9255b2ab38964fe2ff9622cccb6",
+        "state": "BLOCKED",
+        "worker": {
+          "pid": 15140,
+          "create_time": 1797107530.643854
+        },
+        "heartbeat": 1797107879.7911906,
+        "reason": "dependency failed"
+      }
+    },
+    "december_book_a001_execute": {
+      "state": {
+        "id": "december_book_a001_execute",
+        "attempt": "december_book-a001",
+        "job_digest": "e5a20012e38859438ba1a96e4bd6527fdf4e839726e6cf24e58ad6195add3c9d",
+        "state": "BLOCKED",
+        "worker": {
+          "pid": 15140,
+          "create_time": 1797107530.643854
+        },
+        "heartbeat": 1797107987.7548447,
+        "reason": "dependency failed"
+      }
+    },
+    "december_book_a001_settle": {
+      "state": {
+        "id": "december_book_a001_settle",
+        "attempt": "december_book-a001",
+        "job_digest": "a306468c7c054fd87cc95c0de7be5c31c0a2767a5365f35fa8f481838c9b6fc4",
+        "state": "BLOCKED",
+        "worker": {
+          "pid": 15140,
+          "create_time": 1797107530.643854
+        },
+        "heartbeat": 1797107987.7668695,
+        "reason": "dependency failed"
+      }
+    },
+    "december_book_a001_report": {
+      "state": {
+        "id": "december_book_a001_report",
+        "attempt": "december_book-a001",
+        "job_digest": "8020c1c8e19c55b7168a84ad421a270baed9e46b6e86627532458fc30b6deda1",
+        "state": "BLOCKED",
+        "worker": {
+          "pid": 15140,
+          "create_time": 1797107530.643854
+        },
+        "heartbeat": 1797108034.197862,
+        "reason": "dependency failed"
+      }
+    }
+  }
+}

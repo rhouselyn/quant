@@ -1,0 +1,9 @@
+{
+  "inputs": 589,
+  "parents": {
+    "ONBOOK": "SPLIT",
+    "FRESH": "SPLIT"
+  },
+  "previous": "planned long targets",
+  "cash": "clear"
+}

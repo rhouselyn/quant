@@ -1,0 +1,215 @@
+[
+  {
+    "id": "pair_kit_a001_preflight",
+    "attempt": "pair_kit-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\pair_kit_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\pair_kit_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\pair_kit_v1\\a001\\source\\run_pair_kit.py",
+        "preflight"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\pair_kit_v1\\a001\\ready.json"
+    ],
+    "needs_states": [
+      "plain_supply_a001_report",
+      "dual_supply_a001_report",
+      "jack_supply_a001_report",
+      "root_kit_a001_report",
+      "dual_lock_a001_report",
+      "plain_kit_a001_report",
+      "q1_december_a001_verify",
+      "candidate_extension_a001_report",
+      "reserve_kit_a001_report",
+      "name_supply_a001_report",
+      "day_root_a001_report",
+      "lite_guard_a001_report",
+      "lite_extension_a001_report"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "pair_kit_a001_seal_validation",
+    "attempt": "pair_kit-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\pair_kit_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\pair_kit_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\pair_kit_v1\\a001\\source\\run_pair_kit.py",
+        "seal_validation"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\pair_kit_v1\\a001\\validation_positions.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\pair_kit_v1\\a001\\validation_lock.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\pair_kit_v1\\a001\\validation_panel.parquet"
+    ],
+    "needs_states": [
+      "pair_kit_a001_preflight"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "pair_kit_a001_seal_continuous",
+    "attempt": "pair_kit-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\pair_kit_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\pair_kit_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\pair_kit_v1\\a001\\source\\run_pair_kit.py",
+        "seal_continuous"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\pair_kit_v1\\a001\\continuous_positions.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\pair_kit_v1\\a001\\continuous_lock.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\pair_kit_v1\\a001\\continuous_panel.parquet"
+    ],
+    "needs_states": [
+      "pair_kit_a001_seal_validation"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "pair_kit_a001_value_validation",
+    "attempt": "pair_kit-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\pair_kit_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\pair_kit_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\pair_kit_v1\\a001\\source\\run_pair_kit.py",
+        "value_validation"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\pair_kit_v1\\a001\\validation_weeks.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\pair_kit_v1\\a001\\validation_checks.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\pair_kit_v1\\a001\\validation_cases.parquet"
+    ],
+    "needs_states": [
+      "pair_kit_a001_seal_continuous"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "pair_kit_a001_value_continuous",
+    "attempt": "pair_kit-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\pair_kit_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\pair_kit_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\pair_kit_v1\\a001\\source\\run_pair_kit.py",
+        "value_continuous"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\pair_kit_v1\\a001\\continuous_weeks.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\pair_kit_v1\\a001\\continuous_checks.json",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\pair_kit_v1\\a001\\continuous_cases.parquet"
+    ],
+    "needs_states": [
+      "pair_kit_a001_value_validation"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  },
+  {
+    "id": "pair_kit_a001_report",
+    "attempt": "pair_kit-a001",
+    "resource": "cpu",
+    "cwd": "C:\\Users\\14815\\Projects\\quant\\outputs\\pair_kit_v1\\a001\\source",
+    "hash_manifest": "C:\\Users\\14815\\Projects\\quant\\outputs\\pair_kit_v1\\a001\\manifest.json",
+    "priority": 66,
+    "resume_safe": true,
+    "commands": [
+      [
+        "C:\\Users\\14815\\anaconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\14815\\Projects\\quant\\outputs\\pair_kit_v1\\a001\\source\\run_pair_kit.py",
+        "report"
+      ]
+    ],
+    "outputs": [
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\pair_kit_v1\\a001\\cases.parquet",
+      "C:\\Users\\14815\\Projects\\quant\\outputs\\pair_kit_v1\\a001\\summary.json"
+    ],
+    "needs_states": [
+      "pair_kit_a001_value_continuous"
+    ],
+    "env": {
+      "QUANT_PROJECT_ROOT": "C:\\Users\\14815\\Projects\\quant",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": ""
+    }
+  }
+]

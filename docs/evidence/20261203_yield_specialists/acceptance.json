@@ -1,0 +1,33 @@
+{
+  "weekly_rows": 3344,
+  "max_abs_error": 1.3322676295501878e-15,
+  "manifest_sha": "5d9fe38d111902385adee663cab94f0c80def0bdc9e740822eefa3606c27617c",
+  "complete_sha": "7fcf35f2473165a37d2029a179f33425db9e68eaf1747662a859133040df3d41",
+  "selection": {
+    "selected": "BASE",
+    "eligible": [],
+    "metrics": "8cc037b992e765fd8fc31116b82ecf7ca572631069a50159fc996f52d7ae5e02",
+    "fit": "d9fb617462e7628707b3cec955a32f85c4e96494c1428831c7e1213b3d4f17d6"
+  },
+  "result": {
+    "selected": "BASE",
+    "historical_gate": false,
+    "files": {
+      "events.parquet": "116e52d973ef13435b4e915a2ca30a6638c978470e6e6fd39cf1f6f5a2752fb4",
+      "fit.json": "d9fb617462e7628707b3cec955a32f85c4e96494c1428831c7e1213b3d4f17d6",
+      "selection.json": "dcb153575c13af8f3b7de425a843b1748c0bb9ec7ca13593d0125cc8b69f2133",
+      "test_events.parquet": "9df9aaad30f998bf220c1cb37225a59530cc967cc92a05838769517f8b86b729",
+      "test_features.parquet": "23d6d9fa4e9086917c68f84844b7304164433808f1e1ff2cc9c52cccbd5df505",
+      "test_metrics.csv": "477dcb5d12a1b25e9153661710749d2bb97541ba6ce032efc3d56793e0d4d344",
+      "test_stocks.parquet": "40dd1a977fd104c4ea897cccfc08164945fc48eec7e6c8fe4595606d43421b83",
+      "test_weeks.parquet": "31af15cde26e67f94032c7099c3ebe042219eeb153555107e4207e825684fa90",
+      "train_features.parquet": "ed66da3ae7103d1761e7c90bb917f806b4f1b82171b0a5eb215487fe99f20373",
+      "validation_events.parquet": "d0936768b3ede74177f860493f862576d00f3b644149da3e64f27ee5862a91c5",
+      "validation_features.parquet": "9c3814f3a70fe1ab6e3edbba34efdd32b4beaed2dc9c91b86c2e0a9bc562e3cc",
+      "validation_metrics.csv": "8cc037b992e765fd8fc31116b82ecf7ca572631069a50159fc996f52d7ae5e02",
+      "validation_pure_pairs.csv": "1ceebea2c8e65a0c8ac3cf02694552161b4e935a74ca23c7bbda53974f3791ff",
+      "validation_stocks.parquet": "35df0a95425125e18a1f04289d3dcf362bec3a8a2e4181dd2f9f1cb3e896943f",
+      "validation_weeks.parquet": "6f140cf3333b9bbf38fc672c1ee82d8c58e336961f4f589cbc630f5ffe2791cf"
+    }
+  }
+}

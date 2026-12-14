@@ -1,0 +1,37 @@
+{
+  "training": 355,
+  "end": "2017-12-15 00:00:00",
+  "year_sizes": {
+    "2011": 51,
+    "2012": 50,
+    "2013": 51,
+    "2014": 52,
+    "2015": 51,
+    "2016": 51,
+    "2017": 49
+  },
+  "balanced_ess": 52,
+  "annual_ess": 7.428571428571429,
+  "columns": [
+    "bar_ret1",
+    "bar_ret5",
+    "bar_ret20",
+    "bar_ret60",
+    "bar_close_pos",
+    "bar_amount_z20",
+    "vol_gap",
+    "breadth",
+    "dispersion",
+    "L_ret1",
+    "L_ret20",
+    "L_range5",
+    "L_amount_z20",
+    "S_ret1",
+    "S_ret20",
+    "S_range5",
+    "S_amount_z20"
+  ],
+  "memory": "2d28d4bb7cfb79fb8b1fbd11c23862a0fae8fe5b8c5274e20e6695c29d99b9e4",
+  "perturbed": 4,
+  "path_tests": 256
+}

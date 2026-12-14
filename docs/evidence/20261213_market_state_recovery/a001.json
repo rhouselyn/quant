@@ -1,0 +1,136 @@
+{
+  "jobs_hash": "00d02963d55e1d47e9c8d2334066aeffd27ce724563eab9b575da8c6a68d0938",
+  "manifest": "4dd4156f33db8888c13531fb4733d34768a1de84f120461370141dda3e4c6c00",
+  "receipts": {
+    "market_state_a001_preflight": {
+      "state": {
+        "id": "market_state_a001_preflight",
+        "attempt": "market_state-a001",
+        "job_digest": "49feb3d9a80fad4d7d7b86a25e63687ff58c8f620934cd340bdb448f8473c6eb",
+        "state": "failed",
+        "worker": {
+          "pid": 34100,
+          "create_time": 1796923018.2761765
+        },
+        "heartbeat": 1797105539.9619796,
+        "child": {
+          "pid": 16156,
+          "create_time": 1797105534.0172887
+        },
+        "command_index": 0,
+        "exit_codes": [
+          1
+        ],
+        "missing_outputs": [
+          "C:\\Users\\14815\\Projects\\quant\\outputs\\market_state_v1\\a001\\ready.json"
+        ],
+        "finished_at": 1797105539.9599752
+      },
+      "log_sha256": "1df6f647fec1be6f7462d228d5afcc0ff18788149e38ba7a410ea612319ba3f0",
+      "exception": [
+        "    return state(z)",
+        "           ^^^^^^^^",
+        "  File \"C:\\Users\\14815\\Projects\\quant\\outputs\\market_state_v1\\a001\\source\\run_market_state.py\", line 52, in state",
+        "    assert np.isfinite(out).all().all()",
+        "           ^^^^^^^^^^^^^^^^",
+        "  File \"C:\\Users\\14815\\anaconda3\\Lib\\site-packages\\pandas\\core\\generic.py\", line 2102, in __array_ufunc__",
+        "    return arraylike.array_ufunc(self, ufunc, method, *inputs, **kwargs)",
+        "           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+        "  File \"C:\\Users\\14815\\anaconda3\\Lib\\site-packages\\pandas\\core\\arraylike.py\", line 404, in array_ufunc",
+        "    result = mgr.apply(getattr(ufunc, method))",
+        "             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+        "  File \"C:\\Users\\14815\\anaconda3\\Lib\\site-packages\\pandas\\core\\internals\\managers.py\", line 352, in apply",
+        "    applied = b.apply(f, **kwargs)",
+        "              ^^^^^^^^^^^^^^^^^^^^",
+        "  File \"C:\\Users\\14815\\anaconda3\\Lib\\site-packages\\pandas\\core\\internals\\blocks.py\", line 366, in apply",
+        "    result = func(self.values, **kwargs)",
+        "             ^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+        "TypeError: ufunc 'isfinite' not supported for the input types, and the inputs could not be safely coerced to any supported types according to the casting rule ''safe''"
+      ]
+    },
+    "market_state_a001_fit": {
+      "state": {
+        "id": "market_state_a001_fit",
+        "attempt": "market_state-a001",
+        "job_digest": "f056e3b72d7c69623cb8c85eef0d2eade6e4a1ac5e607fd0b920754c04a148c7",
+        "state": "BLOCKED",
+        "worker": {
+          "pid": 34100,
+          "create_time": 1796923018.2761765
+        },
+        "heartbeat": 1797105542.3936076,
+        "reason": "dependency failed"
+      }
+    },
+    "market_state_a001_plan": {
+      "state": {
+        "id": "market_state_a001_plan",
+        "attempt": "market_state-a001",
+        "job_digest": "5371986ebac72baeb3f4ae8c7ae43c77a339a0d014cf454296506cd88a3388c0",
+        "state": "BLOCKED",
+        "worker": {
+          "pid": 34100,
+          "create_time": 1796923018.2761765
+        },
+        "heartbeat": 1797105542.4046667,
+        "reason": "dependency failed"
+      }
+    },
+    "market_state_a001_validation": {
+      "state": {
+        "id": "market_state_a001_validation",
+        "attempt": "market_state-a001",
+        "job_digest": "84431b05e2544dea753205faf7739b27d259fddb28f52e9d3c9349efb26fc9b9",
+        "state": "BLOCKED",
+        "worker": {
+          "pid": 34100,
+          "create_time": 1796923018.2761765
+        },
+        "heartbeat": 1797105542.419274,
+        "reason": "dependency failed"
+      }
+    },
+    "market_state_a001_conditional": {
+      "state": {
+        "id": "market_state_a001_conditional",
+        "attempt": "market_state-a001",
+        "job_digest": "78c0f6ab7b7358eff3966797a1794c280c44b0fe29ce552da73c0629a003e51f",
+        "state": "BLOCKED",
+        "worker": {
+          "pid": 34100,
+          "create_time": 1796923018.2761765
+        },
+        "heartbeat": 1797105569.736532,
+        "reason": "dependency failed"
+      }
+    },
+    "market_state_a001_history": {
+      "state": {
+        "id": "market_state_a001_history",
+        "attempt": "market_state-a001",
+        "job_digest": "2d8722099ec418b282d238a611a24a32ae6f4ebe342cac7c4e0b115712f50004",
+        "state": "BLOCKED",
+        "worker": {
+          "pid": 34100,
+          "create_time": 1796923018.2761765
+        },
+        "heartbeat": 1797105569.762847,
+        "reason": "dependency failed"
+      }
+    },
+    "market_state_a001_report": {
+      "state": {
+        "id": "market_state_a001_report",
+        "attempt": "market_state-a001",
+        "job_digest": "391c091a1a4f906c671b8f1f7715a2a743444845b8d5b3b33bdb3075e0cb76cd",
+        "state": "BLOCKED",
+        "worker": {
+          "pid": 34100,
+          "create_time": 1796923018.2761765
+        },
+        "heartbeat": 1797105569.7894557,
+        "reason": "dependency failed"
+      }
+    }
+  }
+}

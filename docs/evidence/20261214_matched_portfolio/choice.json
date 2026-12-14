@@ -1,0 +1,12 @@
+{
+  "selected": [
+    "XJOINT",
+    "XTREND",
+    "XVOTE"
+  ],
+  "files": {
+    "validation.json": "af88bfc7f61372570d40dcd596c75eca44e466b1bc1c5fbbb150b24d4c7f1a27",
+    "validation_lock.json": "bcb559d0d7763886fafb1f6892271f2e0aeccd45abe8f9008563af4ec5cb167d",
+    "validation_weekly.parquet": "9d82a62d96361f260808bb20fcec30b8413aa70507233b9bee2e8d23899a2434"
+  }
+}

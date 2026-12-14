@@ -1,0 +1,13 @@
+{
+  "selected": [
+    "RESID"
+  ],
+  "files": {
+    "validation_lock.json": "fac2842bf5e8833e78ab88d1aa8f8ab323da9db853cc5733d987b63e436c7f3f",
+    "validation.json": "4dc13863784b39be0d4490d3286362dae266f46d011ab07e1cbfead9b4ebef30",
+    "validation_weekly.parquet": "29001104cba7f7ae7bd46a252d423740da8b9f53fc5a9c3d0976899d52dbf18b",
+    "fit_42.json": "ae9547bef79bb15e84e275ac5216ff82d7c2d730d43b3eeeee799cdbf3d87ffb",
+    "fit_43.json": "e5a06afa71b2550b7282d22bf8744c4ca134ef51d42040ed896bba1a2bf10844",
+    "fit_44.json": "403b5ab9f8a5247d51e5485a47138adcbe07f8deefa261867e9378cf066d4dbc"
+  }
+}

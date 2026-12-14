@@ -1,0 +1,52 @@
+{
+  "jack_extension_a001_preflight": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797206670.792647,
+      "job_digest": "a7630791dd74ff435a33643bb536b6b516d7bf0e959e92cbe0b079e7ec4a12e8"
+    },
+    "log_hash": "eb701ab296fc5344d48d8337e7f4f09a3d963b96519d6df8895f0e3d95e461f6",
+    "duration": 5.473
+  },
+  "jack_extension_a001_settle": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797206738.4935002,
+      "job_digest": "463efa462383e7186cb921d454e1a8aaa853f131bf5b5e866c065210a668ae40"
+    },
+    "log_hash": "dcad10e5f78d5a82fd6e94310e5b4a6fabca393627969607743d702d5899ca02",
+    "duration": 63.931
+  },
+  "jack_extension_a001_prices": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797206760.3841765,
+      "job_digest": "e1580a4bc0cc05eb6ae748dc417b69f75156ef4d563dcdc659b44d3baa251c51"
+    },
+    "log_hash": "e9bc1ac0eb27e665c091a258f8890656c6dc460d011642d5b3836e21ae4ead3e",
+    "duration": 18.382
+  },
+  "jack_extension_a001_audit": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797206789.5780766,
+      "job_digest": "172ea99b200828233fe51952bc201724ce2c2149fff01d5e11670d6406e0023c"
+    },
+    "log_hash": "7f4a8a14c8f8af52e9d1a1d3adb5261bbf72c33fb15ca2a1e0ebcce362555110",
+    "duration": 25.419
+  },
+  "jack_extension_a001_report": {
+    "state": "done",
+    "result": {
+      "exit_code": 0,
+      "finished_at": 1797206797.1418874,
+      "job_digest": "600dc748f20630331fc26d91dc20d33319be928fb3f2035e828bf29389b969d9"
+    },
+    "log_hash": "c06b56659b2bb9f366bb5330a9a87ff34da770e4405cd948dc6060aae5895e18",
+    "duration": 4.286
+  }
+}

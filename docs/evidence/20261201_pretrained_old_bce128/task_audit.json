@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "input_manifest": "c8998eb068352ab4b27ebbaf66f343bb68e99dcfd7292c6185007ddcfa164ee7",
+  "train": 473,
+  "validation": 123,
+  "history": 295,
+  "variants": 708,
+  "exact_binary_labels": true,
+  "labels_and_weights_equal_across_three_old_encoders": true,
+  "missing_baskets": 93,
+  "history_gap_sha256": "5a16bc73edb6a457bcbdd75133fc202d3d054cc1837ea285b94fc50b9d9aa57f"
+}

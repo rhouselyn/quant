@@ -1,0 +1,54 @@
+{
+  "validation": {
+    "weeks_with_cost": 306,
+    "max_error": 8.881784197001252e-16,
+    "receipt": "245928892c830ebe9d36295d9952882e5cad1d5a70f13c18c3fe02b299c20b7f",
+    "metrics": [
+      {
+        "fee": 10,
+        "cumulative": 1.7944083814266292,
+        "max_drawdown": 0.19469913908748138,
+        "sharpe": 1.4683468252817717,
+        "mean_turnover": 0.9957788879028229,
+        "cagr": 0.4101687605247393,
+        "weekly_bps": 73.96639434713329
+      },
+      {
+        "fee": 30,
+        "cumulative": 1.0323852214386715,
+        "max_drawdown": 0.2209181155744937,
+        "sharpe": 1.0562117623778917,
+        "mean_turnover": 0.996737716999707,
+        "cagr": 0.26770771004934163,
+        "weekly_bps": 53.00244387303304
+      }
+    ],
+    "orders": 4460
+  },
+  "test": {
+    "weeks_with_cost": 590,
+    "max_error": 1.3322676295501878e-15,
+    "receipt": "b762f6ea78c8c9560c44fe4413cd879d0ba12e8abd175ec030e10bceae2d2c3b",
+    "metrics": [
+      {
+        "fee": 10,
+        "cumulative": 15.752486640177981,
+        "max_drawdown": 0.2603799101736335,
+        "sharpe": 1.8422082760425444,
+        "mean_turnover": 1.2234459835625133,
+        "cagr": 0.6300115679253653,
+        "weekly_bps": 104.18695022972916
+      },
+      {
+        "fee": 30,
+        "cumulative": 6.782060961414421,
+        "max_drawdown": 0.27047174036826016,
+        "sharpe": 1.3814320291461506,
+        "mean_turnover": 1.2249745624777866,
+        "cagr": 0.4271470938404174,
+        "weekly_bps": 77.97624098763086
+      }
+    ],
+    "orders": 8850
+  }
+}

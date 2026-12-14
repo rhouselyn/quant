@@ -1,0 +1,969 @@
+﻿name,arm,source,n,dependency,coverage
+混合基准,BASE,sleeve-factorial-v1,295,旧头,base
+混合基准,BASE,december-book-v1,255,旧头,base
+混合基准,BASE,december-book-v1,6,旧头,outside
+混合基准,BASE,tail-t2-extension-v1,301,旧头,outside
+混合基准,BASE,sleeve-factorial-v1,153,旧头,base
+混合基准,FULL,outputs/gross_real_path_v1/a001/metrics.csv,191,旧头,outside
+B0 尾损调权,TAIL,sleeve-factorial-v1,295,旧头,priced
+B0 尾损调权,TAIL,december-book-v1,255,旧头,priced
+B0 尾损调权,TAIL,december-book-v1,6,旧头,outside
+B0 尾损调权,TAIL,tail-t2-extension-v1,301,旧头,outside
+B0 尾损调权,TAIL,sleeve-factorial-v1,153,旧头,priced
+混合 · T2 换空,T2,sleeve-factorial-v1,153,旧头,priced
+混合 · T2 换空,T2,sleeve-factorial-v1,295,旧头,priced
+混合 · T2 换空,T2,december-book-v1,255,旧头,priced
+混合 · SERIAL_ID 换多,HYBRID/LONG,outputs/p6_transfer_v1/a001/book_results/SERIAL_ID/validation-weeks.parquet,153,旧头,no_ledger
+混合 · SERIAL_ID 换多,HYBRID/LONG,outputs/p6_transfer_v1/a001/book_results/SERIAL_ID/history-weeks.parquet,295,旧头,no_ledger
+混合 · SERIAL_ID 换多,HYBRID/LONG,outputs/p6_transfer_v1/a001/book_results/SERIAL_ID/history-weeks.parquet,255,旧头,no_ledger
+单周当前,WEEK_CURRENT,outputs/gross_real_path_v1/a001/metrics.csv,295,旧头,no_ledger
+单周当前,WEEK_CURRENT,outputs/gross_real_path_v1/a001/metrics.csv,191,旧头,outside
+仅多动态 · 训练锁空腿,H,outputs/gross_train_lock_v1/a002/metrics.csv,295,旧头,no_ledger
+仅多动态 · 训练锁空腿,H,outputs/gross_train_lock_v1/a002/metrics.csv,191,旧头,outside
+多周当前,PATH_CURRENT,outputs/gross_real_path_v1/a001/metrics.csv,295,旧头,no_ledger
+多周当前,PATH_CURRENT,outputs/gross_real_path_v1/a001/metrics.csv,191,旧头,outside
+P6 基准,BASE,outputs/p6_reference_extension_v1/a002/weeks.parquet,295,旧头,no_ledger
+P6 基准,BASE,outputs/p6_reference_extension_v1/a002/weeks.parquet,255,旧头,no_ledger
+P6 基准,BASE,outputs/p6_reference_extension_v1/a002/weeks.parquet,6,旧头,outside
+P6 基准,BASE,outputs/p6_reference_extension_v1/a002/weeks.parquet,301,旧头,outside
+P6 基准,P6_LINEAR,outputs/p6_transfer_v1/a001/book_results/T2/validation-weeks.parquet,153,旧头,no_ledger
+P6 · SERIAL_ID 换多,P6_LINEAR/LONG,outputs/p6_transfer_v1/a001/book_results/SERIAL_ID/validation-weeks.parquet,153,旧头,no_ledger
+P6 · SERIAL_ID 换多,P6_LINEAR/LONG,outputs/p6_transfer_v1/a001/book_results/SERIAL_ID/history-weeks.parquet,295,旧头,no_ledger
+P6 · SERIAL_ID 换多,P6_LINEAR/LONG,outputs/p6_transfer_v1/a001/book_results/SERIAL_ID/history-weeks.parquet,255,旧头,no_ledger
+原 P6 多头尾损,TAIL,outputs/p6_long_weights_v1/a001/test_weekly.parquet,295,旧头,no_ledger
+原 P6 多头尾损,TAIL,outputs/p6_long_weights_v1/a001/test_weekly.parquet,255,旧头,no_ledger
+原 P6 多头尾损,TAIL,outputs/p6_long_weights_v1/a001/validation_weekly.parquet,153,旧头,no_ledger
+原 P6 尾损＋缓冲,BOTH,outputs/p6_long_weights_v1/a001/test_weekly.parquet,295,旧头,no_ledger
+原 P6 尾损＋缓冲,BOTH,outputs/p6_long_weights_v1/a001/test_weekly.parquet,255,旧头,no_ledger
+原 P6 尾损＋缓冲,BOTH,outputs/p6_long_weights_v1/a001/validation_weekly.parquet,153,旧头,no_ledger
+融合调权＋分侧留现,RESERVED,outputs/side_reserve_v1/a001/test_weeks.parquet,295,旧头,no_ledger
+融合调权＋分侧留现,RESERVED,outputs/side_reserve_v1/a001/test_weeks.parquet,255,旧头,no_ledger
+融合调权＋分侧留现,RESERVED,outputs/side_reserve_v1/a001/validation_weeks.parquet,153,旧头,no_ledger
+融合调权＋统一留现,RESERVED,outputs/cost_reserve_v1/a001/test_weeks.parquet,295,旧头,no_ledger
+融合调权＋统一留现,RESERVED,outputs/cost_reserve_v1/a001/test_weeks.parquet,255,旧头,no_ledger
+融合调权＋统一留现,RESERVED,outputs/cost_reserve_v1/a001/validation_weeks.parquet,153,旧头,no_ledger
+BCE 48 维 · 5%,width48_fixed5,outputs/p6_linear_bce48_transfer_v1/weekly.parquet,295,另训方向,no_ledger
+BCE 48 维 · 5%,width48_fixed5,outputs/p6_linear_bce48_transfer_v1/weekly.parquet,255,另训方向,no_ledger
+RankNet 首个空周,FIRST_SHORT,outputs/p6_linear_short_ranknet_v1/weekly.parquet,295,见原批次,no_ledger
+RankNet 首个空周,FIRST_SHORT,outputs/p6_linear_short_ranknet_v1/weekly.parquet,255,见原批次,no_ledger
+G05 固定方向,G05_FIXED,outputs/fixed_short_specialists_v1/a001/test_weeks.parquet,295,见原批次,no_ledger
+G05 固定方向,G05_FIXED,outputs/fixed_short_specialists_v1/a001/test_weeks.parquet,255,见原批次,no_ledger
+G05 固定方向,G05_FIXED,outputs/fixed_short_specialists_v1/a001/validation_weeks.parquet,153,见原批次,no_ledger
+T2 42 · 旧三头,旧三头,docs/research_20261212_p6_t2_self_bce_results.md,295,旧头,no_ledger
+混合 · T2 换多,HYBRID/LONG,outputs/p6_transfer_v1/a001/book_results/T2/validation-weeks.parquet,153,旧头,no_ledger
+混合 · T2 换多,HYBRID/LONG,outputs/p6_transfer_v1/a001/book_results/T2/history-weeks.parquet,295,旧头,no_ledger
+混合 · T2 换多,HYBRID/LONG,outputs/p6_transfer_v1/a001/book_results/T2/history-weeks.parquet,255,旧头,no_ledger
+P6 · T2 换多,P6_LINEAR/LONG,outputs/p6_transfer_v1/a001/book_results/T2/validation-weeks.parquet,153,旧头,no_ledger
+P6 · T2 换多,P6_LINEAR/LONG,outputs/p6_transfer_v1/a001/book_results/T2/history-weeks.parquet,295,旧头,no_ledger
+P6 · T2 换多,P6_LINEAR/LONG,outputs/p6_transfer_v1/a001/book_results/T2/history-weeks.parquet,255,旧头,no_ledger
+P6 · T2 换空,P6_LINEAR/SHORT,outputs/p6_transfer_v1/a001/book_results/T2/validation-weeks.parquet,153,旧头,no_ledger
+P6 · T2 换空,P6_LINEAR/SHORT,outputs/p6_transfer_v1/a001/book_results/T2/history-weeks.parquet,295,旧头,no_ledger
+P6 · T2 换空,P6_LINEAR/SHORT,outputs/p6_transfer_v1/a001/book_results/T2/history-weeks.parquet,255,旧头,no_ledger
+混合 · SERIAL_ID 换空,HYBRID/SHORT,outputs/p6_transfer_v1/a001/book_results/SERIAL_ID/validation-weeks.parquet,153,旧头,no_ledger
+混合 · SERIAL_ID 换空,HYBRID/SHORT,outputs/p6_transfer_v1/a001/book_results/SERIAL_ID/history-weeks.parquet,295,旧头,no_ledger
+混合 · SERIAL_ID 换空,HYBRID/SHORT,outputs/p6_transfer_v1/a001/book_results/SERIAL_ID/history-weeks.parquet,255,旧头,no_ledger
+P6 · SERIAL_ID 换空,P6_LINEAR/SHORT,outputs/p6_transfer_v1/a001/book_results/SERIAL_ID/validation-weeks.parquet,153,旧头,no_ledger
+P6 · SERIAL_ID 换空,P6_LINEAR/SHORT,outputs/p6_transfer_v1/a001/book_results/SERIAL_ID/history-weeks.parquet,295,旧头,no_ledger
+P6 · SERIAL_ID 换空,P6_LINEAR/SHORT,outputs/p6_transfer_v1/a001/book_results/SERIAL_ID/history-weeks.parquet,255,旧头,no_ledger
+混合 · F432 换多,HYBRID/LONG,outputs/p6_transfer_v1/a001/book_results/F432/validation-weeks.parquet,153,旧头,no_ledger
+混合 · F432 换多,HYBRID/LONG,outputs/p6_transfer_v1/a001/book_results/F432/history-weeks.parquet,295,旧头,no_ledger
+混合 · F432 换多,HYBRID/LONG,outputs/p6_transfer_v1/a001/book_results/F432/history-weeks.parquet,255,旧头,no_ledger
+混合 · F432 换空,HYBRID/SHORT,outputs/p6_transfer_v1/a001/book_results/F432/validation-weeks.parquet,153,旧头,no_ledger
+混合 · F432 换空,HYBRID/SHORT,outputs/p6_transfer_v1/a001/book_results/F432/history-weeks.parquet,295,旧头,no_ledger
+混合 · F432 换空,HYBRID/SHORT,outputs/p6_transfer_v1/a001/book_results/F432/history-weeks.parquet,255,旧头,no_ledger
+P6 · F432 换多,P6_LINEAR/LONG,outputs/p6_transfer_v1/a001/book_results/F432/validation-weeks.parquet,153,旧头,no_ledger
+P6 · F432 换多,P6_LINEAR/LONG,outputs/p6_transfer_v1/a001/book_results/F432/history-weeks.parquet,295,旧头,no_ledger
+P6 · F432 换多,P6_LINEAR/LONG,outputs/p6_transfer_v1/a001/book_results/F432/history-weeks.parquet,255,旧头,no_ledger
+P6 · F432 换空,P6_LINEAR/SHORT,outputs/p6_transfer_v1/a001/book_results/F432/validation-weeks.parquet,153,旧头,no_ledger
+P6 · F432 换空,P6_LINEAR/SHORT,outputs/p6_transfer_v1/a001/book_results/F432/history-weeks.parquet,295,旧头,no_ledger
+P6 · F432 换空,P6_LINEAR/SHORT,outputs/p6_transfer_v1/a001/book_results/F432/history-weeks.parquet,255,旧头,no_ledger
+保留 β 纯空,S_BETA,outputs/active_risk_projection_v1/a001/test_weeks.parquet,295,单边,no_ledger
+保留 β 纯空,S_BETA,outputs/active_risk_projection_v1/a001/test_weeks.parquet,255,单边,no_ledger
+保留 β 纯空,S_BETA,outputs/active_risk_projection_v1/a001/validation_weeks.parquet,153,单边,no_ledger
+原始调权纯空,S_RAW,outputs/active_risk_projection_v1/a001/test_weeks.parquet,295,单边,no_ledger
+原始调权纯空,S_RAW,outputs/active_risk_projection_v1/a001/test_weeks.parquet,255,单边,no_ledger
+原始调权纯空,S_RAW,outputs/active_risk_projection_v1/a001/validation_weeks.parquet,153,单边,no_ledger
+仿射投影,SCALAR,outputs/affine_projection_v1/a001/test_weeks.parquet,295,见原批次,no_ledger
+仿射投影,SCALAR,outputs/affine_projection_v1/a001/test_weeks.parquet,255,见原批次,no_ledger
+仿射投影,SCALAR,outputs/affine_projection_v1/a001/validation_weeks.parquet,153,见原批次,no_ledger
+PAIR 五种子纯多,L,outputs/architecture_ballots_v1/a001/test_weeks.parquet,295,单边,no_ledger
+PAIR 五种子纯多,L,outputs/architecture_ballots_v1/a001/test_weeks.parquet,255,单边,no_ledger
+PAIR 五种子纯多,L,outputs/architecture_ballots_v1/a001/validation_weeks.parquet,153,单边,no_ledger
+架构投票纯多,L_WEIGHT,outputs/architecture_ballots_v1/a001/test_weeks.parquet,295,单边,no_ledger
+架构投票纯多,L_WEIGHT,outputs/architecture_ballots_v1/a001/test_weeks.parquet,255,单边,no_ledger
+架构投票纯多,L_WEIGHT,outputs/architecture_ballots_v1/a001/validation_weeks.parquet,153,单边,no_ledger
+篮子似然 F10,F10,outputs/basket_likelihood_v1/a002/test_weeks.parquet,295,见原批次,no_ledger
+篮子似然 F10,F10,outputs/basket_likelihood_v1/a002/test_weeks.parquet,255,见原批次,no_ledger
+篮子似然 F10,F10,outputs/basket_likelihood_v1/a002/validation_weeks.parquet,153,见原批次,no_ledger
+持有成本树调权,MODEL,outputs/cost_basis_v1/a001/test_weeks.parquet,295,见原批次,no_ledger
+持有成本树调权,MODEL,outputs/cost_basis_v1/a001/test_weeks.parquet,255,见原批次,no_ledger
+持有成本树调权,MODEL,outputs/cost_basis_v1/a001/validation_weeks.parquet,153,见原批次,no_ledger
+跨模型排序 HALF,HALF,outputs/cross_rank_expert_v1/a001/test_weeks.parquet,295,见原批次,no_ledger
+跨模型排序 HALF,HALF,outputs/cross_rank_expert_v1/a001/test_weeks.parquet,255,见原批次,no_ledger
+跨模型排序 HALF,HALF,outputs/cross_rank_expert_v1/a001/validation_weeks.parquet,153,见原批次,no_ledger
+日线卷积 PICK,PICK,outputs/daily_conv_v1/a001/test_weeks.parquet,295,见原批次,no_ledger
+日线卷积 PICK,PICK,outputs/daily_conv_v1/a001/test_weeks.parquet,255,见原批次,no_ledger
+日线卷积 PICK,PICK,outputs/daily_conv_v1/a001/validation_weeks.parquet,153,见原批次,no_ledger
+暴露调整 ADAPT,ADAPT,outputs/exposure_vintage_v1/a001/test_weeks.parquet,295,见原批次,no_ledger
+暴露调整 ADAPT,ADAPT,outputs/exposure_vintage_v1/a001/test_weeks.parquet,255,见原批次,no_ledger
+暴露调整 ADAPT,ADAPT,outputs/exposure_vintage_v1/a001/validation_weeks.parquet,153,见原批次,no_ledger
+BASE_PAYOFF,BASE_PAYOFF,outputs/fixed_short_specialists_v1/a001/test_weeks.parquet,295,见原批次,no_ledger
+BASE_PAYOFF,BASE_PAYOFF,outputs/fixed_short_specialists_v1/a001/test_weeks.parquet,255,见原批次,no_ledger
+BASE_PAYOFF,BASE_PAYOFF,outputs/fixed_short_specialists_v1/a001/validation_weeks.parquet,153,见原批次,no_ledger
+DYT_BCE,DYT_BCE,outputs/fixed_short_specialists_v1/a001/test_weeks.parquet,295,见原批次,no_ledger
+DYT_BCE,DYT_BCE,outputs/fixed_short_specialists_v1/a001/test_weeks.parquet,255,见原批次,no_ledger
+DYT_BCE,DYT_BCE,outputs/fixed_short_specialists_v1/a001/validation_weeks.parquet,153,见原批次,no_ledger
+DyT+SELF 固定方向,DYT_FIXED,outputs/fixed_short_specialists_v1/a001/test_weeks.parquet,295,见原批次,no_ledger
+DyT+SELF 固定方向,DYT_FIXED,outputs/fixed_short_specialists_v1/a001/test_weeks.parquet,255,见原批次,no_ledger
+DyT+SELF 固定方向,DYT_FIXED,outputs/fixed_short_specialists_v1/a001/validation_weeks.parquet,153,见原批次,no_ledger
+DYT_PAYOFF,DYT_PAYOFF,outputs/fixed_short_specialists_v1/a001/test_weeks.parquet,295,见原批次,no_ledger
+DYT_PAYOFF,DYT_PAYOFF,outputs/fixed_short_specialists_v1/a001/test_weeks.parquet,255,见原批次,no_ledger
+DYT_PAYOFF,DYT_PAYOFF,outputs/fixed_short_specialists_v1/a001/validation_weeks.parquet,153,见原批次,no_ledger
+G05_BCE,G05_BCE,outputs/fixed_short_specialists_v1/a001/test_weeks.parquet,295,见原批次,no_ledger
+G05_BCE,G05_BCE,outputs/fixed_short_specialists_v1/a001/test_weeks.parquet,255,见原批次,no_ledger
+G05_BCE,G05_BCE,outputs/fixed_short_specialists_v1/a001/validation_weeks.parquet,153,见原批次,no_ledger
+G05_PAYOFF,G05_PAYOFF,outputs/fixed_short_specialists_v1/a001/test_weeks.parquet,295,见原批次,no_ledger
+G05_PAYOFF,G05_PAYOFF,outputs/fixed_short_specialists_v1/a001/test_weeks.parquet,255,见原批次,no_ledger
+G05_PAYOFF,G05_PAYOFF,outputs/fixed_short_specialists_v1/a001/validation_weeks.parquet,153,见原批次,no_ledger
+换 43 号尾损多腿,LONG,outputs/frozen_sleeve_transfer_v1/a001/test_weekly.parquet,295,见原批次,no_ledger
+换 43 号尾损多腿,LONG,outputs/frozen_sleeve_transfer_v1/a001/test_weekly.parquet,255,见原批次,no_ledger
+换 43 号尾损多腿,LONG,outputs/frozen_sleeve_transfer_v1/a001/validation_weekly.parquet,153,见原批次,no_ledger
+换 72% 卷积空腿,SHORT,outputs/frozen_sleeve_transfer_v1/a001/test_weekly.parquet,295,见原批次,no_ledger
+换 72% 卷积空腿,SHORT,outputs/frozen_sleeve_transfer_v1/a001/test_weekly.parquet,255,见原批次,no_ledger
+换 72% 卷积空腿,SHORT,outputs/frozen_sleeve_transfer_v1/a001/validation_weekly.parquet,153,见原批次,no_ledger
+43 号多＋卷积空,BOTH,outputs/frozen_sleeve_transfer_v1/a001/test_weekly.parquet,295,见原批次,no_ledger
+43 号多＋卷积空,BOTH,outputs/frozen_sleeve_transfer_v1/a001/test_weekly.parquet,255,见原批次,no_ledger
+43 号多＋卷积空,BOTH,outputs/frozen_sleeve_transfer_v1/a001/validation_weekly.parquet,153,见原批次,no_ledger
+混合 · DyT44 换空,SHORT_DYT,outputs/hybrid_specialist_ablation_v1/a001/test_weeks.parquet,295,旧头,no_ledger
+混合 · DyT44 换空,SHORT_DYT,outputs/hybrid_specialist_ablation_v1/a001/test_weeks.parquet,255,旧头,no_ledger
+混合 · DyT44 换空,SHORT_DYT,outputs/hybrid_specialist_ablation_v1/a001/validation_weeks.parquet,153,旧头,no_ledger
+混合 · 两专家替换,BOTH,outputs/hybrid_specialist_ablation_v1/a001/validation_weeks.parquet,153,旧头,no_ledger
+混合 · 换 PAIR 多腿,LONG_PAIR,outputs/hybrid_specialist_ablation_v1/a001/validation_weeks.parquet,153,旧头,no_ledger
+混合 · 空头 80%,SHORT_80,outputs/hybrid_specialist_ablation_v1/a001/validation_weeks.parquet,153,旧头,no_ledger
+混合 · 空腿融合,SHORT_BLEND,outputs/hybrid_specialist_ablation_v1/a001/validation_weeks.parquet,153,旧头,no_ledger
+混合 · 双腿调权,BOTH_WEIGHTS,outputs/hybrid_weight_bridge_v1/a001/test_weeks.parquet,295,旧头,no_ledger
+混合 · 双腿调权,BOTH_WEIGHTS,outputs/hybrid_weight_bridge_v1/a001/test_weeks.parquet,255,旧头,no_ledger
+混合 · 双腿调权,BOTH_WEIGHTS,outputs/hybrid_weight_bridge_v1/a001/validation_weeks.parquet,153,旧头,no_ledger
+混合 · 空腿调权,SHORT_WEIGHTS,outputs/hybrid_weight_bridge_v1/a001/validation_weeks.parquet,153,旧头,no_ledger
+43 号仅换名单,ROSTER,outputs/long_sleeve_steps_v1/a001/test_weekly.parquet,295,见原批次,no_ledger
+43 号仅换名单,ROSTER,outputs/long_sleeve_steps_v1/a001/test_weekly.parquet,255,见原批次,no_ledger
+43 号仅换名单,ROSTER,outputs/long_sleeve_steps_v1/a001/validation_weekly.parquet,153,见原批次,no_ledger
+43 号换名单＋尾损,TAIL,outputs/long_sleeve_steps_v1/a001/test_weekly.parquet,295,见原批次,no_ledger
+43 号换名单＋尾损,TAIL,outputs/long_sleeve_steps_v1/a001/test_weekly.parquet,255,见原批次,no_ledger
+43 号换名单＋尾损,TAIL,outputs/long_sleeve_steps_v1/a001/validation_weekly.parquet,153,见原批次,no_ledger
+43 号再限仓,BOUNDS,outputs/long_sleeve_steps_v1/a001/test_weekly.parquet,295,见原批次,no_ledger
+43 号再限仓,BOUNDS,outputs/long_sleeve_steps_v1/a001/test_weekly.parquet,255,见原批次,no_ledger
+43 号再限仓,BOUNDS,outputs/long_sleeve_steps_v1/a001/validation_weekly.parquet,153,见原批次,no_ledger
+43 号名单＋缓冲,BUFFER_ONLY,outputs/long_sleeve_steps_v1/a001/test_weekly.parquet,295,见原批次,no_ledger
+43 号名单＋缓冲,BUFFER_ONLY,outputs/long_sleeve_steps_v1/a001/test_weekly.parquet,255,见原批次,no_ledger
+43 号名单＋缓冲,BUFFER_ONLY,outputs/long_sleeve_steps_v1/a001/validation_weekly.parquet,153,见原批次,no_ledger
+成本调权纯多,L_COST,outputs/long_specialist_reserve_v1/a001/test_weeks.parquet,295,单边,no_ledger
+成本调权纯多,L_COST,outputs/long_specialist_reserve_v1/a001/test_weeks.parquet,255,单边,no_ledger
+成本调权纯多,L_COST,outputs/long_specialist_reserve_v1/a001/validation_weeks.parquet,153,单边,no_ledger
+成本留现纯多,RESERVED,outputs/long_specialist_reserve_v1/a001/test_weeks.parquet,295,单边,no_ledger
+成本留现纯多,RESERVED,outputs/long_specialist_reserve_v1/a001/test_weeks.parquet,255,单边,no_ledger
+成本留现纯多,RESERVED,outputs/long_specialist_reserve_v1/a001/validation_weeks.parquet,153,单边,no_ledger
+融资资金流择向,FINANCE,outputs/margin_flows_v1/a001/test_weeks.parquet,295,见原批次,no_ledger
+融资资金流择向,FINANCE,outputs/margin_flows_v1/a001/test_weeks.parquet,255,见原批次,no_ledger
+融资资金流择向,FINANCE,outputs/margin_flows_v1/a001/validation_weeks.parquet,153,见原批次,no_ledger
+精排重训 · BASE_NATIVE,BASE_NATIVE,outputs/p6_head_refit_v1/attempts/a001/report/test_weeks.parquet,295,另训方向,no_ledger
+精排重训 · BASE_NATIVE,BASE_NATIVE,outputs/p6_head_refit_v1/attempts/a001/report/test_weeks.parquet,255,另训方向,no_ledger
+精排重训 · BASE_NATIVE,BASE_NATIVE,outputs/p6_head_refit_v1/attempts/a001/report/validation_weeks.parquet,153,另训方向,no_ledger
+精排重训 · BETA_NN,BETA_NN,outputs/p6_head_refit_v1/attempts/a001/report/test_weeks.parquet,295,另训方向,no_ledger
+精排重训 · BETA_NN,BETA_NN,outputs/p6_head_refit_v1/attempts/a001/report/test_weeks.parquet,255,另训方向,no_ledger
+精排重训 · BETA_NN,BETA_NN,outputs/p6_head_refit_v1/attempts/a001/report/validation_weeks.parquet,153,另训方向,no_ledger
+精排重训 · BETA_NO,BETA_NO,outputs/p6_head_refit_v1/attempts/a001/report/test_weeks.parquet,295,旧头,no_ledger
+精排重训 · BETA_NO,BETA_NO,outputs/p6_head_refit_v1/attempts/a001/report/test_weeks.parquet,255,旧头,no_ledger
+精排重训 · BETA_NO,BETA_NO,outputs/p6_head_refit_v1/attempts/a001/report/validation_weeks.parquet,153,旧头,no_ledger
+精排重训 · BETA_OO,BETA_OO,outputs/p6_head_refit_v1/attempts/a001/report/test_weeks.parquet,295,旧头,no_ledger
+精排重训 · BETA_OO,BETA_OO,outputs/p6_head_refit_v1/attempts/a001/report/test_weeks.parquet,255,旧头,no_ledger
+精排重训 · BETA_OO,BETA_OO,outputs/p6_head_refit_v1/attempts/a001/report/validation_weeks.parquet,153,旧头,no_ledger
+精排重训 · M30_NN,M30_NN,outputs/p6_head_refit_v1/attempts/a001/report/test_weeks.parquet,295,另训方向,no_ledger
+精排重训 · M30_NN,M30_NN,outputs/p6_head_refit_v1/attempts/a001/report/test_weeks.parquet,255,另训方向,no_ledger
+精排重训 · M30_NN,M30_NN,outputs/p6_head_refit_v1/attempts/a001/report/validation_weeks.parquet,153,另训方向,no_ledger
+精排重训 · M30_NO,M30_NO,outputs/p6_head_refit_v1/attempts/a001/report/test_weeks.parquet,295,旧头,no_ledger
+精排重训 · M30_NO,M30_NO,outputs/p6_head_refit_v1/attempts/a001/report/test_weeks.parquet,255,旧头,no_ledger
+精排重训 · M30_NO,M30_NO,outputs/p6_head_refit_v1/attempts/a001/report/validation_weeks.parquet,153,旧头,no_ledger
+精排重训 · M30_OO,M30_OO,outputs/p6_head_refit_v1/attempts/a001/report/test_weeks.parquet,295,旧头,no_ledger
+精排重训 · M30_OO,M30_OO,outputs/p6_head_refit_v1/attempts/a001/report/test_weeks.parquet,255,旧头,no_ledger
+精排重训 · M30_OO,M30_OO,outputs/p6_head_refit_v1/attempts/a001/report/validation_weeks.parquet,153,旧头,no_ledger
+精排重训 · RELATIVE_NN,RELATIVE_NN,outputs/p6_head_refit_v1/attempts/a001/report/test_weeks.parquet,295,另训方向,no_ledger
+精排重训 · RELATIVE_NN,RELATIVE_NN,outputs/p6_head_refit_v1/attempts/a001/report/test_weeks.parquet,255,另训方向,no_ledger
+精排重训 · RELATIVE_NN,RELATIVE_NN,outputs/p6_head_refit_v1/attempts/a001/report/validation_weeks.parquet,153,另训方向,no_ledger
+精排重训 · RELATIVE_NO,RELATIVE_NO,outputs/p6_head_refit_v1/attempts/a001/report/test_weeks.parquet,295,旧头,no_ledger
+精排重训 · RELATIVE_NO,RELATIVE_NO,outputs/p6_head_refit_v1/attempts/a001/report/test_weeks.parquet,255,旧头,no_ledger
+精排重训 · RELATIVE_NO,RELATIVE_NO,outputs/p6_head_refit_v1/attempts/a001/report/validation_weeks.parquet,153,旧头,no_ledger
+精排重训 · RELATIVE_OO,RELATIVE_OO,outputs/p6_head_refit_v1/attempts/a001/report/test_weeks.parquet,295,旧头,no_ledger
+精排重训 · RELATIVE_OO,RELATIVE_OO,outputs/p6_head_refit_v1/attempts/a001/report/test_weeks.parquet,255,旧头,no_ledger
+精排重训 · RELATIVE_OO,RELATIVE_OO,outputs/p6_head_refit_v1/attempts/a001/report/validation_weeks.parquet,153,旧头,no_ledger
+精排重训 · SECTOR_NN,SECTOR_NN,outputs/p6_head_refit_v1/attempts/a001/report/test_weeks.parquet,295,另训方向,no_ledger
+精排重训 · SECTOR_NN,SECTOR_NN,outputs/p6_head_refit_v1/attempts/a001/report/test_weeks.parquet,255,另训方向,no_ledger
+精排重训 · SECTOR_NN,SECTOR_NN,outputs/p6_head_refit_v1/attempts/a001/report/validation_weeks.parquet,153,另训方向,no_ledger
+精排重训 · SECTOR_NO,SECTOR_NO,outputs/p6_head_refit_v1/attempts/a001/report/test_weeks.parquet,295,旧头,no_ledger
+精排重训 · SECTOR_NO,SECTOR_NO,outputs/p6_head_refit_v1/attempts/a001/report/test_weeks.parquet,255,旧头,no_ledger
+精排重训 · SECTOR_NO,SECTOR_NO,outputs/p6_head_refit_v1/attempts/a001/report/validation_weeks.parquet,153,旧头,no_ledger
+精排重训 · SECTOR_OO,SECTOR_OO,outputs/p6_head_refit_v1/attempts/a001/report/test_weeks.parquet,295,旧头,no_ledger
+精排重训 · SECTOR_OO,SECTOR_OO,outputs/p6_head_refit_v1/attempts/a001/report/test_weeks.parquet,255,旧头,no_ledger
+精排重训 · SECTOR_OO,SECTOR_OO,outputs/p6_head_refit_v1/attempts/a001/report/validation_weeks.parquet,153,旧头,no_ledger
+原 P6 仅缓冲,BUFFER,outputs/p6_long_weights_v1/a001/test_weekly.parquet,295,旧头,no_ledger
+原 P6 仅缓冲,BUFFER,outputs/p6_long_weights_v1/a001/test_weekly.parquet,255,旧头,no_ledger
+原 P6 仅缓冲,BUFFER,outputs/p6_long_weights_v1/a001/validation_weekly.parquet,153,旧头,no_ledger
+股票对去重,PICK,outputs/pair_diversity_v1/a001/test_weeks.parquet,295,见原批次,no_ledger
+股票对去重,PICK,outputs/pair_diversity_v1/a001/test_weeks.parquet,255,见原批次,no_ledger
+股票对去重,PICK,outputs/pair_diversity_v1/a001/validation_weeks.parquet,153,见原批次,no_ledger
+原 80% 纯空,S,outputs/pure_backbone_execution_v1/a002/test_weeks.parquet,295,单边,no_ledger
+原 80% 纯空,S,outputs/pure_backbone_execution_v1/a002/test_weeks.parquet,255,单边,no_ledger
+原 80% 纯空,S,outputs/pure_backbone_execution_v1/a002/validation_weeks.parquet,153,单边,no_ledger
+原 80% 纯空,S,outputs/pure_backbone_extension_v1/a001/weeks.parquet,297,单边,outside
+卷积 72% 纯空,S_DIRECT90,outputs/pure_backbone_execution_v1/a002/test_weeks.parquet,295,单边,no_ledger
+卷积 72% 纯空,S_DIRECT90,outputs/pure_backbone_execution_v1/a002/test_weeks.parquet,255,单边,no_ledger
+卷积 72% 纯空,S_DIRECT90,outputs/pure_backbone_execution_v1/a002/validation_weeks.parquet,153,单边,no_ledger
+卷积 72% 纯空,S_DIRECT90,outputs/pure_backbone_extension_v1/a001/weeks.parquet,297,单边,outside
+B0 纯多,L,outputs/pure_hybrid_rosters_v1/a001/test_weeks.parquet,295,单边,no_ledger
+B0 纯多,L,outputs/pure_hybrid_rosters_v1/a001/test_weeks.parquet,255,单边,no_ledger
+B0 纯多,L,outputs/pure_hybrid_rosters_v1/a001/validation_weeks.parquet,153,单边,no_ledger
+B0 纯多,B0,outputs/b0_weight_extension_v1/a002/weeks.parquet,301,单边,outside
+B0 纯多,B0,outputs/b0_weight_extension_v1/a002/weeks.parquet,6,单边,outside
+B0 尾损纯多,L_TAIL40,outputs/pure_hybrid_rosters_v1/a001/test_weeks.parquet,295,单边,no_ledger
+B0 尾损纯多,L_TAIL40,outputs/pure_hybrid_rosters_v1/a001/test_weeks.parquet,255,单边,no_ledger
+B0 尾损纯多,L_TAIL40,outputs/pure_hybrid_rosters_v1/a001/validation_weeks.parquet,153,单边,no_ledger
+B0 尾损纯多,TAIL40,outputs/b0_weight_extension_v1/a002/weeks.parquet,301,单边,outside
+B0 尾损纯多,TAIL40,outputs/b0_weight_extension_v1/a002/weeks.parquet,6,单边,outside
+P6 满仓纯空,S,outputs/pure_hybrid_rosters_v1/a001/test_weeks.parquet,295,单边,no_ledger
+P6 满仓纯空,S,outputs/pure_hybrid_rosters_v1/a001/test_weeks.parquet,255,单边,no_ledger
+P6 满仓纯空,S,outputs/pure_hybrid_rosters_v1/a001/validation_weeks.parquet,153,单边,no_ledger
+P6 卷积满仓纯空,S_CONV100,outputs/pure_hybrid_rosters_v1/a001/test_weeks.parquet,295,单边,no_ledger
+P6 卷积满仓纯空,S_CONV100,outputs/pure_hybrid_rosters_v1/a001/test_weeks.parquet,255,单边,no_ledger
+P6 卷积满仓纯空,S_CONV100,outputs/pure_hybrid_rosters_v1/a001/validation_weeks.parquet,153,单边,no_ledger
+P6 普涨专家纯空,S_REGIMES,outputs/pure_p6_regime_experts_v1/a001/test_weeks.parquet,295,单边,no_ledger
+P6 普涨专家纯空,S_REGIMES,outputs/pure_p6_regime_experts_v1/a001/test_weeks.parquet,255,单边,no_ledger
+P6 普涨专家纯空,S_REGIMES,outputs/pure_p6_regime_experts_v1/a001/validation_weeks.parquet,153,单边,no_ledger
+P6 上涨尾部约束,S_TAIL,outputs/pure_p6_upside_budget_v1/a001/test_weeks.parquet,295,单边,no_ledger
+P6 上涨尾部约束,S_TAIL,outputs/pure_p6_upside_budget_v1/a001/test_weeks.parquet,255,单边,no_ledger
+P6 上涨尾部约束,S_TAIL,outputs/pure_p6_upside_budget_v1/a001/validation_weeks.parquet,153,单边,no_ledger
+乘积信号纯空,S_PRODUCT,outputs/pure_short_signals_v1/a001/test_weeks.parquet,295,单边,no_ledger
+乘积信号纯空,S_PRODUCT,outputs/pure_short_signals_v1/a001/test_weeks.parquet,255,单边,no_ledger
+乘积信号纯空,S_PRODUCT,outputs/pure_short_signals_v1/a001/validation_weeks.parquet,153,单边,no_ledger
+可加网络 72% 纯空,S_STATIC90,outputs/pure_short_underwater_v1/a001/test_weeks.parquet,295,单边,no_ledger
+可加网络 72% 纯空,S_STATIC90,outputs/pure_short_underwater_v1/a001/test_weeks.parquet,255,单边,no_ledger
+可加网络 72% 纯空,S_STATIC90,outputs/pure_short_underwater_v1/a001/validation_weeks.parquet,153,单边,no_ledger
+两种空头融合,SLOCAL,outputs/pure_short_verified_blend_v1/a001/test_weeks.parquet,295,单边,no_ledger
+两种空头融合,SLOCAL,outputs/pure_short_verified_blend_v1/a001/test_weeks.parquet,255,单边,no_ledger
+两种空头融合,SLOCAL,outputs/pure_short_verified_blend_v1/a001/validation_weeks.parquet,153,单边,no_ledger
+规模分组纯空,S_SIZE,outputs/pure_style_transformer_v1/a001/test_weeks.parquet,295,单边,no_ledger
+规模分组纯空,S_SIZE,outputs/pure_style_transformer_v1/a001/test_weeks.parquet,255,单边,no_ledger
+规模分组纯空,S_SIZE,outputs/pure_style_transformer_v1/a001/validation_weeks.parquet,153,单边,no_ledger
+43 号纯多,L,outputs/pure_tail_long_execution_v1/a001/test_weeks.parquet,295,单边,no_ledger
+43 号纯多,L,outputs/pure_tail_long_execution_v1/a001/test_weeks.parquet,255,单边,no_ledger
+43 号纯多,L,outputs/pure_tail_long_execution_v1/a001/validation_weeks.parquet,153,单边,no_ledger
+43 号纯多,L,outputs/pure_tail_long_extension_v1/a002/weeks.parquet,301,单边,outside
+43 号纯多,L,outputs/pure_tail_long_extension_v1/a002/weeks.parquet,6,单边,outside
+43 号尾损＋缓冲,L_NEAR40,outputs/pure_tail_long_execution_v1/a001/test_weeks.parquet,295,单边,no_ledger
+43 号尾损＋缓冲,L_NEAR40,outputs/pure_tail_long_execution_v1/a001/test_weeks.parquet,255,单边,no_ledger
+43 号尾损＋缓冲,L_NEAR40,outputs/pure_tail_long_execution_v1/a001/validation_weeks.parquet,153,单边,no_ledger
+43 号尾损＋缓冲,L_NEAR40,outputs/pure_tail_long_extension_v1/a002/weeks.parquet,301,单边,outside
+43 号尾损＋缓冲,L_NEAR40,outputs/pure_tail_long_extension_v1/a002/weeks.parquet,6,单边,outside
+秩投票 BAG,BAG,outputs/rank_votes_v1/a001/test_weeks.parquet,295,见原批次,no_ledger
+秩投票 BAG,BAG,outputs/rank_votes_v1/a001/test_weeks.parquet,255,见原批次,no_ledger
+秩投票 BAG,BAG,outputs/rank_votes_v1/a001/validation_weeks.parquet,153,见原批次,no_ledger
+残差路径＋成本树,FUSION,outputs/residual_path_v1/a001/test_weeks.parquet,295,见原批次,no_ledger
+残差路径＋成本树,FUSION,outputs/residual_path_v1/a001/test_weeks.parquet,255,见原批次,no_ledger
+残差路径＋成本树,FUSION,outputs/residual_path_v1/a001/validation_weeks.parquet,153,见原批次,no_ledger
+独立专家按概率择时,EXPERT_PROB,outputs/side_experts_v1/a001/validation_weeks.parquet,153,见原批次,no_ledger
+单种子与集成平均,AVG,outputs/side_specialist_blends_v1/a003/test_weeks.parquet,295,见原批次,no_ledger
+单种子与集成平均,AVG,outputs/side_specialist_blends_v1/a003/test_weeks.parquet,255,见原批次,no_ledger
+单种子与集成平均,AVG,outputs/side_specialist_blends_v1/a003/validation_weeks.parquet,153,见原批次,no_ledger
+M6 集成纯空,S,outputs/specialist_risk_budget_v1/a001/test_weeks.parquet,295,单边,no_ledger
+M6 集成纯空,S,outputs/specialist_risk_budget_v1/a001/test_weeks.parquet,255,单边,no_ledger
+M6 集成纯空,S,outputs/specialist_risk_budget_v1/a001/validation_weeks.parquet,153,单边,no_ledger
+M6 与 DyT44 满仓纯空,S_FULL,outputs/specialist_risk_budget_v1/a001/test_weeks.parquet,295,单边,no_ledger
+M6 与 DyT44 满仓纯空,S_FULL,outputs/specialist_risk_budget_v1/a001/test_weeks.parquet,255,单边,no_ledger
+M6 与 DyT44 满仓纯空,S_FULL,outputs/specialist_risk_budget_v1/a001/validation_weeks.parquet,153,单边,no_ledger
+DyT44 单种子纯空,S_SEED,outputs/specialist_risk_budget_v1/a001/test_weeks.parquet,295,单边,no_ledger
+DyT44 单种子纯空,S_SEED,outputs/specialist_risk_budget_v1/a001/test_weeks.parquet,255,单边,no_ledger
+DyT44 单种子纯空,S_SEED,outputs/specialist_risk_budget_v1/a001/validation_weeks.parquet,153,单边,no_ledger
+名单认同 PICK,PICK,outputs/stock_agreement_v1/a001/test_weeks.parquet,295,见原批次,no_ledger
+名单认同 PICK,PICK,outputs/stock_agreement_v1/a001/test_weeks.parquet,255,见原批次,no_ledger
+名单认同 PICK,PICK,outputs/stock_agreement_v1/a001/validation_weeks.parquet,153,见原批次,no_ledger
+风格轮动,PICK,outputs/style_rotation_v1/a001/test_weeks.parquet,295,见原批次,no_ledger
+风格轮动,PICK,outputs/style_rotation_v1/a001/test_weeks.parquet,255,见原批次,no_ledger
+风格轮动,PICK,outputs/style_rotation_v1/a001/validation_weeks.parquet,153,见原批次,no_ledger
+尾部风险配平,MATCH,outputs/tail_budget_v1/a001/test_weeks.parquet,295,见原批次,no_ledger
+尾部风险配平,MATCH,outputs/tail_budget_v1/a001/test_weeks.parquet,255,见原批次,no_ledger
+尾部风险配平,MATCH,outputs/tail_budget_v1/a001/validation_weeks.parquet,153,见原批次,no_ledger
+五个账户再融合,CONTEXT,outputs/winner_portfolios_v1/a001/test_weeks.parquet,295,见原批次,no_ledger
+五个账户再融合,CONTEXT,outputs/winner_portfolios_v1/a001/test_weeks.parquet,255,见原批次,no_ledger
+五个账户再融合,CONTEXT,outputs/winner_portfolios_v1/a001/validation_weeks.parquet,153,见原批次,no_ledger
+固定半仓,HALF,outputs/gross_real_path_v1/a001/metrics.csv,295,旧头,no_ledger
+固定半仓,HALF,outputs/gross_real_path_v1/a001/metrics.csv,191,旧头,outside
+单周记忆,WEEK_MEMORY,outputs/gross_real_path_v1/a001/metrics.csv,295,旧头,no_ledger
+单周记忆,WEEK_MEMORY,outputs/gross_real_path_v1/a001/metrics.csv,191,旧头,outside
+多周记忆,PATH_MEMORY,outputs/gross_real_path_v1/a001/metrics.csv,295,旧头,no_ledger
+多周记忆,PATH_MEMORY,outputs/gross_real_path_v1/a001/metrics.csv,191,旧头,outside
+训练锁双固定,F,outputs/gross_train_lock_v1/a002/metrics.csv,295,旧头,no_ledger
+训练锁双固定,F,outputs/gross_train_lock_v1/a002/metrics.csv,191,旧头,outside
+controlled32_fixed5,controlled32_fixed5,outputs/p6_linear_bce48_transfer_v1/weekly.parquet,295,见原批次,no_ledger
+controlled32_fixed5,controlled32_fixed5,outputs/p6_linear_bce48_transfer_v1/weekly.parquet,255,见原批次,no_ledger
+controlled32_plain,controlled32_plain,outputs/p6_linear_bce48_transfer_v1/weekly.parquet,295,见原批次,no_ledger
+controlled32_plain,controlled32_plain,outputs/p6_linear_bce48_transfer_v1/weekly.parquet,255,见原批次,no_ledger
+BCE 48 维 · 无增强,width48_plain,outputs/p6_linear_bce48_transfer_v1/weekly.parquet,295,另训方向,no_ledger
+BCE 48 维 · 无增强,width48_plain,outputs/p6_linear_bce48_transfer_v1/weekly.parquet,255,另训方向,no_ledger
+RankNet 全程换空,ALWAYS_NEW,outputs/p6_linear_short_ranknet_v1/weekly.parquet,295,见原批次,no_ledger
+RankNet 全程换空,ALWAYS_NEW,outputs/p6_linear_short_ranknet_v1/weekly.parquet,255,见原批次,no_ledger
+B0 线性多＋P6 线性空,B0_linear_long_P6_linear_short,outputs/b0_long_p6_short_v1/weekly.parquet,295,旧头,no_ledger
+B0 线性多＋P6 线性空,B0_linear_long_P6_linear_short,outputs/b0_long_p6_short_v1/weekly.parquet,255,旧头,no_ledger
+B0_direct,B0_direct,outputs/ensemble_frozen_bce_v1/weekly.parquet,295,见原批次,no_ledger
+B0_direct,B0_direct,outputs/ensemble_frozen_bce_v1/weekly.parquet,255,见原批次,no_ledger
+B0_linear,B0_linear,outputs/ensemble_frozen_bce_v1/weekly.parquet,295,见原批次,no_ledger
+B0_linear,B0_linear,outputs/ensemble_frozen_bce_v1/weekly.parquet,255,见原批次,no_ledger
+B0_raw_anchor_linear,B0_raw_anchor_linear,outputs/ensemble_frozen_bce_v1/weekly.parquet,295,见原批次,no_ledger
+B0_raw_anchor_linear,B0_raw_anchor_linear,outputs/ensemble_frozen_bce_v1/weekly.parquet,255,见原批次,no_ledger
+P4,P4,outputs/ensemble_frozen_bce_v1/weekly.parquet,295,见原批次,no_ledger
+P4,P4,outputs/ensemble_frozen_bce_v1/weekly.parquet,255,见原批次,no_ledger
+P4_MUON_SQRELU,P4_MUON_SQRELU,outputs/ensemble_frozen_bce_v1/weekly.parquet,295,见原批次,no_ledger
+P4_MUON_SQRELU,P4_MUON_SQRELU,outputs/ensemble_frozen_bce_v1/weekly.parquet,255,见原批次,no_ledger
+P6,P6,outputs/ensemble_frozen_bce_v1/weekly.parquet,295,见原批次,no_ledger
+P6,P6,outputs/ensemble_frozen_bce_v1/weekly.parquet,255,见原批次,no_ledger
+P6_MUON_SQRELU,P6_MUON_SQRELU,outputs/ensemble_frozen_bce_v1/weekly.parquet,295,见原批次,no_ledger
+P6_MUON_SQRELU,P6_MUON_SQRELU,outputs/ensemble_frozen_bce_v1/weekly.parquet,255,见原批次,no_ledger
+T2 五种子 · 旧三头,旧三头,docs/research_20261212_p6_t2_self_bce_results.md,295,旧头,no_ledger
+T2 42 · 旧单头 443 周,旧单头 443 周,docs/research_20261212_p6_t2_self_bce_results.md,295,见原批次,no_ledger
+T2 42 · T2 自训单头,T2 自训单头,docs/research_20261212_p6_t2_self_bce_results.md,295,另训方向,no_ledger
+T2 五种子 · T2 自训单头,T2 自训单头,docs/research_20261212_p6_t2_self_bce_results.md,295,另训方向,no_ledger
+v4 · B0＋CS,candidate,outputs/baseline_v4_research_835/weekly.parquet,295,固定各半,no_ledger
+v3 对照,control,outputs/baseline_v4_research_835/weekly.parquet,295,固定各半,no_ledger
+bw · A · 42 / L20,A,outputs/p6_dec_history_v1/report/metrics.csv,297,单边,outside
+bw · A · 42 / L20,A,outputs/p6_dec_history_v1/report/metrics.csv,153,单边,no_ledger
+bw · A · 42 / LS50,A,outputs/p6_dec_history_v1/report/metrics.csv,297,固定各半,outside
+bw · A · 42 / LS50,A,outputs/p6_dec_history_v1/report/metrics.csv,153,固定各半,no_ledger
+bw · A · 42 / S10,A,outputs/p6_dec_history_v1/report/metrics.csv,297,单边,outside
+bw · A · 42 / S10,A,outputs/p6_dec_history_v1/report/metrics.csv,153,单边,no_ledger
+bw · E128 · 42 / L20,E128,outputs/p6_dec_history_v1/report/metrics.csv,297,单边,outside
+bw · E128 · 42 / L20,E128,outputs/p6_dec_history_v1/report/metrics.csv,153,单边,no_ledger
+bw · E128 · 42 / LS50,E128,outputs/p6_dec_history_v1/report/metrics.csv,297,固定各半,outside
+bw · E128 · 42 / LS50,E128,outputs/p6_dec_history_v1/report/metrics.csv,153,固定各半,no_ledger
+bw · E128 · 42 / S10,E128,outputs/p6_dec_history_v1/report/metrics.csv,297,单边,outside
+bw · E128 · 42 / S10,E128,outputs/p6_dec_history_v1/report/metrics.csv,153,单边,no_ledger
+bw · E64 · 42 / L20,E64,outputs/p6_dec_history_v1/report/metrics.csv,297,单边,outside
+bw · E64 · 42 / L20,E64,outputs/p6_dec_history_v1/report/metrics.csv,153,单边,no_ledger
+bw · E64 · 42 / LS50,E64,outputs/p6_dec_history_v1/report/metrics.csv,297,固定各半,outside
+bw · E64 · 42 / LS50,E64,outputs/p6_dec_history_v1/report/metrics.csv,153,固定各半,no_ledger
+bw · E64 · 42 / S10,E64,outputs/p6_dec_history_v1/report/metrics.csv,297,单边,outside
+bw · E64 · 42 / S10,E64,outputs/p6_dec_history_v1/report/metrics.csv,153,单边,no_ledger
+bw · F416 · 42 / L20,F416,outputs/p6_dec_history_v1/report/metrics.csv,297,单边,outside
+bw · F416 · 42 / L20,F416,outputs/p6_dec_history_v1/report/metrics.csv,153,单边,no_ledger
+bw · F416 · 42 / LS50,F416,outputs/p6_dec_history_v1/report/metrics.csv,297,固定各半,outside
+bw · F416 · 42 / LS50,F416,outputs/p6_dec_history_v1/report/metrics.csv,153,固定各半,no_ledger
+bw · F416 · 42 / S10,F416,outputs/p6_dec_history_v1/report/metrics.csv,297,单边,outside
+bw · F416 · 42 / S10,F416,outputs/p6_dec_history_v1/report/metrics.csv,153,单边,no_ledger
+bw · F421 · 42 / L20,F421,outputs/p6_dec_history_v1/report/metrics.csv,297,单边,outside
+bw · F421 · 42 / L20,F421,outputs/p6_dec_history_v1/report/metrics.csv,153,单边,no_ledger
+bw · F421 · 42 / LS50,F421,outputs/p6_dec_history_v1/report/metrics.csv,297,固定各半,outside
+bw · F421 · 42 / LS50,F421,outputs/p6_dec_history_v1/report/metrics.csv,153,固定各半,no_ledger
+bw · F421 · 42 / S10,F421,outputs/p6_dec_history_v1/report/metrics.csv,297,单边,outside
+bw · F421 · 42 / S10,F421,outputs/p6_dec_history_v1/report/metrics.csv,153,单边,no_ledger
+bw · Q32MATH · 42 / L20,Q32MATH,outputs/p6_dec_history_v1/report/metrics.csv,297,单边,outside
+bw · Q32MATH · 42 / L20,Q32MATH,outputs/p6_dec_history_v1/report/metrics.csv,153,单边,no_ledger
+bw · Q32MATH · 42 / LS50,Q32MATH,outputs/p6_dec_history_v1/report/metrics.csv,297,固定各半,outside
+bw · Q32MATH · 42 / LS50,Q32MATH,outputs/p6_dec_history_v1/report/metrics.csv,153,固定各半,no_ledger
+bw · Q32MATH · 42 / S10,Q32MATH,outputs/p6_dec_history_v1/report/metrics.csv,297,单边,outside
+bw · Q32MATH · 42 / S10,Q32MATH,outputs/p6_dec_history_v1/report/metrics.csv,153,单边,no_ledger
+bw · Q40 · 42 / L20,Q40,outputs/p6_dec_history_v1/report/metrics.csv,297,单边,outside
+bw · Q40 · 42 / L20,Q40,outputs/p6_dec_history_v1/report/metrics.csv,153,单边,no_ledger
+bw · Q40 · 42 / LS50,Q40,outputs/p6_dec_history_v1/report/metrics.csv,297,固定各半,outside
+bw · Q40 · 42 / LS50,Q40,outputs/p6_dec_history_v1/report/metrics.csv,153,固定各半,no_ledger
+bw · Q40 · 42 / S10,Q40,outputs/p6_dec_history_v1/report/metrics.csv,297,单边,outside
+bw · Q40 · 42 / S10,Q40,outputs/p6_dec_history_v1/report/metrics.csv,153,单边,no_ledger
+bw · T1 · 42 / L20,T1,outputs/p6_dec_history_v1/report/metrics.csv,297,单边,outside
+bw · T1 · 42 / L20,T1,outputs/p6_dec_history_v1/report/metrics.csv,153,单边,no_ledger
+bw · T1 · 42 / LS50,T1,outputs/p6_dec_history_v1/report/metrics.csv,297,固定各半,outside
+bw · T1 · 42 / LS50,T1,outputs/p6_dec_history_v1/report/metrics.csv,153,固定各半,no_ledger
+bw · T1 · 42 / S10,T1,outputs/p6_dec_history_v1/report/metrics.csv,297,单边,outside
+bw · T1 · 42 / S10,T1,outputs/p6_dec_history_v1/report/metrics.csv,153,单边,no_ledger
+bw · T2 · 42 / L20,T2,outputs/p6_dec_history_v1/report/metrics.csv,297,单边,outside
+bw · T2 · 42 / L20,T2,outputs/p6_dec_history_v1/report/metrics.csv,153,单边,no_ledger
+bw · T2 · 42 / LS50,T2,outputs/p6_dec_history_v1/report/metrics.csv,297,固定各半,outside
+bw · T2 · 42 / LS50,T2,outputs/p6_dec_history_v1/report/metrics.csv,153,固定各半,no_ledger
+bw · T2 · 42 / S10,T2,outputs/p6_dec_history_v1/report/metrics.csv,297,单边,outside
+bw · T2 · 42 / S10,T2,outputs/p6_dec_history_v1/report/metrics.csv,153,单边,no_ledger
+local · A · 42 / L20,A,outputs/p6_dec_history_v1/report/metrics.csv,297,单边,outside
+local · A · 42 / L20,A,outputs/p6_dec_history_v1/report/metrics.csv,153,单边,no_ledger
+local · A · 42 / LS50,A,outputs/p6_dec_history_v1/report/metrics.csv,297,固定各半,outside
+local · A · 42 / LS50,A,outputs/p6_dec_history_v1/report/metrics.csv,153,固定各半,no_ledger
+local · A · 42 / S10,A,outputs/p6_dec_history_v1/report/metrics.csv,297,单边,outside
+local · A · 42 / S10,A,outputs/p6_dec_history_v1/report/metrics.csv,153,单边,no_ledger
+local · A · 43 / L20,A,outputs/p6_dec_history_v1/report/metrics.csv,297,单边,outside
+local · A · 43 / L20,A,outputs/p6_dec_history_v1/report/metrics.csv,153,单边,no_ledger
+local · A · 43 / LS50,A,outputs/p6_dec_history_v1/report/metrics.csv,297,固定各半,outside
+local · A · 43 / LS50,A,outputs/p6_dec_history_v1/report/metrics.csv,153,固定各半,no_ledger
+local · A · 43 / S10,A,outputs/p6_dec_history_v1/report/metrics.csv,297,单边,outside
+local · A · 43 / S10,A,outputs/p6_dec_history_v1/report/metrics.csv,153,单边,no_ledger
+local · A · 44 / L20,A,outputs/p6_dec_history_v1/report/metrics.csv,297,单边,outside
+local · A · 44 / L20,A,outputs/p6_dec_history_v1/report/metrics.csv,153,单边,no_ledger
+local · A · 44 / LS50,A,outputs/p6_dec_history_v1/report/metrics.csv,297,固定各半,outside
+local · A · 44 / LS50,A,outputs/p6_dec_history_v1/report/metrics.csv,153,固定各半,no_ledger
+local · A · 44 / S10,A,outputs/p6_dec_history_v1/report/metrics.csv,297,单边,outside
+local · A · 44 / S10,A,outputs/p6_dec_history_v1/report/metrics.csv,153,单边,no_ledger
+local · B · 42 / L20,B,outputs/p6_dec_history_v1/report/metrics.csv,297,单边,outside
+local · B · 42 / L20,B,outputs/p6_dec_history_v1/report/metrics.csv,153,单边,no_ledger
+local · B · 42 / LS50,B,outputs/p6_dec_history_v1/report/metrics.csv,297,固定各半,outside
+local · B · 42 / LS50,B,outputs/p6_dec_history_v1/report/metrics.csv,153,固定各半,no_ledger
+local · B · 42 / S10,B,outputs/p6_dec_history_v1/report/metrics.csv,297,单边,outside
+local · B · 42 / S10,B,outputs/p6_dec_history_v1/report/metrics.csv,153,单边,no_ledger
+local · C · 42 / L20,C,outputs/p6_dec_history_v1/report/metrics.csv,297,单边,outside
+local · C · 42 / L20,C,outputs/p6_dec_history_v1/report/metrics.csv,153,单边,no_ledger
+local · C · 42 / LS50,C,outputs/p6_dec_history_v1/report/metrics.csv,297,固定各半,outside
+local · C · 42 / LS50,C,outputs/p6_dec_history_v1/report/metrics.csv,153,固定各半,no_ledger
+local · C · 42 / S10,C,outputs/p6_dec_history_v1/report/metrics.csv,297,单边,outside
+local · C · 42 / S10,C,outputs/p6_dec_history_v1/report/metrics.csv,153,单边,no_ledger
+local · D · 42 / L20,D,outputs/p6_dec_history_v1/report/metrics.csv,297,单边,outside
+local · D · 42 / L20,D,outputs/p6_dec_history_v1/report/metrics.csv,153,单边,no_ledger
+local · D · 42 / LS50,D,outputs/p6_dec_history_v1/report/metrics.csv,297,固定各半,outside
+local · D · 42 / LS50,D,outputs/p6_dec_history_v1/report/metrics.csv,153,固定各半,no_ledger
+local · D · 42 / S10,D,outputs/p6_dec_history_v1/report/metrics.csv,297,单边,outside
+local · D · 42 / S10,D,outputs/p6_dec_history_v1/report/metrics.csv,153,单边,no_ledger
+local · E64 · 42 / L20,E64,outputs/p6_dec_history_v1/report/metrics.csv,297,单边,outside
+local · E64 · 42 / L20,E64,outputs/p6_dec_history_v1/report/metrics.csv,153,单边,no_ledger
+local · E64 · 42 / LS50,E64,outputs/p6_dec_history_v1/report/metrics.csv,297,固定各半,outside
+local · E64 · 42 / LS50,E64,outputs/p6_dec_history_v1/report/metrics.csv,153,固定各半,no_ledger
+local · E64 · 42 / S10,E64,outputs/p6_dec_history_v1/report/metrics.csv,297,单边,outside
+local · E64 · 42 / S10,E64,outputs/p6_dec_history_v1/report/metrics.csv,153,单边,no_ledger
+local · F432 · 42 / L20,F432,outputs/p6_dec_history_v1/report/metrics.csv,297,单边,outside
+local · F432 · 42 / L20,F432,outputs/p6_dec_history_v1/report/metrics.csv,153,单边,no_ledger
+local · F432 · 42 / LS50,F432,outputs/p6_dec_history_v1/report/metrics.csv,297,固定各半,outside
+local · F432 · 42 / LS50,F432,outputs/p6_dec_history_v1/report/metrics.csv,153,固定各半,no_ledger
+local · F432 · 42 / S10,F432,outputs/p6_dec_history_v1/report/metrics.csv,297,单边,outside
+local · F432 · 42 / S10,F432,outputs/p6_dec_history_v1/report/metrics.csv,153,单边,no_ledger
+local · M1 · 42 / L20,M1,outputs/p6_dec_history_v1/report/metrics.csv,297,单边,outside
+local · M1 · 42 / L20,M1,outputs/p6_dec_history_v1/report/metrics.csv,153,单边,no_ledger
+local · M1 · 42 / LS50,M1,outputs/p6_dec_history_v1/report/metrics.csv,297,固定各半,outside
+local · M1 · 42 / LS50,M1,outputs/p6_dec_history_v1/report/metrics.csv,153,固定各半,no_ledger
+local · M1 · 42 / S10,M1,outputs/p6_dec_history_v1/report/metrics.csv,297,单边,outside
+local · M1 · 42 / S10,M1,outputs/p6_dec_history_v1/report/metrics.csv,153,单边,no_ledger
+local · M2 · 42 / L20,M2,outputs/p6_dec_history_v1/report/metrics.csv,297,单边,outside
+local · M2 · 42 / L20,M2,outputs/p6_dec_history_v1/report/metrics.csv,153,单边,no_ledger
+local · M2 · 42 / LS50,M2,outputs/p6_dec_history_v1/report/metrics.csv,297,固定各半,outside
+local · M2 · 42 / LS50,M2,outputs/p6_dec_history_v1/report/metrics.csv,153,固定各半,no_ledger
+local · M2 · 42 / S10,M2,outputs/p6_dec_history_v1/report/metrics.csv,297,单边,outside
+local · M2 · 42 / S10,M2,outputs/p6_dec_history_v1/report/metrics.csv,153,单边,no_ledger
+local · M3 · 42 / L20,M3,outputs/p6_dec_history_v1/report/metrics.csv,297,单边,outside
+local · M3 · 42 / L20,M3,outputs/p6_dec_history_v1/report/metrics.csv,153,单边,no_ledger
+local · M3 · 42 / LS50,M3,outputs/p6_dec_history_v1/report/metrics.csv,297,固定各半,outside
+local · M3 · 42 / LS50,M3,outputs/p6_dec_history_v1/report/metrics.csv,153,固定各半,no_ledger
+local · M3 · 42 / S10,M3,outputs/p6_dec_history_v1/report/metrics.csv,297,单边,outside
+local · M3 · 42 / S10,M3,outputs/p6_dec_history_v1/report/metrics.csv,153,单边,no_ledger
+local · Q32MATH · 42 / L20,Q32MATH,outputs/p6_dec_history_v1/report/metrics.csv,297,单边,outside
+local · Q32MATH · 42 / L20,Q32MATH,outputs/p6_dec_history_v1/report/metrics.csv,153,单边,no_ledger
+local · Q32MATH · 42 / LS50,Q32MATH,outputs/p6_dec_history_v1/report/metrics.csv,297,固定各半,outside
+local · Q32MATH · 42 / LS50,Q32MATH,outputs/p6_dec_history_v1/report/metrics.csv,153,固定各半,no_ledger
+local · Q32MATH · 42 / S10,Q32MATH,outputs/p6_dec_history_v1/report/metrics.csv,297,单边,outside
+local · Q32MATH · 42 / S10,Q32MATH,outputs/p6_dec_history_v1/report/metrics.csv,153,单边,no_ledger
+local · Q40 · 42 / L20,Q40,outputs/p6_dec_history_v1/report/metrics.csv,297,单边,outside
+local · Q40 · 42 / L20,Q40,outputs/p6_dec_history_v1/report/metrics.csv,153,单边,no_ledger
+local · Q40 · 42 / LS50,Q40,outputs/p6_dec_history_v1/report/metrics.csv,297,固定各半,outside
+local · Q40 · 42 / LS50,Q40,outputs/p6_dec_history_v1/report/metrics.csv,153,固定各半,no_ledger
+local · Q40 · 42 / S10,Q40,outputs/p6_dec_history_v1/report/metrics.csv,297,单边,outside
+local · Q40 · 42 / S10,Q40,outputs/p6_dec_history_v1/report/metrics.csv,153,单边,no_ledger
+local · SERIAL · 42 / L20,SERIAL,outputs/p6_dec_history_v1/report/metrics.csv,297,单边,outside
+local · SERIAL · 42 / L20,SERIAL,outputs/p6_dec_history_v1/report/metrics.csv,153,单边,no_ledger
+local · SERIAL · 42 / LS50,SERIAL,outputs/p6_dec_history_v1/report/metrics.csv,297,固定各半,outside
+local · SERIAL · 42 / LS50,SERIAL,outputs/p6_dec_history_v1/report/metrics.csv,153,固定各半,no_ledger
+local · SERIAL · 42 / S10,SERIAL,outputs/p6_dec_history_v1/report/metrics.csv,297,单边,outside
+local · SERIAL · 42 / S10,SERIAL,outputs/p6_dec_history_v1/report/metrics.csv,153,单边,no_ledger
+local · SERIAL · 43 / L20,SERIAL,outputs/p6_dec_history_v1/report/metrics.csv,297,单边,outside
+local · SERIAL · 43 / L20,SERIAL,outputs/p6_dec_history_v1/report/metrics.csv,153,单边,no_ledger
+local · SERIAL · 43 / LS50,SERIAL,outputs/p6_dec_history_v1/report/metrics.csv,297,固定各半,outside
+local · SERIAL · 43 / LS50,SERIAL,outputs/p6_dec_history_v1/report/metrics.csv,153,固定各半,no_ledger
+local · SERIAL · 43 / S10,SERIAL,outputs/p6_dec_history_v1/report/metrics.csv,297,单边,outside
+local · SERIAL · 43 / S10,SERIAL,outputs/p6_dec_history_v1/report/metrics.csv,153,单边,no_ledger
+local · SERIAL · 44 / L20,SERIAL,outputs/p6_dec_history_v1/report/metrics.csv,297,单边,outside
+local · SERIAL · 44 / L20,SERIAL,outputs/p6_dec_history_v1/report/metrics.csv,153,单边,no_ledger
+local · SERIAL · 44 / LS50,SERIAL,outputs/p6_dec_history_v1/report/metrics.csv,297,固定各半,outside
+local · SERIAL · 44 / LS50,SERIAL,outputs/p6_dec_history_v1/report/metrics.csv,153,固定各半,no_ledger
+local · SERIAL · 44 / S10,SERIAL,outputs/p6_dec_history_v1/report/metrics.csv,297,单边,outside
+local · SERIAL · 44 / S10,SERIAL,outputs/p6_dec_history_v1/report/metrics.csv,153,单边,no_ledger
+local · SERIAL_ID · 42 / L20,SERIAL_ID,outputs/p6_dec_history_v1/report/metrics.csv,297,单边,outside
+local · SERIAL_ID · 42 / L20,SERIAL_ID,outputs/p6_dec_history_v1/report/metrics.csv,153,单边,no_ledger
+local · SERIAL_ID · 42 / LS50,SERIAL_ID,outputs/p6_dec_history_v1/report/metrics.csv,297,固定各半,outside
+local · SERIAL_ID · 42 / LS50,SERIAL_ID,outputs/p6_dec_history_v1/report/metrics.csv,153,固定各半,no_ledger
+local · SERIAL_ID · 42 / S10,SERIAL_ID,outputs/p6_dec_history_v1/report/metrics.csv,297,单边,outside
+local · SERIAL_ID · 42 / S10,SERIAL_ID,outputs/p6_dec_history_v1/report/metrics.csv,153,单边,no_ledger
+local · SERIAL_ID · 43 / L20,SERIAL_ID,outputs/p6_dec_history_v1/report/metrics.csv,297,单边,outside
+local · SERIAL_ID · 43 / L20,SERIAL_ID,outputs/p6_dec_history_v1/report/metrics.csv,153,单边,no_ledger
+local · SERIAL_ID · 43 / LS50,SERIAL_ID,outputs/p6_dec_history_v1/report/metrics.csv,297,固定各半,outside
+local · SERIAL_ID · 43 / LS50,SERIAL_ID,outputs/p6_dec_history_v1/report/metrics.csv,153,固定各半,no_ledger
+local · SERIAL_ID · 43 / S10,SERIAL_ID,outputs/p6_dec_history_v1/report/metrics.csv,297,单边,outside
+local · SERIAL_ID · 43 / S10,SERIAL_ID,outputs/p6_dec_history_v1/report/metrics.csv,153,单边,no_ledger
+local · SERIAL_ID · 44 / L20,SERIAL_ID,outputs/p6_dec_history_v1/report/metrics.csv,297,单边,outside
+local · SERIAL_ID · 44 / L20,SERIAL_ID,outputs/p6_dec_history_v1/report/metrics.csv,153,单边,no_ledger
+local · SERIAL_ID · 44 / LS50,SERIAL_ID,outputs/p6_dec_history_v1/report/metrics.csv,297,固定各半,outside
+local · SERIAL_ID · 44 / LS50,SERIAL_ID,outputs/p6_dec_history_v1/report/metrics.csv,153,固定各半,no_ledger
+local · SERIAL_ID · 44 / S10,SERIAL_ID,outputs/p6_dec_history_v1/report/metrics.csv,297,单边,outside
+local · SERIAL_ID · 44 / S10,SERIAL_ID,outputs/p6_dec_history_v1/report/metrics.csv,153,单边,no_ledger
+local · T2 · 42 / L20,T2,outputs/p6_dec_history_v1/report/metrics.csv,297,单边,outside
+local · T2 · 42 / L20,T2,outputs/p6_dec_history_v1/report/metrics.csv,153,单边,no_ledger
+local · T2 · 42 / LS50,T2,outputs/p6_dec_history_v1/report/metrics.csv,297,固定各半,outside
+local · T2 · 42 / LS50,T2,outputs/p6_dec_history_v1/report/metrics.csv,153,固定各半,no_ledger
+local · T2 · 42 / S10,T2,outputs/p6_dec_history_v1/report/metrics.csv,297,单边,outside
+local · T2 · 42 / S10,T2,outputs/p6_dec_history_v1/report/metrics.csv,153,单边,no_ledger
+local · V40 · 42 / L20,V40,outputs/p6_dec_history_v1/report/metrics.csv,297,单边,outside
+local · V40 · 42 / L20,V40,outputs/p6_dec_history_v1/report/metrics.csv,153,单边,no_ledger
+local · V40 · 42 / LS50,V40,outputs/p6_dec_history_v1/report/metrics.csv,297,固定各半,outside
+local · V40 · 42 / LS50,V40,outputs/p6_dec_history_v1/report/metrics.csv,153,固定各半,no_ledger
+local · V40 · 42 / S10,V40,outputs/p6_dec_history_v1/report/metrics.csv,297,单边,outside
+local · V40 · 42 / S10,V40,outputs/p6_dec_history_v1/report/metrics.csv,153,单边,no_ledger
+long · B0_EQ · -1 / LONG,B0_EQ,outputs/p6_dec_history_v1/report/metrics.csv,295,单边,no_ledger
+long · B0_EQ · -1 / LONG,B0_EQ,outputs/p6_dec_history_v1/report/metrics.csv,153,单边,no_ledger
+long · ENDS_EQ · -1 / LONG,ENDS_EQ,outputs/p6_dec_history_v1/report/metrics.csv,295,单边,no_ledger
+long · ENDS_EQ · -1 / LONG,ENDS_EQ,outputs/p6_dec_history_v1/report/metrics.csv,153,单边,no_ledger
+long · ENDS_MINVAR · -1 / LONG,ENDS_MINVAR,outputs/p6_dec_history_v1/report/metrics.csv,295,单边,no_ledger
+long · ENDS_MINVAR · -1 / LONG,ENDS_MINVAR,outputs/p6_dec_history_v1/report/metrics.csv,153,单边,no_ledger
+long · ENDS_MINVAR_BETA · -1 / LONG,ENDS_MINVAR_BETA,outputs/p6_dec_history_v1/report/metrics.csv,295,单边,no_ledger
+long · ENDS_MINVAR_BETA · -1 / LONG,ENDS_MINVAR_BETA,outputs/p6_dec_history_v1/report/metrics.csv,153,单边,no_ledger
+long · ES_ALL · -1 / LONG,ES_ALL,outputs/p6_dec_history_v1/report/metrics.csv,295,单边,no_ledger
+long · ES_ALL · -1 / LONG,ES_ALL,outputs/p6_dec_history_v1/report/metrics.csv,153,单边,no_ledger
+long · ES_B_ONLY · -1 / LONG,ES_B_ONLY,outputs/p6_dec_history_v1/report/metrics.csv,295,单边,no_ledger
+long · ES_B_ONLY · -1 / LONG,ES_B_ONLY,outputs/p6_dec_history_v1/report/metrics.csv,153,单边,no_ledger
+long · ES_STRESS · -1 / LONG,ES_STRESS,outputs/p6_dec_history_v1/report/metrics.csv,295,单边,no_ledger
+long · ES_STRESS · -1 / LONG,ES_STRESS,outputs/p6_dec_history_v1/report/metrics.csv,153,单边,no_ledger
+long · MU20 · -1 / LONG,MU20,outputs/p6_dec_history_v1/report/metrics.csv,295,单边,no_ledger
+long · MU20 · -1 / LONG,MU20,outputs/p6_dec_history_v1/report/metrics.csv,153,单边,no_ledger
+long · MU20_BUDGET · -1 / LONG,MU20_BUDGET,outputs/p6_dec_history_v1/report/metrics.csv,295,单边,no_ledger
+long · MU20_BUDGET · -1 / LONG,MU20_BUDGET,outputs/p6_dec_history_v1/report/metrics.csv,153,单边,no_ledger
+long · P6_DIRECT · -1 / LONG,P6_DIRECT,outputs/p6_dec_history_v1/report/metrics.csv,295,单边,no_ledger
+long · P6_DIRECT · -1 / LONG,P6_DIRECT,outputs/p6_dec_history_v1/report/metrics.csv,153,单边,no_ledger
+独立可加择向,full,hybrid-oof-v1,153,无旧头,weekly
+可加 · 去市场,no_market,hybrid-oof-v1,153,无旧头,weekly
+可加 · 去名单,no_baskets,hybrid-oof-v1,153,无旧头,weekly
+可加 · 去换仓约束,no_switch,hybrid-oof-v1,153,无旧头,weekly
+独立固定各半,half,hybrid-oof-v1,153,固定各半,weekly
+固定训练占比,frequency,hybrid-oof-v1,153,固定配比,weekly
+有空单才做多,long_only,hybrid-oof-v1,153,单边,weekly
+独立成本配比,COST,scenario-budget-v1,153,无旧头,weekly
+独立成本配比 + B0 调权,COST_TAIL,scenario-budget-v1,153,无旧头,weekly
+独立情景硬切,HARD,scenario-budget-v1,153,无旧头,weekly
+事后同平均目标,MATCH,scenario-budget-v1,153,事后参照,post
+独立连续配比,SOFT,scenario-budget-v1,153,无旧头,weekly
+旧头 75% + 快慢 25%,CORE,horizon-mandate-v1,153,旧头限额,weekly
+旧头 75% + 快慢 25% · 等权,CORE_EQUAL,horizon-mandate-v1,153,旧头限额,weekly
+独立快慢含成本,DUAL,horizon-mandate-v1,153,无旧头,weekly
+独立快信号,FAST,horizon-mandate-v1,153,无旧头,weekly
+独立快慢,RAW,horizon-mandate-v1,153,无旧头,weekly
+独立慢信号,SLOW,horizon-mandate-v1,153,无旧头,weekly
+旧头 75% + 各半 25%,STATIC,horizon-mandate-v1,153,旧头限额,weekly
+快慢冲突限额,Q,sleeve-factorial-v1,153,旧头限额,priced
+快慢冲突限额 + B0 调权,QUORUM,sleeve-factorial-v1,153,旧头限额,priced
+限额 + T2,Q_T2,sleeve-factorial-v1,153,旧头限额,priced
+限额 + B0 调权 + T2,Q_TAIL_T2,sleeve-factorial-v1,153,旧头限额,priced
+B0 调权 + T2 换空,TAIL_T2,sleeve-factorial-v1,153,旧头,priced
+快慢冲突限额,Q,sleeve-factorial-v1,295,旧头限额,priced
+快慢冲突限额,Q,sleeve-factorial-v1,255,旧头限额,priced
+快慢冲突限额 + B0 调权,QUORUM,sleeve-factorial-v1,295,旧头限额,priced
+快慢冲突限额 + B0 调权,QUORUM,december-book-v1,255,旧头限额,priced
+限额 + T2,Q_T2,sleeve-factorial-v1,295,旧头限额,priced
+限额 + T2,Q_T2,sleeve-factorial-v1,255,旧头限额,priced
+限额 + B0 调权 + T2,Q_TAIL_T2,sleeve-factorial-v1,295,旧头限额,priced
+限额 + B0 调权 + T2,Q_TAIL_T2,sleeve-factorial-v1,255,旧头限额,priced
+B0 调权 + T2 换空,TAIL_T2,sleeve-factorial-v1,295,旧头,priced
+B0 调权 + T2 换空,TAIL_T2,december-book-v1,255,旧头,priced
+混合 · T2 换空,T2,tail-t2-extension-v1,301,旧头,outside
+混合 · T2 换空,T2,december-book-v1,6,旧头,outside
+B0 调权 + T2 换空,TAIL_T2,tail-t2-extension-v1,301,旧头,outside
+B0 调权 + T2 换空,TAIL_T2,december-book-v1,6,旧头,outside
+全程波动约束,ALWAYS_VOL,conflict-cash-v1,153,旧头限额,weekly
+冲突时留现一半,CONFLICT_HALF,conflict-cash-v1,153,旧头限额,weekly
+冲突时按波动留现,CONFLICT_VOL,conflict-cash-v1,153,旧头限额,weekly
+事后同仓 · 全程波动约束,MATCH_ALWAYS_VOL,conflict-cash-v1,153,事后参照,post
+事后同仓 · 冲突时留现一半,MATCH_CONFLICT_HALF,conflict-cash-v1,153,事后参照,post
+事后同仓 · 冲突时按波动留现,MATCH_CONFLICT_VOL,conflict-cash-v1,153,事后参照,post
+日线估值 · 无误差带,DIRECT,daily-edge-v1,153,无旧头,weekly
+调权名单固定各半,FIXED,daily-edge-v1,153,固定各半,weekly
+日线估值 · 延续,HOLD,daily-edge-v1,153,无旧头,weekly
+日线估值 · 默认多,LONG,daily-edge-v1,153,无旧头,weekly
+日线估值 · 只用指数,MARKET,daily-edge-v1,153,无旧头,weekly
+日线估值 · 去费用项,NO_FEE,daily-edge-v1,153,无旧头,weekly
+混合基准,BASE,december-book-v1,302,旧头,base
+混合基准,BASE,december-book-v1,1,旧头,outside
+混合基准,BASE,december-book-v1,7,旧头,outside
+快慢冲突限额 + B0 调权,QUORUM,december-book-v1,302,旧头限额,priced
+快慢冲突限额 + B0 调权,QUORUM,december-book-v1,301,旧头限额,outside
+快慢冲突限额 + B0 调权,QUORUM,december-book-v1,1,旧头限额,outside
+快慢冲突限额 + B0 调权,QUORUM,december-book-v1,6,旧头限额,outside
+快慢冲突限额 + B0 调权,QUORUM,december-book-v1,7,旧头限额,outside
+混合 · T2 换空,T2,december-book-v1,302,旧头,priced
+混合 · T2 换空,T2,december-book-v1,1,旧头,outside
+混合 · T2 换空,T2,december-book-v1,7,旧头,outside
+B0 尾损调权,TAIL,december-book-v1,302,旧头,priced
+B0 尾损调权,TAIL,december-book-v1,1,旧头,outside
+B0 尾损调权,TAIL,december-book-v1,7,旧头,outside
+B0 调权 + T2 换空,TAIL_T2,december-book-v1,302,旧头,priced
+B0 调权 + T2 换空,TAIL_T2,december-book-v1,1,旧头,outside
+B0 调权 + T2 换空,TAIL_T2,december-book-v1,7,旧头,outside
+市场状态 · 价量与表示,BLEND,market-state-v1,153,无旧头,weekly
+市场状态 · 旧股票表示,ENCODED,market-state-v1,153,无旧头,priced
+市场状态 · 固定各半,FIXED,market-state-v1,153,固定各半,weekly
+市场状态 · 去切换费,NOCOST,market-state-v1,153,无旧头,weekly
+市场状态 · 去名单,NOSTOCK,market-state-v1,153,无旧头,weekly
+市场状态 · 价量,VISIBLE,market-state-v1,153,无旧头,weekly
+可加调权 · 收益与下行,REAL,additive-weights-v1,153,旧头,priced
+可加调权 · 无换手惩罚,REAL_FREE,additive-weights-v1,153,旧头,weekly
+尾损调权 · 多头再入,RESET,additive-weights-v1,153,旧头,weekly
+可加调权 · 尾损蒸馏,TRACE,additive-weights-v1,153,旧头,priced
+可加调权 · 收益与下行,REAL,additive-weights-v1,295,旧头,priced
+可加调权 · 收益与下行,REAL,additive-weights-v1,255,旧头,priced
+可加调权 · 尾损蒸馏,TRACE,additive-weights-v1,295,旧头,priced
+可加调权 · 尾损蒸馏,TRACE,additive-weights-v1,255,旧头,priced
+条件收益差 · 四分之一混合,BLEND,mean-policy-v1,153,旧头限额,priced
+条件收益差 · 各半,HALF,mean-policy-v1,153,固定各半,weekly
+条件收益差 · 直接择向,RAW,mean-policy-v1,153,无旧头,weekly
+条件收益差 · 净成本二选一,STEP,mean-policy-v1,153,无旧头,weekly
+条件收益差 · 跨年风险,UTILITY,mean-policy-v1,153,无旧头,weekly
+保守对冲 · 逐股定仓,BOUND,net-hedge-v1,153,旧头限额,priced
+保守对冲 · 去费用,COSTLESS,net-hedge-v1,153,旧头限额,weekly
+保守对冲 · 等权估价,EQUAL_EST,net-hedge-v1,153,旧头限额,weekly
+保守对冲 · 二档,LIMIT,net-hedge-v1,153,旧头限额,weekly
+保守对冲 · 事后同敞口,MATCH,net-hedge-v1,153,事后参照,post
+保守对冲 · 去风险,RISKLESS,net-hedge-v1,153,旧头限额,weekly
+保守对冲 · 逐股定仓,BOUND,net-hedge-v1,295,旧头限额,priced
+保守对冲 · 逐股定仓,BOUND,net-hedge-v1,255,旧头限额,priced
+直接配置 · 回撤损失,CDAR,direct-policy-v1,153,无旧头,weekly
+直接配置 · 等权名单,EQUAL,direct-policy-v1,153,无旧头,weekly
+直接配置 · 各半,HALF,direct-policy-v1,153,固定各半,weekly
+直接配置 · 不惩罚回撤,NO_DD,direct-policy-v1,153,无旧头,weekly
+直接配置 · 不计交易费,NO_TRADE,direct-policy-v1,153,无旧头,weekly
+直接配置 · 全额切换,SIGN,direct-policy-v1,153,无旧头,weekly
+直接配置 · 固定训练均值,STATIC,direct-policy-v1,153,无旧头,weekly
+B0 调权 + 空头分歧限额,BUDGET,short-disagreement-v1,153,旧头,priced
+B0 调权 + 空头名单各半,HALVES,short-disagreement-v1,153,旧头,priced
+B0 调权 + 空头分歧限额,BUDGET,short-disagreement-v1,295,旧头,priced
+B0 调权 + 空头分歧限额,BUDGET,short-disagreement-v1,255,旧头,priced
+B0 调权 + 空头名单各半,HALVES,short-disagreement-v1,295,旧头,priced
+B0 调权 + 空头名单各半,HALVES,short-disagreement-v1,255,旧头,priced
+持有期压力 · 保守对冲,BOUND_COVER,stress-budget-v1,153,旧头限额,priced
+持有期压力 · 只留现金,CASH,stress-budget-v1,153,旧头限额,priced
+持有期压力 · 尾损调权,COVER,stress-budget-v1,153,旧头限额,priced
+事后同仓 · 持有期压力 · 保守对冲,MATCH_BOUND_COVER,stress-budget-v1,153,事后参照,post
+事后同仓 · 持有期压力 · 只留现金,MATCH_CASH,stress-budget-v1,153,事后参照,post
+事后同仓 · 持有期压力 · 尾损调权,MATCH_COVER,stress-budget-v1,153,事后参照,post
+事后同仓 · 持有期压力 · 可加调权,MATCH_REAL_COVER,stress-budget-v1,153,事后参照,post
+持有期压力 · 可加调权,REAL_COVER,stress-budget-v1,153,旧头限额,priced
+分歧限额 + 重估对冲,JOINT,joint-budget-v1,153,旧头限额,priced
+分歧限额 + 原比例对冲,LINK,joint-budget-v1,153,旧头限额,priced
+分歧限额 + 重估对冲,JOINT,joint-budget-v1,295,旧头限额,priced
+分歧限额 + 重估对冲,JOINT,joint-budget-v1,255,旧头限额,priced
+分歧限额 + 原比例对冲,LINK,joint-budget-v1,295,旧头限额,priced
+分歧限额 + 原比例对冲,LINK,joint-budget-v1,255,旧头限额,priced
+权益保护 · 反向配仓,GUARD,equity-guard-v1,153,旧头限额,priced
+事后同仓 · 权益保护 · 反向配仓,MATCH_GUARD,equity-guard-v1,153,事后参照,post
+事后同仓 · 权益保护 · 同净留现,MATCH_RESERVE,equity-guard-v1,153,事后参照,post
+权益保护 · 同净留现,RESERVE,equity-guard-v1,153,旧头限额,priced
+相似周 · 多侧等权,EQUAL,analogue-policy-v1,153,无旧头,weekly
+相似周 · 双通道,MIX,analogue-policy-v1,153,无旧头,weekly
+相似周 · 去预估交易费,NO_FEE,analogue-policy-v1,153,无旧头,weekly
+相似周 · 训练等权,PRIOR,analogue-policy-v1,153,无旧头,weekly
+相似周 · 双通道切换,SWITCH,analogue-policy-v1,153,无旧头,weekly
+相似周 · 冻结个股表示,VECTOR,analogue-policy-v1,153,无旧头,weekly
+相似周 · 可见价量,VISIBLE,analogue-policy-v1,153,无旧头,weekly
+短期保护 · 留现,CASH,return-guard-v1,153,无旧头,weekly
+短期保护 · 全多参照,LONG,return-guard-v1,153,单边,weekly
+事后同仓 · 短期留现,MATCH_CASH,return-guard-v1,153,事后参照,post
+事后同仓 · 往返预算,MATCH_ROUND,return-guard-v1,153,事后参照,post
+短期保护 · 只计往返,ONLY_COST,return-guard-v1,153,无旧头,weekly
+短期保护 · 只看年际敏感度,ONLY_YEAR,return-guard-v1,153,无旧头,priced
+短期保护 · 往返预算,ROUND,return-guard-v1,153,无旧头,weekly
+保守对冲 · 逐股定仓,BOUND,policy-rebuild-v1,302,旧头限额,priced
+保守对冲 · 逐股定仓,BOUND,policy-rebuild-v1,301,旧头限额,outside
+保守对冲 · 逐股定仓,BOUND,policy-rebuild-v1,1,旧头限额,outside
+保守对冲 · 逐股定仓,BOUND,policy-rebuild-v1,6,旧头限额,outside
+保守对冲 · 逐股定仓,BOUND,policy-rebuild-v1,7,旧头限额,outside
+B0 调权 + 空头分歧限额,BUDGET,policy-rebuild-v1,302,旧头,priced
+B0 调权 + 空头分歧限额,BUDGET,policy-rebuild-v1,301,旧头,outside
+B0 调权 + 空头分歧限额,BUDGET,policy-rebuild-v1,1,旧头,outside
+B0 调权 + 空头分歧限额,BUDGET,policy-rebuild-v1,6,旧头,outside
+B0 调权 + 空头分歧限额,BUDGET,policy-rebuild-v1,7,旧头,outside
+B0 调权 + 空头名单各半,HALVES,policy-rebuild-v1,302,旧头,priced
+B0 调权 + 空头名单各半,HALVES,policy-rebuild-v1,301,旧头,outside
+B0 调权 + 空头名单各半,HALVES,policy-rebuild-v1,1,旧头,outside
+B0 调权 + 空头名单各半,HALVES,policy-rebuild-v1,6,旧头,outside
+B0 调权 + 空头名单各半,HALVES,policy-rebuild-v1,7,旧头,outside
+分歧限额 + 重估对冲,JOINT,policy-rebuild-v1,302,旧头限额,priced
+分歧限额 + 重估对冲,JOINT,policy-rebuild-v1,301,旧头限额,outside
+分歧限额 + 重估对冲,JOINT,policy-rebuild-v1,1,旧头限额,outside
+分歧限额 + 重估对冲,JOINT,policy-rebuild-v1,6,旧头限额,outside
+分歧限额 + 重估对冲,JOINT,policy-rebuild-v1,7,旧头限额,outside
+分歧限额 + 原比例对冲,LINK,policy-rebuild-v1,302,旧头限额,priced
+分歧限额 + 原比例对冲,LINK,policy-rebuild-v1,301,旧头限额,outside
+分歧限额 + 原比例对冲,LINK,policy-rebuild-v1,1,旧头限额,outside
+分歧限额 + 原比例对冲,LINK,policy-rebuild-v1,6,旧头限额,outside
+分歧限额 + 原比例对冲,LINK,policy-rebuild-v1,7,旧头限额,outside
+同窗估值 · 全额切换,BINARY,matched-value-v1,153,无旧头,weekly
+同窗估值 · 全部滚动周,FULL,matched-value-v1,153,无旧头,weekly
+同窗估值 · 新名单新监督,NN,matched-value-v1,153,无旧头,weekly
+同窗估值 · 新名单旧监督,NO,matched-value-v1,153,无旧头,weekly
+同窗估值 · 旧名单新监督,ON,matched-value-v1,153,无旧头,weekly
+同窗估值 · 旧名单旧监督,OO,matched-value-v1,153,无旧头,weekly
+机会损失 · 独立方向,FREE,regret-hedge-v1,153,无旧头,priced
+事后同仓 · 机会损失 · 独立方向,MATCH_FREE,regret-hedge-v1,153,事后参照,post
+事后同仓 · 平均估值 · 限额空篮,MATCH_MEAN_B,regret-hedge-v1,153,事后参照,post
+事后同仓 · 机会损失 · 原空篮,MATCH_REGRET,regret-hedge-v1,153,事后参照,post
+事后同仓 · 机会损失 · 限额空篮,MATCH_REGRET_B,regret-hedge-v1,153,事后参照,post
+平均估值 · 限额空篮,MEAN_B,regret-hedge-v1,153,旧头限额,priced
+机会损失 · 原空篮,REGRET,regret-hedge-v1,153,旧头限额,priced
+机会损失 · 限额空篮,REGRET_B,regret-hedge-v1,153,旧头限额,priced
+事后同仓 · 机会损失 · 原空篮,MATCH_REGRET,regret-hedge-v1,295,事后参照,post
+事后同仓 · 机会损失 · 原空篮,MATCH_REGRET,regret-hedge-v1,255,事后参照,post
+机会损失 · 原空篮,REGRET,regret-hedge-v1,295,旧头限额,priced
+机会损失 · 原空篮,REGRET,regret-hedge-v1,255,旧头限额,priced
+下行异常 · 同净留现,CASH,downside-guard-v1,153,旧头限额,priced
+下行异常 · 直接保护,DOWNSIDE,downside-guard-v1,153,旧头限额,priced
+事后同仓 · 下行异常 · 同净留现,MATCH_CASH,downside-guard-v1,153,事后参照,post
+事后同仓 · 下行异常 · 直接保护,MATCH_DOWNSIDE,downside-guard-v1,153,事后参照,post
+事后同仓 · 下行异常 · 慢趋势确认,MATCH_TREND,downside-guard-v1,153,事后参照,post
+下行异常 · 慢趋势确认,TREND,downside-guard-v1,153,旧头限额,priced
+事后同仓 · 下行异常 · 慢趋势确认,MATCH_TREND,downside-guard-v1,295,事后参照,post
+事后同仓 · 下行异常 · 慢趋势确认,MATCH_TREND,downside-guard-v1,255,事后参照,post
+下行异常 · 慢趋势确认,TREND,downside-guard-v1,295,旧头限额,priced
+下行异常 · 慢趋势确认,TREND,downside-guard-v1,255,旧头限额,priced
+分年估值 · 年均,AVERAGE,year-panel-v1,153,无旧头,priced
+分年估值 · 双重确认,CONSENSUS,year-panel-v1,153,无旧头,priced
+事后同仓 · 分年估值 · 年均,MATCH_AVERAGE,year-panel-v1,153,事后参照,post
+事后同仓 · 分年估值 · 双重确认,MATCH_CONSENSUS,year-panel-v1,153,事后参照,post
+事后同仓 · 短期保护 · 只看年际敏感度,MATCH_ONLY_YEAR,year-panel-v1,153,事后参照,post
+事后同仓 · 分年估值 · 最坏删年,MATCH_PANEL,year-panel-v1,153,事后参照,post
+事后同仓 · 分年估值 · 全期删年,MATCH_POOL,year-panel-v1,153,事后参照,post
+分年估值 · 最坏删年,PANEL,year-panel-v1,153,无旧头,priced
+分年估值 · 全期删年,POOL,year-panel-v1,153,无旧头,priced
+下行异常 · 取消常规保护,CLEAN,net-exposure-v1,153,旧头限额,priced
+事后同仓 · 下行异常 · 取消常规保护,MATCH_CLEAN,net-exposure-v1,153,事后参照,post
+事后同仓 · 净敞口 · 取消常规保护,MATCH_NET,net-exposure-v1,153,事后参照,post
+事后同仓 · 净敞口 · 保留常规保护,MATCH_SCALED,net-exposure-v1,153,事后参照,post
+净敞口 · 取消常规保护,NET,net-exposure-v1,153,旧头限额,priced
+净敞口 · 保留常规保护,SCALED,net-exposure-v1,153,旧头限额,priced
+事后同仓 · 净敞口 · 取消常规保护,MATCH_NET,net-exposure-v1,295,事后参照,post
+事后同仓 · 净敞口 · 取消常规保护,MATCH_NET,net-exposure-v1,255,事后参照,post
+事后同仓 · 净敞口 · 保留常规保护,MATCH_SCALED,net-exposure-v1,295,事后参照,post
+事后同仓 · 净敞口 · 保留常规保护,MATCH_SCALED,net-exposure-v1,255,事后参照,post
+净敞口 · 取消常规保护,NET,net-exposure-v1,295,旧头限额,priced
+净敞口 · 取消常规保护,NET,net-exposure-v1,255,旧头限额,priced
+净敞口 · 保留常规保护,SCALED,net-exposure-v1,295,旧头限额,priced
+净敞口 · 保留常规保护,SCALED,net-exposure-v1,255,旧头限额,priced
+净敞口 · 保留常规保护,SCALED,risk-rebuild-v1,302,旧头限额,priced
+净敞口 · 保留常规保护,SCALED,risk-rebuild-v1,301,旧头限额,outside
+净敞口 · 保留常规保护,SCALED,risk-rebuild-v1,1,旧头限额,outside
+净敞口 · 保留常规保护,SCALED,risk-rebuild-v1,6,旧头限额,outside
+净敞口 · 保留常规保护,SCALED,risk-rebuild-v1,7,旧头限额,outside
+下行异常 · 慢趋势确认,TREND,risk-rebuild-v1,302,旧头限额,priced
+下行异常 · 慢趋势确认,TREND,risk-rebuild-v1,301,旧头限额,outside
+下行异常 · 慢趋势确认,TREND,risk-rebuild-v1,1,旧头限额,outside
+下行异常 · 慢趋势确认,TREND,risk-rebuild-v1,6,旧头限额,outside
+下行异常 · 慢趋势确认,TREND,risk-rebuild-v1,7,旧头限额,outside
+方向择边 · 调权 · 上个自然月,LOG_RANK_M1,head-rotation-v1,153,旧头,priced
+方向择边 · 调权 · 近一周,LOG_RANK_W1,head-rotation-v1,153,旧头,priced
+方向择边 · 调权 · 近四周,LOG_RANK_W4,head-rotation-v1,153,旧头,priced
+方向择边 · 调权 · 近五周,LOG_RANK_W5,head-rotation-v1,153,旧头,priced
+方向择边 · 择优 · 上个自然月,LOG_WIN_M1,head-rotation-v1,153,旧头,priced
+方向择边 · 择优 · 近一周,LOG_WIN_W1,head-rotation-v1,153,旧头,priced
+方向择边 · 择优 · 近四周,LOG_WIN_W4,head-rotation-v1,153,旧头,priced
+方向择边 · 择优 · 近五周,LOG_WIN_W5,head-rotation-v1,153,旧头,priced
+方向分仓 · 调权 · 上个自然月,MIX_RANK_M1,head-rotation-v1,153,旧头,priced
+方向分仓 · 调权 · 近一周,MIX_RANK_W1,head-rotation-v1,153,旧头,priced
+方向分仓 · 调权 · 近四周,MIX_RANK_W4,head-rotation-v1,153,旧头,priced
+方向分仓 · 调权 · 近五周,MIX_RANK_W5,head-rotation-v1,153,旧头,priced
+方向分仓 · 择优 · 上个自然月,MIX_WIN_M1,head-rotation-v1,153,旧头,priced
+方向分仓 · 择优 · 近一周,MIX_WIN_W1,head-rotation-v1,153,旧头,priced
+方向分仓 · 择优 · 近四周,MIX_WIN_W4,head-rotation-v1,153,旧头,priced
+方向分仓 · 择优 · 近五周,MIX_WIN_W5,head-rotation-v1,153,旧头,priced
+方向分仓 · 等票,UNIFORM,head-rotation-v1,153,旧头,priced
+分腿角度 · 分歧对半,DUAL,angular-head-v1,153,无旧头,priced
+分腿角度 · 收益差,EDGE,angular-head-v1,153,无旧头,priced
+分腿角度 · 胜负,HIT,angular-head-v1,153,无旧头,priced
+事后同仓 · 分腿角度 · 分歧对半,MATCH_DUAL,angular-head-v1,153,事后参照,post
+事后同仓 · 分腿角度 · 收益差,MATCH_EDGE,angular-head-v1,153,事后参照,post
+事后同仓 · 分腿角度 · 胜负,MATCH_HIT,angular-head-v1,153,事后参照,post
+事后同仓 · 概率平方差 · 标准化线性,MATCH_RATIO,brier-switch-v1,153,事后参照,post
+事后同仓 · 概率平方差 · 残差层,MATCH_RESID,brier-switch-v1,153,事后参照,post
+概率平方差 · 标准化线性,RATIO,brier-switch-v1,153,无旧头,priced
+概率平方差 · 残差层,RESID,brier-switch-v1,153,无旧头,priced
+事后同仓 · 概率平方差 · 残差层,MATCH_RESID,brier-switch-v1,295,事后参照,post
+事后同仓 · 概率平方差 · 残差层,MATCH_RESID,brier-switch-v1,255,事后参照,post
+概率平方差 · 残差层,RESID,brier-switch-v1,295,无旧头,priced
+概率平方差 · 残差层,RESID,brier-switch-v1,255,无旧头,priced
+胜负分差 · 完整残差层,CURVE,linear-margin-v1,153,无旧头,priced
+胜负分差 · 逐股线性,LINE,linear-margin-v1,153,无旧头,priced
+事后同仓 · 胜负分差 · 完整残差层,MATCH_CURVE,linear-margin-v1,153,事后参照,post
+事后同仓 · 胜负分差 · 逐股线性,MATCH_LINE,linear-margin-v1,153,事后参照,post
+胜负分差 · 完整残差层,CURVE,linear-margin-v1,295,无旧头,priced
+胜负分差 · 完整残差层,CURVE,linear-margin-v1,255,无旧头,priced
+胜负分差 · 逐股线性,LINE,linear-margin-v1,295,无旧头,priced
+胜负分差 · 逐股线性,LINE,linear-margin-v1,255,无旧头,priced
+事后同仓 · 胜负分差 · 完整残差层,MATCH_CURVE,linear-margin-v1,295,事后参照,post
+事后同仓 · 胜负分差 · 完整残差层,MATCH_CURVE,linear-margin-v1,255,事后参照,post
+事后同仓 · 胜负分差 · 逐股线性,MATCH_LINE,linear-margin-v1,295,事后参照,post
+事后同仓 · 胜负分差 · 逐股线性,MATCH_LINE,linear-margin-v1,255,事后参照,post
+epoch 调权 · 上个自然月,E_RANK_M1,member-rotation-v1,153,旧头,priced
+epoch 调权 · 近一周,E_RANK_W1,member-rotation-v1,153,旧头,priced
+epoch 调权 · 近四周,E_RANK_W4,member-rotation-v1,153,旧头,priced
+epoch 调权 · 近五周,E_RANK_W5,member-rotation-v1,153,旧头,priced
+epoch 轮换 · 上个自然月,E_WIN_M1,member-rotation-v1,153,旧头,priced
+epoch 轮换 · 近一周,E_WIN_W1,member-rotation-v1,153,旧头,priced
+epoch 轮换 · 近四周,E_WIN_W4,member-rotation-v1,153,旧头,priced
+epoch 轮换 · 近五周,E_WIN_W5,member-rotation-v1,153,旧头,priced
+两层 调权 · 上个自然月,H_RANK_M1,member-rotation-v1,153,旧头,priced
+两层 调权 · 近一周,H_RANK_W1,member-rotation-v1,153,旧头,priced
+两层 调权 · 近四周,H_RANK_W4,member-rotation-v1,153,旧头,priced
+两层 调权 · 近五周,H_RANK_W5,member-rotation-v1,153,旧头,priced
+两层 轮换 · 上个自然月,H_WIN_M1,member-rotation-v1,153,旧头,priced
+两层 轮换 · 近一周,H_WIN_W1,member-rotation-v1,153,旧头,priced
+两层 轮换 · 近四周,H_WIN_W4,member-rotation-v1,153,旧头,priced
+两层 轮换 · 近五周,H_WIN_W5,member-rotation-v1,153,旧头,priced
+seed 调权 · 上个自然月,S_RANK_M1,member-rotation-v1,153,旧头,priced
+seed 调权 · 近一周,S_RANK_W1,member-rotation-v1,153,旧头,priced
+seed 调权 · 近四周,S_RANK_W4,member-rotation-v1,153,旧头,priced
+seed 调权 · 近五周,S_RANK_W5,member-rotation-v1,153,旧头,priced
+seed 轮换 · 上个自然月,S_WIN_M1,member-rotation-v1,153,旧头,priced
+seed 轮换 · 近一周,S_WIN_W1,member-rotation-v1,153,旧头,priced
+seed 轮换 · 近四周,S_WIN_W4,member-rotation-v1,153,旧头,priced
+seed 轮换 · 近五周,S_WIN_W5,member-rotation-v1,153,旧头,priced
+择时复核 · 原混合 · 反向,BASE__FLIP,bce-timing-v1,153,旧头,priced
+择时复核 · 原混合 · 各半,BASE__HALF,bce-timing-v1,153,固定各半,priced
+择时复核 · 原混合 · 迟一周,BASE__LAG1,bce-timing-v1,153,旧头,priced
+择时复核 · 原混合 · 迟五周,BASE__LAG5,bce-timing-v1,153,旧头,priced
+择时复核 · 原混合 · 始终多,BASE__LONG,bce-timing-v1,153,单边,priced
+择时复核 · 原混合 · 去掉 42,BASE__NO42,bce-timing-v1,153,旧头,priced
+择时复核 · 原混合 · 去掉 43,BASE__NO43,bce-timing-v1,153,旧头,priced
+择时复核 · 原混合 · 去掉 44,BASE__NO44,bce-timing-v1,153,旧头,priced
+择时复核 · 原混合 · 历史频率,BASE__RATE,bce-timing-v1,153,旧头,priced
+择时复核 · 原混合 · 单头 42,BASE__S42,bce-timing-v1,153,旧头,priced
+择时复核 · 原混合 · 单头 43,BASE__S43,bce-timing-v1,153,旧头,priced
+择时复核 · 原混合 · 单头 44,BASE__S44,bce-timing-v1,153,旧头,priced
+择时复核 · 原混合 · 始终空,BASE__SHORT,bce-timing-v1,153,单边,priced
+择时复核 · 原混合 · 多数票,BASE__VOTE,bce-timing-v1,153,旧头,priced
+择时复核 · 原混合 · 年内同额,BASE__YEAR,bce-timing-v1,153,事后参照,post
+择时复核 · P6 双腿 · 原方向,P6_CHECK,bce-timing-v1,153,旧头,priced
+择时复核 · P6 双腿 · 各半,P6_CHECK__HALF,bce-timing-v1,153,固定各半,priced
+择时复核 · P6 双腿 · 迟一周,P6_CHECK__LAG1,bce-timing-v1,153,旧头,priced
+择时复核 · P6 双腿 · 迟五周,P6_CHECK__LAG5,bce-timing-v1,153,旧头,priced
+择时复核 · P6 双腿 · 始终多,P6_CHECK__LONG,bce-timing-v1,153,单边,priced
+择时复核 · P6 双腿 · 历史频率,P6_CHECK__RATE,bce-timing-v1,153,旧头,priced
+择时复核 · P6 双腿 · 始终空,P6_CHECK__SHORT,bce-timing-v1,153,单边,priced
+择时复核 · P6 双腿 · 年内同额,P6_CHECK__YEAR,bce-timing-v1,153,事后参照,post
+择时复核 · 只换空侧 · 各半,T2__HALF,bce-timing-v1,153,固定各半,priced
+择时复核 · 只换空侧 · 迟一周,T2__LAG1,bce-timing-v1,153,旧头,priced
+择时复核 · 只换空侧 · 迟五周,T2__LAG5,bce-timing-v1,153,旧头,priced
+择时复核 · 只换空侧 · 始终多,T2__LONG,bce-timing-v1,153,单边,priced
+择时复核 · 只换空侧 · 历史频率,T2__RATE,bce-timing-v1,153,旧头,priced
+择时复核 · 只换空侧 · 始终空,T2__SHORT,bce-timing-v1,153,单边,priced
+择时复核 · 只换空侧 · 年内同额,T2__YEAR,bce-timing-v1,153,事后参照,post
+择时复核 · 调权换空 · 各半,TAIL_T2__HALF,bce-timing-v1,153,固定各半,priced
+择时复核 · 调权换空 · 迟一周,TAIL_T2__LAG1,bce-timing-v1,153,旧头,priced
+择时复核 · 调权换空 · 迟五周,TAIL_T2__LAG5,bce-timing-v1,153,旧头,priced
+择时复核 · 调权换空 · 始终多,TAIL_T2__LONG,bce-timing-v1,153,单边,priced
+择时复核 · 调权换空 · 历史频率,TAIL_T2__RATE,bce-timing-v1,153,旧头,priced
+择时复核 · 调权换空 · 始终空,TAIL_T2__SHORT,bce-timing-v1,153,单边,priced
+择时复核 · 调权换空 · 年内同额,TAIL_T2__YEAR,bce-timing-v1,153,事后参照,post
+择时复核 · 尾损调权 · 各半,TAIL__HALF,bce-timing-v1,153,固定各半,priced
+择时复核 · 尾损调权 · 迟一周,TAIL__LAG1,bce-timing-v1,153,旧头,priced
+择时复核 · 尾损调权 · 迟五周,TAIL__LAG5,bce-timing-v1,153,旧头,priced
+择时复核 · 尾损调权 · 始终多,TAIL__LONG,bce-timing-v1,153,单边,priced
+择时复核 · 尾损调权 · 历史频率,TAIL__RATE,bce-timing-v1,153,旧头,priced
+择时复核 · 尾损调权 · 始终空,TAIL__SHORT,bce-timing-v1,153,单边,priced
+择时复核 · 尾损调权 · 年内同额,TAIL__YEAR,bce-timing-v1,153,事后参照,post
+择时复核 · 原混合 · 反向,BASE__FLIP,bce-timing-v1,295,旧头,priced
+择时复核 · 原混合 · 反向,BASE__FLIP,bce-timing-v1,255,旧头,priced
+择时复核 · 原混合 · 各半,BASE__HALF,bce-timing-v1,295,固定各半,priced
+择时复核 · 原混合 · 各半,BASE__HALF,bce-timing-v1,255,固定各半,priced
+择时复核 · 原混合 · 迟一周,BASE__LAG1,bce-timing-v1,295,旧头,priced
+择时复核 · 原混合 · 迟一周,BASE__LAG1,bce-timing-v1,255,旧头,priced
+择时复核 · 原混合 · 迟五周,BASE__LAG5,bce-timing-v1,295,旧头,priced
+择时复核 · 原混合 · 迟五周,BASE__LAG5,bce-timing-v1,255,旧头,priced
+择时复核 · 原混合 · 始终多,BASE__LONG,bce-timing-v1,295,单边,priced
+择时复核 · 原混合 · 始终多,BASE__LONG,bce-timing-v1,255,单边,priced
+择时复核 · 原混合 · 去掉 42,BASE__NO42,bce-timing-v1,295,旧头,priced
+择时复核 · 原混合 · 去掉 42,BASE__NO42,bce-timing-v1,255,旧头,priced
+择时复核 · 原混合 · 去掉 43,BASE__NO43,bce-timing-v1,295,旧头,priced
+择时复核 · 原混合 · 去掉 43,BASE__NO43,bce-timing-v1,255,旧头,priced
+择时复核 · 原混合 · 去掉 44,BASE__NO44,bce-timing-v1,295,旧头,priced
+择时复核 · 原混合 · 去掉 44,BASE__NO44,bce-timing-v1,255,旧头,priced
+择时复核 · 原混合 · 历史频率,BASE__RATE,bce-timing-v1,295,旧头,priced
+择时复核 · 原混合 · 历史频率,BASE__RATE,bce-timing-v1,255,旧头,priced
+择时复核 · 原混合 · 单头 42,BASE__S42,bce-timing-v1,295,旧头,priced
+择时复核 · 原混合 · 单头 42,BASE__S42,bce-timing-v1,255,旧头,priced
+择时复核 · 原混合 · 单头 43,BASE__S43,bce-timing-v1,295,旧头,priced
+择时复核 · 原混合 · 单头 43,BASE__S43,bce-timing-v1,255,旧头,priced
+择时复核 · 原混合 · 单头 44,BASE__S44,bce-timing-v1,295,旧头,priced
+择时复核 · 原混合 · 单头 44,BASE__S44,bce-timing-v1,255,旧头,priced
+择时复核 · 原混合 · 始终空,BASE__SHORT,bce-timing-v1,295,单边,priced
+择时复核 · 原混合 · 始终空,BASE__SHORT,bce-timing-v1,255,单边,priced
+择时复核 · 原混合 · 多数票,BASE__VOTE,bce-timing-v1,295,旧头,priced
+择时复核 · 原混合 · 多数票,BASE__VOTE,bce-timing-v1,255,旧头,priced
+择时复核 · 原混合 · 年内同额,BASE__YEAR,bce-timing-v1,295,事后参照,post
+择时复核 · 原混合 · 年内同额,BASE__YEAR,bce-timing-v1,255,事后参照,post
+择时复核 · P6 双腿 · 原方向,P6_CHECK,bce-timing-v1,295,旧头,priced
+择时复核 · P6 双腿 · 原方向,P6_CHECK,bce-timing-v1,255,旧头,priced
+择时复核 · P6 双腿 · 各半,P6_CHECK__HALF,bce-timing-v1,295,固定各半,priced
+择时复核 · P6 双腿 · 各半,P6_CHECK__HALF,bce-timing-v1,255,固定各半,priced
+择时复核 · P6 双腿 · 迟一周,P6_CHECK__LAG1,bce-timing-v1,295,旧头,priced
+择时复核 · P6 双腿 · 迟一周,P6_CHECK__LAG1,bce-timing-v1,255,旧头,priced
+择时复核 · P6 双腿 · 迟五周,P6_CHECK__LAG5,bce-timing-v1,295,旧头,priced
+择时复核 · P6 双腿 · 迟五周,P6_CHECK__LAG5,bce-timing-v1,255,旧头,priced
+择时复核 · P6 双腿 · 始终多,P6_CHECK__LONG,bce-timing-v1,295,单边,priced
+择时复核 · P6 双腿 · 始终多,P6_CHECK__LONG,bce-timing-v1,255,单边,priced
+择时复核 · P6 双腿 · 历史频率,P6_CHECK__RATE,bce-timing-v1,295,旧头,priced
+择时复核 · P6 双腿 · 历史频率,P6_CHECK__RATE,bce-timing-v1,255,旧头,priced
+择时复核 · P6 双腿 · 始终空,P6_CHECK__SHORT,bce-timing-v1,295,单边,priced
+择时复核 · P6 双腿 · 始终空,P6_CHECK__SHORT,bce-timing-v1,255,单边,priced
+择时复核 · P6 双腿 · 年内同额,P6_CHECK__YEAR,bce-timing-v1,295,事后参照,post
+择时复核 · P6 双腿 · 年内同额,P6_CHECK__YEAR,bce-timing-v1,255,事后参照,post
+择时复核 · 只换空侧 · 各半,T2__HALF,bce-timing-v1,295,固定各半,priced
+择时复核 · 只换空侧 · 各半,T2__HALF,bce-timing-v1,255,固定各半,priced
+择时复核 · 只换空侧 · 迟一周,T2__LAG1,bce-timing-v1,295,旧头,priced
+择时复核 · 只换空侧 · 迟一周,T2__LAG1,bce-timing-v1,255,旧头,priced
+择时复核 · 只换空侧 · 迟五周,T2__LAG5,bce-timing-v1,295,旧头,priced
+择时复核 · 只换空侧 · 迟五周,T2__LAG5,bce-timing-v1,255,旧头,priced
+择时复核 · 只换空侧 · 始终多,T2__LONG,bce-timing-v1,295,单边,priced
+择时复核 · 只换空侧 · 始终多,T2__LONG,bce-timing-v1,255,单边,priced
+择时复核 · 只换空侧 · 历史频率,T2__RATE,bce-timing-v1,295,旧头,priced
+择时复核 · 只换空侧 · 历史频率,T2__RATE,bce-timing-v1,255,旧头,priced
+择时复核 · 只换空侧 · 始终空,T2__SHORT,bce-timing-v1,295,单边,priced
+择时复核 · 只换空侧 · 始终空,T2__SHORT,bce-timing-v1,255,单边,priced
+择时复核 · 只换空侧 · 年内同额,T2__YEAR,bce-timing-v1,295,事后参照,post
+择时复核 · 只换空侧 · 年内同额,T2__YEAR,bce-timing-v1,255,事后参照,post
+择时复核 · 调权换空 · 各半,TAIL_T2__HALF,bce-timing-v1,295,固定各半,priced
+择时复核 · 调权换空 · 各半,TAIL_T2__HALF,bce-timing-v1,255,固定各半,priced
+择时复核 · 调权换空 · 迟一周,TAIL_T2__LAG1,bce-timing-v1,295,旧头,priced
+择时复核 · 调权换空 · 迟一周,TAIL_T2__LAG1,bce-timing-v1,255,旧头,priced
+择时复核 · 调权换空 · 迟五周,TAIL_T2__LAG5,bce-timing-v1,295,旧头,priced
+择时复核 · 调权换空 · 迟五周,TAIL_T2__LAG5,bce-timing-v1,255,旧头,priced
+择时复核 · 调权换空 · 始终多,TAIL_T2__LONG,bce-timing-v1,295,单边,priced
+择时复核 · 调权换空 · 始终多,TAIL_T2__LONG,bce-timing-v1,255,单边,priced
+择时复核 · 调权换空 · 历史频率,TAIL_T2__RATE,bce-timing-v1,295,旧头,priced
+择时复核 · 调权换空 · 历史频率,TAIL_T2__RATE,bce-timing-v1,255,旧头,priced
+择时复核 · 调权换空 · 始终空,TAIL_T2__SHORT,bce-timing-v1,295,单边,priced
+择时复核 · 调权换空 · 始终空,TAIL_T2__SHORT,bce-timing-v1,255,单边,priced
+择时复核 · 调权换空 · 年内同额,TAIL_T2__YEAR,bce-timing-v1,295,事后参照,post
+择时复核 · 调权换空 · 年内同额,TAIL_T2__YEAR,bce-timing-v1,255,事后参照,post
+择时复核 · 尾损调权 · 各半,TAIL__HALF,bce-timing-v1,295,固定各半,priced
+择时复核 · 尾损调权 · 各半,TAIL__HALF,bce-timing-v1,255,固定各半,priced
+择时复核 · 尾损调权 · 迟一周,TAIL__LAG1,bce-timing-v1,295,旧头,priced
+择时复核 · 尾损调权 · 迟一周,TAIL__LAG1,bce-timing-v1,255,旧头,priced
+择时复核 · 尾损调权 · 迟五周,TAIL__LAG5,bce-timing-v1,295,旧头,priced
+择时复核 · 尾损调权 · 迟五周,TAIL__LAG5,bce-timing-v1,255,旧头,priced
+择时复核 · 尾损调权 · 始终多,TAIL__LONG,bce-timing-v1,295,单边,priced
+择时复核 · 尾损调权 · 始终多,TAIL__LONG,bce-timing-v1,255,单边,priced
+择时复核 · 尾损调权 · 历史频率,TAIL__RATE,bce-timing-v1,295,旧头,priced
+择时复核 · 尾损调权 · 历史频率,TAIL__RATE,bce-timing-v1,255,旧头,priced
+择时复核 · 尾损调权 · 始终空,TAIL__SHORT,bce-timing-v1,295,单边,priced
+择时复核 · 尾损调权 · 始终空,TAIL__SHORT,bce-timing-v1,255,单边,priced
+择时复核 · 尾损调权 · 年内同额,TAIL__YEAR,bce-timing-v1,295,事后参照,post
+择时复核 · 尾损调权 · 年内同额,TAIL__YEAR,bce-timing-v1,255,事后参照,post
+事后同仓 · 两步配置 NOW,MATCH_NOW,next-value-v1,153,事后参照,post
+事后同仓 · 两步配置 PLAN,MATCH_PLAN,next-value-v1,153,事后参照,post
+事后同仓 · 两步配置 RETURN,MATCH_RETURN,next-value-v1,153,事后参照,post
+事后同仓 · 两步配置 SWITCH,MATCH_SWITCH,next-value-v1,153,事后参照,post
+两步配置 · 续持估值,PLAN,next-value-v1,153,无旧头,priced
+两步配置 · 下期全多,RETURN,next-value-v1,153,无旧头,priced
+两步配置 · 全额切换,SWITCH,next-value-v1,153,无旧头,priced
+事后同仓 · 两步配置 PLAN,MATCH_PLAN,next-value-v1,295,事后参照,post
+事后同仓 · 两步配置 PLAN,MATCH_PLAN,next-value-v1,255,事后参照,post
+两步配置 · 续持估值,PLAN,next-value-v1,295,无旧头,priced
+两步配置 · 续持估值,PLAN,next-value-v1,255,无旧头,priced

@@ -1,0 +1,14 @@
+{
+  "arms": [
+    "BASE",
+    "TAIL",
+    "T2",
+    "TAIL_T2",
+    "P6_CHECK"
+  ],
+  "files": {
+    "validation_signals.parquet": "8d934ad455e54dc838d57b85a357a3787c276303372628e4433e4df81ddf3ab5",
+    "validation_allocation.parquet": "ad019dd7da1db7cf40e62ba7f5f25cbd60b9a5ae7e03b1258092063f78ea7fbb",
+    "validation_intents.parquet": "33db1e80f267199c4085e293a418d8b71af78fecb4f970651e1a2992f2dab0b3"
+  }
+}

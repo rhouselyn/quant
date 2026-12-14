@@ -1,0 +1,9 @@
+{
+  "status": "complete",
+  "attempt": "a003",
+  "resumable_training_exact": true,
+  "heads": 24,
+  "parameters": 112177,
+  "frozen_import_path": "C:\\Users\\14815\\Projects\\quant\\outputs\\multiview_bridge_v1\\attempts\\a003\\source\\src\\quant_mvp\\multiview_bridge.py",
+  "files": {}
+}

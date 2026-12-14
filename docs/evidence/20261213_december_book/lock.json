@@ -1,0 +1,26 @@
+{
+  "files": {
+    "signals.parquet": "0b85a3f229a45a70dd5d996e8e7600f523e74bcc2fe342cc886f76fd459b8c47",
+    "allocation.parquet": "c674a18b03b9f4d40284665f0210b6d585fbcd04f0e3c6287b42b8c6745e49e6",
+    "targets.parquet": "51e0b0a52ad9788a21528995081b0d464fbd6f01b59b10f7894612539270f8f1",
+    "sealed.parquet": "d7acb8ae72fc6bb8cc8472821f14c78e840e3bd241318a9dd83a639a94b223eb",
+    "eligibility.parquet": "35099a641eb5efa85578f441393c3f89d2d15649b19192a74944e2118f226465",
+    "directions.parquet": "071698ef78fa5b55817e9ab121e55afb6697c950880fd58210198ad51c349681",
+    "b0.parquet": "d0aeced58a9194ba99f7293882a7bc0e1674658900d6fe5bec279f97c42f30c5",
+    "t2.parquet": "a75cf752a2270820035175fa2075d6265d569782060b9b46c004da2cb0795760",
+    "p6.parquet": "45f451edd42de377bd4aaf1efb8dcb8b4d6a186960e68c0a9abdf61e4cbf3fcb"
+  },
+  "arms": [
+    "BASE",
+    "TAIL",
+    "T2",
+    "TAIL_T2",
+    "QUORUM"
+  ],
+  "dates": 304,
+  "new_dates": [
+    "2026-11-27",
+    "2026-12-04",
+    "2026-12-11"
+  ]
+}
